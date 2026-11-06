@@ -1,6 +1,7 @@
 import httpx
 from fastapi import HTTPException
 
+from app.repositories.hardcover_repository import HardcoverError
 from app.services import book_service
 
 
@@ -14,10 +15,12 @@ def _handle(func, *args, **kwargs):
         if status in (429, 403):
             raise HTTPException(status_code=503, detail="Límite de peticiones alcanzado, prueba más tarde")
         if status >= 500:
-            raise HTTPException(status_code=503, detail="Google Books no está disponible ahora mismo, prueba en unos segundos")
-        raise HTTPException(status_code=502, detail=f"Error de Google Books ({status})")
+            raise HTTPException(status_code=503, detail="Servicio no disponible temporalmente, prueba en unos segundos")
+        raise HTTPException(status_code=502, detail=f"Error del proveedor de datos ({status})")
     except httpx.HTTPError:
         raise HTTPException(status_code=502, detail="Error de conexión con el proveedor de datos")
+    except HardcoverError:
+        raise HTTPException(status_code=502, detail="Error al consultar Hardcover")
 
 
 def search_books(
@@ -47,3 +50,7 @@ def search_by_isbn(isbn: str):
 
 def get_book_details(book_id: str):
     return _handle(book_service.get_details, book_id)
+
+
+def get_book_reviews(book_id: str):
+    return _handle(book_service.get_reviews, book_id)

@@ -8,7 +8,11 @@ from cachetools import TTLCache
 from app.core.config import HARDCOVER_TOKEN
 
 BOOK_CACHE_TTL = 60 * 60
+REVIEWS_CACHE_TTL = 60 * 60
 CACHE_MAXSIZE = 500
+POSITIVE_LIMIT = 5
+CRITICAL_LIMIT = 3
+MIN_REVIEW_LENGTH = 80
 
 BASE_URL = "https://api.hardcover.app/v1/graphql"
 BOOK_URL = "https://hardcover.app/books"
@@ -16,6 +20,7 @@ BOOK_URL = "https://hardcover.app/books"
 logger = logging.getLogger(__name__)
 
 _book_cache = TTLCache(maxsize=CACHE_MAXSIZE, ttl=BOOK_CACHE_TTL)
+_reviews_cache = TTLCache(maxsize=CACHE_MAXSIZE, ttl=REVIEWS_CACHE_TTL)
 _cache_lock = threading.Lock()
 _MISSING = object()
 
@@ -23,6 +28,42 @@ SEARCH_QUERY = """
 query SearchBooks($query: String!, $perPage: Int!, $fields: String) {
   search(query: $query, query_type: "Book", per_page: $perPage, page: 1, fields: $fields) {
     results
+  }
+}
+"""
+
+REVIEWS_QUERY = """
+query BookReviews($bookId: Int!, $positiveLimit: Int!, $criticalLimit: Int!) {
+  positive: user_books(
+    where: {
+      book_id: {_eq: $bookId}
+      has_review: {_eq: true}
+      review_has_spoilers: {_eq: false}
+      privacy_setting_id: {_eq: 1}
+      rating: {_gte: 4}
+    }
+    order_by: {review_length: desc}
+    limit: $positiveLimit
+  ) {
+    rating
+    review_raw
+    reviewed_at
+  }
+
+  critical:user_books(
+    where: {
+      book_id: {_eq: $bookId}
+      has_review: {_eq: true}
+      review_has_spoilers: {_eq: false}
+      privacy_setting_id: {_eq: 1}
+      _or: [{rating: {_is_null: true}}, {rating: {_lte: 3}}]
+    }
+    order_by: {review_length: desc}
+    limit: $criticalLimit
+  ) {
+    rating
+    review_raw
+    reviewed_at
   }
 }
 """
@@ -125,3 +166,53 @@ def _find_book(isbn: str | None, title: str | None, author: str | None) -> dict 
             return _to_dict(best)
 
     return None
+
+
+def _clean_reviews(rows: list[dict], seen: set[str], limit: int) -> list[dict]:
+    reviews = []
+    for row in rows:
+        text = (row.get("review_raw") or "").strip()
+        if len(text) < MIN_REVIEW_LENGTH or text in seen:
+            continue
+        seen.add(text)
+        reviews.append({
+            "rating": row.get("rating"),
+            "text": text,
+            "reviewed_at": row.get("reviewed_at")
+        })
+    return reviews[:limit]
+
+
+def get_reviews(hardcover_book_id: int) -> dict:
+    with _cache_lock:
+        cached = _reviews_cache.get(hardcover_book_id)
+    if cached is not None:
+        logger.debug("Reviews de Hardcover %s desde caché", hardcover_book_id)
+        return cached
+
+    logger.debug("Reviews de Hardcover %s desde la API", hardcover_book_id)
+    variables = {
+        "bookId": hardcover_book_id,
+        "positiveLimit": POSITIVE_LIMIT * 3,
+        "criticalLimit": CRITICAL_LIMIT * 3,
+    }
+    data = _post(REVIEWS_QUERY, variables)
+    positive_rows = data.get("positive") or []
+    critical_rows = data.get("critical") or []
+
+    seen: set[str] = set()
+    reviews = {
+        "positive": _clean_reviews(positive_rows, seen, POSITIVE_LIMIT),
+        "critical": _clean_reviews(critical_rows, seen, CRITICAL_LIMIT),
+    }
+    logger.info(
+        "Reviews de Hardcover %s: %d recibidas, %d tras filtrar (%d positivas, %d críticas)",
+        hardcover_book_id,
+        len(positive_rows) + len(critical_rows),
+        len(reviews["positive"]) + len(reviews["critical"]),
+        len(reviews["positive"]),
+        len(reviews["critical"]),
+    )
+    with _cache_lock:
+        _reviews_cache[hardcover_book_id] = reviews
+    return reviews

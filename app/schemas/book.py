@@ -32,7 +32,6 @@ class HardcoverInfo(BaseModel):
     content_warnings: list[str] = []
     series: HardcoverSeries | None = None
 
-
 class BookDetails(BaseModel):
     id: str | None = None
     title: str | None = None
@@ -60,3 +59,17 @@ class BookDetails(BaseModel):
     pdf_available: bool = False
     epub_available: bool = False
     hardcover: HardcoverInfo | None = None
+
+
+class Review(BaseModel):
+    rating: float | None = None
+    text: str
+    reviewed_at: str | None = None
+
+
+class BookReviews(BaseModel):
+    book_id: str
+    hardcover_id: int | None = None
+    total_reviews: int = 0
+    positive: list[Review] = []
+    critical: list[Review] = []

@@ -3,7 +3,7 @@ from typing import Literal
 from fastapi import APIRouter
 
 from app.controllers import book_controller
-from app.schemas.book import BookDetails, BookSummary
+from app.schemas.book import BookDetails, BookReviews, BookSummary
 
 router = APIRouter(prefix="/books", tags=["books"])
 
@@ -23,7 +23,12 @@ def search(
 def by_isbn(isbn: str):
     return book_controller.search_by_isbn(isbn)
 
-
 @router.get("/{book_id}", response_model=BookDetails)
 def details(book_id: str):
     return book_controller.get_book_details(book_id)
+
+@router.get("/{book_id}/reviews", response_model=BookReviews)
+def reviews(book_id: str):
+    return book_controller.get_book_reviews(book_id)
+
+
