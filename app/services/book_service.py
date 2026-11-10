@@ -4,12 +4,41 @@ import httpx
 
 from app.repositories import google_books_repository, hardcover_repository
 from app.repositories.hardcover_repository import HardcoverError
-from app.schemas.book import BookDetails, BookReviews, BookSummary, HardcoverInfo, Review
+from app.schemas.book import AuthorBook, BookDetails, BookReviews, BookSummary, HardcoverInfo, Review
 
 
 def search(query: str, lang: str | None = None, order_by: str = "relevance") -> list[BookSummary]:
     books = google_books_repository.search_books(query, lang=lang, order_by=order_by)
     return [BookSummary(**book) for book in books]
+
+
+def _normalize(text: str | None) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", (text or "").casefold())).strip()
+
+
+def _match_score(book: BookSummary, title: str, author: str | None) -> int:
+    """Puntúa cuánto se parece un resultado a lo que pidió el usuario (más es mejor)."""
+    wanted = _normalize(title)
+    found = _normalize(_clean_title(book.title))
+    score = 0
+    if found == wanted:
+        score += 3          # título exacto, sin el paréntesis de la saga o edición
+    elif found.startswith(wanted) or wanted in found:
+        score += 1          # el título contiene lo pedido (traducciones, ediciones especiales)
+    if author and _normalize(author) in [_normalize(a) for a in book.authors]:
+        score += 4          # el autor pesa más: mejor otra edición del autor pedido que otro libro
+    return score
+
+
+def search_by_title_author(title: str, author: str | None = None, limit: int = 5) -> list[BookSummary]:
+    """Búsqueda estricta con intitle/inauthor y, si no hay resultados, de texto libre.
+    Los resultados se ordenan de mayor a menor coincidencia con el título y el autor pedidos."""
+    strict = f"intitle:{title}" + (f" inauthor:{author}" if author else "")
+    books = search(strict)
+    if not books:
+        books = search(f"{title} {author}" if author else title)
+    books.sort(key=lambda book: _match_score(book, title, author), reverse=True)
+    return books[:limit]
 
 
 def search_by_isbn(isbn: str) -> list[BookSummary]:
@@ -51,3 +80,8 @@ def get_reviews(book_id: str) -> BookReviews:
         positive=[Review(**review) for review in reviews["positive"]],
         critical=[Review(**review) for review in reviews["critical"]],
     )
+
+
+def get_books_by_author(author: str) -> list[AuthorBook]:
+    books = hardcover_repository.get_books_by_author(author)
+    return [AuthorBook(**book) for book in books]
