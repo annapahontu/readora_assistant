@@ -13,6 +13,8 @@ CACHE_MAXSIZE = 500
 POSITIVE_LIMIT = 5
 CRITICAL_LIMIT = 3
 MIN_REVIEW_LENGTH = 80
+AUTHOR_SEARCH_SIZE = 25
+AUTHOR_BOOKS_LIMIT = 10
 
 BASE_URL = "https://api.hardcover.app/v1/graphql"
 BOOK_URL = "https://hardcover.app/books"
@@ -25,9 +27,13 @@ _cache_lock = threading.Lock()
 _MISSING = object()
 
 SEARCH_QUERY = """
-query SearchBooks($query: String!, $perPage: Int!, $fields: String) {
-  search(query: $query, query_type: "Book", per_page: $perPage, page: 1, fields: $fields) {
+query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) {
+  search(
+    query: $query, query_type: "Book", per_page: $perPage, page: 1,
+    fields: $fields, weights: $weights, typos: $typos, sort: $sort
+  ) {
     results
+    error
   }
 }
 """
@@ -94,9 +100,17 @@ def _post(query: str, variables: dict) -> dict:
     return body.get("data") or {}
 
 
-def _search(query: str, fields: str | None = None, per_page: int = 5) -> list[dict]:
-    variables = {"query": query, "perPage": per_page, "fields": fields}
-    results = _post(SEARCH_QUERY, variables).get("search", {}).get("results") or {}
+def _search(query: str, fields: str | None = None, per_page: int = 5, sort: str | None = None) -> list[dict]:
+    variables = {"query": query, "perPage": per_page, "fields": fields, "sort": sort}
+    if fields:
+        # Si se cambian los campos, Hardcover exige un peso y un número de erratas por campo.
+        count = len(fields.split(","))
+        variables["weights"] = ",".join(["1"] * count)
+        variables["typos"] = ",".join(["0"] * count)
+    search = _post(SEARCH_QUERY, variables).get("search") or {}
+    if search.get("error"):
+        raise HardcoverError("Hardcover devolvió un error en la búsqueda")
+    results = search.get("results") or {}
     if isinstance(results, str):
         results = json.loads(results)
     return [hit.get("document", {}) for hit in results.get("hits", [])]
@@ -134,6 +148,7 @@ def _to_dict(doc: dict) -> dict:
         "tags": doc.get("tags") or [],
         "content_warnings": doc.get("content_warnings") or [],
         "series": _series(doc),
+        "pages": doc.get("pages"),
     }
 
 
@@ -166,6 +181,49 @@ def _find_book(isbn: str | None, title: str | None, author: str | None) -> dict 
             return _to_dict(best)
 
     return None
+
+
+def get_books_by_author(author: str) -> list[dict]:
+    """Libros de un autor en Hardcover, de más a menos lectores, sin duplicados."""
+    key = ("author", author.strip().casefold())
+    with _cache_lock:
+        cached = _book_cache.get(key, _MISSING)
+    if cached is not _MISSING:
+        logger.debug("Libros del autor %s desde caché", author)
+        return cached
+
+    logger.debug("Libros del autor %s desde la API", author)
+    docs = _search(author, fields="author_names", per_page=AUTHOR_SEARCH_SIZE, sort="users_count:desc")
+    books = _filter_author_books(docs, author)
+    with _cache_lock:
+        _book_cache[key] = books
+    return books
+
+
+def _filter_author_books(docs: list[dict], author: str) -> list[dict]:
+    wanted = author.strip().casefold()
+    docs = sorted(docs, key=lambda doc: doc.get("users_count") or 0, reverse=True)
+
+    books = []
+    seen_titles: set[str] = set()
+    for doc in docs:
+        authors = [name.strip().casefold() for name in doc.get("author_names") or []]
+        title = (doc.get("title") or "").strip()
+        users = doc.get("users_count") or 0
+        if wanted not in authors or not title or users == 0 or title.casefold() in seen_titles:
+            continue
+        seen_titles.add(title.casefold())
+        series = _series(doc) or {}
+        rating = doc.get("rating")
+        books.append({
+            "title": title,
+            "year": doc.get("release_year"),
+            "series": series.get("name"),
+            "series_position": series.get("position"),
+            "rating": round(rating, 2) if rating else None,
+            "users_count": users,
+        })
+    return books[:AUTHOR_BOOKS_LIMIT]
 
 
 def _clean_reviews(rows: list[dict], seen: set[str], limit: int) -> list[dict]:
