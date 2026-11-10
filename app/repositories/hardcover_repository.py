@@ -149,6 +149,8 @@ def _to_dict(doc: dict) -> dict:
         "content_warnings": doc.get("content_warnings") or [],
         "series": _series(doc),
         "pages": doc.get("pages"),
+        "authors": doc.get("author_names") or [],
+        "description": doc.get("description"),
     }
 
 

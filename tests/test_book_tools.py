@@ -59,7 +59,7 @@ HARDCOVER_DOC = {
 
 EXPECTED_PARAMS = {
     "search_books": {"title", "author"},
-    "get_book_details": {"book_id"},
+    "get_book_details": {"book_id", "include_content_warnings"},
     "get_reviews": {"book_id"},
     "get_books_by_author": {"author"},
 }
@@ -284,3 +284,51 @@ def test_search_books_ordena_por_coincidencia(monkeypatch):
     monkeypatch.setattr(google_books_repository, "search_books", fake_search)
     result = _call(book_tools.search_books, title="Anathema", author="Keri Lake")
     assert [r["book_id"] for r in result["results"]] == ["saga", "es", "otro"]
+
+
+
+# --- Arreglos tras la prueba de conversación ----------------------------------
+
+def test_ningun_esquema_trae_un_book_id_real_de_ejemplo():
+    for tool in READORA_TOOLS:
+        assert "uY3l0AEACAAJ" not in json.dumps(tool.to_json_schema_spec(), ensure_ascii=False)
+
+
+def test_get_book_details_autor_de_hardcover_si_google_no_lo_tiene(monkeypatch):
+    sin_autor = {**GOOGLE_BOOK, "authors": [], "pages": None, "publisher": "Editorial Hidra"}
+    monkeypatch.setattr(google_books_repository, "get_book_details", lambda book_id: dict(sin_autor))
+    monkeypatch.setattr(hardcover_repository, "_search",
+                        lambda *a, **k: [{**HARDCOVER_DOC, "author_names": ["Rachel Gillig"], "pages": 400}])
+    result = _call(book_tools.get_book_details, book_id="x")
+    assert result["authors"] == ["Rachel Gillig"]
+    assert result["pages"] == 400          # una sola cifra, sin null de Google Books
+
+
+def test_get_book_details_avisos_solo_si_se_piden(monkeypatch):
+    doc = {**HARDCOVER_DOC, "content_warnings": ["Death"]}
+    monkeypatch.setattr(google_books_repository, "get_book_details", lambda book_id: dict(GOOGLE_BOOK))
+    monkeypatch.setattr(hardcover_repository, "_search", lambda *a, **k: [doc])
+    sin = _call(book_tools.get_book_details, book_id="x")
+    con = _call(book_tools.get_book_details, book_id="x", include_content_warnings=True)
+    assert "content_warnings" not in sin["hardcover"]
+    assert con["hardcover"]["content_warnings"] == ["Death"]
+
+
+
+def test_get_book_details_sinopsis_de_hardcover_si_google_no_la_tiene(monkeypatch):
+    sin_sinopsis = {**GOOGLE_BOOK, "description": None}
+    monkeypatch.setattr(google_books_repository, "get_book_details", lambda book_id: dict(sin_sinopsis))
+    monkeypatch.setattr(hardcover_repository, "_search",
+                        lambda *a, **k: [{**HARDCOVER_DOC, "description": "Sybil Delling has spent nine years..."}])
+    result = _call(book_tools.get_book_details, book_id="x")
+    assert result["description"].startswith("Sybil Delling")
+    assert result["description_source"].startswith("Hardcover")
+
+
+def test_get_book_details_prefiere_la_sinopsis_de_google(monkeypatch):
+    monkeypatch.setattr(google_books_repository, "get_book_details", lambda book_id: dict(GOOGLE_BOOK))
+    monkeypatch.setattr(hardcover_repository, "_search",
+                        lambda *a, **k: [{**HARDCOVER_DOC, "description": "otra"}])
+    result = _call(book_tools.get_book_details, book_id="x")
+    assert result["description"] == "Sinopsis"
+    assert "description_source" not in result

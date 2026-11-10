@@ -6,6 +6,7 @@ class BookSummary(BaseModel):
     title: str | None = None
     subtitle: str | None = None
     authors: list[str] = []
+    description: str | None = None
     published_date: str | None = None
     language: str | None = None
     thumbnail: str | None = None
@@ -32,12 +33,15 @@ class HardcoverInfo(BaseModel):
     content_warnings: list[str] = []
     series: HardcoverSeries | None = None
     pages: int | None = None
+    authors: list[str] = []
+    description: str | None = None
 
 class BookDetails(BaseModel):
     id: str | None = None
     title: str | None = None
     subtitle: str | None = None
     authors: list[str] = []
+    description: str | None = None
     publisher: str | None = None
     published_date: str | None = None
     description: str | None = None
