@@ -10,8 +10,8 @@ Readora es un asistente de lectura que conversa con el usuario mediante un agent
 | Ficha completa (Google Books + bloque de Hardcover) | Implementado |
 | Caché en memoria de las llamadas a APIs externas | Implementado |
 | Reviews reales de lectores de Hardcover | Implementado |
-| Tools del agente (`search_books`, `get_book_details`, `get_reviews`, `get_books_by_author`) | En desarrollo: definidas y probadas, aún sin agente |
-| Chat con agente (Microsoft Agent Framework + modelo de Azure AI Foundry) | En desarrollo |
+| Tools del agente (`search_books`, `get_book_details`, `get_reviews`, `get_books_by_author`) | Implementado |
+| Chat con agente (Microsoft Agent Framework + modelo de Azure AI Foundry) | En desarrollo: agente y `chat_service.ask` hechos, falta el endpoint `/chat` |
 | Recomendaciones con RAG (ingesta con un script de Python y Azure AI Search) | Planificado |
 | Pruebas y evaluación del LLM | Planificado |
 | Interfaz con NiceGUI | Planificado |
@@ -32,7 +32,8 @@ Quedan fuera del alcance actual, pero el diseño permite añadirlas más adelant
 ```mermaid
 flowchart LR
     U[Usuario] --> API[FastAPI]
-    API --> AG[Agente<br/>Microsoft Agent Framework]
+    API --> CS[chat_service.ask]
+    CS --> AG[Agente<br/>Microsoft Agent Framework]
     AG <--> LLM[Azure AI Foundry<br/>gpt-4.1-mini]
     AG --> T[Tools<br/>book_tools.py]
     API --> C[Controllers]
@@ -43,7 +44,7 @@ flowchart LR
     R --> HC[Hardcover API]
 ```
 
-Los endpoints REST siguen siempre el mismo recorrido: **routes → controllers → services → repositories**. En el chat, el agente decide qué tools usar y esas tools llaman a los mismos services. Cada capa tiene una responsabilidad:
+Los endpoints REST siguen siempre el mismo recorrido: **routes → controllers → services → repositories**. En el chat, `chat_service.ask` ejecuta el agente, que decide qué tools usar; esas tools llaman a los mismos services. El resto de la aplicación solo usa `chat_service.ask`, nunca el framework directamente. Cada capa tiene una responsabilidad:
 
 | Capa | Responsabilidad |
 | --- | --- |
@@ -54,7 +55,8 @@ Los endpoints REST siguen siempre el mismo recorrido: **routes → controllers �
 | `schemas` | Modelos Pydantic de entrada y salida |
 | `core` | Configuración leída de variables de entorno |
 | `tools` | Funciones que el agente puede llamar. Su docstring es lo que lee el modelo para decidir cuál usar |
-| `agents` | Creación y configuración del agente. *En desarrollo, todavía no existe en el repositorio* |
+| `agents` | Creación y configuración del agente: cliente del modelo, instrucciones, tools y opciones |
+| `prompts` | Instrucciones del agente en Markdown, separadas del código |
 
 ## Puesta en marcha
 
@@ -91,7 +93,7 @@ SEARCH_INDEX=
 LOG_LEVEL=
 ```
 
-Ahora mismo el código solo usa `GOOGLE_BOOKS_API_KEY`, `HARDCOVER_TOKEN` y `LOG_LEVEL`. Las de Foundry y Search serán necesarias para el chat y las recomendaciones.
+El agente usa `FOUNDRY_ENDPOINT` (endpoint v1 de Azure OpenAI, `…openai.azure.com/openai/v1`), `FOUNDRY_KEY` y `FOUNDRY_CHAT_DEPLOYMENT`. En el despliegue estas claves irán en la configuración de la aplicación de App Service. `FOUNDRY_EMBEDDING_DEPLOYMENT` y las de Search serán necesarias para las recomendaciones.
 
 ### Arrancar el servidor
 
@@ -132,7 +134,24 @@ Las pruebas simulan las APIs externas, así que no hacen llamadas reales. Compru
 
 - que Agent Framework genera para cada tool un esquema con su nombre, su descripción y la descripción de cada parámetro;
 - el comportamiento de cada tool: resultados normales, libro no encontrado, autor sin libros, duplicados y fallos de las APIs;
-- que al modelo no le llegan URLs ni precios y que las reviews se recortan a 600 caracteres.
+- que al modelo no le llegan URLs ni precios y que las reviews se recortan a 600 caracteres;
+- que el agente se construye con las cuatro tools, las instrucciones de `app/prompts` y sus opciones, y que `chat_service.ask` devuelve respuesta, tools usadas, libros y tokens (con un agente simulado, sin gastar tokens).
+
+### Script de prueba del agente
+
+```powershell
+python -m scripts.try_agent
+```
+
+Hace siete preguntas al agente con el modelo real (si un libro le pega a alguien que le gusta el romance, si es largo, sus tropes, qué dicen los lectores, otros libros de la autora, un libro inexistente y una recomendación general) y una conversación de dos mensajes en la misma sesión. Para cada una imprime la respuesta, las tools llamadas en orden con sus argumentos y los tokens. **Gasta tokens de Foundry** (unos 38.000 por ejecución).
+
+### Chat interactivo
+
+```powershell
+python -m scripts.chat
+```
+
+Para conversar con Readora desde la terminal. Todos los mensajes van a la misma sesión, así que el agente recuerda la conversación y lo que ya consultó, sin volver a buscarlo. Escribe `/nueva` para empezar otra conversación y `/salir` para terminar. Después de cada respuesta muestra las tools usadas y los tokens. **Gasta tokens de Foundry.**
 
 ### Script de prueba de las tools
 
