@@ -113,3 +113,19 @@ def test_fallo_de_red_se_propaga(http_mock):
     http_mock.get(GOOGLE_URL).mock(side_effect=httpx.ConnectError("sin red"))
     with pytest.raises(httpx.ConnectError):
         repo.search_books("Anathema")
+
+
+def test_sin_clave_no_envia_el_parametro_key(http_mock, monkeypatch):
+    monkeypatch.setattr(repo, "GOOGLE_BOOKS_API_KEY", None)
+    route = http_mock.get(GOOGLE_URL).respond(200, json=load_fixture("google_search_empty.json"))
+    repo.search_books("Anathema")
+    assert "key" not in route.calls.last.request.url.params
+
+
+def test_reintentos_esperan_cada_vez_mas(http_mock, monkeypatch):
+    waits = []
+    monkeypatch.setattr(repo.time, "sleep", waits.append)
+    http_mock.get(VOLUME_URL).respond(503)
+    with pytest.raises(httpx.HTTPStatusError):
+        repo.get_book_details("uY3l0AEACAAJ")
+    assert waits == [1, 2]

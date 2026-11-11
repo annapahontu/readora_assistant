@@ -29,12 +29,15 @@ def _params(extra: dict | None = None) -> dict:
 
 
 def _get(url: str, params: dict, retries: int = 2) -> dict:
-    for attempt in range(retries + 1):
+    """GET con hasta `retries` reintentos ante errores 5xx (esperando 1 s, 2 s...)."""
+    attempt = 0
+    while True:
         response = httpx.get(url, params=params, timeout=30)
         if response.status_code < 500 or attempt == retries:
             response.raise_for_status()
             return response.json()
         time.sleep(1 + attempt)
+        attempt += 1
 
 
 def _isbn(info: dict, kind: str) -> str | None:
