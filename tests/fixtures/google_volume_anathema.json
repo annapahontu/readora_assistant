@@ -1,0 +1,72 @@
+{
+  "kind": "books#volume",
+  "id": "uY3l0AEACAAJ",
+  "volumeInfo": {
+    "title": "Anathema (The Eating Woods, #1)",
+    "authors": [
+      "Keri Lake"
+    ],
+    "publisher": "Keri Lake Author",
+    "publishedDate": "2024-09-13",
+    "description": "<p>From the author of Nocticadia comes a spellbinding gothic dark fantasy about a shunned woman who is forced beyond the mortal realm's forbidden boundary, into a terrifying world of cursed souls and grotesque creatures.</p><p><br></p><p>Only the banished know what lies beyond the woods ...</p><p><br></p><p>There are whispers about what lurks in Witch Knell-the forest where sinners go to die. The villagers call it The Eating Woods because what's taken is never given back. Only those who've lost their senses would dare to go near it.</p><p>Or the banished.</p><p>Maevyth Bronwick knows better than to breach the misty labyrinth of trees, but a tragic turn of events compels her beyond the archway of bones, to a boundary no mortal has crossed before. One that cloaks a dark and fantastical world that's as dangerous as it is alluring.</p><p>It's there that he dwells, the cursed lord of Eidolon. The one tasked to keep her hidden from the magehood that seeks to crucify her in the name of an arcane prophesy. Zevander Rydainn, known to his prey as The Scorpion, is the coldest, most calculated assassin in all of Aethyria and he'd sooner toss his feisty ward to a pack of vicious fyredrakes than keep her safe.</p><p>If only he could.</p><p>Maevyth's blood is the key to breaking his despised curse and vanquishing the slumbering evil in Witch Knell. Unfortunately for Lord Rydainn, fate has other plans for the irresistible little enchantress. And his growing obsession with her threatens to destroy everything.</p><p>Including himself.</p><p><br></p><p>Anathema is a full-length, gothic dark fantasy, the first book in The Eating Woods duology. Perfect for readers who enjoy a plot-heavy and atmospheric story with a unique magic system, a slow-burn romance and a touch of horror.</p><p><br></p>",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_13",
+        "identifier": "9798218492182"
+      }
+    ],
+    "readingModes": {
+      "text": false,
+      "image": false
+    },
+    "pageCount": 696,
+    "printedPageCount": 696,
+    "dimensions": {
+      "height": "21.60 cm",
+      "width": "14.00 cm",
+      "thickness": "3.80 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+      "Fiction / Fantasy / Dark Fantasy",
+      "Fiction / Romance / Fantasy",
+      "Fiction / Gothic"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "panelizationSummary": {
+      "containsEpubBubbles": false,
+      "containsImageBubbles": false
+    },
+    "imageLinks": {
+      "smallThumbnail": "http://books.google.com/books/content?id=uY3l0AEACAAJ&printsec=frontcover&img=1&zoom=5&imgtk=AFLRE71lo5w3Q_Qg0AkyyStIgBaqY9BvJp62kWoSsMINqav66RN6QLlc5C2xNJn0rFNdcpuyv_tHFc15_zWtjI67LVW1wJRTiq-ows8ahtBg2opxvDil7W-htnEjziWcOPsHVbsPD_YA&source=gbs_api",
+      "thumbnail": "http://books.google.com/books/content?id=uY3l0AEACAAJ&printsec=frontcover&img=1&zoom=1&imgtk=AFLRE72Mm9BlQwXMZ-QygUXrKQQ5cwqAE3mDI4qm41T10V-km2idIS9QCtUg2AdTVFBElOONxZfULxoAx0bpBRC4i_z9acqaHRG46J8ZxQGQ7VA6aCAoM3MfWAb6wf9YZ_FBI3NraCZz&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=uY3l0AEACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=uY3l0AEACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=uY3l0AEACAAJ"
+  },
+  "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+  },
+  "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+      "isAvailable": false
+    },
+    "pdf": {
+      "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=uY3l0AEACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+  }
+}

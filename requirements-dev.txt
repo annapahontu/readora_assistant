@@ -1,0 +1,5 @@
+# Dependencias para desarrollo y pruebas (además de las de la aplicación)
+-r requirements.txt
+pytest==9.2.0
+pytest-cov==7.1.0
+respx==0.23.1

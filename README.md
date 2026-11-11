@@ -126,16 +126,41 @@ Los errores se devuelven con mensajes claros: 404 significa "Libro no encontrado
 
 ### Tests automáticos
 
+Instala las dependencias de desarrollo (una vez):
+
 ```powershell
-python -m pytest
+python -m pip install -r requirements-dev.txt
 ```
 
-Las pruebas simulan las APIs externas, así que no hacen llamadas reales. Comprueban:
+Ejecuta las pruebas:
 
-- que Agent Framework genera para cada tool un esquema con su nombre, su descripción y la descripción de cada parámetro;
-- el comportamiento de cada tool: resultados normales, libro no encontrado, autor sin libros, duplicados y fallos de las APIs;
-- que al modelo no le llegan URLs ni precios y que las reviews se recortan a 600 caracteres;
-- que el agente se construye con las cuatro tools, las instrucciones de `app/prompts` y sus opciones, y que `chat_service.ask` devuelve respuesta, tools usadas, libros y tokens (con un agente simulado, sin gastar tokens).
+```powershell
+python -m pytest                                   # todas
+python -m pytest tests/repositories               # una carpeta
+python -m pytest tests/repositories/test_cache.py  # un archivo
+python -m pytest -k cache                          # las que contienen "cache" en el nombre
+python -m pytest --cov --cov-report=term-missing   # con cobertura de app/ y líneas sin cubrir
+python -m pytest --cov --cov-report=html           # informe navegable en htmlcov/index.html
+```
+
+Las pruebas **no llaman a ninguna API real ni a Foundry** y no leen el `.env`:
+
+- `tests/conftest.py` define variables de entorno falsas, desactiva la carga del `.env` y vacía las cachés y las sesiones antes de cada prueba.
+- `respx` intercepta todas las peticiones de httpx; si alguna prueba intenta una petición no simulada, falla.
+- `tests/fixtures/` contiene respuestas reales de Google Books y Hardcover para *Anathema* de Keri Lake, recortadas y sin claves, con casos raros reales: la edición española sin autor ni sinopsis, fichas duplicadas con 1 y 0 lectores, reviews de 3 caracteres o repetidas, y los errores que Hardcover devuelve con status 200.
+
+Las pruebas están organizadas por capas, igual que `app/`, con un archivo por módulo:
+
+| Archivo | Qué prueba |
+| --- | --- |
+| `repositories/test_google_books_repository.py` | Búsqueda, ficha, limpieza del HTML, reintentos ante 503 y errores 404, 429 y 5xx |
+| `repositories/test_hardcover_repository.py` | Búsqueda por ISBN y por título, duplicados, `weights`/`typos`, errores en `errors` y `search.error`, reviews y libros de un autor |
+| `services/test_book_service.py` | Ficha completa combinando las dos fuentes, datos de Hardcover si faltan en Google Books, libros sin ISBN y Hardcover caído |
+| `repositories/test_cache.py` | Segunda llamada desde caché, errores no guardados, caducidad y regresión de `/books/isbn` |
+| `controllers/test_book_controller.py` | Traducción de errores a 400, 404, 502 y 503 sin claves, tokens ni URLs en los mensajes |
+| `api/test_api_books.py` | Endpoints con el `TestClient` de FastAPI: códigos, forma de las respuestas, validación y orden de las rutas |
+| `tools/test_book_tools.py` | Esquemas de las tools, su salida para el modelo y que nunca lanzan excepciones |
+| `agents/test_chat_service.py` | Construcción del agente, `chat_service.ask`, sesiones y su caducidad (con un agente simulado) |
 
 ### Script de prueba del agente
 

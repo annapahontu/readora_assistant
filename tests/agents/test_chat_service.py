@@ -138,3 +138,48 @@ def test_ask_registra_tools_y_tokens_en_el_log(fake_agent, caplog):
     assert "search_books" in caplog.text
     assert "get_book_details" in caplog.text
     assert "120" in caplog.text
+
+
+
+# --- Lo que faltaba: caducidad de la sesión y casos raros ---------------------------
+
+from cachetools import TTLCache  # noqa: E402
+
+
+def test_la_sesion_caduca_tras_dos_horas_sin_actividad(fake_agent, monkeypatch, clock):
+    monkeypatch.setattr(chat_service, "_sessions",
+                        TTLCache(maxsize=10, ttl=chat_service.SESSION_TTL, timer=clock))
+    first = asyncio.run(chat_service.ask("hola"))
+
+    clock.advance(chat_service.SESSION_TTL - 1)
+    same = asyncio.run(chat_service.ask("sigo aquí", first["session_id"]))
+    assert same["session_id"] == first["session_id"]
+
+    clock.advance(chat_service.SESSION_TTL + 1)
+    expired = asyncio.run(chat_service.ask("¿sigues?", first["session_id"]))
+    assert expired["session_id"] != first["session_id"]
+
+
+def test_libro_consultado_sin_busqueda_previa_tiene_titulo_none():
+    calls = [{"call_id": "c1", "name": "get_reviews", "arguments": {"book_id": "abc"}}]
+    assert chat_service._consulted_books(calls, {"c1": "no es json"}) == [
+        {"book_id": "abc", "title": None, "author": None}
+    ]
+
+
+def test_parse_json_tolera_valores_raros():
+    assert chat_service._parse_json({"a": 1}) == {"a": 1}
+    assert chat_service._parse_json("[1, 2]") == {}
+    assert chat_service._parse_json(None) == {}
+    assert chat_service._parse_json("{roto") == {}
+
+
+def test_tokens_none_si_el_framework_no_los_da():
+    assert chat_service._tokens(AgentResponse(messages=[])) is None
+
+
+def test_get_agent_crea_el_agente_una_sola_vez(monkeypatch):
+    created = []
+    monkeypatch.setattr(chat_service, "create_agent", lambda: created.append(1) or object())
+    first = chat_service._get_agent()
+    assert chat_service._get_agent() is first and len(created) == 1

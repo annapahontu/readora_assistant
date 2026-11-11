@@ -10,14 +10,6 @@ from app.tools import book_tools
 from app.tools.book_tools import READORA_TOOLS
 
 
-@pytest.fixture(autouse=True)
-def clear_caches():
-    hardcover_repository._book_cache.clear()
-    hardcover_repository._reviews_cache.clear()
-    google_books_repository._details_cache.clear()
-    yield
-
-
 def _http_error(status: int) -> httpx.HTTPStatusError:
     request = httpx.Request("GET", "https://example.test")
     return httpx.HTTPStatusError("error", request=request, response=httpx.Response(status, request=request))
@@ -332,3 +324,47 @@ def test_get_book_details_prefiere_la_sinopsis_de_google(monkeypatch):
     result = _call(book_tools.get_book_details, book_id="x")
     assert result["description"] == "Sinopsis"
     assert "description_source" not in result
+
+
+
+# --- Una tool nunca lanza excepciones -------------------------------------------
+
+from app.services import book_service  # noqa: E402
+
+TOOL_CALLS = [
+    (book_tools.search_books, "search_by_title_author", {"title": "Anathema"}),
+    (book_tools.get_book_details, "get_details", {"book_id": "x"}),
+    (book_tools.get_reviews, "get_reviews", {"book_id": "x"}),
+    (book_tools.get_books_by_author, "get_books_by_author", {"author": "Keri Lake"}),
+]
+FAILURES = [
+    _http_error(404), _http_error(429), _http_error(500), _http_error(418),
+    httpx.ConnectError("sin red"), hardcover_repository.HardcoverError("x"),
+    ValueError("dato raro"), KeyError("id"), RuntimeError("inesperado"),
+]
+
+
+@pytest.mark.parametrize("tool, service_func, kwargs", TOOL_CALLS, ids=lambda v: getattr(v, "name", None))
+@pytest.mark.parametrize("failure", FAILURES, ids=lambda e: type(e).__name__)
+def test_tool_nunca_lanza_excepciones(monkeypatch, tool, service_func, kwargs, failure):
+    def boom(*args, **kw):
+        raise failure
+
+    monkeypatch.setattr(book_service, service_func, boom)
+    result = _call(tool, **kwargs)
+    assert set(result) == {"error"} and result["error"]
+    assert "http" not in result["error"] and "example.test" not in result["error"]
+
+
+def test_get_reviews_libro_sin_reviews_validas(monkeypatch):
+    monkeypatch.setattr(google_books_repository, "get_book_details", lambda book_id: dict(GOOGLE_BOOK))
+    monkeypatch.setattr(hardcover_repository, "_search", lambda *a, **k: [HARDCOVER_DOC])
+    monkeypatch.setattr(hardcover_repository, "_post", lambda query, variables: {
+        "positive": [{"rating": 5, "review_raw": "3.5"}], "critical": []})
+    assert "error" in _call(book_tools.get_reviews, book_id="x")
+
+
+def test_get_book_details_paginas_iguales_una_sola_cifra(monkeypatch):
+    monkeypatch.setattr(google_books_repository, "get_book_details", lambda book_id: dict(GOOGLE_BOOK))
+    monkeypatch.setattr(hardcover_repository, "_search", lambda *a, **k: [{**HARDCOVER_DOC, "pages": 480}])
+    assert _call(book_tools.get_book_details, book_id="x")["pages"] == 480

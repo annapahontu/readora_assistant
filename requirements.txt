@@ -3,5 +3,4 @@ uvicorn[standard]
 httpx
 python-dotenv
 cachetools
-pytest
 agent-framework-foundry==1.16.1
