@@ -2,6 +2,8 @@
 
 Readora es un asistente de lectura que conversa con el usuario mediante un agente de IA. Para responder sus preguntas consulta datos reales de libros y de la comunidad lectora.
 
+Este README es la visión general. La documentación técnica (arquitectura, decisiones, tools, agente y pruebas) está en [docs/](docs/README.md).
+
 ## Estado del proyecto
 
 | Funcionalidad | Estado |
@@ -13,7 +15,8 @@ Readora es un asistente de lectura que conversa con el usuario mediante un agent
 | Tools del agente (`search_books`, `get_book_details`, `get_reviews`, `get_books_by_author`) | Implementado |
 | Chat con agente (Microsoft Agent Framework + modelo de Azure AI Foundry) | En desarrollo: agente y `chat_service.ask` hechos, falta el endpoint `/chat` |
 | Recomendaciones con RAG (ingesta con un script de Python y Azure AI Search) | Planificado |
-| Pruebas y evaluación del LLM | Planificado |
+| Pruebas automáticas (100 % de cobertura de `app/`) | Implementado |
+| Evaluación del LLM | Planificado |
 | Interfaz con NiceGUI | Planificado |
 | Despliegue en Azure App Service | Planificado |
 
@@ -137,6 +140,8 @@ python -m pytest --cov --cov-report=term-missing   # con cobertura de app/ y lí
 python -m pytest --cov --cov-report=html           # informe navegable en htmlcov/index.html
 ```
 
+La cobertura actual es del **100 % de `app/`**, contando líneas y ramas. Si una prueba nueva o un cambio la baja, `python -m pytest --cov --cov-report=term-missing` muestra qué líneas quedan sin probar.
+
 Las pruebas **no llaman a ninguna API real ni a Foundry** y no leen el `.env`:
 
 - `tests/conftest.py` define variables de entorno falsas, desactiva la carga del `.env` y vacía las cachés y las sesiones antes de cada prueba.
@@ -184,5 +189,3 @@ Ejecuta las tools con *Anathema* de Keri Lake imitando el flujo real del agente.
 
 - **Google Books API**: es la fuente principal de la ficha (título, autores, sinopsis, ISBN, páginas, editorial, fecha, géneros y portada).
 - **Hardcover API** (GraphQL): aporta los datos de la comunidad lectora, es decir, la nota media, el número de lectores, los moods, los tags, los avisos de contenido, la saga y las reviews. Los datos agregados se muestran siempre como datos de Hardcover, por ejemplo "4,0 en Hardcover".
-
-
