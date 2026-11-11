@@ -12,10 +12,6 @@ from app.services import book_service
 from tests.conftest import GOOGLE_URL, HARDCOVER_URL, load_fixture
 
 VOLUME_ID = "uY3l0AEACAAJ"
-
-# Bug conocido: la caché devuelve el mismo objeto guardado (o una copia superficial),
-# así que modificar el resultado modifica la caché. Quitar esta marca cuando se arregle.
-cache_mutable_bug = pytest.mark.xfail(strict=True, reason="BUG: la caché devuelve objetos mutables compartidos")
 VOLUME_URL = f"{GOOGLE_URL}/{VOLUME_ID}"
 
 
@@ -44,7 +40,6 @@ def test_ficha_no_guarda_errores(http_mock):
     assert route.call_count == 2
 
 
-@cache_mutable_bug
 def test_ficha_modificar_el_resultado_no_cambia_la_cache(http_mock):
     http_mock.get(VOLUME_URL).respond(200, json=load_fixture("google_volume_anathema.json"))
     first = google_books_repository.get_book_details(VOLUME_ID)
@@ -119,7 +114,6 @@ def test_hardcover_no_guarda_el_vacio_de_un_paso_intermedio(http_mock):
     assert calls == ["isbn", "title", "isbn", "title"]
 
 
-@cache_mutable_bug
 def test_hardcover_modificar_el_resultado_no_cambia_la_cache(http_mock):
     http_mock.post(HARDCOVER_URL).respond(200, json=load_fixture("hardcover_search_anathema.json"))
     first = hardcover_repository.find_book(title="Anathema", author="Keri Lake")
@@ -159,7 +153,6 @@ def test_reviews_no_guarda_errores(http_mock):
     assert route.call_count == 2
 
 
-@cache_mutable_bug
 def test_reviews_modificar_el_resultado_no_cambia_la_cache(http_mock):
     http_mock.post(HARDCOVER_URL).respond(200, json=load_fixture("hardcover_reviews_anathema.json"))
     hardcover_repository.get_reviews(1348343)["positive"].clear()
@@ -176,7 +169,6 @@ def test_reviews_caducan_a_la_hora(http_mock, monkeypatch, clock):
     assert route.call_count == 2
 
 
-@cache_mutable_bug
 def test_libros_del_autor_modificar_el_resultado_no_cambia_la_cache(http_mock):
     http_mock.post(HARDCOVER_URL).respond(200, json=load_fixture("hardcover_search_author_keri_lake.json"))
     hardcover_repository.get_books_by_author("Keri Lake").clear()

@@ -1,3 +1,4 @@
+import copy
 import json
 import logging
 import threading
@@ -160,13 +161,13 @@ def find_book(isbn: str | None = None, title: str | None = None, author: str | N
         cached = _book_cache.get(key, _MISSING)
     if cached is not _MISSING:
         logger.debug("Libro de Hardcover %s desde caché", key)
-        return cached
+        return copy.deepcopy(cached)
 
     logger.debug("Libro de Hardcover %s desde la API", key)
     book = _find_book(isbn, title, author)
     with _cache_lock:
         _book_cache[key] = book
-    return book
+    return copy.deepcopy(book)   # copia: quien la reciba puede modificarla sin tocar la caché
 
 
 def _find_book(isbn: str | None, title: str | None, author: str | None) -> dict | None:
@@ -192,14 +193,14 @@ def get_books_by_author(author: str) -> list[dict]:
         cached = _book_cache.get(key, _MISSING)
     if cached is not _MISSING:
         logger.debug("Libros del autor %s desde caché", author)
-        return cached
+        return copy.deepcopy(cached)
 
     logger.debug("Libros del autor %s desde la API", author)
     docs = _search(author, fields="author_names", per_page=AUTHOR_SEARCH_SIZE, sort="users_count:desc")
     books = _filter_author_books(docs, author)
     with _cache_lock:
         _book_cache[key] = books
-    return books
+    return copy.deepcopy(books)
 
 
 def _filter_author_books(docs: list[dict], author: str) -> list[dict]:
@@ -248,7 +249,7 @@ def get_reviews(hardcover_book_id: int) -> dict:
         cached = _reviews_cache.get(hardcover_book_id)
     if cached is not None:
         logger.debug("Reviews de Hardcover %s desde caché", hardcover_book_id)
-        return cached
+        return copy.deepcopy(cached)
 
     logger.debug("Reviews de Hardcover %s desde la API", hardcover_book_id)
     variables = {
@@ -275,4 +276,4 @@ def get_reviews(hardcover_book_id: int) -> dict:
     )
     with _cache_lock:
         _reviews_cache[hardcover_book_id] = reviews
-    return reviews
+    return copy.deepcopy(reviews)

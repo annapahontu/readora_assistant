@@ -1,3 +1,4 @@
+import copy
 import html
 import logging
 import re
@@ -94,13 +95,13 @@ def get_book_details(book_id: str) -> dict:
         cached = _details_cache.get(book_id)
     if cached is not None:
         logger.debug("Ficha de Google Books %s desde caché", book_id)
-        return dict(cached)
+        return copy.deepcopy(cached)
 
     logger.debug("Ficha de Google Books %s desde la API", book_id)
     details = _fetch_book_details(book_id)
     with _cache_lock:
         _details_cache[book_id] = details
-    return dict(details)
+    return copy.deepcopy(details)   # copia: quien la reciba puede modificarla sin tocar la caché
 
 
 def _fetch_book_details(book_id: str) -> dict:
