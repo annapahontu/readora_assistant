@@ -126,13 +126,7 @@ Los errores se devuelven con mensajes claros: 404 significa "Libro no encontrado
 
 ### Tests automáticos
 
-Instala las dependencias de desarrollo (una vez):
-
-```powershell
-python -m pip install -r requirements-dev.txt
-```
-
-Ejecuta las pruebas:
+Las herramientas de pruebas (pytest, pytest-cov y respx) ya están en `requirements.txt`. Ejecuta las pruebas:
 
 ```powershell
 python -m pytest                                   # todas
