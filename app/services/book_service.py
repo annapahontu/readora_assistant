@@ -1,4 +1,5 @@
 import re
+import unicodedata
 
 import httpx
 
@@ -13,7 +14,43 @@ def search(query: str, lang: str | None = None, order_by: str = "relevance") -> 
 
 
 def _normalize(text: str | None) -> str:
-    return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", (text or "").casefold())).strip()
+    """Minúsculas, sin acentos ni signos: "Zafón" y "Zafon" se comparan igual."""
+    text = unicodedata.normalize("NFKD", (text or "").casefold())
+    text = "".join(char for char in text if not unicodedata.combining(char))
+    return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", text)).strip()
+
+
+_VOLUME = re.compile(r"\(([^()]*?)[\s,#]+(\d+)\)\s*$")
+_COLLECTION = re.compile(r"\b(pack|box set|boxed set|books? set|collection|coleccion|estuche|bundle|omnibus|trilogia)\b")
+
+
+def series_volume(title: str | None) -> int | None:
+    """Número de entrega si el título lo indica al final, p. ej. "(La asistenta 2)" o "(The Eating Woods, #2)"."""
+    match = _VOLUME.search(title or "")
+    return int(match.group(2)) if match else None
+
+
+def is_collection(title: str | None) -> bool:
+    """True si el título es un pack o colección de varios libros."""
+    return bool(_COLLECTION.search(_normalize(title)))
+
+
+def _series_name(title: str | None) -> str:
+    """Nombre de la saga del paréntesis final, sin número: "(La asistenta 2)" -> "la asistenta"."""
+    match = re.search(r"\(([^()]*)\)\s*$", title or "")
+    return _normalize(re.sub(r"[\s,#]*\d+$", "", match.group(1))) if match else ""
+
+
+def ranking_note(title: str | None, wanted_title: str) -> str | None:
+    """Explica por qué un resultado no es el libro pedido (otra entrega de la saga o un pack)."""
+    wanted = _normalize(wanted_title)
+    if _normalize(_clean_title(title)) == wanted:
+        return None
+    if is_collection(title):
+        return "pack de varios libros"
+    if (series_volume(title) or 1) > 1 or _series_name(title) == wanted:
+        return "otra entrega de la saga"
+    return None
 
 
 def _match_score(book: BookSummary, title: str, author: str | None) -> int:
@@ -23,20 +60,34 @@ def _match_score(book: BookSummary, title: str, author: str | None) -> int:
     score = 0
     if found == wanted:
         score += 3          # título exacto, sin el paréntesis de la saga o edición
-    elif found.startswith(wanted) or wanted in found:
-        score += 1          # el título contiene lo pedido (traducciones, ediciones especiales)
+    else:
+        if found.startswith(wanted) or wanted in found:
+            score += 1      # el título contiene lo pedido (traducciones, ediciones especiales)
+        if ranking_note(book.title, title):
+            score -= 3      # otra entrega de la saga o un pack: no es el libro pedido
     if author and _normalize(author) in [_normalize(a) for a in book.authors]:
         score += 4          # el autor pesa más: mejor otra edición del autor pedido que otro libro
     return score
 
 
+def _has_exact_title(books: list[BookSummary], title: str) -> bool:
+    wanted = _normalize(title)
+    return any(_normalize(_clean_title(book.title)) == wanted for book in books)
+
+
 def search_by_title_author(title: str, author: str | None = None, limit: int = 5) -> list[BookSummary]:
-    """Búsqueda estricta con intitle/inauthor y, si no hay resultados, de texto libre.
+    """Búsqueda estricta con intitle/inauthor. Si no trae ningún resultado con el título exacto,
+    se añaden los de una búsqueda de texto libre (Google Books a veces falla con intitle/inauthor,
+    por ejemplo si el autor se escribe sin tilde).
     Los resultados se ordenan de mayor a menor coincidencia con el título y el autor pedidos."""
     strict = f"intitle:{title}" + (f" inauthor:{author}" if author else "")
     books = search(strict)
-    if not books:
-        books = search(f"{title} {author}" if author else title)
+    if not _has_exact_title(books, title):
+        seen = {book.id for book in books}
+        for book in search(f"{title} {author}" if author else title):
+            if book.id not in seen:
+                books.append(book)
+                seen.add(book.id)
     books.sort(key=lambda book: _match_score(book, title, author), reverse=True)
     return books[:limit]
 

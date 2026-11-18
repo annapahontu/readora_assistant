@@ -3,6 +3,7 @@
 import json
 
 import httpx
+import pytest
 
 from app.repositories import hardcover_repository
 from app.services import book_service
@@ -161,3 +162,85 @@ def test_reviews_de_un_libro_que_no_esta_en_hardcover(http_mock):
 
     assert reviews.hardcover_id is None
     assert reviews.positive == [] and reviews.critical == []
+
+
+# --- Ordenación: tildes, texto libre, secuelas y packs --------------------------------
+
+def _item(book_id, title, authors):
+    return {"id": book_id, "volumeInfo": {"title": title, "authors": authors}}
+
+
+def test_sin_titulo_exacto_anade_la_busqueda_de_texto_libre_y_compara_sin_tildes(http_mock):
+    # Caso real: con "inauthor:Carlos Ruiz Zafon" (sin tilde) Google Books no trae la edición buena,
+    # pero la búsqueda de texto libre sí.
+    route = http_mock.get(GOOGLE_URL).mock(side_effect=[
+        httpx.Response(200, json={"items": [
+            _item("aniv", "La sombra del viento : 20 aniversari", ["Carlos Ruiz Zafon"]),
+            _item("pack", "Pack La Sombra del Viento (rústica) + marcapáginas metálico", ["Carlos Ruiz Zafón"]),
+        ]}),
+        httpx.Response(200, json={"items": [
+            _item("planeta", "La sombra del viento", ["Carlos Ruiz Zafón"]),
+            _item("pack", "Pack La Sombra del Viento (rústica) + marcapáginas metálico", ["Carlos Ruiz Zafón"]),
+        ]}),
+    ])
+
+    books = book_service.search_by_title_author("La sombra del viento", "Carlos Ruiz Zafon")
+
+    queries = [call.request.url.params["q"] for call in route.calls]
+    assert queries == ["intitle:La sombra del viento inauthor:Carlos Ruiz Zafon", "La sombra del viento Carlos Ruiz Zafon"]
+    assert [b.id for b in books] == ["planeta", "aniv", "pack"]   # sin duplicados y el pack al final
+
+
+def test_secuelas_y_packs_quedan_por_debajo(http_mock):
+    # Caso real: "La asistenta" de Freida McFadden devolvía primero la segunda parte.
+    http_mock.get(GOOGLE_URL).respond(200, json={"items": [
+        _item("dos", "El secreto de la asistenta (La asistenta 2)", ["Freida McFadden"]),
+        _item("boda", "La boda de la asistenta (La asistenta)", ["Freida McFadden"]),
+        _item("pack", "Pack La asistenta (Contiene: La asistenta | El secreto de la asistenta)", ["Freida McFadden"]),
+        _item("uno", "La empleada", ["Freida McFadden"]),
+    ]})
+    books = book_service.search_by_title_author("La asistenta", "Freida McFadden")
+    assert books[0].id == "uno"
+
+
+def test_la_entrega_pedida_no_se_penaliza(http_mock):
+    http_mock.get(GOOGLE_URL).respond(200, json={"items": [
+        _item("deluxe", "Eldritch (Deluxe Edition)", ["Keri Lake"]),
+        _item("dos", "Eldritch (The Eating Woods, #2)", ["Keri Lake"]),
+    ]})
+    books = book_service.search_by_title_author("Eldritch", "Keri Lake")
+    assert {b.id for b in books[:2]} == {"deluxe", "dos"}
+
+
+@pytest.mark.parametrize("title, volume, collection", [
+    ("El secreto de la asistenta (La asistenta 2)", 2, False),
+    ("Eldritch (The Eating Woods, #2)", 2, False),
+    ("Alas de sangre (Empíreo 1)", 1, False),
+    ("The Love Hypothesis (Prime Tie-In)", None, False),
+    ("Pack La asistenta (Contiene: La asistenta)", None, True),
+    ("Freya North 3-Book Collection: Cat, Fen, Pip", None, True),
+    ("The Love Hypothesis Series 3 Books Set", None, True),
+    ("Alas de Sangre: Edición Coleccionista", None, False),
+    ("Packard", None, False),
+    (None, None, False),
+])
+def test_series_volume_e_is_collection(title, volume, collection):
+    assert book_service.series_volume(title) == volume
+    assert book_service.is_collection(title) is collection
+
+
+def test_normalize_sin_tildes():
+    assert book_service._normalize("Carlos Ruiz Zafón") == book_service._normalize("carlos ruiz zafon")
+
+
+@pytest.mark.parametrize("title, wanted, note", [
+    ("El secreto de la asistenta (La asistenta 2)", "La asistenta", "otra entrega de la saga"),
+    ("La boda de la asistenta (La asistenta)", "La asistenta", "otra entrega de la saga"),
+    ("Pack La asistenta (Contiene: La asistenta)", "La asistenta", "pack de varios libros"),
+    ("Eldritch (The Eating Woods, #2)", "Eldritch", None),          # es justo el libro pedido
+    ("Anathema (Standard Edition)", "Anathema", None),
+    ("Fourth Wing", "Fourth Wing", None),
+    ("La empleada", "La asistenta", None),                          # otro título, pero no es otra entrega
+])
+def test_ranking_note(title, wanted, note):
+    assert book_service.ranking_note(title, wanted) == note
