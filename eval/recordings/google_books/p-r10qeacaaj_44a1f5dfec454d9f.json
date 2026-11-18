@@ -1,0 +1,89 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/p_R10QEACAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "p_R10QEACAAJ",
+   "etag": "opOriqxiMUw",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/p_R10QEACAAJ",
+   "volumeInfo": {
+    "title": "Anathema (Standard Edition)",
+    "authors": [
+     "Keri Lake"
+    ],
+    "publisher": "Sourcebooks",
+    "publishedDate": "2025",
+    "description": "<p>Banished beyond the dreaded Witch Knell, Maevyth Bronwick stumbles into a cursed realm--and into an immortal assassin sworn to keep her hidden...or kill her.</p> <p>With her blood tied to a sleeping evil and his to a dark prophecy, their fates are bound by secrets, temptation, and a love that could doom them both. </p> <p>From New York Times bestselling author Keri Lake comes a spellbinding gothic dark fantasy.</p> <p>Only the banished know what lies beyond the woods...</p> <p>There are whispers about what lurks in Witch Knell--the forest where sinners go to die. The villagers call it The Eating Woods because what's taken is never given back. Only those who've lost their senses would dare to go near it.</p> <p>Or the banished.</p> <p>Maevyth Bronwick knows better than to breach the misty labyrinth of trees, but a tragic turn of events compels her beyond the archway of bones, to a boundary no mortal has crossed before. One that cloaks a dark and fantastical world that's as dangerous as it is alluring.</p> <p>It's there that he dwells, the cursed lord of Eidolon. The one tasked to keep her hidden from the magehood that seeks to crucify her in the name of an arcane prophesy. Zevander Rydainn, known to his prey as The Scorpion, is the coldest, most calculated assassin in all of Aethyria and he'd sooner toss his feisty ward to a pack of vicious fyredrakes than keep her safe.</p> <p>If only he could.</p> <p>Maevyth's blood is the key to breaking his despised curse and vanquishing the slumbering evil in Witch Knell. Unfortunately for Lord Rydainn, fate has other plans for the irresistible little enchantress. And his growing obsession with her threatens to destroy everything. Including himself.</p> <p>Anathema is the first book in The Eating Woods. Perfect for readers who enjoy a plot-heavy and atmospheric story with a unique magic system, a slow-burn romance, and a touch of horror.</p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "1464272999"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9781464272998"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 599,
+    "printedPageCount": 599,
+    "dimensions": {
+     "height": "24.00 cm",
+     "width": "15.90 cm",
+     "thickness": "4.60 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Fantasy / Dark Fantasy",
+     "Fiction / Fantasy / Romance",
+     "Fiction / Romance / Fantasy",
+     "Fiction / Gothic",
+     "Fiction / Romance / Friends to Lovers"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=p_R10QEACAAJ&printsec=frontcover&img=1&zoom=5&imgtk=AFLRE72TkxCs2NDjEd8CW0G1iOoGwwppoXmnnjeKay_4j_8G-4r20i_L3txsjBsR80QFT_vE-jse0NFoPtmeaThERRdvv9PpMU6vli09ff0a4uD5_7cYbpWOZhHhQCrOCcfOYj1E3ve8&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=p_R10QEACAAJ&printsec=frontcover&img=1&zoom=1&imgtk=AFLRE70uSnuxeg33iAZe6Ceo-riGJ1Cxf8uH4-pthTLgu7r2HpjtQJQFrE5UKyl2iqQY5NCBvasjEjHCNT1CSVrp0fKwW29ugWEBf4QG-ZzMgq2M2eernRHzO2qN9mK6swd6MbEJCPO-&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=p_R10QEACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=p_R10QEACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=p_R10QEACAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=p_R10QEACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/oFbuXwAACAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "oFbuXwAACAAJ",
+   "etag": "RqJn/qgCDVY",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/oFbuXwAACAAJ",
+   "volumeInfo": {
+    "title": "Anatem",
+    "subtitle": "théâtre de Pedro Extraviado, II : récits scéniques",
+    "authors": [
+     "Jean-Paul Borel"
+    ],
+    "publisher": "Chez l'auteur",
+    "publishedDate": "1996",
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 153,
+    "printedPageCount": 153,
+    "dimensions": {
+     "height": "21.00 cm"
+    },
+    "printType": "BOOK",
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "language": "fr",
+    "previewLink": "http://books.google.es/books?id=oFbuXwAACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=oFbuXwAACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=oFbuXwAACAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=oFbuXwAACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

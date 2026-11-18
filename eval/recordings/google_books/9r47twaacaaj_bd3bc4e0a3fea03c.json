@@ -1,0 +1,62 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/9r47twAACAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "9r47twAACAAJ",
+   "etag": "pdX8xUDLG+M",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/9r47twAACAAJ",
+   "volumeInfo": {
+    "title": "Anatem",
+    "subtitle": "récits scéniques",
+    "authors": [
+     "Jean-Paul Borel"
+    ],
+    "publisher": "J.M. Borel",
+    "publishedDate": "1996",
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 153,
+    "printedPageCount": 153,
+    "dimensions": {
+     "height": "21.00 cm"
+    },
+    "printType": "BOOK",
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "language": "fr",
+    "previewLink": "http://books.google.es/books?id=9r47twAACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=9r47twAACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=9r47twAACAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=9r47twAACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

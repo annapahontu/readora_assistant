@@ -1,0 +1,3271 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": "author_names",
+    "perPage": 25,
+    "query": "Robin Sharma",
+    "sort": "users_count:desc",
+    "typos": "0",
+    "weights": "1"
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 118,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 69,
+         "alternative_titles": [
+          "The Monk Who Sold His Ferrari: A Remarkable Story About Living Your Dreams",
+          "The Monk Who Sold His Ferrari",
+          "El monje que vendió su Ferrari",
+          "The Monk Who Sold His Ferrari: A Fable About Fulfilling Your Dreams & Reaching Your Destiny",
+          "The Monk Who Sold His Ferrari: A Fable About Fulfilling Your Dreams and Reaching Your Destiny",
+          "O Monge que Vendeu o seu Ferrari",
+          "O Monge Que Vendeu Sua Ferrari",
+          "The Monk Who Sold His Ferrari: A Fable about Fulfilling Your Dreams & Reaching Your Destiny",
+          "The Monk Who Sold His Ferrari: A Fable About Fulfilling Your Dreams And Reaching Your Destiny",
+          "De monnik die zijn Ferrari verkocht",
+          "El Monje Que Vendió Su Ferrari",
+          "Monk Who Sold His Ferrari: A Remarkable Story About Living Your Dreams",
+          "Mnich, který prodal své ferrari",
+          "Monk Who Sold His Ferrari",
+          "Ο μοναχός που πούλησε τη Ferrari του",
+          "Монах, который продал свой \"Феррари\"",
+          "EL Monje Que Vendio Su Ferrari",
+          "MONK WHO SOLD HIS FERRARI"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "Includes a bonus excerpt of Robin Sharma's upcoming The Secret Letters of the Monk Who Sold His Ferrari. With more than four million copies sold in fifty-one languages, The Monk Who Sold His Ferrari launched a bestselling series and continues to help people from every walk of life live with far greater success, happiness and meaning in these times of dramatic uncertainty. The Monk Who Sold His Ferrari celebrates the story of Julian Mantle, a successful but misguided lawyer whose physical and emotional collapse propels him to confront his life. The result is an engaging odyssey on how to release your potential and live with passion, purpose and peace. A brilliant blend of timeless wisdom and cutting-edge success principles, The Monk Who Sold His Ferrari is now, more than ever, a guide for the times, as countless Canadians dedicate themselves to living a life where family, work and personal fulfillment are achieved in harmonious balance.",
+         "featured_series": {
+          "collection": false,
+          "featured": true,
+          "id": 421632,
+          "series": {
+           "books_count": 17,
+           "id": 45846,
+           "name": "The Monk Who Sold His Ferrari",
+           "primary_books_count": 15,
+           "slug": "the-monk-who-sold-his-ferrari"
+          },
+          "unreleased": false
+         },
+         "genres": [
+          "Health & Fitness",
+          "Family",
+          "Life change events",
+          "Philosophy",
+          "Conduct of life",
+          "Classics",
+          "Self-Help",
+          "social science"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "474799",
+         "image": {
+          "color": "#dbe3b5",
+          "color_name": "Beige",
+          "height": 475,
+          "id": 8006332,
+          "url": "https://assets.hardcover.app/external_data/4325785/0bea40ca8ce39085e4a92347c3da1e8acd90c95d.jpeg",
+          "width": 298
+         },
+         "isbns": [
+          "155468594X",
+          "9781554685943",
+          "0007848420",
+          "9780007848423",
+          "0553061151",
+          "9780553061154",
+          "1443411418",
+          "9781443411417",
+          "9727119484",
+          "9789727119486",
+          "8539002086",
+          "9788539002085",
+          "817992162X",
+          "9788179921623",
+          "0062515675",
+          "9780062515674",
+          "1443461768",
+          "9781443461764",
+          "006112589X",
+          "9780061125898",
+          "8499087124",
+          "9788499087122",
+          "9038916426",
+          "9789038916422",
+          "0307274284",
+          "9780307274281",
+          "0002008599",
+          "9780002008594",
+          "8087067851",
+          "9788087067857",
+          "0817992162",
+          "9780817992163",
+          "0007385617",
+          "9780007385614",
+          "960364434X",
+          "9789603644347",
+          "1443461881",
+          "9781443461887",
+          "5955006184",
+          "9785955006185",
+          "0061766151",
+          "9780061766152",
+          "9875665614",
+          "9789875665613",
+          "8179927067",
+          "9788179927069",
+          "8179927822",
+          "9788179927823",
+          "0783897863",
+          "9780783897868"
+         ],
+         "lists_count": 133,
+         "moods": [],
+         "pages": 241,
+         "prompts_count": 0,
+         "rating": 3.311827956989247,
+         "ratings_count": 186,
+         "release_date": "1996-01-01",
+         "release_year": 1996,
+         "reviews_count": 17,
+         "series_ids": [
+          45846
+         ],
+         "series_names": [
+          "The Monk Who Sold His Ferrari"
+         ],
+         "slug": "the-monk-who-sold-his-ferrari",
+         "subtitle": "A Fable About Fulfilling Your Dreams and Reaching Your Destiny",
+         "tags": [
+          "Self-help; Published 1996; 1990s; 20th century",
+          "Self-Help/Philosophy",
+          "Spiritual Fiction",
+          "Apple Books"
+         ],
+         "title": "The Monk Who Sold His Ferrari",
+         "users_count": 418,
+         "users_read_count": 251
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 71,
+         "alternative_titles": [
+          "5 AM Club Own Your Morning. Elevate Your Life",
+          "The 5 AM Club: Own Your Morning. Elevate Your Life",
+          "The 5 AM Club: Bangun Rutinitas Pagi Untuk Level Up Hidupmu",
+          "The 5AM Club: Own Your Morning. Elevate Your Life.",
+          "The 5am Club",
+          "The 5 AM Club Own Your Morning, Elevate Your Life"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Pink",
+         "description": "OWN YOUR MORNING, ELEVATE YOUR LIFE Legendary leadership and elite performance expert Robin Sharma introduced The 5 AM Club concept over twenty years ago, based on a revolutionary morning routine that has helped his clients maximize their productivity, activate their best health and bulletproof their serenity in this age of overwhelming complexity. Now, in this life-changing book, handcrafted by the author over a rigorous four year period, you will discover the early-rising habit that has helped so many accomplish epic results while upgrading their happiness, helpfulness and feelings of aliveness. Through an enchanting—and often amusing—story about two struggling strangers who meet an eccentric tycoon who becomes their secret mentor, The 5 AM Club will walk you through: ■ How great geniuses, business titans and the world’s wisest people start their mornings to produce astonishing achievements ■ A little-known formula you can use instantly to wake up early feeling inspired, focused and flooded with a fiery drive to get the most out of each day ■ A step-by-step method to protect the quietest hours of daybreak so you have time for exercise, self-renewal and personal growth ■ A neuroscience-based practice proven to help make it easy to rise while most people are sleeping, giving you precious time for yourself to think, express your creativity and begin the day peacefully instead of being rushed ■ “Insider-only” tactics to defend your gifts, talents and dreams against digital distraction and trivial diversions so you enjoy fortune, influence and a magnificent impact on the world ROBIN SHARMA is a globally respected humanitarian. Widely considered one of the world’s top leadership and personal optimization advisors, his clients include famed billionaires, professional sports superstars and many Fortune 100 companies. The author’s #1 bestsellers, such as The Monk Who Sold His Ferrari, The Greatness Guide and The Leader Who Had No Title are in over 92 languages, making him one of the most broadly read writers alive today. A portion of the proceeds of this book will go to The Robin Sharma Foundation for Children to help kids in need live better lives. “Robin Sharma’s books are helping people all over the world lead great lives.” —PAULO COELHO",
+         "featured_series": {},
+         "genres": [
+          "Self-Help",
+          "Health & Fitness",
+          "Business & Economics"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "606732",
+         "image": {
+          "color": "#f8f5f6",
+          "color_name": "Pink",
+          "height": 500,
+          "id": 7886277,
+          "url": "https://assets.hardcover.app/edition/30577905/1bce9dda6b17ca4893bc331cb7acc0320c0dac1b.jpeg",
+          "width": 334
+         },
+         "isbns": [
+          "0008312850",
+          "9780008312855",
+          "6230406543",
+          "9786230406546",
+          "1443456624",
+          "9781443456623",
+          "1443456632",
+          "9781443456630",
+          "144345799X",
+          "9781443457996",
+          "1443460311",
+          "9781443460316",
+          "1443460710",
+          "9781443460712",
+          "9387944891",
+          "9789387944893",
+          "0008312834",
+          "9780008312831"
+         ],
+         "lists_count": 118,
+         "moods": [],
+         "pages": 336,
+         "prompts_count": 0,
+         "rating": 2.938524590163934,
+         "ratings_count": 122,
+         "release_date": "2018-01-01",
+         "release_year": 2018,
+         "reviews_count": 15,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-5-am-club",
+         "subtitle": "Own Your Morning. Elevate Your Life",
+         "tags": [
+          "Audible",
+          "ebook"
+         ],
+         "title": "The 5 AM Club Own Your Morning, Elevate Your Life",
+         "users_count": 367,
+         "users_read_count": 171
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 6,
+         "alternative_titles": [
+          "Who Will Cry When You Die?"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Orange",
+         "description": "“ When you were born, you cried while the world rejoiced. Live your life in such a way that when you die, the world cries while you rejoice.”\r\n Ancient Sanskrit saying\r\n\r\nDoes the gem of wisdom quoted above strike a chord deep within you? Do you feel that life is slipping by so fast that you just might never get the chance to live with the meaning, happiness and joy you know you deserve? If so, then this very special book by leadership guru Robin S. Sharma, the author whose Monk Who Sold His Ferrari series has transformed the lives of thousands, will be the guiding light that leads you to a brilliant new way of living. In this easy-to-read yet wisdom-rich manual, Robin S. Sharma offers 101 simple solutions to life’s most complex problems, ranging from a little-known method for beating stress and worry to a powerful way to enjoy the journey while you create a legacy that lasts. Other lessons include “ Honor Your Past,” “ Start Your Day Well,” “ See Troubles as Blessings” and “ Discover Your Calling.” If you are finally ready to move beyond a life spent chasing success to one of deep significance, this is the ideal book for you.",
+         "featured_series": {},
+         "genres": [
+          "Self-Help",
+          "Philosophy",
+          "non-fiction"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "475262",
+         "image": {
+          "color": "#d2731c",
+          "color_name": "Orange",
+          "height": 475,
+          "id": 746242,
+          "url": "https://assets.hardcover.app/edition/30396475/750310-L.jpg",
+          "width": 373
+         },
+         "isbns": [
+          "8179922324",
+          "9788179922323",
+          "1401900127",
+          "9781401900120"
+         ],
+         "lists_count": 11,
+         "moods": [],
+         "pages": 218,
+         "prompts_count": 0,
+         "rating": 3.884615384615385,
+         "ratings_count": 13,
+         "release_date": "1999-01-01",
+         "release_year": 1999,
+         "reviews_count": 2,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "who-will-cry-when-you-die",
+         "subtitle": "Life Lessons From The Monk Who Sold His Ferrari",
+         "tags": [],
+         "title": "Who Will Cry When You Die?",
+         "users_count": 50,
+         "users_read_count": 22
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 1,
+         "alternative_titles": [
+          "The Leader Who Had No Title: A Modern Fable on Real Success in Business and in Life"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "White",
+         "description": "Robin Sharma believes there are certain skills and attitudes that allow you to rise to extraordinary success. In his powerful new parable, he offers a story designed to help people from all walks of life to achieve great things. Blake DiFranco is down on his luck, trying to make ends meet. His job is unsatisfying, and he is disenchanted with the world around him. One day, an enigmatic friend offers him a life-altering opportunity: spend a day studying with a mysterious group of teachers and learn the secrets of limitless success. The next morning, he embarks on a journey to discover the true meaning of the LWT philosophy - Lead Without a Title. He is ushered through the lessons of the four teachers: Anna, a maid who shows him that every job can be done with passion; Ty, a surfer who reminds him how important it is to rise to the riskiest challenges; Jackson, a former CEO who shows him the value of relationships; and Jet, a masseur who proves that greatness begins within. Blake's world changes as the teachers make him realize his own potential to achieve greater things than he'd ever imagined. The book is packed with real-world lessons and inspiring exercises that will help any business person realize extraordinary results. Sharma distils over fifteen years of working with high-performers to deliver real-world strategies and foster a winning mindset. Here are formulas that will build success amidst times of deep change and will help readers to make positive changes both at work and at home.",
+         "featured_series": {},
+         "genres": [
+          "Business & Economics"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "764566",
+         "image": {
+          "color": "#f4f1f0",
+          "color_name": "White",
+          "height": 500,
+          "id": 5460236,
+          "url": "https://assets.hardcover.app/edition/32183337/f5143e4332480070353d01a8510aef243be865d4.jpeg",
+          "width": 328
+         },
+         "isbns": [
+          "1849833842",
+          "9781849833844",
+          "1439109125",
+          "9781439109120"
+         ],
+         "lists_count": 15,
+         "moods": [],
+         "pages": 203,
+         "prompts_count": 0,
+         "rating": 3.0,
+         "ratings_count": 8,
+         "release_date": "2010-01-01",
+         "release_year": 2010,
+         "reviews_count": 1,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-leader-who-had-no-title-a-modern-fable-on-real-success-in-business-and-in-life",
+         "subtitle": "A Modern Fable on Real Success in Business and in Life",
+         "tags": [],
+         "title": "The Leader Who Had No Title: A Modern Fable on Real Success in Business and in Life",
+         "users_count": 31,
+         "users_read_count": 8
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 7,
+         "alternative_titles": [
+          "The Wealth Money Can't Buy: The 8 Hidden Habits to Live Your Richest Life"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "NEW YORK TIMES BESTSELLER • A groundbreaking book redefining success to show readers how they can create truly abundant and fulfilling lives by following Sharma’s 8 Forms of Wealth model—from the #1 international bestselling author, speaker, and leadership expert “Robin Sharma has been an amazing mentor to me. He is a major influencer of our time.”—DEEPAK CHOPRA, author of Abundance Real wealth is so much more than cash in the bank, flashy cars in the driveway and luxury vacations on exotic islands. Too many financially prosperous people are surprisingly poor when it comes to the things that truly matter for a life of happiness, vitality, and serenity. Society has sold us a version of success that has left too many people feeling empty, frustrated, and filled with regret. Fortunately, there is a much better way to live. In The Wealth Money Can’t Buy, you will discover a life-altering system that will help you lead your richest life before it’s too late. You will learn a framework based on the eight hidden habits used by authentically rich people and gain a methodology to master your destiny. Open this book and allow a trusted mentor to offer you valuable insights, including: • how to become a “perfect moment” creator • why your choice of mate is 90% of your joy • the power of “The 10,000 Dinners Question” • hidden habits of authentically wealthy people • the brilliance of “going ghost” for a year Legendary personal growth expert Robin Sharma has mentored billionaires, superstar athletes, and heads of state, teaching them The 8 Forms of Wealth Model with transformational results. Now, you will learn it, too, and create the lifetime of your highest dreams. Full of practical tools and transformational tactics, The Wealth Money Can’t Buy offers a life-changing philosophy and methodology for enjoying a genuinely rich life—filled with personal power, unusual authenticity, exceptionally fulfilling work, and a lifestyle that will make you feel that fortune has finally smiled on you.",
+         "featured_series": {},
+         "genres": [
+          "Psychology"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1493830",
+         "image": {
+          "color": "#edeee0",
+          "color_name": "Beige",
+          "height": 500,
+          "id": 3742768,
+          "url": "https://assets.hardcover.app/edition/31545149/2f752cd1abea2800927760c7000e88eea8459d6d.jpeg",
+          "width": 336
+         },
+         "isbns": [
+          "059379849X",
+          "9780593798492"
+         ],
+         "lists_count": 6,
+         "moods": [],
+         "pages": 417,
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 7,
+         "release_date": "2024-01-01",
+         "release_year": 2024,
+         "reviews_count": 2,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-wealth-money-cant-buy",
+         "subtitle": "The 8 Hidden Habits to Live Your Richest Life",
+         "tags": [],
+         "title": "The Wealth Money Can't Buy: The 8 Hidden Habits to Live Your Richest Life",
+         "users_count": 24,
+         "users_read_count": 9
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 4,
+         "alternative_titles": [
+          "The Secret Letters of the Monk Who Sold His Ferrari"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Silver",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "431942",
+         "image": {
+          "color": "#cccbc9",
+          "color_name": "Silver",
+          "height": 400,
+          "id": 594702,
+          "url": "https://assets.hardcover.app/edition/28672905/7749282-L.jpg",
+          "width": 246
+         },
+         "isbns": [
+          "0007321112",
+          "9780007321117"
+         ],
+         "lists_count": 7,
+         "moods": [],
+         "pages": 223,
+         "prompts_count": 0,
+         "rating": 3.9375,
+         "ratings_count": 8,
+         "release_date": "2007-01-01",
+         "release_year": 2007,
+         "reviews_count": 1,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-secret-letters-of-the-monk-who-sold-his-ferrari",
+         "tags": [],
+         "title": "The Secret Letters of the Monk Who Sold His Ferrari",
+         "users_count": 20,
+         "users_read_count": 10
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 1,
+         "alternative_titles": [
+          "The Saint, the Surfer, and the CEO"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Brown",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "474800",
+         "image": {
+          "color": "#b86019",
+          "color_name": "Brown",
+          "height": 500,
+          "id": 746064,
+          "url": "https://assets.hardcover.app/edition/30395993/750330-L.jpg",
+          "width": 397
+         },
+         "isbns": [
+          "140190016X",
+          "9781401900595"
+         ],
+         "lists_count": 5,
+         "moods": [],
+         "pages": 240,
+         "prompts_count": 0,
+         "rating": 3.428571428571428,
+         "ratings_count": 7,
+         "release_date": "2002-01-01",
+         "release_year": 2002,
+         "reviews_count": 1,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-saint-the-surfer-and-the-ceo",
+         "subtitle": "A Remarkable Story about Living Your Heart's Desires",
+         "tags": [],
+         "title": "The Saint, the Surfer, and the CEO",
+         "users_count": 13,
+         "users_read_count": 10
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 1,
+         "alternative_titles": [
+          "Leadership Wisdom from the Monk Who Sold His Ferrari"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "This inspiring tale provides a step-by-step approach to living with greater courage, balance, abundance, and joy. A wonderfully crafted fable, The Monk Who Sold His Ferrari tells the extraordinary story of Julian Mantle, a lawyer forced to confront the spiritual crisis of his out-of-balance life. On a life-changing odyssey to an ancient culture, he discovers powerful, wise, and practical lessons that teach us to:\n\nDevelop Joyful Thoughts, Follow Our Life's Mission and Calling, Cultivate Self-Discipline and Act Courageously, Value Time as Our Most Important Commodity, Nourish Our Relationships, and Live Fully, One Day at a Time.",
+         "featured_series": {
+          "collection": false,
+          "featured": true,
+          "id": 109228,
+          "series": {
+           "books_count": 17,
+           "id": 45846,
+           "name": "The Monk Who Sold His Ferrari",
+           "primary_books_count": 15,
+           "slug": "the-monk-who-sold-his-ferrari"
+          },
+          "unreleased": false
+         },
+         "genres": [
+          "Business"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "764579",
+         "image": {
+          "color": "#dae7c3",
+          "color_name": "Beige",
+          "height": 475,
+          "id": 6926750,
+          "url": "https://assets.hardcover.app/edition/30765255/7a666e33-243b-4894-a2a7-9af9c970de38.jpg",
+          "width": 300
+         },
+         "isbns": [
+          "1401900135",
+          "9781401900137"
+         ],
+         "lists_count": 8,
+         "moods": [],
+         "pages": 272,
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 3,
+         "release_date": "1998-01-01",
+         "release_year": 1998,
+         "reviews_count": 0,
+         "series_ids": [
+          45846
+         ],
+         "series_names": [
+          "The Monk Who Sold His Ferrari"
+         ],
+         "slug": "leadership-wisdom-from-the-monk-who-sold-his-ferrari",
+         "tags": [
+          "Shelf: 05 Meaning Philosophy & World-Model Calibration"
+         ],
+         "title": "Leadership Wisdom from the Monk Who Sold His Ferrari",
+         "users_count": 12,
+         "users_read_count": 4
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 3,
+         "alternative_titles": [
+          "The Everyday Hero Manifesto"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "572692",
+         "image": {
+          "color": "#996963",
+          "color_name": "Gray",
+          "height": 500,
+          "id": 770846,
+          "url": "https://assets.hardcover.app/edition/30535641/13247764-L.jpg",
+          "width": 331
+         },
+         "isbns": [
+          "1443465356",
+          "9781443465359"
+         ],
+         "lists_count": 7,
+         "moods": [],
+         "pages": 304,
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 1,
+         "release_date": "2021-01-01",
+         "release_year": 2021,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-everyday-hero-manifesto",
+         "tags": [],
+         "title": "The Everyday Hero Manifesto",
+         "users_count": 12,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 1,
+         "alternative_titles": [
+          "The Greatness Guide"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "554355",
+         "image": {
+          "color": "#f3f2ed",
+          "color_name": "Beige",
+          "height": 500,
+          "id": 766507,
+          "url": "https://assets.hardcover.app/edition/30513313/47322-L.jpg",
+          "width": 323
+         },
+         "isbns": [
+          "8184950640",
+          "9788184950649",
+          "0061229881",
+          "9780061229886"
+         ],
+         "lists_count": 6,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 4.5,
+         "ratings_count": 2,
+         "release_date": "2006-04-14",
+         "release_year": 2006,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-greatness-guide",
+         "tags": [],
+         "title": "The Greatness Guide",
+         "users_count": 10,
+         "users_read_count": 4
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Extraordinary Leadership"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": true,
+         "has_ebook": false,
+         "id": "1162501",
+         "image": {
+          "color": "#e6ddd5",
+          "color_name": "Beige",
+          "height": 104,
+          "id": 1692518,
+          "url": "https://assets.hardcover.app/external_data/60323379/ed77d358f9ffaf540aedfbe148dc4d08262bbd97.jpeg",
+          "width": 98
+         },
+         "isbns": [
+          "0973275391",
+          "9780973275391"
+         ],
+         "lists_count": 3,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 3.125,
+         "ratings_count": 8,
+         "release_date": "2006-01-01",
+         "release_year": 2006,
+         "reviews_count": 2,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "extraordinary-leadership",
+         "tags": [],
+         "title": "Extraordinary Leadership",
+         "users_count": 8,
+         "users_read_count": 8
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 2,
+         "alternative_titles": [
+          "El líder que no tenía cargo"
+         ],
+         "author_names": [
+          "Robin Sharma",
+          "Sonia Tapia Sánchez"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author",
+          "Translator"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 790491,
+            "image": {},
+            "name": "Sonia Tapia Sánchez",
+            "slug": "sonia-tapia-sanchez"
+           },
+           "contribution": "Translator",
+           "contributor_role_blurb": "Renders written content from one language into another.",
+           "contributor_role_id": 64,
+           "contributor_role_name": "Translator",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1553863",
+         "image": {},
+         "isbns": [],
+         "lists_count": 1,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 3.125,
+         "ratings_count": 4,
+         "release_date": "2010-01-01",
+         "release_year": 2010,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "el-lider-que-no-tenia-cargo",
+         "tags": [],
+         "title": "El líder que no tenía cargo",
+         "users_count": 7,
+         "users_read_count": 4
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Sonia Tapia Sánchez"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 3,
+         "alternative_titles": [
+          "Discover Your Destiny With The Monk Who Sold His Ferrari"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Red",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "474763",
+         "image": {
+          "color": "#ec1e01",
+          "color_name": "Red",
+          "height": 400,
+          "id": 746031,
+          "url": "https://assets.hardcover.app/edition/30395957/7543929-L.jpg",
+          "width": 248
+         },
+         "isbns": [
+          "0007195710",
+          "9780007195718"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "pages": 240,
+         "prompts_count": 0,
+         "rating": 3.0,
+         "ratings_count": 4,
+         "release_date": "2004-01-01",
+         "release_year": 2004,
+         "reviews_count": 1,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "discover-your-destiny-with-the-monk-who-sold-his-ferrari",
+         "tags": [],
+         "title": "Discover Your Destiny With The Monk Who Sold His Ferrari",
+         "users_count": 7,
+         "users_read_count": 4
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 1,
+         "alternative_titles": [
+          "Family Wisdom from the Monk Who Sold His Ferrari"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "featured_series": {
+          "collection": false,
+          "featured": true,
+          "id": 109227,
+          "series": {
+           "books_count": 17,
+           "id": 45846,
+           "name": "The Monk Who Sold His Ferrari",
+           "primary_books_count": 15,
+           "slug": "the-monk-who-sold-his-ferrari"
+          },
+          "unreleased": false
+         },
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "764578",
+         "image": {},
+         "isbns": [
+          "1401900143",
+          "9781401900144"
+         ],
+         "lists_count": 4,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 2.5,
+         "ratings_count": 1,
+         "release_date": "2000-01-01",
+         "release_year": 2000,
+         "reviews_count": 0,
+         "series_ids": [
+          45846
+         ],
+         "series_names": [
+          "The Monk Who Sold His Ferrari"
+         ],
+         "slug": "family-wisdom-from-the-monk-who-sold-his-ferrari",
+         "tags": [],
+         "title": "Family Wisdom from the Monk Who Sold His Ferrari",
+         "users_count": 6,
+         "users_read_count": 3
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "El Club de las 5 de la mañana"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "White",
+         "description": "«Los libros de Robin Sharma están ayudando a personas de todo el mundo a llevar vidas mejores.» Paulo Coelho Robin Sharma es uno de los mayores expertos mundiales en liderazgo y desempeño. Desarrolló el concepto del Club de las 5 de la mañana hace más de veinte años a partir de los revolucionarios hábitos que han permitido a sus clientes incrementar su productividad, mejorar su salud y afrontar con serenidad la extremadamente compleja época en que vivimos. Este libro, de profundo impacto personal, nos descubrirá las rutinas que han hecho posible que muchas personas alcancen grandes resultados al tiempo que nuestra felicidad y vitalidad aumenta. A través de una entretenida historia de dos personas que conocen al mismo tiempo a un excéntrico magnate que termina por convertirse en su mentor, El Club de las 5 de la mañana nos muestra: - Una forma de aprovechar las mañanas para conseguir unos resultados extraordinarios. - Una fórmula poco conocida para despertarse temprano con buen ánimo y la energía necesaria para aprovechar el día al máximo. - Un método para dedicar las horas más tranquilas del día a hacer ejercicio, renovarse y crecer como persona. - Un hábito científicamente probado que nos permitirá levantarnos mientras los demás siguen durmiendo y disponer así de unas horas preciosas para pensar, potenciar nuestra creatividad y empezar el día con calma y sin prisas. - Unas tácticas poco conocidas para proteger nuestro talento de la distracción digital. Reseñas: «El gurú estrella del liderazgo.» The Globe and Mail «Aunque Sharma rechaza la etiqueta de \"gurú\", es difícil pensar en este director general de otro modo.» Publishers Weekly «Tiene tantos seguidores como Dalai Lama.» The Times of India",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "641051",
+         "image": {
+          "color": "#f5f3f2",
+          "color_name": "White",
+          "height": 196,
+          "id": 700161,
+          "url": "https://assets.hardcover.app/edition/30619413/content.jpeg",
+          "width": 128
+         },
+         "isbns": [
+          "8425356911",
+          "9788425356919"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 413,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2018-12-04",
+         "release_year": 2018,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "el-club-de-las-5-de-la-manana",
+         "tags": [],
+         "title": "El Club de las 5 de la mañana",
+         "users_count": 6,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 1,
+         "alternative_titles": [
+          "El club de las 5 de la mañana: Controla tus mañanas, impulsa tu vida"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "2606267",
+         "image": {},
+         "isbns": [],
+         "lists_count": 3,
+         "moods": [],
+         "pages": 385,
+         "prompts_count": 0,
+         "rating": 5.0,
+         "ratings_count": 1,
+         "release_date": "2018-01-01",
+         "release_year": 2018,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "el-club-de-las-5-de-la-manana-controla-tus-mananas-impulsa-tu-vida-2018",
+         "subtitle": "Controla tus mañanas, impulsa tu vida",
+         "tags": [],
+         "title": "El club de las 5 de la mañana: Controla tus mañanas, impulsa tu vida",
+         "users_count": 5,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 1,
+         "alternative_titles": [
+          "La riqueza que el dinero no puede comprar: Los 8 hábitos ocultos para una vida plena"
+         ],
+         "author_names": [
+          "Robin Sharma",
+          "Noemí Sobregués Arias"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author",
+          "Translator"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 322685,
+            "image": {},
+            "name": "Noemí Sobregués Arias",
+            "slug": "noemi-sobregues-arias"
+           },
+           "contribution": "Translator",
+           "contributor_role_blurb": "Renders written content from one language into another.",
+           "contributor_role_id": 64,
+           "contributor_role_name": "Translator",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "description": "UN MÉTODO REVOLUCIONARIO PARA ALCANZAR LA AUTÉNTICA RIQUEZA Este libro te ofrece una nueva filosofía y una fórmula de cambio profundo para disfrutar de una vida realmente plena, con una gran fortaleza personal, autenticidad, un trabajo de lo más gratificante y un estilo de vida armonioso. Por fin sentirás que la verdadera fortuna te sonríe. Basado en el modelo de aprendizaje «las 8 formas de riqueza», que el renombrado experto en desarrollo personal Robin Sharma -conocido mentor de millonarios, estrellas del deporte y jefes de Estado- ha impartido entre sus clientes con resultados excepcionales, La riqueza que el dinero no puede comprar se convertirá en tu guía para alcanzar la vida que siempre habías soñado. Descubre los hábitos ocultos para alcanzar la plenitud y evitar las consecuencias de no desarrollar todo tu potencial. Reseñas: «El trabajo desarrollado por Robin Sharma me ha sido de una ayuda inestimable; La riqueza que el dinero no puede comprar es su obra maestra». J BALVIN, artista musical de fama mundial «Robin Sharma ha sido un mentor fabuloso para mí. Tiene un impacto enorme en nuestros días». DEEPAK CHOPRA, autor de Abundancia «Un libro muy especial y que puede ser de gran utilidad para cualquier ser humano». JOHN MAXWELL, autor de Cómo las personas exitosas piensan «Este es un libro de un poder extraordinario. Si estás dispuesto a ello, transformará totalmente tu vida». JEEZY, magnate del entretenimiento",
+         "featured_series": {},
+         "genres": [
+          "Self-Help"
+         ],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "2562685",
+         "image": {},
+         "isbns": [
+          "8425366356",
+          "9788425366352"
+         ],
+         "lists_count": 0,
+         "moods": [
+          "reflective",
+          "lighthearted",
+          "inspiring"
+         ],
+         "pages": 389,
+         "prompts_count": 0,
+         "rating": 3.5,
+         "ratings_count": 2,
+         "release_date": "2024-04-11",
+         "release_year": 2024,
+         "reviews_count": 1,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "la-riqueza-que-el-dinero-no-puede-comprar",
+         "subtitle": "Los 8 hábitos ocultos para una vida plena",
+         "tags": [],
+         "title": "La riqueza que el dinero no puede comprar: Los 8 hábitos ocultos para una vida plena",
+         "users_count": 5,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Noemí Sobregués Arias"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "The Mastery Manual"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Red",
+         "description": "A Life-Changing Guide for Personal and Professional Greatness A MANUAL FOR DREAMERS + WORLD-CHANGERS You have genius in you. And the fact you now hold this book is testimony that you are ready to translate your gifts and talents into reality. So you and our world rise. This life-changing manifesto by legendary leadership and personal mastery expert Robin Sharma will show you how to: ■ Turn fear into fuel and procrastination into power ■ Leverage small daily wins into gargantuan victories ■ Reinvent yourself as an elite producer who dominates your field ■ Master your inner world to create a monumental outer one ■ Balance great achievements with rest, happiness and a beautiful spiritual life ■ Make your mark and leave a legacy ROBIN SHARMA is a globally respected humanitarian. Widely considered one of the world’s top leadership and personal optimization advisors, his clients include famed billionaires, professional sports superstars and many Fortune 100 companies. The author’s #1 bestsellers, such as The Monk Who Sold His Ferrari, The Greatness Guide and The Leader Who Had No Title are in over 92 languages, making him one of the most broadly read writers alive today. Go to robinsharma.com for more inspiration + valuable resources to upgrade your life “Robin Sharma’s Following Rivals that of the Dalai Lama.” The Times of India “Global Humanitarian.” CNN “Leadership Legend.” Forbes",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1389816",
+         "image": {
+          "color": "#dc1a04",
+          "color_name": "Red",
+          "height": 500,
+          "id": 2249928,
+          "url": "https://assets.hardcover.app/external_data/60597697/4a177e1393e3a8a0bbce2254bf17fcde4e8fd963.jpeg",
+          "width": 323
+         },
+         "isbns": [
+          "8184954085",
+          "9788184954081"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 181,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2015-01-01",
+         "release_year": 2015,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-mastery-manual",
+         "tags": [],
+         "title": "The Mastery Manual",
+         "users_count": 5,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Who Will Cry When You Die?: Life Lessons From The Monk Who Sold His Ferrari"
+         ],
+         "author_names": [
+          "Robin S. Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 205005,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin S. Sharma",
+            "slug": "robin-s-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Gold",
+         "description": "“When you were born, you cried while the world rejoiced. Live your life in such a way that when you die, the world cries while you rejoice.” — Ancient Sanskrit saying Does the gem of wisdom quoted above strike a chord deep within you? Do you feel that life is slipping by so fast that you just might never get the chance to live with the meaning, happiness and joy you know you deserve? If so, then this very special book by leadership guru Robin S. Sharma, the author whose Monk Who Sold His Ferrari series has transformed the lives of thousands, will be the guiding light that leads you to a brilliant new way of living. In this easy-to-read yet wisdom-rich manual, Robin S. Sharma offers 101 simple solutions to life’s most complex problems, ranging from a little-known method for beating stress and worry to a powerful way to enjoy the journey while you create a legacy that lasts. Other lessons include “Honor Your Past,” “Start Your Day Well,” “See Troubles as Blessings” and “Discover Your Calling.” If you are finally ready to move beyond a life spent chasing success to one of deep significance, this is the ideal book for you.",
+         "featured_series": {},
+         "genres": [
+          "Self-Help"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "764580",
+         "image": {
+          "color": "#e8b652",
+          "color_name": "Gold",
+          "height": 156,
+          "id": 5549055,
+          "url": "https://assets.hardcover.app/external_data/1060366/dbff6d920accdd84f7ff999193522955dc230d8b.jpeg",
+          "width": 128
+         },
+         "isbns": [
+          "1443402869",
+          "9781443402866"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "pages": 211,
+         "prompts_count": 0,
+         "rating": 4.5,
+         "ratings_count": 2,
+         "release_date": "1999-01-01",
+         "release_year": 1999,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "who-will-cry-when-you-die-life-lessons-from-the-monk-who-sold-his-ferrari",
+         "subtitle": "Life Lessons From The Monk Who Sold His Ferrari",
+         "tags": [
+          "Self-help; Published 1999; 1990s; 20th century"
+         ],
+         "title": "Who Will Cry When You Die?: Life Lessons From The Monk Who Sold His Ferrari",
+         "users_count": 5,
+         "users_read_count": 3
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> S. <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> S. <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471306883081,
+        "text_match_info": {
+         "best_field_score": "2211897802752",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471306883081",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 1,
+         "alternative_titles": [
+          "O Clube das 5 da Manhã"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1092937",
+         "image": {},
+         "isbns": [
+          "9896875219",
+          "9789896875213"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 1,
+         "release_date": "2018-12-04",
+         "release_year": 2018,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "o-clube-das-5-da-manha",
+         "tags": [],
+         "title": "O Clube das 5 da Manhã",
+         "users_count": 4,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Daily Inspiration from The Monk Who Sold His Ferrari"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "featured_series": {
+          "collection": false,
+          "featured": true,
+          "id": 108890,
+          "series": {
+           "books_count": 17,
+           "id": 45846,
+           "name": "The Monk Who Sold His Ferrari",
+           "primary_books_count": 15,
+           "slug": "the-monk-who-sold-his-ferrari"
+          },
+          "unreleased": true
+         },
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "763487",
+         "image": {},
+         "isbns": [
+          "0002007312",
+          "9780002007313"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "pages": 406,
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 1,
+         "reviews_count": 0,
+         "series_ids": [
+          45846
+         ],
+         "series_names": [
+          "The Monk Who Sold His Ferrari"
+         ],
+         "slug": "daily-inspiration-from-the-monk-who-sold-his-ferrari",
+         "tags": [],
+         "title": "Daily Inspiration from The Monk Who Sold His Ferrari",
+         "users_count": 4,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 6,
+         "alternative_titles": [
+          "5 AM CLUB"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "White",
+         "description": "5 AM CLUB: Äg din morgon, förändra ditt liv WINNING STARTS AT THE BEGINNING Under morgonens första magiska timma kan du lägga grunden för ett hälsosammare, mindre stressigt och mer framgångsrikt liv. Den numera smått legendariska ledarskapscoachen Robin Sharma började utveckla sitt revolutionerande koncept för drygt 20 år sedan. Sedan dess har hans 5 AM-metod hjälpt otaliga människor världen över att öka sin produktivitet och finna lugn och fokus, i en tid då behovet av detta är större än någonsin. I 5 AM CLUB delar han med sig av metoden som hjälper dig att ta kontroll över din kropp och dina tankar, genom att starta dagen med 20 minuter träning, följt av 20 minuter mentala övningar och till sist 20 minuter personlig utveckling. Efteråt känner du dig mer inspirerad och fokuserad – redo för dagens alla utmaningar. 5 AM CLUB är både ett manifest och en handbok. En bok som på riktigt kommer att förändra ditt liv. För alltid! 5 AM CLUB lär dig att utnyttja den lugna timmen innan resten av världen och familjen vaknar en steg-för-steg-metod som ger dig tid för träning, meditation och personlig utveckling vinnande vanor som håller hela livet: tekniker och strategier för att vakna tidigt och få en kickstart som hjälper dig att behålla fokus hela dagen hur du tar hand om dina drömmar, skyddar dig mot vardagens alla tekniska och sociala distraktioner och blir den bästa, mest hållbara, versionen av dig själv *** ROBIN S. SHARMA är en hyllad kanadensisk författare, föreläsare, ledarskapsexpert samt före detta jurist. Han är mest känd som författaren till Munken som sålde sin Ferrari, och hans böcker har sålt i 15 miljoner exemplar.",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "544911",
+         "image": {
+          "color": "#f6f4f4",
+          "color_name": "White",
+          "height": 196,
+          "id": 639974,
+          "url": "https://assets.hardcover.app/edition/30501821/content.jpeg",
+          "width": 128
+         },
+         "isbns": [
+          "9150726994",
+          "9789150726992"
+         ],
+         "lists_count": 3,
+         "moods": [],
+         "pages": 320,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2019-07-23",
+         "release_year": 2019,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "5-am-club",
+         "subtitle": "Äg din morgon, förändra ditt liv",
+         "tags": [],
+         "title": "5 AM CLUB",
+         "users_count": 4,
+         "users_read_count": 3
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 1,
+         "alternative_titles": [
+          "Three Centuries of Travel Writing by Muslim Women"
+         ],
+         "author_names": [
+          "Siobhan Lambert-Hurley",
+          "Asiya Alam",
+          "Andrew Amstutz",
+          "C. Ceyhun Arslan",
+          "David Boyk",
+          "Greg Halaby",
+          "Hans Harder",
+          "Megan Robin Hewitt",
+          "Daniel Majchrowicz",
+          "Sunil Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Editor",
+          "Contributor"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 675473,
+            "image": {},
+            "name": "Siobhan Lambert-Hurley",
+            "slug": "siobhan-lambert-hurley"
+           },
+           "contribution": "Editor",
+           "contributor_role_blurb": "Shapes, organizes or substantively revises content for publication.",
+           "contributor_role_id": 34,
+           "contributor_role_name": "Editor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 1225349,
+            "image": {},
+            "name": "Asiya Alam",
+            "slug": "asiya-alam"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 1225350,
+            "image": {},
+            "name": "Andrew Amstutz",
+            "slug": "andrew-amstutz"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 1225351,
+            "image": {},
+            "name": "C. Ceyhun Arslan",
+            "slug": "c-ceyhun-arslan"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 1225352,
+            "image": {},
+            "name": "David Boyk",
+            "slug": "david-boyk"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 1225353,
+            "image": {},
+            "name": "Greg Halaby",
+            "slug": "greg-halaby"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 154990,
+            "image": {},
+            "name": "Hans Harder",
+            "slug": "hans-harder"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 1225354,
+            "image": {},
+            "name": "Megan Robin Hewitt",
+            "slug": "megan-robin-hewitt"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 675474,
+            "image": {},
+            "name": "Daniel Majchrowicz",
+            "slug": "daniel-majchrowicz"
+           },
+           "contribution": "Editor",
+           "contributor_role_blurb": "Shapes, organizes or substantively revises content for publication.",
+           "contributor_role_id": 34,
+           "contributor_role_name": "Editor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 144936,
+            "image": {},
+            "name": "Sunil Sharma",
+            "slug": "sunil-sharma"
+           },
+           "contribution": "Editor",
+           "contributor_role_blurb": "Shapes, organizes or substantively revises content for publication.",
+           "contributor_role_id": 34,
+           "contributor_role_name": "Editor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          }
+         ],
+         "cover_color": "Silver",
+         "description": "-- Lambert-Hurley is based in Sheffield, UK; Majchrowicz is based in Evanston, IL; and Sharma is based in Boston, MA -- This collection arose from a collaborative and multi-year research project which earned funding from the Leverhulme Trust. Entitled \"Veiled Voyagers: Muslim Women Travellers from Asia and the Middle East\" the project recovered, translated, annotated, and analyzed original texts gathered here and available in part on a website. -- The historical experiences of Muslim women offer a fascinating and understudied point of insight into the role of imperial, colonial, and global history. This collection not only recovers the voices of women from a broad range of languages but also provides the historical and cultural contexts necessary to understand the full import of what these women were trying to convey of their experiences in the world. -- Indiana University Press has a strong tradition of making space for the voices, perspectives, and experiences of Muslim women. This collection makes an important contribution to this tradition in its topic but perhaps more importantly it also encourages future scholarship in the field through the academic infrastructure which undergirds the texts included. -- The audience for the work is students and scholars of gender, Muslim identity, globalization, autobiographical and travel writing, women's studies, women's writing, colonial history, and religious history. -- The collection has an accompanying website (which is broader in scope to include both travel and autobiographical writing by Muslim women) at accessingmuslimlives.org.",
+         "featured_series": {},
+         "genres": [
+          "Travel",
+          "Religion",
+          "social science",
+          "History"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1157952",
+         "image": {
+          "color": "#ccbaa3",
+          "color_name": "Silver",
+          "height": 183,
+          "id": 1687850,
+          "url": "https://assets.hardcover.app/external_data/60319112/95366a5838d1594499b740b6f2706659ff315bcc.jpeg",
+          "width": 128
+         },
+         "isbns": [
+          "0253062047",
+          "9780253062048",
+          "025306239X",
+          "9780253062390"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "pages": 520,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2022-01-01",
+         "release_year": 2022,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "three-centuries-of-travel-writing-by-muslim-women",
+         "tags": [],
+         "title": "Three Centuries of Travel Writing by Muslim Women",
+         "users_count": 4,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [],
+           "snippet": "Siobhan Lambert-Hurley"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Asiya Alam"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Andrew Amstutz"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "C. Ceyhun Arslan"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "David Boyk"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Greg Halaby"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Hans Harder"
+          },
+          {
+           "matched_tokens": [
+            "Robin"
+           ],
+           "snippet": "Megan <mark>Robin</mark> Hewitt"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Daniel Majchrowicz"
+          },
+          {
+           "matched_tokens": [
+            "Sharma"
+           ],
+           "snippet": "Sunil <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           7,
+           9
+          ],
+          "matched_tokens": [
+           [
+            "Robin"
+           ],
+           [
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "Megan <mark>Robin</mark> Hewitt",
+           "Sunil <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1155190875668611081,
+        "text_match_info": {
+         "best_field_score": "1108091338752",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1155190875668611081",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 4,
+         "alternative_titles": [
+          "El monje que vendio su ferrari / The Monk Who Sold His Ferrari: Una fabula espiritual / A Spiritual Fable"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2728302",
+         "image": {},
+         "isbns": [],
+         "lists_count": 0,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 3.0,
+         "ratings_count": 1,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "el-monje-que-vendio-su-ferrari-the-monk-who-sold-his-ferrari",
+         "subtitle": "Una fabula espiritual / A Spiritual Fable",
+         "tags": [],
+         "title": "El monje que vendio su ferrari / The Monk Who Sold His Ferrari: Una fabula espiritual / A Spiritual Fable",
+         "users_count": 3,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 2,
+         "alternative_titles": [
+          "5AM Club"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "White",
+         "description": "Hvem drømmer ikke om at få mere tid? Den legendariske managementcoach Robin Sharma begyndte at udvikle sit revolutionerende koncept med tidlige morgenrutiner for mere end 20 år siden. Konceptet har været anvendt til at hjælpe utallige mennesker verden over med at øge deres produktivitet, leve et sundere liv og finde fred og fokus i en kaotisk tid. Nu kommer hans teorier for første gang i bogform, og Sharma kortlægger, hvordan genier og succesrige virksomhedsledere starter deres morgen for at forblive inspirerede, fokuserede og kunne levere på allerhøjeste niveau. Trin for trin anviser bogen, hvordan du selv kan lære at bruge morgenens stille stunder og frigøre tid til motion, fordybelse og personlig udvikling. 5AM Club er både et manifest og en håndbog – og et budskab, som kan ændre dit liv. ROBIN S. SHARMA er en canadisk forfatter, forelæser, managementekspert og jurist. Han er mest kendt som forfatter til bogen Munken som solgte sin Ferrari. Hans bøger har solgt i mere end 15 millioner eksemplarer. Sharma har desuden grundlagt instituttet Sharma Leadership International.",
+         "featured_series": {},
+         "genres": [
+          "Family & Relationships"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2354263",
+         "image": {
+          "color": "#f9f8f7",
+          "color_name": "White",
+          "height": 197,
+          "id": 6546897,
+          "url": "https://assets.hardcover.app/external_data/2260471/d8be6784091a58acb0a2d289312006c0033c651c.jpeg",
+          "width": 128
+         },
+         "isbns": [
+          "9150792075",
+          "9789150792072"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 365,
+         "prompts_count": 0,
+         "rating": 0.5,
+         "ratings_count": 1,
+         "release_date": "2019-08-30",
+         "release_year": 2019,
+         "reviews_count": 1,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "5am-club",
+         "tags": [],
+         "title": "5AM Club",
+         "users_count": 3,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690495,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "Robin Sharma",
+       "per_page": 25,
+       "q": "Robin Sharma"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 5
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

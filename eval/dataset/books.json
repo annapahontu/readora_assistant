@@ -1,0 +1,80 @@
+{
+  "anathema": {
+    "titulo": "Anathema",
+    "autor": "Keri Lake",
+    "book_id": "YuHh0QEACAAJ",
+    "busquedas": [
+      ["Anathema", "Keri Lake"],
+      ["Anathema", null],
+      ["Anatem", null]
+    ],
+    "autores": ["Keri Lake"]
+  },
+  "anathem": {
+    "titulo": "Anathem",
+    "autor": "Neal Stephenson",
+    "book_id": "amDTAdDGW74C",
+    "busquedas": [
+      ["Anathem", "Neal Stephenson"],
+      ["Anathem", null],
+      ["Anathem", "Keri Lake"]
+    ],
+    "autores": ["Neal Stephenson"]
+  },
+  "housemaid": {
+    "titulo": "The Housemaid (La asistenta)",
+    "autor": "Freida McFadden",
+    "book_id": "Arhj0QEACAAJ",
+    "busquedas": [
+      ["The Housemaid", "Freida McFadden"],
+      ["The Housemaid", null],
+      ["La asistenta", "Freida McFadden"],
+      ["La asistenta", null]
+    ],
+    "autores": ["Freida McFadden"]
+  },
+  "love_hypothesis": {
+    "titulo": "The Love Hypothesis",
+    "autor": "Ali Hazelwood",
+    "book_id": "UnL-EQAAQBAJ",
+    "busquedas": [
+      ["The Love Hypothesis", "Ali Hazelwood"],
+      ["The Love Hypothesis", null],
+      ["The Love Hypotesis", null],
+      ["La hipótesis del amor", "Ali Hazelwood"]
+    ],
+    "autores": ["Ali Hazelwood"]
+  },
+  "monje": {
+    "titulo": "El monje que vendió su Ferrari",
+    "autor": "Robin Sharma",
+    "book_id": "iBUBhR_pOJ4C",
+    "busquedas": [
+      ["El monje que vendió su Ferrari", "Robin Sharma"],
+      ["El monje que vendió su Ferrari", null],
+      ["El monje que vendio su Ferrari", null],
+      ["The Monk Who Sold His Ferrari", "Robin Sharma"]
+    ],
+    "autores": ["Robin Sharma"]
+  },
+  "cat": {
+    "titulo": "Cat",
+    "autor": "Freya North",
+    "book_id": "_b8x9YF0ZOcC",
+    "busquedas": [
+      ["Cat", "Freya North"],
+      ["Cat", null]
+    ],
+    "autores": ["Freya North"]
+  },
+  "zxqwerty": {
+    "titulo": "Zxqwerty",
+    "autor": "Fulano Inventado",
+    "book_id": null,
+    "busquedas": [
+      ["Zxqwerty", "Fulano Inventado"],
+      ["Zxqwerty", null]
+    ],
+    "autores": ["Fulano Inventado"]
+  }
+}

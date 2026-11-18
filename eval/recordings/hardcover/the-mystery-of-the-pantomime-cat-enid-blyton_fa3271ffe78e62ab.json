@@ -1,0 +1,679 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "The Mystery of the Pantomime Cat Enid Blyton",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 3,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 6,
+         "alternative_titles": [
+          "Mystery of the Pantomime Cat"
+         ],
+         "author_names": [
+          "Enid Blyton"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 84715,
+            "image": {
+             "color": "#bcc5ac",
+             "color_name": "Beige",
+             "height": 315,
+             "id": 32026,
+             "url": "https://assets.hardcover.app/authors/84715/6289088-L.jpg",
+             "width": 238
+            },
+            "name": "Enid Blyton",
+            "slug": "enid-blyton"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "featured_series": {
+          "collection": false,
+          "details": "7",
+          "featured": true,
+          "id": 445840,
+          "position": 7.0,
+          "series": {
+           "books_count": 50,
+           "id": 4816,
+           "name": "The Five Find-Outers",
+           "primary_books_count": 20,
+           "slug": "the-five-find-outers"
+          },
+          "unreleased": true
+         },
+         "featured_series_position": 7.0,
+         "genres": [
+          "Classics",
+          "Young Adult",
+          "Adventure"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1726360",
+         "image": {},
+         "isbns": [],
+         "lists_count": 2,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 1,
+         "reviews_count": 0,
+         "series_ids": [
+          4816
+         ],
+         "series_names": [
+          "The Five Find-Outers"
+         ],
+         "slug": "mystery-of-the-pantomime-cat",
+         "tags": [],
+         "title": "Mystery of the Pantomime Cat",
+         "users_count": 2,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Mystery",
+            "of",
+            "the",
+            "Pantomime",
+            "Cat"
+           ],
+           "snippet": "<mark>Mystery</mark> <mark>of</mark> <mark>the</mark> <mark>Pantomime</mark> <mark>Cat</mark>"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Enid",
+            "Blyton"
+           ],
+           "snippet": "<mark>Enid</mark> <mark>Blyton</mark>"
+          }
+         ],
+         "series_names": [
+          {
+           "matched_tokens": [
+            "The"
+           ],
+           "snippet": "<mark>The</mark> Five Find-Outers"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Mystery",
+           "of",
+           "the",
+           "Pantomime",
+           "Cat"
+          ],
+          "snippet": "<mark>Mystery</mark> <mark>of</mark> <mark>the</mark> <mark>Pantomime</mark> <mark>Cat</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Mystery",
+           "of",
+           "the",
+           "Pantomime",
+           "Cat"
+          ],
+          "snippet": "<mark>Mystery</mark> <mark>of</mark> <mark>the</mark> <mark>Pantomime</mark> <mark>Cat</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Mystery",
+            "of",
+            "the",
+            "Pantomime",
+            "Cat"
+           ]
+          ],
+          "snippets": [
+           "<mark>Mystery</mark> <mark>of</mark> <mark>the</mark> <mark>Pantomime</mark> <mark>Cat</mark>"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Enid",
+            "Blyton"
+           ]
+          ],
+          "snippets": [
+           "<mark>Enid</mark> <mark>Blyton</mark>"
+          ]
+         },
+         {
+          "field": "series_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "The"
+           ]
+          ],
+          "snippets": [
+           "<mark>The</mark> Five Find-Outers"
+          ]
+         }
+        ],
+        "text_match": 4625258368485818412,
+        "text_match_info": {
+         "best_field_score": "6627124051968",
+         "best_field_weight": 5,
+         "fields_matched": 4,
+         "num_tokens_dropped": 0,
+         "score": "4625258368485818412",
+         "tokens_matched": 8,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 4,
+         "alternative_titles": [
+          "The Mystery of the Pantomime Cat"
+         ],
+         "author_names": [
+          "Enid Blyton"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 84715,
+            "image": {
+             "color": "#bcc5ac",
+             "color_name": "Beige",
+             "height": 315,
+             "id": 32026,
+             "url": "https://assets.hardcover.app/authors/84715/6289088-L.jpg",
+             "width": 238
+            },
+            "name": "Enid Blyton",
+            "slug": "enid-blyton"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "Mr. Goon is on holiday and there's a new policeman in town. While the Find-Outers are up to their usual games, he stumbles upon a puzzling mystery: the theatre safe has been robbed! The top suspect is Boysie, the pantomime cat, but Fatty, Larry, Daisy, Pip and Bets aren't convinced. Who could the real thief be?",
+         "featured_series": {
+          "collection": false,
+          "featured": true,
+          "id": 346024,
+          "position": 7.0,
+          "series": {
+           "books_count": 50,
+           "id": 4816,
+           "name": "The Five Find-Outers",
+           "primary_books_count": 20,
+           "slug": "the-five-find-outers"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 7.0,
+         "genres": [
+          "Adventure",
+          "Classics",
+          "Young Adult",
+          "Mystery"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "474605",
+         "image": {
+          "color": "#94977c",
+          "color_name": "Gray",
+          "height": 475,
+          "id": 745964,
+          "url": "https://assets.hardcover.app/edition/30395796/1396770-L.jpg",
+          "width": 287
+         },
+         "isbns": [
+          "1405203994",
+          "9781405203999",
+          "1444960466",
+          "9781444960464",
+          "060356173X",
+          "9780603561733",
+          "0749719737",
+          "9780749719739"
+         ],
+         "lists_count": 13,
+         "moods": [],
+         "pages": 240,
+         "prompts_count": 0,
+         "rating": 4.266666666666667,
+         "ratings_count": 15,
+         "release_date": "1949-01-01",
+         "release_year": 1949,
+         "reviews_count": 0,
+         "series_ids": [
+          4816
+         ],
+         "series_names": [
+          "The Five Find-Outers"
+         ],
+         "slug": "the-mystery-of-the-pantomime-cat",
+         "subtitle": "Book 7",
+         "tags": [
+          "mediabox-old-format"
+         ],
+         "title": "The Mystery of the Pantomime Cat",
+         "users_count": 30,
+         "users_read_count": 26
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "The",
+            "Mystery",
+            "of",
+            "the",
+            "Pantomime",
+            "Cat"
+           ],
+           "snippet": "<mark>The</mark> <mark>Mystery</mark> <mark>of</mark> <mark>the</mark> <mark>Pantomime</mark> <mark>Cat</mark>"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Enid",
+            "Blyton"
+           ],
+           "snippet": "<mark>Enid</mark> <mark>Blyton</mark>"
+          }
+         ],
+         "series_names": [
+          {
+           "matched_tokens": [
+            "The"
+           ],
+           "snippet": "<mark>The</mark> Five Find-Outers"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "The",
+           "Mystery",
+           "of",
+           "the",
+           "Pantomime",
+           "Cat"
+          ],
+          "snippet": "<mark>The</mark> <mark>Mystery</mark> <mark>of</mark> <mark>the</mark> <mark>Pantomime</mark> <mark>Cat</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "The",
+           "Mystery",
+           "of",
+           "the",
+           "Pantomime",
+           "Cat"
+          ],
+          "snippet": "<mark>The</mark> <mark>Mystery</mark> <mark>of</mark> <mark>the</mark> <mark>Pantomime</mark> <mark>Cat</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "The",
+            "Mystery",
+            "of",
+            "the",
+            "Pantomime",
+            "Cat"
+           ]
+          ],
+          "snippets": [
+           "<mark>The</mark> <mark>Mystery</mark> <mark>of</mark> <mark>the</mark> <mark>Pantomime</mark> <mark>Cat</mark>"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Enid",
+            "Blyton"
+           ]
+          ],
+          "snippets": [
+           "<mark>Enid</mark> <mark>Blyton</mark>"
+          ]
+         },
+         {
+          "field": "series_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "The"
+           ]
+          ],
+          "snippets": [
+           "<mark>The</mark> Five Find-Outers"
+          ]
+         }
+        ],
+        "text_match": 4625258368351600684,
+        "text_match_info": {
+         "best_field_score": "6627123986432",
+         "best_field_weight": 5,
+         "fields_matched": 4,
+         "num_tokens_dropped": 0,
+         "score": "4625258368351600684",
+         "tokens_matched": 8,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Find-Outers: The Mystery of the Pantomime Cat"
+         ],
+         "author_names": [
+          "Enid Blyton"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 84715,
+            "image": {
+             "color": "#bcc5ac",
+             "color_name": "Beige",
+             "height": 315,
+             "id": 32026,
+             "url": "https://assets.hardcover.app/authors/84715/6289088-L.jpg",
+             "width": 238
+            },
+            "name": "Enid Blyton",
+            "slug": "enid-blyton"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "Mr. Goon is on holiday and there's a new policeman in town. While the Find-Outers are up to their usual games, he stumbles upon a puzzling mystery: the theatre safe has been robbed! The top suspect is Boysie, the pantomime cat, but Fatty, Larry, Daisy, Pip and Bets aren't convinced. Who could the real thief be?",
+         "featured_series": {
+          "collection": false,
+          "details": "7",
+          "featured": true,
+          "id": 566233,
+          "position": 7.0,
+          "series": {
+           "books_count": 50,
+           "id": 4816,
+           "name": "The Five Find-Outers",
+           "primary_books_count": 20,
+           "slug": "the-five-find-outers"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 7.0,
+         "genres": [
+          "Children's stories",
+          "Adventure",
+          "Classics",
+          "Young Adult",
+          "Mystery"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1973398",
+         "image": {
+          "color": "#b1d3aa",
+          "color_name": "Beige",
+          "height": 500,
+          "id": 5333899,
+          "url": "https://assets.hardcover.app/edition/32135830/621d123832845924bcc04f738068393a93dda017.jpeg",
+          "width": 326
+         },
+         "isbns": [
+          "1444930834",
+          "9781444930832"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 276,
+         "prompts_count": 0,
+         "rating": 5.0,
+         "ratings_count": 1,
+         "release_date": "1949-01-01",
+         "release_year": 1949,
+         "reviews_count": 0,
+         "series_ids": [
+          4816
+         ],
+         "series_names": [
+          "The Five Find-Outers"
+         ],
+         "slug": "find-outers",
+         "subtitle": "07: the Mystery of the Pantomime Cat",
+         "tags": [],
+         "title": "Find-Outers: The Mystery of the Pantomime Cat",
+         "users_count": 1,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "The",
+            "Mystery",
+            "of",
+            "the",
+            "Pantomime",
+            "Cat"
+           ],
+           "snippet": "Find-Outers: <mark>The</mark> <mark>Mystery</mark> <mark>of</mark> <mark>the</mark> <mark>Pantomime</mark> <mark>Cat</mark>"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Enid",
+            "Blyton"
+           ],
+           "snippet": "<mark>Enid</mark> <mark>Blyton</mark>"
+          }
+         ],
+         "series_names": [
+          {
+           "matched_tokens": [
+            "The"
+           ],
+           "snippet": "<mark>The</mark> Five Find-Outers"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "The",
+           "Mystery",
+           "of",
+           "the",
+           "Pantomime",
+           "Cat"
+          ],
+          "snippet": "Find-Outers: <mark>The</mark> <mark>Mystery</mark> <mark>of</mark> <mark>the</mark> <mark>Pantomime</mark> <mark>Cat</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "The",
+           "Mystery",
+           "of",
+           "the",
+           "Pantomime",
+           "Cat"
+          ],
+          "snippet": "Find-Outers: <mark>The</mark> <mark>Mystery</mark> <mark>of</mark> <mark>the</mark> <mark>Pantomime</mark> <mark>Cat</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "The",
+            "Mystery",
+            "of",
+            "the",
+            "Pantomime",
+            "Cat"
+           ]
+          ],
+          "snippets": [
+           "Find-Outers: <mark>The</mark> <mark>Mystery</mark> <mark>of</mark> <mark>the</mark> <mark>Pantomime</mark> <mark>Cat</mark>"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Enid",
+            "Blyton"
+           ]
+          ],
+          "snippets": [
+           "<mark>Enid</mark> <mark>Blyton</mark>"
+          ]
+         },
+         {
+          "field": "series_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "The"
+           ]
+          ],
+          "snippets": [
+           "<mark>The</mark> Five Find-Outers"
+          ]
+         }
+        ],
+        "text_match": 4625258368351600684,
+        "text_match_info": {
+         "best_field_score": "6627123986432",
+         "best_field_weight": 5,
+         "fields_matched": 4,
+         "num_tokens_dropped": 0,
+         "score": "4625258368351600684",
+         "tokens_matched": 8,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690497,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "The Mystery of the Pantomime Cat Enid Blyton",
+       "per_page": 5,
+       "q": "The Mystery of the Pantomime Cat Enid Blyton"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 7
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

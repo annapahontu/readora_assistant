@@ -1,0 +1,739 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "Cat"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 373,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "muV4EAAAQBAJ",
+     "etag": "N5xDhKfeRWE",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/muV4EAAAQBAJ",
+     "volumeInfo": {
+      "title": "Breaking Your Cat's Bad Habits",
+      "subtitle": "Storey Country Wisdom Bulletin A-257",
+      "authors": [
+       "Lura Rogers"
+      ],
+      "publisher": "Hachette UK",
+      "publishedDate": "2000-12-01",
+      "description": "Teach Your Tabby Perfect Manners! Scoot! Hey, get down from there! Scat, cat! Are these phrases familiar to you and your beloved feline? If so, you're in good company. Cats are adventurous, intelligent, and curious creatures who often seem to delight in creating mischief and mayhem in our homes. They scale our curtains, eat our houseplants, shred our furniture, and then recuperate by snoozing on our kitchen counter tops. But must you put up with you cat's bad habits? Absolutely not! With patience and a few lessons in feline psychology, you can teach your cat perfect house manners. Lura Rogers offers tried and true advice on understanding your cat's behavior and molding it to fit your expectations of how a civilized house cat should behave. Her simple step-by-step instructions make it possible to create a happy, healthy, and harmonious home--one that can be enjoyed by both you and your feline friend.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9781603423694"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "1603423699"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 59,
+      "printType": "BOOK",
+      "categories": [
+       "Pets"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.1.1.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=muV4EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=muV4EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=muV4EAAAQBAJ&pg=PT6&dq=Cat&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=muV4EAAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=muV4EAAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 2.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 2.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=muV4EAAAQBAJ&rdid=book-muV4EAAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 2990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 2990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Breaking_Your_Cat_s_Bad_Habits-sample-epub.acsm?id=muV4EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=muV4EAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "... <b>cats</b> appeared around 3500 B.C. in Egypt. By 1500 B.C., <b>cats</b> had earned elevated roles in Egyptian religion. The Egyptians even worshiped a <b>cat</b> deity named Mu. <b>Cats</b> became valued and sacred members of Egyptian society; they not only&nbsp;..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "YSKQngJJBcMC",
+     "etag": "ircrgBigzPk",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/YSKQngJJBcMC",
+     "volumeInfo": {
+      "title": "Dr. Pitcairn's Complete Guide to Natural Health for Dogs & Cats",
+      "authors": [
+       "Richard H. Pitcairn"
+      ],
+      "publisher": "Rodale",
+      "publishedDate": "1995-06-15",
+      "description": "Discusses the nutritional value of commercial pet foods and recommends drug-free treatments for common diseases",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "0875962432"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9780875962436"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 404,
+      "printType": "BOOK",
+      "categories": [
+       "Pets"
+      ],
+      "averageRating": 2,
+      "ratingsCount": 3,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.6.5.0.preview.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=YSKQngJJBcMC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=YSKQngJJBcMC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=YSKQngJJBcMC&pg=PA162&dq=Cat&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=YSKQngJJBcMC&dq=Cat&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Dr_Pitcairn_s_Complete_Guide_to_Natural.html?hl=&id=YSKQngJJBcMC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Dr_Pitcairn_s_Complete_Guide_to_Natural-sample-pdf.acsm?id=YSKQngJJBcMC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=YSKQngJJBcMC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "... <b>cat</b> to wander out- side at times , here are some guidelines . Spay or neuter your <b>cat</b> . This will reduce fights and spraying and address the pet overpopulation problem as well . Confine your <b>cat</b> at any sign of disease . It&#39;s&nbsp;..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "Lkhl3RULEDMC",
+     "etag": "HAX82SYs+ec",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/Lkhl3RULEDMC",
+     "volumeInfo": {
+      "title": "The Mollusks of Western North America",
+      "authors": [
+       "Philip Pearsall Carpenter"
+      ],
+      "publishedDate": "1872",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "UIUC:30112028165204"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 454,
+      "printType": "BOOK",
+      "categories": [
+       "Mollusks"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "1.5.6.0.full.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=Lkhl3RULEDMC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=Lkhl3RULEDMC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=Lkhl3RULEDMC&pg=PA612&dq=Cat&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=Lkhl3RULEDMC&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Lkhl3RULEDMC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FREE",
+      "isEbook": true,
+      "buyLink": "https://play.google.com/store/books/details?id=Lkhl3RULEDMC&rdid=book-Lkhl3RULEDMC&rdot=1&source=gbs_api"
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "ALL_PAGES",
+      "embeddable": true,
+      "publicDomain": true,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false,
+       "downloadLink": "http://books.google.es/books/download/The_Mollusks_of_Western_North_America.epub?id=Lkhl3RULEDMC&hl=&output=epub&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=Lkhl3RULEDMC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "... <b>Cat</b> . Is . , 10-60 fm . 44. Leda hamata , n.s. Santa Barbara ; <b>Cat</b> . Is . , 20-60 fm .; common . 45. Verticordia ornata , D&#39;Orb . Santa Barbara ; <b>Cat</b> . Is . , 20-40 fm . [ Exactly ac- cords with the Japanese species , novemcostata&nbsp;..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "KnoZAAAAYAAJ",
+     "etag": "kMv762UzbiI",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/KnoZAAAAYAAJ",
+     "volumeInfo": {
+      "title": "Etymological and Pronouncing Dictionary of the English Language, Including a Very Copious Selection of Scientific Terms ... The Pronunciation Carefully Revised by P.H. Phelp",
+      "authors": [
+       "James Stormonth"
+      ],
+      "publishedDate": "1890",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "HARVARD:HN1S3N"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 816,
+      "printType": "BOOK",
+      "categories": [
+       "English language"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.9.10.0.full.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=KnoZAAAAYAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=KnoZAAAAYAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=KnoZAAAAYAAJ&pg=PA77&dq=Cat&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=KnoZAAAAYAAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=KnoZAAAAYAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FREE",
+      "isEbook": true,
+      "buyLink": "https://play.google.com/store/books/details?id=KnoZAAAAYAAJ&rdid=book-KnoZAAAAYAAJ&rdot=1&source=gbs_api"
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "ALL_PAGES",
+      "embeddable": true,
+      "publicDomain": true,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false,
+       "downloadLink": "http://books.google.es/books/download/Etymological_and_Pronouncing_Dictionary.epub?id=KnoZAAAAYAAJ&hl=&output=epub&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "downloadLink": "http://books.google.es/books/download/Etymological_and_Pronouncing_Dictionary.pdf?id=KnoZAAAAYAAJ&hl=&output=pdf&sig=ACfU3U2docZnjcszqVe2zPOVr_oovMHS1g&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=KnoZAAAAYAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "... <b>cat</b>&#39;echi&#39;sing , imp .: <b>cat</b>&#39;echised , pp . -kizd : <b>cat</b>&#39;echi &#39; ser , n . one who : <b>cat</b>&#39;echism , n . kizm , a book on any subject arranged for instruction in the form of question and answer : catechist , n . one who instructs in the&nbsp;..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "l5g2AQAAMAAJ",
+     "etag": "QFS2fa5878o",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/l5g2AQAAMAAJ",
+     "volumeInfo": {
+      "title": "Littell's Living Age",
+      "publishedDate": "1883",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "CHI:55226681"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 842,
+      "printType": "BOOK",
+      "categories": [
+       "American periodicals"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.5.7.0.full.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=l5g2AQAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=l5g2AQAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=l5g2AQAAMAAJ&pg=PA364&dq=Cat&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=l5g2AQAAMAAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=l5g2AQAAMAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FREE",
+      "isEbook": true,
+      "buyLink": "https://play.google.com/store/books/details?id=l5g2AQAAMAAJ&rdid=book-l5g2AQAAMAAJ&rdot=1&source=gbs_api"
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "ALL_PAGES",
+      "embeddable": true,
+      "publicDomain": true,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false,
+       "downloadLink": "http://books.google.es/books/download/Littell_s_Living_Age.epub?id=l5g2AQAAMAAJ&hl=&output=epub&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "downloadLink": "http://books.google.es/books/download/Littell_s_Living_Age.pdf?id=l5g2AQAAMAAJ&hl=&output=pdf&sig=ACfU3U0V9CGDRxtZukiE3reV4Qhxn6vECQ&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=l5g2AQAAMAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "... <b>cat</b> made its way that which manifests itself in unadulter- into Europe remains uncertain , although Piro to give it a handsome funeral when | inal. ated variants of the &quot; Puss in Boots &quot; group . The Swedish story of &quot; The Cas- tle that&nbsp;..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "D6Yyrv5IGUUC",
+     "etag": "V2cD4UVBv6E",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/D6Yyrv5IGUUC",
+     "volumeInfo": {
+      "title": "Our Darlings",
+      "publishedDate": "1894",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "OXFORD:755066510"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 546,
+      "printType": "BOOK",
+      "categories": [
+       "Children's literature"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.0.1.0.full.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=D6Yyrv5IGUUC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=D6Yyrv5IGUUC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=D6Yyrv5IGUUC&pg=PA229&dq=Cat&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=D6Yyrv5IGUUC&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=D6Yyrv5IGUUC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FREE",
+      "isEbook": true,
+      "buyLink": "https://play.google.com/store/books/details?id=D6Yyrv5IGUUC&rdid=book-D6Yyrv5IGUUC&rdot=1&source=gbs_api"
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "ALL_PAGES",
+      "embeddable": true,
+      "publicDomain": true,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false,
+       "downloadLink": "http://books.google.es/books/download/Our_Darlings.epub?id=D6Yyrv5IGUUC&hl=&output=epub&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=D6Yyrv5IGUUC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "... <b>cat</b> moving slowly along , crouching low on the ground , and just ready for a spring at one of the chicks . Dorothy ran towards the <b>cat</b> who hastily turned her head , and , seeing an enemy , made a spring for- ward to reach the wall&nbsp;..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "sNvpAAAAMAAJ",
+     "etag": "VB6YwOSZL2s",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/sNvpAAAAMAAJ",
+     "volumeInfo": {
+      "title": "Turner on the Loire",
+      "authors": [
+       "Ian Warrell"
+      ],
+      "publisher": "Tate Publishing(UK)",
+      "publishedDate": "1997",
+      "description": "On Turner's 1826 journey through Brittany and up the River Loire, he filled several sketchbooks with hasty impressions of famous chateaux. Many of his sketches are identified and reproduced here for the first time, together with all of the justly celebrated watercolors that Turner produced to be engraved in 1833. Turner was at the forefront of an invasion of the Loire region by artists, most of whom were British, as is plain from illustrated examples by contemporaries such as Samuel Prout, William Callow, and Clarkson Stanfield, as well as views by French artists like Delacroix.",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "UOM:39015045685719"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 262,
+      "printType": "BOOK",
+      "categories": [
+       "Art"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "1.10.2.0.preview.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=sNvpAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=sNvpAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=sNvpAAAAMAAJ&q=Cat&dq=Cat&hl=&as_pt=BOOKS&cd=7&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=sNvpAAAAMAAJ&dq=Cat&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Turner_on_the_Loire.html?hl=&id=sNvpAAAAMAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=sNvpAAAAMAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "... ( <b>cat</b>.4 , fig.9 ) ; 27 ( <b>cat</b>.23 . fig.91 ) ; 28 ( <b>cat</b>.22 ) ; 212/13 ( <b>cat</b>.20 , fig.90 ) 204 ( <b>cat</b> . 51 , fig.37 ) CCLIX CCLX CCLXI 17 ( <b>cat</b>.13 ) ; 82 ( <b>cat</b>.14 ) ; 84 ( <b>cat</b>.15 ) 67 ( <b>cat</b> . 17 , fig.92 ) ; 68 ( <b>cat</b> . 18 , fig.95 ) B&nbsp;..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "jRegAAAAMAAJ",
+     "etag": "tu7Qlz4DMik",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/jRegAAAAMAAJ",
+     "volumeInfo": {
+      "title": "Outing; Sport, Adventure, Travel, Fiction",
+      "publishedDate": "1885",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "UOM:39015014669157"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 782,
+      "printType": "BOOK",
+      "categories": [
+       "Sports"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "3.12.15.0.full.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=jRegAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=jRegAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=jRegAAAAMAAJ&pg=PA119&dq=Cat&hl=&as_pt=BOOKS&cd=8&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=jRegAAAAMAAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=jRegAAAAMAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FREE",
+      "isEbook": true,
+      "buyLink": "https://play.google.com/store/books/details?id=jRegAAAAMAAJ&rdid=book-jRegAAAAMAAJ&rdot=1&source=gbs_api"
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "ALL_PAGES",
+      "embeddable": true,
+      "publicDomain": true,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false,
+       "downloadLink": "http://books.google.es/books/download/Outing_Sport_Adventure_Travel_Fiction.epub?id=jRegAAAAMAAJ&hl=&output=epub&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "downloadLink": "http://books.google.es/books/download/Outing_Sport_Adventure_Travel_Fiction.pdf?id=jRegAAAAMAAJ&hl=&output=pdf&sig=ACfU3U0B-H3CLHrj4M4wzz8DWZFzbnePKA&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=jRegAAAAMAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "... ( <b>cat</b> ) 20-00 2-30-03 2-16-22 Peri ( <b>cat</b> ) 20-07 ( Disabled . ) Pennant and first prize , Spider ( now holder ) . 7 miles . SECOND CLASS , KEELS . Witch ( ctr . ) 22-06 2-30-20 2-19-12 Rounds . Fad ( ywl . ) .. 22-00 2-39-12 2-27-35 St&nbsp;..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "KyICAAAAQAAJ",
+     "etag": "oXbs8H3eof4",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/KyICAAAAQAAJ",
+     "volumeInfo": {
+      "title": "Notes of Lessons for Infant Classes & the First Standard",
+      "authors": [
+       "J. E. Singleton"
+      ],
+      "publishedDate": "1881",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "OXFORD:600058915"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 178,
+      "printType": "BOOK",
+      "categories": [
+       "Biology"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.9.10.0.full.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=KyICAAAAQAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=KyICAAAAQAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=KyICAAAAQAAJ&pg=RA2-PA107&dq=Cat&hl=&as_pt=BOOKS&cd=9&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=KyICAAAAQAAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=KyICAAAAQAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FREE",
+      "isEbook": true,
+      "buyLink": "https://play.google.com/store/books/details?id=KyICAAAAQAAJ&rdid=book-KyICAAAAQAAJ&rdot=1&source=gbs_api"
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "ALL_PAGES",
+      "embeddable": true,
+      "publicDomain": true,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false,
+       "downloadLink": "http://books.google.es/books/download/Notes_of_Lessons_for_Infant_Classes_the.epub?id=KyICAAAAQAAJ&hl=&output=epub&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "downloadLink": "http://books.google.es/books/download/Notes_of_Lessons_for_Infant_Classes_the.pdf?id=KyICAAAAQAAJ&hl=&output=pdf&sig=ACfU3U0qx6jQuvetKJn3sjcjsohnFc-wdg&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=KyICAAAAQAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "J. E. Singleton. THE <b>CAT</b> . 62. THE <b>CAT</b> ( Second Lesson ) . Introduction . METHOD . Shew the picture of a <b>cat</b> . Ask name . Sounds . ( a ) Explain how mewing may be distinguished from purring . Other sounds . The one by which the <b>cat</b> calls&nbsp;..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "DgLzAAAAMAAJ",
+     "etag": "XmMRtCeRQ0M",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/DgLzAAAAMAAJ",
+     "volumeInfo": {
+      "title": "Brain",
+      "subtitle": "A Journal of Neurology",
+      "publishedDate": "1923",
+      "description": "Aimed at researchers and clinicians, this journal of neurology balances studies in neurological science with practical clinical articles.",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "IND:30000096762988"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 562,
+      "printType": "BOOK",
+      "categories": [
+       "Electronic journals"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "1.16.9.0.preview.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=DgLzAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=DgLzAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=DgLzAAAAMAAJ&q=Cat&dq=Cat&hl=&as_pt=BOOKS&cd=10&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=DgLzAAAAMAAJ&dq=Cat&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Brain.html?hl=&id=DgLzAAAAMAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=DgLzAAAAMAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "... <b>Cat</b> . dog <b>Cat</b> and dog The man and the dog .. &quot; Man and dog The <b>cat</b> and the man .. <b>Cat</b> and the man &quot; The <b>cat</b> and the dog ..こ&quot; The dog and the man .. <b>Cat</b> and the dog Correct &quot; The dog and the man <b>Cat</b> and the man Dog and the <b>cat</b> Dog&nbsp;..."
+     }
+    }
+   ]
+  }
+ }
+}

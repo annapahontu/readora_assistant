@@ -1,0 +1,696 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "intitle:Anathema inauthor:Keri Lake"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 9,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "YuHh0QEACAAJ",
+     "etag": "2ZlNg/LJD4I",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/YuHh0QEACAAJ",
+     "volumeInfo": {
+      "title": "Anathema",
+      "authors": [
+       "Keri Lake"
+      ],
+      "publisher": "Bloom Books",
+      "publishedDate": "2026",
+      "description": "\"There are whispers about what lurks in Witch Knell-the forest where sinners go to die. The villagers call it The Eating Woods because what's taken is never given back. Only those who've lost their senses would dare to go near it. Or the banished. Maevyth Bronwick knows better than to breach the misty labyrinth of trees, but a tragic turn of events compels her beyond the archway of bones, to a boundary no mortal has crossed before. One that cloaks a dark and fantastical world that's as dangerous as it is alluring. It's there that he dwells, the cursed lord of Eidolon. The one tasked to keep her hidden from the magehood that seeks to crucify her in the name of an arcane prophesy. Zevander Rydainn, known to his prey as The Scorpion, is the coldest, most calculated assassin in all of Aethyria and he'd sooner toss his feisty ward to a pack of vicious fyredrakes than keep her safe. If only he could. Maevyth's blood is the key to breaking his despised curse and vanquishing the slumbering evil in Witch Knell. Unfortunately for Lord Rydainn, fate has other plans for the irresistible little enchantress. And his growing obsession with her threatens to destroy everything. Including himself.\"-- Provided by publisher.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "1464261172"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9781464261176"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=YuHh0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=YuHh0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=YuHh0QEACAAJ&dq=intitle:Anathema+inauthor:Keri+Lake&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=YuHh0QEACAAJ&dq=intitle:Anathema+inauthor:Keri+Lake&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anathema.html?hl=&id=YuHh0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=YuHh0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "&quot;There are whispers about what lurks in Witch Knell-the forest where sinners go to die."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "h3130QEACAAJ",
+     "etag": "jfPaJe2aKfk",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/h3130QEACAAJ",
+     "volumeInfo": {
+      "title": "Anatema / Anathema",
+      "authors": [
+       "Keri Lake"
+      ],
+      "publisher": "Plaza & Janes Editores, S.A.",
+      "publishedDate": "2025-09-30",
+      "description": "LA FANTASÍA GÓTICA QUE ARRASA EN TIKTOK LLEGA A ESPAÑA. Para sobrevivir, Maevyth se ve obligada a cruzar la frontera prohibida hacia un mundo de magia sombría y criaturas siniestras..., entre ellas, un asesino destinado a protegerla. Hay rumores sobre lo que acecha en el Bosque Voraz, el lugar al que los pecadores van a parar, bautizado así por los aldeanos porque jamás devuelve aquello que toma. Solo los locos o los desterrados se adentran entre sus árboles. Sin embargo, una tragedia fuerza a la joven Maevyth Bronwick a cruzar el arco de huesos que se oculta en su interior y acaba en un mundo oscuro y mágico, tan peligroso como seductor. En Etiria, solo el Escorpión, el asesino más temido del rey, un lord maldito llamado Zevander Rydainn, podrá protegerla de los brujos que intentan darle caza. Conforme el destino teje sus planes, una peligrosa atracción amenaza con consumirlos a ambos... Y Maevyth no tardará en descubrir que, para sobrevivir al bosque, deberá convertirse en lo más aterrador que hay en él. ENGLISH DESCRIPTION From the author of Nocticadia comes a spellbinding gothic dark fantasy about a shunned woman who is forced beyond the mortal realm's forbidden boundary, into a terrifying world of cursed souls and grotesque creatures. Only the banished know what lies beyond the woods ... There are whispers about what lurks in Witch Knell--the forest where sinners go to die. The villagers call it The Eating Woods because what's taken is never given back. Only those who've lost their senses would dare to go near it. Or the banished. Maevyth Bronwick knows better than to breach the misty labyrinth of trees, but a tragic turn of events compels her beyond the archway of bones, to a boundary no mortal has crossed before. One that cloaks a dark and fantastical world that's as dangerous as it is alluring. It's there that he dwells, the cursed lord of Eidolon. The one tasked to keep her hidden from the magehood that seeks to crucify her in the name of an arcane prophesy. Zevander Rydainn, known to his prey as The Scorpion, is the coldest, most calculated assassin in all of Aethyria and he'd sooner toss his feisty ward to a pack of vicious fyredrakes than keep her safe. If only he could. Maevyth's blood is the key to breaking his despised curse and vanquishing the slumbering evil in Witch Knell. Unfortunately for Lord Rydainn, fate has other plans for the irresistible little enchantress. And his growing obsession with her threatens to destroy everything. Including himself. Anathema is a full-length, gothic dark fantasy, the first book in The Eating Woods duology. Perfect for readers who enjoy a plot-heavy and atmospheric story with a unique magic system, a slow-burn romance and a touch of horror.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9798890985729"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=h3130QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=h3130QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=h3130QEACAAJ&dq=intitle:Anathema+inauthor:Keri+Lake&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=h3130QEACAAJ&dq=intitle:Anathema+inauthor:Keri+Lake&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anatema_Anathema.html?hl=&id=h3130QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=h3130QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "To survive, Maevyth is forced to cross the forbidden border into a world of dark magic and sinister creatures--among them, an assassin destined to protect her."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "p_R10QEACAAJ",
+     "etag": "efCo1kfuRGo",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/p_R10QEACAAJ",
+     "volumeInfo": {
+      "title": "Anathema (Standard Edition)",
+      "authors": [
+       "Keri Lake"
+      ],
+      "publisher": "Bloom Books",
+      "publishedDate": "2025-09-23",
+      "description": "From USA Today bestselling author Keri Lake comes a hardcover repackage of her spellbinding gothic dark fantasy about a shunned woman who is forced beyond the mortal realm's forbidden boundary into a terrifying world of cursed souls and grotesque creatures. Only the banished know what lies beyond the woods... There are whispers about what lurks in Witch Knell--the forest where sinners go to die. The villagers call it The Eating Woods because what's taken is never given back. Only those who've lost their senses would dare to go near it. Or the banished. Maevyth Bronwick knows better than to breach the misty labyrinth of trees, but a tragic turn of events compels her beyond the archway of bones, to a boundary no mortal has crossed before. One that cloaks a dark and fantastical world that's as dangerous as it is alluring. It's there that he dwells, the cursed lord of Eidolon. The one tasked to keep her hidden from the magehood that seeks to crucify her in the name of an arcane prophesy. Zevander Rydainn, known to his prey as The Scorpion, is the coldest, most calculated assassin in all of Aethyria and he'd sooner toss his feisty ward to a pack of vicious fyredrakes than keep her safe. If only he could. Maevyth's blood is the key to breaking his despised curse and vanquishing the slumbering evil in Witch Knell. Unfortunately for Lord Rydainn, fate has other plans for the irresistible little enchantress. And his growing obsession with her threatens to destroy everything. Including himself. Anathema is a full-length, gothic dark fantasy, the first book in The Eating Woods. Perfect for readers who enjoy a plot-heavy and atmospheric story with a unique magic system, a slow-burn romance, and a touch of horror.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "1464272999"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9781464272998"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=p_R10QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=p_R10QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=p_R10QEACAAJ&dq=intitle:Anathema+inauthor:Keri+Lake&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=p_R10QEACAAJ&dq=intitle:Anathema+inauthor:Keri+Lake&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anathema_Standard_Edition.html?hl=&id=p_R10QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=p_R10QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "&quot;There are whispers about what lurks in Witch Knell--the forest where sinners go to die."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "Cw-M0QEACAAJ",
+     "etag": "qHALCO6gxrU",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/Cw-M0QEACAAJ",
+     "volumeInfo": {
+      "title": "Anatema (Edición Cantos Pintados) / Anathema ( Sprayed Edges Edition)",
+      "authors": [
+       "Keri Lake"
+      ],
+      "publisher": "Plaza & Janes Editores, S.A.",
+      "publishedDate": "2026-01-20",
+      "description": "LA FANTASÍA GÓTICA QUE ARRASA EN TIKTOK LLEGA A ESPAÑA. Para sobrevivir, Maevyth se ve obligada a cruzar la frontera prohibida hacia un mundo de magia sombría y criaturas siniestras..., entre ellas, un asesino destinado a protegerla. Primera edición limitada con cantos metalizados, sobrecubierta troquelada, acabados especiales e ilustración en las tapas Hay rumores sobre lo que acecha en el Bosque Voraz, el lugar al que los pecadores van a parar, bautizado así por los aldeanos porque jamás devuelve aquello que toma. Solo los locos o los desterrados se adentran entre sus árboles. Sin embargo, una tragedia fuerza a la joven Maevyth Bronwick a cruzar el arco de huesos que se oculta en su interior y acaba en un mundo oscuro y mágico, tan peligroso como seductor. En Etiria, solo el Escorpión, el asesino más temido del rey, un lord maldito llamado Zevander Rydainn, podrá protegerla de los brujos que intentan darle caza. Conforme el destino teje sus planes, una peligrosa atracción amenaza con consumirlos a ambos... Y Maevyth no tardará en descubrir que, para sobrevivir al bosque, deberá convertirse en lo más aterrador que hay en él. ENGLISH DESCRIPTION *First limited deluxe edition with metallic edges, die-cut dust jacket, special finishes, and illustrated covers. From USA Today bestselling author Keri Lake comes a hardcover repackage of her spellbinding gothic dark fantasy about a shunned woman who is forced beyond the mortal realm's forbidden boundary into a terrifying world of cursed souls and grotesque creatures. Only the banished know what lies beyond the woods... There are whispers about what lurks in Witch Knell―the forest where sinners go to die. The villagers call it The Eating Woods because what's taken is never given back. Only those who've lost their senses would dare to go near it. Or the banished. Maevyth Bronwick knows better than to breach the misty labyrinth of trees, but a tragic turn of events compels her beyond the archway of bones, to a boundary no mortal has crossed before. One that cloaks a dark and fantastical world that's as dangerous as it is alluring. It's there that he dwells, the cursed lord of Eidolon. The one tasked to keep her hidden from the magehood that seeks to crucify her in the name of an arcane prophesy. Zevander Rydainn, known to his prey as The Scorpion, is the coldest, most calculated assassin in all of Aethyria and he'd sooner toss his feisty ward to a pack of vicious fyredrakes than keep her safe. If only he could. Maevyth's blood is the key to breaking his despised curse and vanquishing the slumbering evil in Witch Knell. Unfortunately for Lord Rydainn, fate has other plans for the irresistible little enchantress. And his growing obsession with her threatens to destroy everything. Including himself. Anathema is a full-length, gothic dark fantasy, the first book in The Eating Woods series. Perfect for readers who enjoy a plot-heavy and atmospheric story with a unique magic system, a slow-burn romance, and a touch of horror.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8401038286"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788401038280"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=Cw-M0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=Cw-M0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=Cw-M0QEACAAJ&dq=intitle:Anathema+inauthor:Keri+Lake&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=Cw-M0QEACAAJ&dq=intitle:Anathema+inauthor:Keri+Lake&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anatema_Edici%C3%B3n_Cantos_Pintados_Anathem.html?hl=&id=Cw-M0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=Cw-M0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "And his growing obsession with her threatens to destroy everything. Including himself. Anathema is a full-length, gothic dark fantasy, the first book in The Eating Woods series."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "D-m-0QEACAAJ",
+     "etag": "Rd829SeQMZY",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/D-m-0QEACAAJ",
+     "volumeInfo": {
+      "title": "Anathema",
+      "authors": [
+       "Keri Lake"
+      ],
+      "publishedDate": "2026",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "3736326815"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9783736326811"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "de",
+      "previewLink": "http://books.google.es/books?id=D-m-0QEACAAJ&dq=intitle:Anathema+inauthor:Keri+Lake&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=D-m-0QEACAAJ&dq=intitle:Anathema+inauthor:Keri+Lake&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anathema.html?hl=&id=D-m-0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=D-m-0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "4_CZ0QEACAAJ",
+     "etag": "ZsvLNfGIlY4",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/4_CZ0QEACAAJ",
+     "volumeInfo": {
+      "title": "Anathema Lit Haven Edition",
+      "authors": [
+       "Keri Lake"
+      ],
+      "publishedDate": "2024-10-19",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9798999411563"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=4_CZ0QEACAAJ&dq=intitle:Anathema+inauthor:Keri+Lake&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=4_CZ0QEACAAJ&dq=intitle:Anathema+inauthor:Keri+Lake&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anathema_Lit_Haven_Edition.html?hl=&id=4_CZ0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=4_CZ0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "k1vyEQAAQBAJ",
+     "etag": "RDab7cxcwRM",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/k1vyEQAAQBAJ",
+     "volumeInfo": {
+      "title": "The Eating Woods - tome 2 : Eldritch",
+      "subtitle": "La suite du best-seller Anathema",
+      "authors": [
+       "Keri Lake"
+      ],
+      "publisher": "Hachette Lab",
+      "publishedDate": "2026-09-24",
+      "description": "Ce qui gît dans l'obscurité doit y demeurer. Marquée par la mort depuis son enfance, Maevyth a toujours été abandonnée, rejetée, crainte et condamnée. C’est dans les terres maudites de Mortasia qu’elle découvre que son sang n'est pas une malédiction. C'est une arme. Zevander a survécu à des siècles de torture, d'esclavage et de trahison. Il a appris à ne plus rien désirer, à ne plus rien aimer. Jusqu'à elle. Jusqu'à cette mortelle aux yeux d'argent qui prononce son nom comme une prière. La seule capable de le ramener des ténèbres. En réalité, il a forgé son destin bien avant qu'elle ne le rencontre. Et maintenant qu'elle le sait, elle doit décider si elle peut aimer l'homme qui lui a tout pris... avant de tout lui donner. Car le temps presse. Et les dieux, eux, réclament leur dû. Dans un monde où le sang est à la fois le poison et le remède, l'amour est peut-être la seule folie qui vaille la peine de mourir.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9782017349594"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "2017349593"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 964,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.1.1.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=k1vyEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=k1vyEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "fr",
+      "previewLink": "http://books.google.es/books?id=k1vyEQAAQBAJ&printsec=frontcover&dq=intitle:Anathema+inauthor:Keri+Lake&hl=&as_pt=BOOKS&cd=7&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=k1vyEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=k1vyEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 9.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 9.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=k1vyEQAAQBAJ&rdid=book-k1vyEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 9990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 9990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/The_Eating_Woods_tome_2_Eldritch-sample-epub.acsm?id=k1vyEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/The_Eating_Woods_tome_2_Eldritch-sample-pdf.acsm?id=k1vyEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=k1vyEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Ce qui gît dans l&#39;obscurité doit y demeurer."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "xDS20QEACAAJ",
+     "etag": "Jcitq1JLCLU",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/xDS20QEACAAJ",
+     "volumeInfo": {
+      "title": "Anathema. Ediz. italiana",
+      "authors": [
+       "Keri Lake"
+      ],
+      "publishedDate": "2025",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8804805269"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788804805267"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=xDS20QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=xDS20QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "it",
+      "previewLink": "http://books.google.es/books?id=xDS20QEACAAJ&dq=intitle:Anathema+inauthor:Keri+Lake&hl=&as_pt=BOOKS&cd=8&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=xDS20QEACAAJ&dq=intitle:Anathema+inauthor:Keri+Lake&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anathema_Ediz_italiana.html?hl=&id=xDS20QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=xDS20QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "YRqPEQAAQBAJ",
+     "etag": "GK61VLhKZI8",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/YRqPEQAAQBAJ",
+     "volumeInfo": {
+      "title": "Anathema - Tome 1",
+      "subtitle": "La romantasy gothique évènement de l'année",
+      "authors": [
+       "Keri Lake"
+      ],
+      "publisher": "Hachette Lab",
+      "publishedDate": "2025-11-27",
+      "description": "Seuls les bannis savent ce qui se cache au-delà des bois... Personne ne revient de Witch Knell. Les pécheurs y sont envoyés pour mourir, les légendes parlent de créatures affamées et d’un seigneur maudit qui règne sur les ombres. Maevyth Bronwick le sait. Mais quand le destin la condamne à rejoindre ce bois maudit, elle n’a d’autre choix que de franchir l’arche des os menant à la forêt. Elle y découvre un monde oublié, aussi cruel que magnifique. Et un homme. Zevander Rydainn, assassin redouté, surnommé le Scorpion. Froid, calculateur, et lié à elle par une prophétie ancienne. Il devrait la protéger. Il pourrait la sacrifier. Mais ce qu’il ne peut contrôler, c’est l’obsession brûlante qui le consume peu à peu. Maevyth est la clé de sa liberté. C’est son sang qui pourrait briser sa malédiction. Mais elle est aussi la tentation qu’il n’avait pas prévue. Dans ce royaume de magie noire, de secrets enfouis et de créatures voraces, leur attirance devient une arme à double tranchant. Anathema est une épopée gothique envoûtante, parfaite pour les lecteurs de dark romantasy, d’univers riches et de passions qui prennent feu inexorablement.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9782017208174"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "2017208175"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 871,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.2.2.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=YRqPEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=YRqPEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "fr",
+      "previewLink": "http://books.google.es/books?id=YRqPEQAAQBAJ&printsec=frontcover&dq=intitle:Anathema+inauthor:Keri+Lake&hl=&as_pt=BOOKS&cd=9&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=YRqPEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=YRqPEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 9.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 9.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=YRqPEQAAQBAJ&rdid=book-YRqPEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 9990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 9990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Anathema_Tome_1-sample-epub.acsm?id=YRqPEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Anathema_Tome_1-sample-pdf.acsm?id=YRqPEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=YRqPEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Seuls les bannis savent ce qui se cache au-delà des bois."
+     }
+    }
+   ]
+  }
+ }
+}

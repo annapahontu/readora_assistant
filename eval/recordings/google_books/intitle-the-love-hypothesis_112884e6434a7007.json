@@ -1,0 +1,772 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "intitle:The Love Hypothesis"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 44,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "UnL-EQAAQBAJ",
+     "etag": "ty1Q0RK4zqs",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/UnL-EQAAQBAJ",
+     "volumeInfo": {
+      "title": "The Love Hypothesis (Prime Tie-In)",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Penguin Group",
+      "publishedDate": "2026-09-08",
+      "description": "Ali Hazelwood’s swoony instant New York Times bestselling novel—now in a beautiful movie tie-in edition featuring: • An all-new foreword from Lili Reinhart • A cover with exclusive movie art • Adorable art printed inside the front and back covers • Both bonus chapters from Adam’s perspective A fake relationship between scientists meets the irresistible force of attraction. As a third-year Ph.D. candidate, Olive Smith doesn't believe in lasting romantic relationships—but her best friend does, and that's what got her into this situation. Convincing Anh that Olive is dating and well on her way to a happily ever after was always going to take more than hand-wavy Jedi mind tricks: Scientists require proof. So, like any self-respecting biologist, Olive panics and kisses the first man she sees. That man is none other than Adam Carlsen, a young hotshot professor—and well-known ass. Which is why Olive is positively floored when Stanford's reigning lab tyrant agrees to keep her charade a secret and be her fake boyfriend. But when a big science conference goes haywire, putting Olive's career on the Bunsen burner, Adam surprises her again with his unyielding support and even more unyielding...six-pack abs. Suddenly their little experiment feels dangerously close to combustion. And Olive discovers that the only thing more complicated than a hypothesis on love is putting her own heart under the microscope.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9798217195633"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 417,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "1.1.1.0.preview.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=UnL-EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=UnL-EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=UnL-EQAAQBAJ&printsec=frontcover&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=UnL-EQAAQBAJ&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Love_Hypothesis_Prime_Tie_In.html?hl=&id=UnL-EQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/The_Love_Hypothesis_Prime_Tie_In-sample-pdf.acsm?id=UnL-EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=UnL-EQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Ali Hazelwood’s swoony instant New York Times bestselling novel—now in a beautiful movie tie-in edition featuring: • An all-new foreword from Lili Reinhart • A cover with exclusive movie art • Adorable art printed inside the front ..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "bnMQ0QEACAAJ",
+     "etag": "aIdbGuUHGHo",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/bnMQ0QEACAAJ",
+     "volumeInfo": {
+      "title": "The Love Hypothesis Series 3 Books Set - the Love Hypothesis; Love on the Brain; Love, Theoretically by Ali Hazelwood",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publishedDate": "2023-06-13",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9798897221820"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=bnMQ0QEACAAJ&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=bnMQ0QEACAAJ&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Love_Hypothesis_Series_3_Books_Set_t.html?hl=&id=bnMQ0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=bnMQ0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "Dj7U0AEACAAJ",
+     "etag": "WrB7EhcoKC8",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/Dj7U0AEACAAJ",
+     "volumeInfo": {
+      "title": "La Hipótesis Del Amor (bolsillo). (the Love Hypothesis)",
+      "publisher": "Contraluz",
+      "publishedDate": "2024-05-16",
+      "description": "Una relación falsa entre dos científicos se topa con la irresistible fuerza de la atracción. Olive Smith es una doctoranda de tercer año que no cree en las relaciones amorosas duraderas, pero su mejor amiga, Ahn, sí, y por eso Olive se ha metido en un lío monumental. A Ahn le gusta el exnovio de Olive, pero jamás daría el primer paso porque es una buena amiga. A Olive no le va a resultar nada fácil convencerla de que ha pasado página, puesto que los científicos necesitan pruebas. Por eso, como cualquier mujer con un mínimo de amor propio, se deja llevar por el pánico y besa al primer hombre con el que se encuentra para que Ahn la vea. Ese hombre es nada más y nada menos que Adam Carlsen, un joven profesor tan reputado por la calidad de su trabajo como por su imbecilidad. Así que Olive se queda de piedra cuando Carlsen accede a mantener su farsa en secreto y ser su novio falso. Sin embargo, después de que un importante congreso científico se convierta en un desastre y Adam vuelva a sorprenderla con su apoyo inquebrantable (y sus inquebrantables abdominales), su pequeño experimento se acerca peligrosamente al punto de combustión. Olive no tarda en descubrir que la única cosa más complicada que una hipótesis sobre el amor es analizar su propio corazón bajo el microscopio.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8419822175"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788419822178"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=Dj7U0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=Dj7U0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=Dj7U0AEACAAJ&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=Dj7U0AEACAAJ&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/La_Hip%C3%B3tesis_Del_Amor_bolsillo_the_Love.html?hl=&id=Dj7U0AEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=Dj7U0AEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Una relación falsa entre dos científicos se topa con la irresistible fuerza de la atracción."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "fxofEgAAQBAJ",
+     "etag": "5UzEqKpQSms",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/fxofEgAAQBAJ",
+     "volumeInfo": {
+      "title": "The Love Hypothesis - tie-in",
+      "subtitle": "Il teorema dell'amore",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "SPERLING & KUPFER",
+      "publishedDate": "2026-09-08",
+      "description": "Nuova edizione con contenuti speciali. Dottoranda in Biologia, Olive Smith crede nella scienza, non nell'amore. Non le è mai importato granché di avere una relazione e di sicuro non le importa di Jeremy, un ragazzo con cui è uscita un paio di volte in tutto. Si dà il caso, però, che lui piaccia da morire alla sua amica Anh, ed è proprio per convincere quest'ultima che Jeremy appartiene al passato che Olive una sera bacia il primo ragazzo incontrato in laboratorio, fingendo che sia il suo fidanzato. Costui, però, si rivela essere Adam Carlsen, giovanissimo professore sexy, noto per comportarsi sempre da tiranno con tutti. Per questo Olive rimane a bocca aperta quando lui accetta di reggerle il gioco con l'amica, rivelandosi una persona affascinante e gentile. All'improvviso, un appuntamento finto dopo l'altro, il mondo di Olive viene stravolto, tanto che è costretta a mettere il suo cuore sotto un microscopio e ad analizzare i suoi sentimenti per Adam. Riuscirà a comprendere che il teorema dell'amore non segue alcuna dimostrazione?",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9791257990923"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 359,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=fxofEgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=fxofEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "it",
+      "previewLink": "http://books.google.es/books?id=fxofEgAAQBAJ&printsec=frontcover&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=fxofEgAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=fxofEgAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 9.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 9.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=fxofEgAAQBAJ&rdid=book-fxofEgAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 9990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 9990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/The_Love_Hypothesis_tie_in-sample-epub.acsm?id=fxofEgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/The_Love_Hypothesis_tie_in-sample-pdf.acsm?id=fxofEgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=fxofEgAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Nuova edizione con contenuti speciali."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "BqkL0AEACAAJ",
+     "etag": "qdmlPLrmwgk",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/BqkL0AEACAAJ",
+     "volumeInfo": {
+      "title": "The Love Hypothesis",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publishedDate": "2023-05-03",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "2381224076"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9782381224077"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "fr",
+      "previewLink": "http://books.google.es/books?id=BqkL0AEACAAJ&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=BqkL0AEACAAJ&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Love_Hypothesis.html?hl=&id=BqkL0AEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=BqkL0AEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "GZpOEAAAQBAJ",
+     "etag": "8roVXIXN+Ug",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/GZpOEAAAQBAJ",
+     "volumeInfo": {
+      "title": "The Love Hypothesis – Die theoretische Unwahrscheinlichkeit von Liebe",
+      "subtitle": "Roman",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Aufbau Digital",
+      "publishedDate": "2022-02-12",
+      "description": "Die Unvernunft der Liebe. Biologie-Doktorandin Olive glaubt an Wissenschaft – nicht an etwas Unkontrollierbares wie die Liebe. Doch dann ist sie gezwungen, eine Beziehung vorzutäuschen, und küsst in ihrer Not den Erstbesten. Was nicht nur eine Kette irrationaler Gefühle auslöst – der Geküsste ist Adam Carlsen: größter Labortyrann von ganz Stanford. Schon bald droht nicht nur Olives wissenschaftliche Karriere über dem Bunsenbrenner geröstet zu werden, auch ihre Verwicklung mit Carlsen fühlt sich mehr nach oxidativer Reaktion als romantischer Reduktion an. Olive muss dringend ihre Gefühle einer Analyse unterziehen ... »Ein echtes Einhorn in der Welt der Liebesgeschichten – die unmöglich scheinende Verbindung von zutiefst schlau und herrlich eskapistisch.« Christina Lauren, New-York-Times-Bestsellerautorin Mit Bonus-Kapitel: Eine bislang auf Deutsch unveröffentlichte Szene aus Adams POV.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9783841229397"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "3841229395"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 360,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "averageRating": 4,
+      "ratingsCount": 5,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.35.36.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=GZpOEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=GZpOEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "de",
+      "previewLink": "http://books.google.es/books?id=GZpOEAAAQBAJ&printsec=frontcover&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=GZpOEAAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=GZpOEAAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 8.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 8.54,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=GZpOEAAAQBAJ&rdid=book-GZpOEAAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 8990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 8540000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/The_Love_Hypothesis_Die_theoretische_Unw-sample-epub.acsm?id=GZpOEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=GZpOEAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Die Unvernunft der Liebe."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "zs1xEAAAQBAJ",
+     "etag": "S4IxhR9kySA",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/zs1xEAAAQBAJ",
+     "volumeInfo": {
+      "title": "The Love Hypothesis",
+      "subtitle": "Il teorema dell'amore",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "SPERLING & KUPFER",
+      "publishedDate": "2022-06-21",
+      "description": "Dottoranda in Biologia, Olive Smith crede nella scienza, non nell'amore. Non le è mai importato granché di avere una relazione e di sicuro non le importa di Jeremy, un ragazzo con cui è uscita un paio di volte in tutto. Si dà il caso, però, che lui piaccia da morire alla sua amica Anh, ed è proprio per convincere quest'ultima che Jeremy appartiene al passato che Olive una sera bacia il primo ragazzo incontrato in laboratorio, fingendo che sia il suo fidanzato. Costui, però, si rivela essere Adam Carlsen, giovanissimo professore sexy, noto per comportarsi sempre da tiranno con tutti. Per questo Olive rimane a bocca aperta quando lui accetta di reggerle il gioco con l'amica, rivelandosi una persona affascinante e gentile. All'improvviso, un appuntamento finto dopo l'altro, il mondo di Olive viene stravolto, tanto che è costretta a mettere il suo cuore sotto un microscopio e ad analizzare i suoi sentimenti per Adam. Riuscirà a comprendere che il teorema dell'amore non segue alcuna dimostrazione?",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788892743007"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8892743007"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 318,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.11.9.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=zs1xEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=zs1xEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "it",
+      "previewLink": "http://books.google.es/books?id=zs1xEAAAQBAJ&printsec=frontcover&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&cd=7&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=zs1xEAAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=zs1xEAAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 7.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 7.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=zs1xEAAAQBAJ&rdid=book-zs1xEAAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 7990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 7990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/The_Love_Hypothesis-sample-epub.acsm?id=zs1xEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/The_Love_Hypothesis-sample-pdf.acsm?id=zs1xEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=zs1xEAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Dottoranda in Biologia, Olive Smith crede nella scienza, non nell&#39;amore."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "xCL3zgEACAAJ",
+     "etag": "EsR56uCBdWc",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/xCL3zgEACAAJ",
+     "volumeInfo": {
+      "title": "Summary of the Love Hypothesis by Ali Hazelwood",
+      "authors": [
+       "Summary Hub"
+      ],
+      "publisher": "Independently Published",
+      "publishedDate": "2022-02-21",
+      "description": "Olive Smith, a third-year Ph.D. candidate, does not believe in long-term romantic relationships, but her best friend does, which is what got her into this situation. It was always going to take more than hand-wavy Jedi mind tricks to persuade Anh that Olive is dating and well on her way to a happily ever after: Scientists require proof. As a result, Olive panics and kisses the first man she sees, as any self-respecting biologist would. That man is Adam Carlsen, a young hotshot professor and well-known assassin. That's why Olive is taken aback when Stanford's reigning lab tyrant agrees to keep her charade a secret and act as her pretend boyfriend. But when a big science conference goes awry, putting Olive's career on hold, Adam surprises her once more with his unwavering support and even more unwavering... six-pack abs. Suddenly, their little experiment appears to be on the verge of exploding. And Olive discovers that the only thing more complicated than a love hypothesis is examining her own heart.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9798420792810"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 62,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=xCL3zgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=xCL3zgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=xCL3zgEACAAJ&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&cd=8&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=xCL3zgEACAAJ&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Summary_of_the_Love_Hypothesis_by_Ali_Ha.html?hl=&id=xCL3zgEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=xCL3zgEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Olive Smith, a third-year Ph.D. candidate, does not believe in long-term romantic relationships, but her best friend does, which is what got her into this situation."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "zgux0AEACAAJ",
+     "etag": "GRdQxsyP6jc",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/zgux0AEACAAJ",
+     "volumeInfo": {
+      "title": "The Love Hypothesis - Die theoretische Unwahrscheinlichkeit von Liebe",
+      "subtitle": "Roman | »Limitierte Auflage mit farbig gestaltetem Buchschnitt - nur solange der Vorrat reicht.«",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publishedDate": "2024",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "3746641519"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9783746641515"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "de",
+      "previewLink": "http://books.google.es/books?id=zgux0AEACAAJ&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&cd=9&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=zgux0AEACAAJ&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Love_Hypothesis_Die_theoretische_Unw.html?hl=&id=zgux0AEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=zgux0AEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "1PSS0gEACAAJ",
+     "etag": "uKykNhswO9I",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/1PSS0gEACAAJ",
+     "volumeInfo": {
+      "title": "Ali Hazelwood: The Love Hypothesis Tote Bag",
+      "authors": [
+       "Out of Print"
+      ],
+      "publishedDate": "2025-01-31",
+      "description": "Ali Hazelwood: The Love Hypothesis Tote Bag This tote bag features the book cover art for The Love Hypothesis on one side and the quote: \"I wish you could see yourself the way I see you.\" on the other side. The Love Hypothesis is a 2021 romance novel by the New York Times bestselling author, Ali Hazelwood. Product Details 100% cotton canvas Inner pocket Flat tote 15\" w x 17\" h 11\" strap (hanging) Made in the USA",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9798217148790"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "NON-CLASSIFIABLE."
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=1PSS0gEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=1PSS0gEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=1PSS0gEACAAJ&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&cd=10&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=1PSS0gEACAAJ&dq=intitle:The+Love+Hypothesis&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Ali_Hazelwood_The_Love_Hypothesis_Tote_B.html?hl=&id=1PSS0gEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=1PSS0gEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Ali Hazelwood: The Love Hypothesis Tote Bag This tote bag features the book cover art for The Love Hypothesis on one side and the quote: &quot;I wish you could see yourself the way I see you.&quot; on the other side."
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/B5Xd0QEACAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "B5Xd0QEACAAJ",
+   "etag": "aNr4AJ3qh1c",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/B5Xd0QEACAAJ",
+   "volumeInfo": {
+    "title": "Anathema",
+    "authors": [
+     "Keri Lake"
+    ],
+    "publisher": "Hachette",
+    "publishedDate": "2026-01-07",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "201729375X"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9782017293750"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 636,
+    "printedPageCount": 636,
+    "dimensions": {
+     "height": "24.00 cm",
+     "width": "15.50 cm",
+     "thickness": "4.20 cm"
+    },
+    "printType": "BOOK",
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "language": "fr",
+    "previewLink": "http://books.google.es/books?id=B5Xd0QEACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=B5Xd0QEACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=B5Xd0QEACAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=B5Xd0QEACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

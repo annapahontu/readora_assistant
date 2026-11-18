@@ -1,0 +1,69 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/jjRLPwAACAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "jjRLPwAACAAJ",
+   "etag": "LvrdE2QkqGs",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/jjRLPwAACAAJ",
+   "volumeInfo": {
+    "title": "The Monk Who Sold His Ferrari (Oriya)",
+    "authors": [
+     "Robin Sharma"
+    ],
+    "publisher": "Jaico Publishing House",
+    "publishedDate": "2007",
+    "description": "Now In OriyaSanyasi Jemane Potani Sampati Vechi NakhiWisdom to Create a Life of Passion, Purpose, and PeaceThis inspiring tale provides a step-by-step approach to living with greater courage, balance, abundance, and joy. A wonderfully crafted fable, The Monk Who Sold His Ferrari tells the extraordinary story of Julian Mantle, a lawyer forced to confront the spiritual crisis of his out-of-balance life. On a life-changing odyssey to an ancient culture, he discovers powerful, wise, and practical lessons that teach us to: Develop joyful thoughts Follow our life s mission and calling Cultivate self-discipline and act courageously Value time as our most important commodity Nourish our relationships, and live fully, one day at a timeA Fable About Fulfilling Your Dreams And Reaching Your Destiny",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "8179927822"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9788179927823"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 200,
+    "printedPageCount": 200,
+    "printType": "BOOK",
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=jjRLPwAACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=jjRLPwAACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=jjRLPwAACAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=jjRLPwAACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

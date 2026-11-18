@@ -1,0 +1,3593 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": "author_names",
+    "perPage": 25,
+    "query": "Keri Lake",
+    "sort": "users_count:desc",
+    "typos": "0",
+    "weights": "1"
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 38,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 228,
+         "alternative_titles": [
+          "The Eating Woods, Tome 1 : Anathema",
+          "Anathema",
+          "Anatema",
+          "Anatema / Anathema"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "spider",
+          "Animal-Consumption",
+          "Crimes-Flaying",
+          "Phobias-Spiders",
+          "Crimes-Choking",
+          "Crimes-Torture",
+          "Animal-Death",
+          "Abuse-Child",
+          "sexual trauma",
+          "Rape"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "\"There are whispers about what lurks in Witch Knell—the forest where sinners go to die. The villagers call it The Eating Woods because what's taken is never given back. Only those who've lost their senses would dare to go near it.\n\nOr the banished.\n\nMaevyth Bronwick knows better than to breach the misty labyrinth of trees, but a tragic turn of events compels her beyond the archway of bones to a boundary no mortal has crossed before. One that cloaks a dark and fantastical world that's as dangerous as it is alluring.\n\nIt's there that he dwells, the cursed lord of Eidolon. The one tasked to keep her hidden from the magehood that seeks to crucify her in the name of an arcane prophecy. Zevander Rydainn, known to his prey as The Scorpion, is the coldest, most calculated assassin in all of Aethyria, and he'd sooner toss his feisty ward to a pack of vicious fyredrakes than keep her safe.\n\nIf only he could.\n\nMaevyth's blood is the key to breaking his despised curse and vanquishing the slumbering evil in Witch Knell. Unfortunately for Lord Rydainn, fate has other plans for the irresistible little enchantress. And his growing obsession with her threatens to destroy everything.\n\nIncluding himself.\"-- Provided by Amazon",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 919105,
+          "position": 1.0,
+          "series": {
+           "books_count": 3,
+           "id": 205672,
+           "name": "The Eating Woods",
+           "primary_books_count": 3,
+           "slug": "the-eating-woods"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Fantasy",
+          "Romance"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "1348343",
+         "image": {
+          "color": "#696f71",
+          "color_name": "Purple",
+          "height": 1500,
+          "id": 3740596,
+          "url": "https://assets.hardcover.app/editions/31373319/413384724645225.jpg",
+          "width": 985
+         },
+         "isbns": [
+          "201729375X",
+          "9782017293750",
+          "1464261172",
+          "9781464261176",
+          "9798890985729",
+          "9798338704387",
+          "8401038286",
+          "9788401038280",
+          "1464261164",
+          "9781464261169"
+         ],
+         "lists_count": 141,
+         "moods": [
+          "dark",
+          "mysterious",
+          "Adventurous",
+          "tense",
+          "emotional",
+          "hopeful",
+          "funny"
+         ],
+         "pages": 599,
+         "prompts_count": 1,
+         "rating": 4.025925925925926,
+         "ratings_count": 135,
+         "release_date": "2024-09-08",
+         "release_year": 2024,
+         "reviews_count": 27,
+         "series_ids": [
+          205672
+         ],
+         "series_names": [
+          "The Eating Woods"
+         ],
+         "slug": "anathema-2024",
+         "tags": [
+          "Strong Character Development",
+          "Not Diverse Characters",
+          "A mix driven",
+          "Loveable Characters",
+          "Unloveable Characters",
+          "Plot driven",
+          "Diverse Characters",
+          "Phobias-Spiders",
+          "Crimes-Torture",
+          "Crimes-Flaying"
+         ],
+         "title": "Anathema",
+         "users_count": 628,
+         "users_read_count": 190
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 191,
+         "alternative_titles": [
+          "Nocticadia",
+          "Nocticadia: Ediz. italiana"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Explicit sexual content",
+          "Sexual content",
+          "Drug abuse",
+          "Forced institutionalization",
+          "Blood",
+          "Vomit",
+          "kidnapping",
+          "Death of parent",
+          "sexual harassment"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "\"After watching my mother succumb to a mysterious illness, I promised myself two things. I’d find the cure for what ravaged her. And leave the godforsaken city where she abandoned me.\n\nFour years later, I receive an acceptance letter from Dracadia University, one of the oldest, most prestigious schools in the country. Nestled on a secluded island off the coast of Maine, it’s rumored to be haunted by the souls of the mental patients exiled there centuries before. Those whose bones are said to make up the island’s white sandy shores.\n\nAnd restless ghosts aren’t even its most daunting peculiarity.\n\nDevryck Bramwell, known on campus as Doctor Death, is a brilliant pathologist in charge of the midnight lab. He’s also my devastatingly handsome professor, who seems to loathe tenacious first-years, like me. Except, his dark and enigmatic gaze tells me all the ways he’d devour me if given the chance, and his stolen kisses burn my lips with forbidden jealousy.\n\nI crave his authority.\nHe aches for redemption.\nTogether, we’re toxic. Delicious fodder for the prying eyes hellbent on exhuming the rotted skeletons of our pasts.\n\nFor the dead have much to teach, and it’s only a matter of time before Dracadia’s most depraved secret is resurrected.\"-- Provided by Amazon",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 814320,
+          "position": 1.0,
+          "series": {
+           "books_count": 2,
+           "id": 151238,
+           "name": "Nocticadia",
+           "primary_books_count": 1,
+           "slug": "nocticadia"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Romance",
+          "Fantasy",
+          "Dark Academia",
+          "Gothic",
+          "Haunted places",
+          "Dark Fantasy",
+          "Dark Romance",
+          "Fremdsprachige Bücher",
+          "dark-fantasy",
+          "Academia"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "801801",
+         "image": {
+          "color": "#595755",
+          "color_name": "Gray",
+          "height": 750,
+          "id": 5920689,
+          "url": "https://assets.hardcover.app/edition/30809253/71943fbc-5a37-492c-bbb9-411cbf710a84.jpg",
+          "width": 500
+         },
+         "isbns": [
+          "9798347901814",
+          "8401038189",
+          "9788401038181",
+          "3736325940",
+          "9783736325944",
+          "9798218198596",
+          "9798391968566",
+          "1464261148",
+          "9781464261145",
+          "8530601793",
+          "9788530601799",
+          "883575206X",
+          "9788835752066",
+          "9895894066",
+          "9789895894062",
+          "1464275459",
+          "9781464275456"
+         ],
+         "lists_count": 239,
+         "moods": [
+          "dark",
+          "mysterious",
+          "tense",
+          "emotional",
+          "sad",
+          "Intense",
+          "Death",
+          "funny",
+          "relaxing",
+          "Eerie"
+         ],
+         "pages": 682,
+         "prompts_count": 1,
+         "rating": 4.068527918781726,
+         "ratings_count": 197,
+         "release_date": "2023-04-25",
+         "release_year": 2023,
+         "reviews_count": 32,
+         "series_ids": [
+          151238
+         ],
+         "series_names": [
+          "Nocticadia"
+         ],
+         "slug": "nocticadia",
+         "subtitle": "Ediz. italiana",
+         "tags": [
+          "A mix driven",
+          "Strong Character Development",
+          "Loveable Characters",
+          "Not Diverse Characters",
+          "Diverse Characters",
+          "Unloveable Characters",
+          "Weak Character Development",
+          "Plot driven",
+          "professor x student",
+          "Gothic"
+         ],
+         "title": "Nocticadia",
+         "users_count": 598,
+         "users_read_count": 265
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 23,
+         "alternative_titles": [
+          "Master of Salt & Bones",
+          "Il Maestro di Sale e Ossa"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Child abuse",
+          "Death",
+          "Drug abuse",
+          "Emotional abuse",
+          "Gun violence",
+          "Physical abuse",
+          "Rape",
+          "Self harm",
+          "Sexual assault",
+          "Sexual content"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "Meet the Devil of Blackthorne Manor ...When I was a little girl, I dreamed a handsome knight would come and rescue me from my wretched mother. He'd ride up on his white steed and break the curse I've been fated to carry since the day I was born.Funny how things changed over time. How the fairy tale twisted into something far more crooked, darker than I ever imagined.In reality, my knight is scarred and broken, living alone in a castle of bones that overlooks the sea. He isn't searching for me. He never was.Lucian Blackthorne is as cursed as I am, and equally shunned by the locals, the fishers of men, who believe him to be the devil in the flesh.Perhaps he is, with the way his amber eyes draw me in, ignite me like an infernal blaze. And the sins he whispers in my ear are as wickedly intoxicating as the man himself.Yet, his touch is heaven and his will is my weakness.He calls us forbidden, an unsalvageable tragedy, with no happy end. Maybe we are. But in this story, he's the one who needs saving.Master of Salt & Bones is a dark modern gothic contemporary standalone romance.",
+         "featured_series": {},
+         "genres": [
+          "Fantasy",
+          "Dark Romance",
+          "Dark Fantasy",
+          "Romance"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "428822",
+         "image": {
+          "color": "#254453",
+          "color_name": "Purple",
+          "height": 2500,
+          "id": 7990813,
+          "url": "https://assets.hardcover.app/edition/30399955/dbd58ab8-14f6-47ee-9934-c12134607b79.jpg",
+          "width": 1667
+         },
+         "isbns": [
+          "9798637109357"
+         ],
+         "lists_count": 68,
+         "moods": [
+          "dark",
+          "sad",
+          "tense"
+         ],
+         "pages": 552,
+         "prompts_count": 0,
+         "rating": 3.7625,
+         "ratings_count": 40,
+         "release_date": "2020-04-18",
+         "release_year": 2020,
+         "reviews_count": 9,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "master-of-salt-bones",
+         "tags": [
+          "A mix driven",
+          "Weak Character Development",
+          "Unloveable Characters",
+          "Diverse Characters",
+          "Gothic",
+          "slow burn",
+          "age gap",
+          "workplace",
+          "Kindle unlimited"
+         ],
+         "title": "Master of Salt & Bones",
+         "users_count": 174,
+         "users_read_count": 55
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 91,
+         "alternative_titles": [
+          "Eldritch",
+          "The Eating Woods - tome 2 : Eldritch: La suite du best-seller Anathema"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Phobias-Spiders",
+          "Crimes-Physical_Assault",
+          "Crimes-Rape",
+          "Crimes-Sexual_Assault"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "An eldritch magic has awakened, turning the mortal world darker. Colder. Famished. With flesh-eating monsters and a sinister curse spreading like a plague, the last glimmer of humanity in Foxglove Parish has long-since faded. For Maevyth and Zevander, the only chance of escape is through The Eating Woods. But fate has woven a new web, tangling the threads of destiny, and crossing the mystical boundary to Aethyria might not be so simple. As the bones of Maevyth's past are unearthed, and truths unravel with unsettling clarity, the possibility of never leaving Mortasia is becoming more of a reality. Unfortunately for Zevander, time is running out. The longer he stays in the mortal lands, deprived of essential vivicantem, the more he succumbs to the encroaching specter of madness. Or maybe those chasing shadows are someone hunting him. A wretched evil closing in, threatening to pull him into the darkest corners of his mind. Only this time, Maevyth may not have the power to save him.",
+         "featured_series": {
+          "collection": false,
+          "details": "2",
+          "featured": true,
+          "id": 919104,
+          "position": 2.0,
+          "series": {
+           "books_count": 3,
+           "id": 205672,
+           "name": "The Eating Woods",
+           "primary_books_count": 3,
+           "slug": "the-eating-woods"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 2.0,
+         "genres": [
+          "Fantasy",
+          "Assassins",
+          "Gothic",
+          "Romantasy",
+          "Horror",
+          "Romance",
+          "Paranormal",
+          "Dark"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "1511432",
+         "image": {
+          "color": "#7a6a69",
+          "color_name": "Gray",
+          "height": 500,
+          "id": 6320964,
+          "url": "https://assets.hardcover.app/edition/31565332/1432897abafa5693019fad392715802e538d2c47.jpeg",
+          "width": 328
+         },
+         "isbns": [
+          "1464261180",
+          "9781464261183",
+          "2017293997",
+          "9782017293996",
+          "9798264462764"
+         ],
+         "lists_count": 29,
+         "moods": [
+          "dark"
+         ],
+         "pages": 676,
+         "prompts_count": 0,
+         "rating": 4.081081081081081,
+         "ratings_count": 37,
+         "release_date": "2025-09-09",
+         "release_year": 2025,
+         "reviews_count": 1,
+         "series_ids": [
+          205672
+         ],
+         "series_names": [
+          "The Eating Woods"
+         ],
+         "slug": "eldritch",
+         "subtitle": "Eldritch: La suite du best-seller Anathema",
+         "tags": [
+          "Kindle unlimited",
+          "2025 Release; 2020s; Modern Discovery; Goodreads 2020-2025 Collection; Fantasy",
+          "Weak Character Development",
+          "A mix driven",
+          "Unloveable Characters",
+          "Not Diverse Characters",
+          "Phobias-Spiders",
+          "Paranormal",
+          "Crimes-Rape",
+          "Crimes-Sexual_Assault"
+         ],
+         "title": "Eldritch",
+         "users_count": 167,
+         "users_read_count": 67
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 17,
+         "alternative_titles": [
+          "Nocny Cień",
+          "Nightshade"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Rape",
+          "Sexual assault",
+          "Sexual violence",
+          "Torture",
+          "Suicide attempt",
+          "sexual harassment"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "My father called them messengers.\nHe once told me they walked among us, and that somewhere in this dark and godless city, there shined a faint sliver of hope. I had only to look for the signs.\n\nWell, I’ve spent my whole life investigating the inexplicable, and all I've found are the unsettling vestiges of iniquity - the evidence of another world shrouded by the obscure. Purgatory to some, where depravity hides in shadows, and girls like me are little more than delicious bites of temptation.\n\nOthers call it Nightshade.\n\nThis peculiar place is where I first met the cold and callous recluse living in a decaying cliffside cathedral. Jericho Van Croix is the epitome of everything I’ve been told to fear. A raven-winged harbinger who wears intrigue like a warm black cloak. An enigma that I’m determined to unravel – even if it means getting closer than I should.\n\nOne touch is forbidden. Even so much as a kiss would be my demise. But the sin on his lips burns me up like a wild flame, and his growing infatuation weakens my resolve.\n\nGiving him what he wants, though, will mean no chance for redemption, or escape. What's worse is, the signs I’ve followed yet failed to see all these years begin to unmask a terrifying reality:\n\nThat falling may be my only saving grace.",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 36901,
+          "position": 1.0,
+          "series": {
+           "books_count": 2,
+           "id": 16985,
+           "name": "Nightshade Duology",
+           "primary_books_count": 2,
+           "slug": "nightshade-duology"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Monster Romance",
+          "Dark Fantasy",
+          "Romantasy",
+          "Fantasy"
+         ],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "506258",
+         "image": {
+          "color": "#917f67",
+          "color_name": "Gray",
+          "height": 1500,
+          "id": 1437193,
+          "url": "https://assets.hardcover.app/editions/30457306/2381199126818374-59479184.jpg",
+          "width": 1000
+         },
+         "isbns": [
+          "838321586X",
+          "9788383215860",
+          "9798753529800"
+         ],
+         "lists_count": 36,
+         "moods": [
+          "dark",
+          "mysterious",
+          "tense"
+         ],
+         "pages": 676,
+         "prompts_count": 0,
+         "rating": 3.75,
+         "ratings_count": 18,
+         "release_date": "2021-10-29",
+         "release_year": 2021,
+         "reviews_count": 3,
+         "series_ids": [
+          16985
+         ],
+         "series_names": [
+          "Nightshade Duology"
+         ],
+         "slug": "nightshade-keri-lake",
+         "tags": [
+          "forbidden love",
+          "slow burn",
+          "Monsters",
+          "pregnancy",
+          "demons",
+          "Paranormal",
+          "Gothic",
+          "forced proximity",
+          "Angels",
+          "Character driven"
+         ],
+         "title": "Nightshade",
+         "users_count": 135,
+         "users_read_count": 31
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 4,
+         "alternative_titles": [
+          "Infernium"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "Even the most powerful love can't save a condemned soul.\n\nPain is an abyss. How naive of me to think I’d already reached the very depths of it when fate shook my world with a crushing blow. It turns out there are fathomless levels of pain, like a winding labyrinth of doors leading to shadowy figures and long-forgotten secrets. The kind of inescapable descent into madness that twists nightmares into reality.\n\nWhat lies at the end of this obscure path I have yet to discover. But where it begins is a place called Infernium: an asylum feared by those in Nightshade and untrodden by the angels who’ve forsaken its many lost souls.\n\nSome say it’s the gateway to hell. Others believe it’s where you go when the last flicker of hope dies out. For me, it’s where I’ve damned myself for eternity—my penance for a crime against the heavens and home to the demons that claw at my mind. Yet, not even they stand a chance against my dark angel, Jericho. He fears nothing—except losing me.\n\nThe longer I remain trapped, though, the stronger this darkness inside me grows: a duality dividing my heart between love and revenge. Soon, saving me may no longer be an option.\n",
+         "featured_series": {
+          "collection": false,
+          "details": "2",
+          "featured": true,
+          "id": 529168,
+          "position": 2.0,
+          "series": {
+           "books_count": 2,
+           "id": 16985,
+           "name": "Nightshade Duology",
+           "primary_books_count": 2,
+           "slug": "nightshade-duology"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 2.0,
+         "genres": [
+          "Paranormal fiction",
+          "Adventure",
+          "Fantasy",
+          "Dark Fantasy",
+          "Monster Romance",
+          "Romantasy",
+          "Young Adult",
+          "Young Adult Fiction"
+         ],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "966193",
+         "image": {
+          "color": "#6c7260",
+          "color_name": "Gray",
+          "height": 500,
+          "id": 4804931,
+          "url": "https://assets.hardcover.app/edition/30991159/f60a433726acae7a7379c93de48dccdc3278d21f.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "8383218257",
+          "9788383218250",
+          "0399254838",
+          "9798838836014",
+          "9798218032432"
+         ],
+         "lists_count": 63,
+         "moods": [],
+         "pages": 390,
+         "prompts_count": 0,
+         "rating": 3.827586206896552,
+         "ratings_count": 29,
+         "release_date": "2011-01-01",
+         "release_year": 2011,
+         "reviews_count": 5,
+         "series_ids": [
+          16985
+         ],
+         "series_names": [
+          "Nightshade Duology"
+         ],
+         "slug": "infernium-2011",
+         "tags": [
+          "Paranormal",
+          "Monsters",
+          "Gothic"
+         ],
+         "title": "Infernium",
+         "users_count": 86,
+         "users_read_count": 47
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 2,
+         "alternative_titles": [
+          "The Isle of Sin and Shadows",
+          "L'isola delle ombre e del peccato",
+          "The Isle of Sin & Shadows"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "In the Louisiana swamplands, ghost stories are as much a part of childhood as chasing fireflies and crawfishing. They never much scared me, though, nor the possibility of evil out to do me harm. Until the night I watched shadows come to life and butcher everything I loved. With a stranger's help, I managed to escape to an isolated place miles north, and, in time, became my own ghost story. A cautionary tale for the locals. Nearly a decade passed, before I returned to my birthplace, in hopes of unearthing long-awaited answers. Instead, I found something I wasn't looking for. Someone. A remedy for my loneliness.Or so I thought. Turns out, Thierry Bergeron is no elixir. He's a deadly poison, cursed by the demons of his past, and feared by those who call him the elusive Rougarou of the bayou. A devious rogue, whose seductive whispers and rough hands haunt my dreams. The big bad wolf that defiles me without apology, or remorse. I should resist him, but I can't. And when the shadows return to stake their claim on me, his darkness is the only safe place to hide. The Isle of Sin and Shadows is a modern southern gothic contemporary standalone romance, set on a darkly enchanting fictional island.",
+         "featured_series": {},
+         "genres": [
+          "Fantasy",
+          "Ghost stories",
+          "Dark Fantasy",
+          "Gothic"
+         ],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "1195038",
+         "image": {
+          "color": "#97866e",
+          "color_name": "Gray",
+          "height": 2560,
+          "id": 7990818,
+          "url": "https://assets.hardcover.app/edition/31219846/e989d7a4-50ff-4a17-b546-295e1c2563a1.jpg",
+          "width": 1707
+         },
+         "isbns": [
+          "9798715815491"
+         ],
+         "lists_count": 11,
+         "moods": [],
+         "pages": 523,
+         "prompts_count": 0,
+         "rating": 3.666666666666667,
+         "ratings_count": 9,
+         "release_date": "2021-03-01",
+         "release_year": 2021,
+         "reviews_count": 2,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-isle-of-sin-and-shadows",
+         "tags": [
+          "Paranormal",
+          "thriller",
+          "Kindle unlimited"
+         ],
+         "title": "The Isle of Sin and Shadows",
+         "users_count": 65,
+         "users_read_count": 13
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 61,
+         "alternative_titles": [
+          "Vasmora"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "In the harrowing conclusion of The Eating Woods trilogy, an age-old prophecy will come to pass, plunging the immortal world into a blighted web of destruction and despair.\nFate has never been entirely kind to Maevyth Bronwick. Though, after having survived a sinister plague, grotesque monsters, and gut-wrenching tragedy, she never imagined things could possibly get worse. But cursed gods, she was wrong.\nIt seems fate was only sharpening its claws.\nEnsnared in the golden gauntlet of the most sadistic general in Aethyria, Maevyth faces the wrath of a jealous tyrant who longs to watch her suffer a slow and painful ruin.\nA torment said to be worse than death.\nWithout the protection of her blood magic, Maevyth is no more than a powerless mortal and must fight the urge to succumb to the cruelty. Not an easy task, given the devastating loss she refuses to accept—and rightly so.\nBecause Zevander “The Scorpion” Rydainn isn’t dead, after all.\nHe’s very much alive and seething with vengeance. Brimming with rage. Merciless in his pursuit to reclaim his beloved mate and bring the ancient godsflame to anyone who stands in his way.\nA necessary brutality when a slumbering god awakens and Aethyria’s foretold destruction reignites the hunt of those who seek Maevyth’s precious blood.\nProphecies will unravel. Walls will crumble. Kingdoms will fall. And through it all, a monolith of truth stands unbroken:\nTheir love may conquer all, but death will tear them apart.\n\nVasmora is a full-length, gothic dark fantasy, the final installment in the The Eating Woods trilogy. Perfect for readers who enjoy an atmospheric story with a unique magic system, a slow-burn romance and a touch of horror.",
+         "featured_series": {
+          "collection": false,
+          "details": "3",
+          "featured": true,
+          "id": 711629,
+          "position": 3.0,
+          "series": {
+           "books_count": 3,
+           "id": 205672,
+           "name": "The Eating Woods",
+           "primary_books_count": 3,
+           "slug": "the-eating-woods"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 3.0,
+         "genres": [
+          "Fantasy"
+         ],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "2373129",
+         "image": {
+          "color": "#858376",
+          "color_name": "Gray",
+          "height": 1000,
+          "id": 8036955,
+          "url": "https://assets.hardcover.app/book/2373129/531058e2-cfad-493e-8823-9b11d5757d7c.jpeg",
+          "width": 667
+         },
+         "isbns": [],
+         "lists_count": 8,
+         "moods": [],
+         "pages": 863,
+         "prompts_count": 0,
+         "rating": 3.5,
+         "ratings_count": 1,
+         "release_date": "2026-10-06",
+         "release_year": 2026,
+         "reviews_count": 1,
+         "series_ids": [
+          205672
+         ],
+         "series_names": [
+          "The Eating Woods"
+         ],
+         "slug": "vasmora",
+         "tags": [],
+         "title": "Vasmora",
+         "users_count": 47,
+         "users_read_count": 8
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Juniper Unraveling"
+         ],
+         "author_names": [
+          "Keri Lake",
+          "Julie Belfield"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 337898,
+            "image": {},
+            "name": "Julie Belfield",
+            "slug": "julie-belfield"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "Papa says everyone has a story that deserves to be told. Most begin years ago, after the second bomb hit, unearthing a deadly contagion that divided the population into the pure, the infected, and the Ragers. Many recount the moment we rose up from the ashes and started anew. Others tell of the day we built a wall to keep them out. For some, they're nothing more than the vestiges left behind-a simple name carved into the knotty bark of a Juniper tree. My story begins with a boy. A mute, from the other side of the wall, known only as Six, who touched my heart in ways that words never could, and gave me the courage to face my darkest truth. Juniper Unraveling is a full-length standalone romance set in a post-apocalyptic world.",
+         "featured_series": {
+          "details": "1",
+          "featured": false,
+          "id": 31340,
+          "position": 1.0,
+          "series": {
+           "books_count": 4,
+           "id": 3581,
+           "name": "Juniper Unraveling",
+           "primary_books_count": 4,
+           "slug": "juniper-unraveling"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "470985",
+         "image": {
+          "color": "#708068",
+          "color_name": "Gray",
+          "height": 195,
+          "id": 657022,
+          "url": "https://assets.hardcover.app/edition/30391904/content.jpeg",
+          "width": 128
+         },
+         "isbns": [
+          "1978378203",
+          "9781978378209"
+         ],
+         "lists_count": 17,
+         "moods": [],
+         "pages": 462,
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 2,
+         "release_date": "2017-11-21",
+         "release_year": 2017,
+         "reviews_count": 0,
+         "series_ids": [
+          3581
+         ],
+         "series_names": [
+          "Juniper Unraveling"
+         ],
+         "slug": "juniper-unraveling",
+         "tags": [],
+         "title": "Juniper Unraveling",
+         "users_count": 38,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Julie Belfield"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 7,
+         "alternative_titles": [
+          "Phobia"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "featured_series": {},
+         "genres": [
+          "Fantasy",
+          "Romance"
+         ],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "1667574",
+         "image": {
+          "color": "#192c42",
+          "color_name": "Purple",
+          "height": 147,
+          "id": 4299318,
+          "url": "https://assets.hardcover.app/external_data/61894240/d57fd12b42aabfe81cb91950418bbcc9931d5ca6.jpeg",
+          "width": 98
+         },
+         "isbns": [],
+         "lists_count": 1,
+         "moods": [],
+         "pages": 70,
+         "prompts_count": 0,
+         "rating": 2.818181818181818,
+         "ratings_count": 11,
+         "reviews_count": 1,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "phobia-7821d448-b755-402b-a595-fbcb840f0dd7",
+         "tags": [
+          "Academia-College"
+         ],
+         "title": "Phobia",
+         "users_count": 25,
+         "users_read_count": 14
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 1,
+         "alternative_titles": [
+          "Nightshade",
+          "De flirt",
+          "Sombra nocturna"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Black",
+         "description": "Calla Tor has always known her destiny: After graduating from the Mountain School, she'll be the mate of sexy alpha wolf Ren Laroche and fight with him, side by side, ruling their pack and guarding sacred sites for the Keepers. But when she violates her masters' laws by saving a beautiful human boy out for a hike, Calla begins to question her fate, her existence, and the very essence of the world she has known. \r\n\r\nBy following her heart, she might lose everything- including her own life. Is forbidden love worth the ultimate sacrifice?\r\n\r\n\"A finely-wrought compelling tale of romance and treachery...\"\r\n-Cynthia Leitich Smith\r\n(New York Times bestselling author of \r\nEternal and Tantalize)",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 501998,
+          "position": 1.0,
+          "series": {
+           "books_count": 14,
+           "id": 27831,
+           "name": "Nightshade",
+           "primary_books_count": 3,
+           "slug": "nightshade"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Romance",
+          "Young Adult Fiction",
+          "Young Adult",
+          "Fantasy",
+          "Adventure",
+          "Occult fiction"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "247097",
+         "image": {
+          "color": "#3e3029",
+          "color_name": "Black",
+          "height": 147,
+          "id": 5046915,
+          "url": "https://assets.hardcover.app/external_data/458835/e87c3d116c6bc9cf5fe7a86e3bb52643d55dfd11.jpeg",
+          "width": 98
+         },
+         "isbns": [
+          "1775202321",
+          "9781775202325",
+          "1907410279",
+          "9781907410277",
+          "014241980X",
+          "9780142419809",
+          "1960854623",
+          "9781960854629",
+          "6022200083",
+          "9786022200086",
+          "9022560252",
+          "9789022560259",
+          "8466645144",
+          "9788466645140",
+          "0578316005",
+          "9780578316000"
+         ],
+         "lists_count": 25,
+         "moods": [],
+         "pages": 598,
+         "prompts_count": 0,
+         "rating": 3.5,
+         "ratings_count": 8,
+         "release_date": "2010-01-01",
+         "release_year": 2010,
+         "reviews_count": 1,
+         "series_ids": [
+          27831
+         ],
+         "series_names": [
+          "Nightshade"
+         ],
+         "slug": "nightshade-a-dark-paranormal-gothic-romance-2010",
+         "subtitle": "A Dark Paranormal Gothic Romance",
+         "tags": [],
+         "title": "Nightshade",
+         "users_count": 19,
+         "users_read_count": 11
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Ricochet"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "WARNING: **Not recommended for readers under the age of 18 due to graphic violence, sex and strong language. Trigger warning for self harm. The only sure way to destroy a man is to take what he cannot live without. Three years ago, I had everything. A beautiful wife. A son. A reason for living. Until a ruthless task force, assembled under Mayor Michael Culling, with a brutal strategy to make the streets of Detroit 'safe', ripped away everything I loved in a deadly hunt called The Culling. They tried to kill me, too. I wish they had. Now I'm cursed by the memories of that night, and the words I whispered to my dying wife. A promise-to avenge the wrong and set it right. I'm no longer Nick Ryder. I'm a masked vigilante. Faceless. Loveless. Fearless. A man with nothing left to lose-one who's seen the dark and violent truth behind the city's flawless veneer. Michael Culling doesn't know who I am. Or what I want. All he knows is that I've kidnapped his beautiful wife. An eye for an eye-isn't that how the saying goes? And Aubree Culling is the perfect pawn to destroy him. If she doesn't destroy me first.",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 239486,
+          "position": 1.0,
+          "series": {
+           "books_count": 4,
+           "id": 90434,
+           "name": "Vigilantes",
+           "primary_books_count": 4,
+           "slug": "vigilantes"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1243234",
+         "image": {
+          "color": "#4f4f50",
+          "color_name": "Purple",
+          "height": 154,
+          "id": 1775572,
+          "url": "https://assets.hardcover.app/external_data/60393430/fb7639bed0df6af5c345be9f95e96aeeb73863bb.jpeg",
+          "width": 98
+         },
+         "isbns": [
+          "0984851798",
+          "9780984851799",
+          "1514635534",
+          "9781514635537"
+         ],
+         "lists_count": 13,
+         "moods": [],
+         "pages": 530,
+         "prompts_count": 0,
+         "rating": 4.333333333333333,
+         "ratings_count": 3,
+         "release_date": "2015-07-09",
+         "release_year": 2015,
+         "reviews_count": 2,
+         "series_ids": [
+          90434
+         ],
+         "series_names": [
+          "Vigilantes"
+         ],
+         "slug": "ricochet-2015",
+         "tags": [],
+         "title": "Ricochet",
+         "users_count": 18,
+         "users_read_count": 4
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Nocturnes & Nightmares"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Silver",
+         "description": "From USA Today Bestselling author Keri Lake comes an intense and gritty romantic thriller that'll have you turning the pages well past your bedtime.The most terrifying monsters aren't found in dreams ...Four young socialites have gone missing in the Chicago area. Two found dead, bearing the signature marks of a brutal serial killer. With the kind of tragedy that mars Nola Tensley's past, she should be concerned, but without a pot to piss in, all the struggling single mom cares about is making a normal life for her son. After all, she's clearly not the murderer's type.Or is she? When Rhett Voss, an enigmatic and handsome stranger, answers her ad for the outdated in-law suite at the back of her property, offering double her asking price, Nola really can't refuse. Even though the supposed Wall Street Wolf seems better suited for a high-rise downtown-a suspicion that quickly turns into hindsight once she submits to the flirtations of her charming new tenant, and consequently, unearths a series of disturbing revelations. Her curiosities lead her down the path of a madman, whose moniker, The Sandman, only hints at the grisly nature of his crimes. He's smart. Evasive. A cunning psychopath with a twisted method of disposing his victims.And his hunting grounds are hitting too close to home.",
+         "featured_series": {
+          "details": "1",
+          "featured": true,
+          "id": 531873,
+          "position": 1.0,
+          "series": {
+           "books_count": 1,
+           "id": 36778,
+           "name": "The Sandman Duet",
+           "primary_books_count": 1,
+           "slug": "the-sandman-duet"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Fantasy"
+         ],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "655575",
+         "image": {
+          "color": "#afa99e",
+          "color_name": "Silver",
+          "height": 500,
+          "id": 5055977,
+          "url": "https://assets.hardcover.app/edition/30637224/9e4bc8b4fd276bb8818c3f34efc2e4d76a5f4e12.jpeg",
+          "width": 326
+         },
+         "isbns": [
+          "109609049X",
+          "9781096090496",
+          "8323728070",
+          "9788323728078"
+         ],
+         "lists_count": 5,
+         "moods": [],
+         "pages": 227,
+         "prompts_count": 0,
+         "rating": 4.2,
+         "ratings_count": 5,
+         "release_date": "2015-01-01",
+         "release_year": 2015,
+         "reviews_count": 2,
+         "series_ids": [
+          36778
+         ],
+         "series_names": [
+          "The Sandman Duet"
+         ],
+         "slug": "nocturnes-nightmares",
+         "tags": [],
+         "title": "Nocturnes & Nightmares",
+         "users_count": 15,
+         "users_read_count": 7
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Kings of Carrion"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "Decades have passed since our world was decimated by the Dredge. Some say it was an act of God. Others believe the devil himself breached the gates of hell and turned the masses into the mindless infected with an appetite for carnage.Those of us who've survived the Calico experiments know the only thing more terrifying than the monsters that seek to ravage what's left of us, are the men who created them. Ones too capable of hiding their true form, and burying their darkest secrets.Somewhere beneath the facility lies the answers, a cure for our suffering. To reach it, we'll have to open the haunting tomb, where man's deadliest mistakes, the most violent mutations, lie trapped within its tunnels, waiting to be set free.Our only hope in surviving them are the very Alphas who were designed to hunt us down. The titans forged by cruelty and pain.Kings of carrion.We taught them to love, and in turn, they vow to protect us. To deliver the cure for humanity's sake. Except this world doesn't give without taking, and any chance of saving us will require the greatest sacrifice of all.SERIES ORDER: Juniper Unraveling (Book 1)Calico Descending (Book 2)Kings of Carrion (Book 3",
+         "featured_series": {
+          "details": "3",
+          "featured": true,
+          "id": 529073,
+          "position": 3.0,
+          "series": {
+           "books_count": 4,
+           "id": 3581,
+           "name": "Juniper Unraveling",
+           "primary_books_count": 4,
+           "slug": "juniper-unraveling"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 3.0,
+         "genres": [
+          "Dystopian",
+          "Fantasy",
+          "Science fiction"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "471174",
+         "image": {
+          "color": "#272b41",
+          "color_name": "Purple",
+          "height": 147,
+          "id": 810597,
+          "url": "https://assets.hardcover.app/edition/30392104/44424606._SX98_.jpg",
+          "width": 98
+         },
+         "isbns": [
+          "1670692183",
+          "9781670692184"
+         ],
+         "lists_count": 4,
+         "moods": [],
+         "pages": 310,
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 1,
+         "release_date": "2019-12-02",
+         "release_year": 2019,
+         "reviews_count": 0,
+         "series_ids": [
+          3581
+         ],
+         "series_names": [
+          "Juniper Unraveling"
+         ],
+         "slug": "kings-of-carrion",
+         "tags": [],
+         "title": "Kings of Carrion",
+         "users_count": 11,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Calico Descending"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Blue",
+         "description": "In a world of suffering and brutality, she's the key to his humanity ...I was fourteen when I was sold to the men in black uniforms. Too young to understand I served a purpose beyond that of the other girls they'd taken.For the greater good.Now, after four years in Calico, I've seen more death and suffering than during my days of surviving out in the Deadlands against the threat of Ragers and famine. I didn't think this world could get any bleaker. Didn't think it could take any more from me than it already had.Not until I finally learned my purpose.That same day, I walked the dark halls in the bowels of this hell, where the suffering is in silence, and ghosts of the dead whisper through the walls. A place where nightmares are real.A place where I met my Champion-the most revered Alpha in S-Block-locked away in his dark cell.For the greater good.He's their weapon, their only line of defense against the mistakes of the past: the mutations that could wipe out all of what's left of us.Me, I'm his whipping girl. His reward for good behavior. And his punishment for acts of defiance.Calico Descending is the follow up book to Juniper Unraveling, a full-length dystopian post apocalyptic romance.SERIES READING ORDER: Juniper Unraveling (Book 1)Calico Descending (Book 2)Kings of Carrion (Book 3",
+         "featured_series": {
+          "details": "2",
+          "featured": true,
+          "id": 529063,
+          "position": 2.0,
+          "series": {
+           "books_count": 4,
+           "id": 3581,
+           "name": "Juniper Unraveling",
+           "primary_books_count": 4,
+           "slug": "juniper-unraveling"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 2.0,
+         "genres": [
+          "Dystopian",
+          "Fantasy",
+          "Science fiction",
+          "Young Adult"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "471173",
+         "image": {
+          "color": "#165fae",
+          "color_name": "Blue",
+          "height": 500,
+          "id": 5033675,
+          "url": "https://assets.hardcover.app/edition/32035968/de88deabb5014a8c8ac077ccfd006f0a101dcfa7.jpeg",
+          "width": 328
+         },
+         "isbns": [
+          "1696526736",
+          "9781696526739"
+         ],
+         "lists_count": 3,
+         "moods": [],
+         "pages": 298,
+         "prompts_count": 0,
+         "rating": 2.5,
+         "ratings_count": 2,
+         "release_date": "2019-10-28",
+         "release_year": 2019,
+         "reviews_count": 0,
+         "series_ids": [
+          3581
+         ],
+         "series_names": [
+          "Juniper Unraveling"
+         ],
+         "slug": "calico-descending",
+         "tags": [],
+         "title": "Calico Descending",
+         "users_count": 11,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Requiem & Reverie"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "From USA Today Bestselling author Keri Lake comes an intense and gritty romantic thriller that'll have you turning the pages well past your bedtime.It takes a killer to catch a killer.And no one understands the motives of ruthless murderer, The Sandman, quite like Rhett Voss. Having spent his childhood in the shadows of the deranged lunatic, he's become an expert on the topic. Killing is in his blood, and as a hitman for hire, Voss maintains a steady diet of carnage, himself.Except lately, it's lost its appeal. Until he's enticed to track down the clever Sandman who has his sights set on Nola Tensley.The stunning single mom is a distraction Voss can't afford, but to catch his elusive kin, he needs to watch the next victim closely. Consequently, stalking her soon becomes a dangerous obsession, turning a friendly game of cat and mouse into more than he bargained for, when someone close to Nola goes missing.Suddenly, it's no longer an old vendetta fueling Voss's need to hunt down his enemy, but new stakes that are sure to mean more bloodshed. Voss knows better than anyone, though: to draw a killer out of hiding, one must have the right bait.And both of them want Nola.",
+         "featured_series": {
+          "details": "2",
+          "featured": true,
+          "id": 529186,
+          "position": 2.0,
+          "series": {
+           "books_count": 2,
+           "id": 17449,
+           "name": "Sandman",
+           "primary_books_count": 1,
+           "slug": "sandman"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 2.0,
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "655574",
+         "image": {
+          "color": "#6a635e",
+          "color_name": "Gray",
+          "height": 147,
+          "id": 2581144,
+          "url": "https://assets.hardcover.app/external_data/59706813/335d8477e817abd82548a58c17ad262e0a71bcb3.jpeg",
+          "width": 98
+         },
+         "isbns": [
+          "1095682644",
+          "9781095682647"
+         ],
+         "lists_count": 2,
+         "moods": [],
+         "pages": 228,
+         "prompts_count": 0,
+         "rating": 4.666666666666667,
+         "ratings_count": 3,
+         "release_date": "2019-04-23",
+         "release_year": 2019,
+         "reviews_count": 2,
+         "series_ids": [
+          17449
+         ],
+         "series_names": [
+          "Sandman"
+         ],
+         "slug": "requiem-reverie",
+         "tags": [],
+         "title": "Requiem & Reverie",
+         "users_count": 10,
+         "users_read_count": 5
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "God of Monsters"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Black",
+         "description": "\"This is a dark apocalyptic romance and if you haven't read this genre yet, Keri will suck you into this world and keep you on the edge of your seat. Even if apocalyptic isn't your cuppa, trust me, this series will make a believer out of you.\" -Dirty Girl Romance Book BlogI've heard stories about the Alphas. Violent soldiers, bred to kill both humans and mutations, whose sole purpose was to balance our survival against the infected.Until they turned on their masters.Held as subjects of the Calico research facility, they were forced to endure the gruesome experiments that transformed them into callous savages with hearts as impenetrable as their defenses. More terrifying than the monsters that decimated our world with disease and famine.In the aftermath of Calico's collapse, many of the Alphas fled, only to be hunted by our own Legion army. And in their absence, the balance has shifted.I thought they no longer existed.Until I met him, the god of monsters.Now I don't believe in the stories anymore.To fall in love with the unyielding heart of an Alpha is said to be impossible.But to fall in love with a god would be a tragedy.SERIES ORDER: Juniper Unraveling (Book 1)Calico Descending (Book 2)Kings of Carrion (Book 3)God of Monsters (Book 4)",
+         "featured_series": {
+          "details": "4",
+          "featured": true,
+          "id": 529085,
+          "position": 4.0,
+          "series": {
+           "books_count": 4,
+           "id": 3581,
+           "name": "Juniper Unraveling",
+           "primary_books_count": 4,
+           "slug": "juniper-unraveling"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 4.0,
+         "genres": [
+          "Dystopian",
+          "Fantasy",
+          "Science fiction"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "471094",
+         "image": {
+          "color": "#45221d",
+          "color_name": "Black",
+          "height": 500,
+          "id": 5033962,
+          "url": "https://assets.hardcover.app/edition/32036142/80f4b8300a2cd06ee4e02cc39ccdda4e94d51bc2.jpeg",
+          "width": 328
+         },
+         "isbns": [
+          "9798686442931"
+         ],
+         "lists_count": 2,
+         "moods": [],
+         "pages": 488,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2020-09-15",
+         "release_year": 2020,
+         "reviews_count": 0,
+         "series_ids": [
+          3581
+         ],
+         "series_names": [
+          "Juniper Unraveling"
+         ],
+         "slug": "god-of-monsters",
+         "tags": [],
+         "title": "God of Monsters",
+         "users_count": 8,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Intrepid"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "From the author of Ricochet and Backfire comes a dark and gritty standalone romance. In the corner house of an empty street, there is a boy inside a box. In that boy, there lives a secret, one so dark, it’s sealed with locks. Nearly ten years have passed since the night I was captured. Tricked and betrayed, I suffered the hours of brutal torment with death’s cold whisper across my skin. And when the nameless faces that haunted my nightmares took everything and everyone I loved, I feared I’d never be free of the darkness. But that's the thing about fear. Over time, it breeds anger, and when anger fills the box, vengeance bleeds out. It's been almost a decade since I escaped their hell, staying in the shadows, hiding my demons, and God help them now that I've tasted retribution and crave more of it. Blood is the price for pain, and I vow to take everything and everyone they love. I’m no longer a frightened boy, but the intrepid vigilante, a ruthless executioner, who will stop at nothing to punish the depraved few that stole my life and walked free. The plan is perfect, except for her. The one woman I'm forbidden to have, whose soothing touch settles my fractured mind. My angel of mercy sent to silence the voices. Yet, not even she can save me from the black void wherein my skeletons lie buried beneath the truth. Because in order to feed my thirst for revenge, I have to destroy the very thing that gives me purpose. Tooth for a tooth, heart for a heart. **Includes a steamy bonus scene featuring Nick and Aubree from Ricochet.",
+         "featured_series": {
+          "collection": false,
+          "details": "3",
+          "featured": true,
+          "id": 363478,
+          "position": 3.0,
+          "series": {
+           "books_count": 4,
+           "id": 90434,
+           "name": "Vigilantes",
+           "primary_books_count": 4,
+           "slug": "vigilantes"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 3.0,
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "1518166",
+         "image": {
+          "color": "#545454",
+          "color_name": "Gray",
+          "height": 149,
+          "id": 3825450,
+          "url": "https://assets.hardcover.app/external_data/61465766/88cce95587cbcc1c861337bc2dea52dd72632a22.jpeg",
+          "width": 98
+         },
+         "isbns": [
+          "1986780570",
+          "9781986780575"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 440,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2018-04-10",
+         "release_year": 2018,
+         "reviews_count": 0,
+         "series_ids": [
+          90434
+         ],
+         "series_names": [
+          "Vigilantes"
+         ],
+         "slug": "intrepid-2018",
+         "tags": [],
+         "title": "Intrepid",
+         "users_count": 6,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Ripple Effect: Episode One"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "From the author of Ricochet and Backfire comes a dark erotic suspense serial ...\n\nEpisode One: Dylan will do anything to escape her current nightmare, even if it means falling into the tangled web of a ruthless killer.\n\nSeries Synopsis:\n\nRipley\n\nThey call me RIP.\nI’m a killer. A murderer. A psychopath.\nIn the eyes of the righteous, I’m a monster, born of sin and depravity.\nI want to protect her, but I’m not a good man.\nI want to love her, but I no longer feel.\nShe gets under my skin, though, and has awakened something inside of me.\nSomething I’d kill for.\nI’m not her savior—not even close. In fact, I’m worse than the hell she’s already suffered.\nI’m her vengeance. Tit for tat, as they say.\nAnd if she’s not careful, I’ll be her ruin.\n\nDylan\n\nFor months, I’ve watched him.\nI’ve fantasized him as my savior, my lover. My ticket out of the hell I’ve lived in for the last six years.\nI never dreamed he’d be my nightmare.\nHad I known what he really is, I’d have never gotten in the car that night, but life is full of cause and effect.\nAnd sometimes the choice on offer isn’t a choice at all.\nIt’s the result of something already in motion, and we’re merely left to survive the ripple effect.\n\n*This is an erotic suspense/erotic romance not recommended for readers under the age of 18 due to graphic violence and sex",
+         "featured_series": {
+          "collection": false,
+          "featured": true,
+          "id": 529256,
+          "series": {
+           "books_count": 6,
+           "id": 176024,
+           "name": "Ripple Effect",
+           "primary_books_count": 4,
+           "slug": "ripple-effect"
+          },
+          "unreleased": false
+         },
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1341157",
+         "image": {
+          "color": "#857374",
+          "color_name": "Purple",
+          "height": 500,
+          "id": 5036748,
+          "url": "https://assets.hardcover.app/editions/31366150/c171ea49-4479-4d42-97ce-1b2d9a34932f.jpg",
+          "width": 318
+         },
+         "isbns": [],
+         "lists_count": 1,
+         "moods": [],
+         "pages": 113,
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 2,
+         "release_date": "2017-02-24",
+         "release_year": 2017,
+         "reviews_count": 1,
+         "series_ids": [
+          176024
+         ],
+         "series_names": [
+          "Ripple Effect"
+         ],
+         "slug": "ripple-effect-episode-one",
+         "subtitle": "Episode One",
+         "tags": [],
+         "title": "Ripple Effect: Episode One",
+         "users_count": 6,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Backfire"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "STANDALONE CONTEMPORARY ROMANCE No matter how unbreakable he may seem, every man has a weakness. A year ago, my home became a bloodstained crime scene. That night marked the beginning of my hell-the same night I was tortured by my enemies and tossed into an underground prison to die. They failed. I survived. Now that I'm free, only one motive burns in my soul: revenge. Lucky for me, they think Jase Hawkins is dead. Maybe I am. I've got nothing but a cold, merciless rage, and Black Betty, the sharp steel blade that never leaves my side. Then she drifts into my life. Lucia wants answers-so much so, she's willing to fall into the darkness where my enemies lie in wait, to kill her for what she knows. Or to take her for the depraved fantasies her body alone can rouse in a man's mind. Me? I want her for the fire in her touch that feeds my addiction, forces me to feel what has become numb, but my appetite for bloodshed runs deeper than flesh. For my own sanity, I've vowed to stay away from her. Because she's my only weakness, an obsession that leaves me craving more-one that could make even the most steadfast plan backfire. **Not recommended for readers under the age of 18. Trigger warning for violence, drug abuse and scenes of rape and torture. BACKFIRE is a spin-off of RICOCHET and can be read as a standalone.",
+         "featured_series": {
+          "collection": false,
+          "details": "2",
+          "featured": true,
+          "id": 239563,
+          "position": 2.0,
+          "series": {
+           "books_count": 4,
+           "id": 90434,
+           "name": "Vigilantes",
+           "primary_books_count": 4,
+           "slug": "vigilantes"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 2.0,
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1243385",
+         "image": {
+          "color": "#dededc",
+          "color_name": "Beige",
+          "height": 500,
+          "id": 5033671,
+          "url": "https://assets.hardcover.app/external_data/442083/0736944cbd25f5d3c071c0f6e57790b34c076001.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "1533358044",
+          "9781533358042"
+         ],
+         "lists_count": 2,
+         "moods": [],
+         "pages": 518,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2016-05-19",
+         "release_year": 2016,
+         "reviews_count": 0,
+         "series_ids": [
+          90434
+         ],
+         "series_names": [
+          "Vigilantes"
+         ],
+         "slug": "backfire-2016",
+         "tags": [],
+         "title": "Backfire",
+         "users_count": 6,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Absolution"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "According to canon law, it is forbidden for a priest to betray the penitent for any reason. Even murder.The consequences? Excommunication.For years, I've listened to your confessions. I know your darkest secrets, and have swallowed your sins in silence. In return, I've offered you forgiveness in His name. But behind the partition that separates us, I'm nothing more than a man who has long questioned his own faith. Your contrition is my invitation: to mete out the kind of justice you pray will never come. I'm neither pious, nor merciful, despite what you see. I'm an imposter, an abomination to all I represent. A quiet executioner who's kept below the radar.Until her.She's seen what I've done. She knows the man beneath the cloth and my every mortal sin. She has witnessed the uncontrollable vices she hopes to use against me in order to get what she covets most.Yet, I know her sins, too. Ones she doesn't bother to confess. The kind, for which, there is no absolution.*The short story first appeared in the Wanted: An Outlaw Anthology. This is the full-sized novel, which includes the conclusion to Damon and Ivy's story.",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1301700",
+         "image": {
+          "color": "#776d6d",
+          "color_name": "Gray",
+          "height": 500,
+          "id": 5033667,
+          "url": "https://assets.hardcover.app/edition/32035966/fe868f5a1965c1aa86c83ea941a0d20e5150b031.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "1688162003",
+          "9781688162006"
+         ],
+         "lists_count": 5,
+         "moods": [],
+         "pages": 368,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2019-08-24",
+         "release_year": 2019,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "absolution-1330bd82-b5d5-4769-9a0d-768c47b0c73a",
+         "tags": [],
+         "title": "Absolution",
+         "users_count": 5,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Soul Avenged"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "Passion is blind in vengeance and love … Ayden’s suburban home was invaded by a pack of Lycans. The brutal attack is the only memory she carries of her former life. Now, one motive burns in her soul: KILL THEM ALL. The Sons of Wrath—a brood of vengeance-dealing warrior demons—band with Ayden to hunt the Lycans on Detroit’s most deadly feeding grounds. Kane Walker should’ve been her easiest kill. Unfortunately, the newly bitten Lycan has something she wants—clues that may finally lay her past to rest. To reach them, she must be willing to submit to the sensual pleasures awakened by his touch. Time is running out. In seven days, Kane will become what Ayden despises most. She can halt his transformation but the antidote requires the ultimate sacrifice. As the beast takes hold, Kane becomes more of a threat. Ayden must choose between her lust for revenge, or surrender to her enemy and discover a horrible truth.",
+         "featured_series": {
+          "details": "1",
+          "featured": true,
+          "id": 529189,
+          "position": 1.0,
+          "series": {
+           "books_count": 5,
+           "id": 4241,
+           "name": "Sons of Wrath",
+           "primary_books_count": 4,
+           "slug": "sons-of-wrath"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Demonology",
+          "Fantasy"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "472860",
+         "image": {
+          "color": "#b89184",
+          "color_name": "Gray",
+          "height": 500,
+          "id": 5036171,
+          "url": "https://assets.hardcover.app/edition/30393839/a6ca86ef0abad05a0316f2d0fbfe46e3745f56ab.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "0984851720",
+          "9780984851720"
+         ],
+         "lists_count": 5,
+         "moods": [],
+         "pages": 516,
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 1,
+         "release_date": "2013-01-16",
+         "release_year": 2013,
+         "reviews_count": 1,
+         "series_ids": [
+          4241
+         ],
+         "series_names": [
+          "Sons of Wrath"
+         ],
+         "slug": "soul-avenged",
+         "tags": [],
+         "title": "Soul Avenged",
+         "users_count": 5,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Soul Resurrected"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "As Wrath’s fiercest son, Logan carries the scars of fifty years spent in the most dreaded prison of the underworld, for a sin he’d kill to keep secret. Enduring decades of gruesome torture has left Logan feared by and detached from others, until a female Alexi’s blood resurrects his soul from death and, with it, the pleasures he’s been denied for so long. Plagued by shame of her own, Calla is drawn to the ruthless demon, Logan, whose insatiable craving for her touch rouses buried passions and, for once, leaves her feeling desired. A dark and dangerous evil has been reawakened, however, and when Calla is drawn too close to its breeding grounds, Logan vows to summon the violence of Wrath in order to keep her safe. First, though, Calla must save him from a past riddled with deceit and corruption … but only if she can accept the chilling consequences of unearthing his vilest skeleton.",
+         "featured_series": {
+          "details": "2",
+          "featured": true,
+          "id": 12026,
+          "position": 2.0,
+          "series": {
+           "books_count": 5,
+           "id": 4241,
+           "name": "Sons of Wrath",
+           "primary_books_count": 4,
+           "slug": "sons-of-wrath"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 2.0,
+         "genres": [
+          "Fiction",
+          "Fantasy"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "472859",
+         "image": {
+          "color": "#aa7467",
+          "color_name": "Gray",
+          "height": 500,
+          "id": 5036176,
+          "url": "https://assets.hardcover.app/edition/30393838/3e826386f443ceac0f739f6e8906bf3783485eb7.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "0984851747",
+          "9780984851744"
+         ],
+         "lists_count": 4,
+         "moods": [],
+         "pages": 554,
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 1,
+         "release_date": "2013-10-01",
+         "release_year": 2013,
+         "reviews_count": 1,
+         "series_ids": [
+          4241
+         ],
+         "series_names": [
+          "Sons of Wrath"
+         ],
+         "slug": "soul-resurrected",
+         "tags": [],
+         "title": "Soul Resurrected",
+         "users_count": 4,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Soul Enslaved"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "Imprisonment in Obsidius. Enslavement to a soul-sucking succubus. A reproductive cycle that’d send a sex fiend running into the arms of celibacy. Given the choice, most demons would opt for death. Gavin, eldest son of Wrath, has been sentenced to all three. When the succubus decides its time to collect, though, he fears his nightmares have only just begun. And Sabelle’s timing couldn’t be worse. With a bad case of uncontrollable lust, thanks to his Savidon, the last thing Gavin wants is a vengeful succubus stoking his darkest desires, but debts must be paid—he just didn’t bank on enjoying his punishment so much. Because the swinging bachelor may have found his perfect mate in the sexy seductress. However, just as things seem to be looking up, past sins resurface, plunging the two into a deadly game of power and deception. As their worst fears merge into one unexpected threat, Gavin is determined to protect Sabelle and win her freedom. At any cost.",
+         "featured_series": {
+          "details": "3",
+          "featured": true,
+          "id": 11785,
+          "position": 3.0,
+          "series": {
+           "books_count": 5,
+           "id": 4241,
+           "name": "Sons of Wrath",
+           "primary_books_count": 4,
+           "slug": "sons-of-wrath"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 3.0,
+         "genres": [
+          "Fantasy"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "472599",
+         "image": {
+          "color": "#9b766a",
+          "color_name": "Gray",
+          "height": 150,
+          "id": 2453770,
+          "url": "https://assets.hardcover.app/external_data/59495706/10b02d8d60453f429080926a339a1d69b1f84b6d.jpeg",
+          "width": 98
+         },
+         "isbns": [],
+         "lists_count": 6,
+         "moods": [],
+         "pages": 586,
+         "prompts_count": 0,
+         "rating": 5.0,
+         "ratings_count": 1,
+         "release_date": "2014-12-02",
+         "release_year": 2014,
+         "reviews_count": 1,
+         "series_ids": [
+          4241
+         ],
+         "series_names": [
+          "Sons of Wrath"
+         ],
+         "slug": "soul-enslaved",
+         "tags": [],
+         "title": "Soul Enslaved",
+         "users_count": 4,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 1,
+         "alternative_titles": [
+          "Nocticadia"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "A dark, atmospheric tale of deadly secrets and forbidden love.\r\n\r\n\r\nMortui vivos docent.\r\nThe dead teach the living.\r\n\r\nAfter watching my mother succumb to a mysterious illness, I promised myself two things. I’d find the cure for what ravaged her. And leave the godforsaken city where she abandoned me.\r\n\r\nFour years later, I receive an acceptance letter from Dracadia University, one of the oldest, most prestigious schools in the country. Nestled on a secluded island off the coast of Maine, it’s rumored to be haunted by the souls of the mental patients exiled there centuries before. Those whose bones are said to make up the island’s white sandy shores.\r\n\r\nAnd restless ghosts aren’t even its most daunting peculiarity.\r\n\r\nDevryck Bramwell, known on campus as Doctor Death, is a brilliant pathologist in charge of the midnight lab. He’s also my devastatingly handsome professor, who seems to loathe tenacious first-years, like me. Except, his dark and enigmatic gaze tells me all the ways he’d devour me if given the chance, and his stolen kisses burn my lips with forbidden jealousy.\r\n\r\nI crave his authority.\r\nHe aches for redemption.\r\nTogether, we’re toxic. Delicious fodder for the prying eyes hellbent on exhuming the rotted skeletons of our pasts.\r\n\r\nFor the dead have much to teach, and it’s only a matter of time before Dracadia’s most depraved secret is resurrected.\r\n\r\nNocticadia is a standalone dark academia gothic romance.",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 894521,
+          "position": 1.0,
+          "series": {
+           "books_count": 2,
+           "id": 151238,
+           "name": "Nocticadia",
+           "primary_books_count": 1,
+           "slug": "nocticadia"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Romance"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2972651",
+         "image": {
+          "color": "#5e5957",
+          "color_name": "Gray",
+          "height": 1500,
+          "id": 7956885,
+          "url": "https://assets.hardcover.app/external_data/4284832/96397b74bd56c5a57fff14e39c3f36f4a2f0ae85.jpeg",
+          "width": 977
+         },
+         "isbns": [
+          "1911746294",
+          "9781911746294"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "pages": 608,
+         "prompts_count": 0,
+         "rating": 5.0,
+         "ratings_count": 1,
+         "release_date": "2023-04-25",
+         "release_year": 2023,
+         "reviews_count": 0,
+         "series_ids": [
+          151238
+         ],
+         "series_names": [
+          "Nocticadia"
+         ],
+         "slug": "nocticadia-2023",
+         "tags": [],
+         "title": "Nocticadia",
+         "users_count": 3,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690498,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "Keri Lake",
+       "per_page": 25,
+       "q": "Keri Lake"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 5
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,364 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "La teoría del amor Ali Hazelwood",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 1,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 540,
+         "alternative_titles": [
+          "Amor, teoricamente",
+          "Love, Theoretically",
+          "Любов на теория",
+          "אהבה בתאוריה",
+          "Amor, Teoricamente",
+          "Teoria iubirii",
+          "La teoría del amor",
+          "Ljubezen, teoretično",
+          "Love, theoretically",
+          "Aşk, Teorik Olarak",
+          "A Teoria do Amor",
+          "Love Theoretically",
+          "Love, theoretically. La fisica dell'amore"
+         ],
+         "author_names": [
+          "Ali Hazelwood"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Sexual content",
+          "misogyny",
+          "sexism",
+          "Emotional abuse",
+          "Toxic relationship",
+          "Medical content",
+          "Grief",
+          "Death of parent",
+          "gaslighting",
+          "Chronic illness"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234021,
+            "image": {
+             "color": "#532208",
+             "color_name": "Brown",
+             "height": 301,
+             "id": 3377845,
+             "url": "https://assets.hardcover.app/author/234021/781489997128571.jpg",
+             "width": 301
+            },
+            "name": "Ali Hazelwood",
+            "slug": "ali-hazelwood"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Orange",
+         "description": "The many lives of theoretical physicist Elsie Hannaway have finally caught up with her. By day, she’s an adjunct professor, toiling away at grading labs and teaching thermodynamics in the hopes of landing tenure. By other day, Elsie makes up for her non-existent paycheck by offering her services as a fake girlfriend, tapping into her expertly honed people-pleasing skills to embody whichever version of herself the client needs.\n \nHonestly, it’s a pretty sweet gig—until her carefully constructed Elsie-verse comes crashing down. Because Jack Smith, the annoyingly attractive and arrogant older brother of her favorite client, turns out to be the cold-hearted experimental physicist who ruined her mentor’s career and undermined the reputation of theorists everywhere. And he’s the same Jack Smith who rules over the physics department at MIT, standing right between Elsie and her dream job.\n \nElsie is prepared for an all-out war of scholarly sabotage but…those long, penetrating looks? Not having to be anything other than her true self when she’s with him? Will falling into an experimentalist’s orbit finally tempt her to put her most guarded theories on love into practice?\n\n",
+         "featured_series": {},
+         "genres": [
+          "Romance",
+          "College teachers",
+          "Contemporary",
+          "Romance fiction"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "590812",
+         "image": {
+          "color": "#ec6e0b",
+          "color_name": "Orange",
+          "height": 766,
+          "id": 1611295,
+          "url": "https://assets.hardcover.app/editions/30580545/8516049989709620-61326735.jpg",
+          "width": 500
+         },
+         "isbns": [
+          "6555655259",
+          "9786555655254",
+          "1408725797",
+          "9781408725795",
+          "9542730691",
+          "9789542730699",
+          "9657831326",
+          "9789657831328",
+          "6555658096",
+          "9786555658095",
+          "0593684788",
+          "9780593684788",
+          "6303190677",
+          "9786303190679",
+          "6075742891",
+          "9786075742892",
+          "2381229892",
+          "9782381229898",
+          "8419822191",
+          "9788419822192",
+          "0593739175",
+          "9780593739174",
+          "1638088446",
+          "9781638088448",
+          "238122954X",
+          "9782381229546",
+          "6555655267",
+          "9786555655261",
+          "9610056598",
+          "9789610056591",
+          "0593336860",
+          "9780593336861",
+          "140872944X",
+          "9781408729441",
+          "3841231624",
+          "9783841231628",
+          "6256755014",
+          "9786256755017",
+          "9899150053",
+          "9789899150058",
+          "1408725800",
+          "9781408725801",
+          "8892745409",
+          "9788892745407",
+          "8418945702",
+          "9788418945700",
+          "3352009953",
+          "9783352009952",
+          "0593638859",
+          "9780593638859",
+          "0593641299",
+          "9780593641293",
+          "0593336879",
+          "9780593336878"
+         ],
+         "lists_count": 619,
+         "moods": [
+          "funny",
+          "lighthearted",
+          "emotional",
+          "hopeful",
+          "relaxing",
+          "inspiring",
+          "reflective",
+          "informative",
+          "challenging",
+          "tense"
+         ],
+         "pages": 389,
+         "prompts_count": 2,
+         "rating": 4.100935828877005,
+         "ratings_count": 748,
+         "release_date": "2023-06-13",
+         "release_year": 2023,
+         "reviews_count": 133,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "love-theoretically",
+         "tags": [
+          "Loveable Characters",
+          "Strong Character Development",
+          "Character driven",
+          "Not Diverse Characters",
+          "Diverse Characters",
+          "A mix driven",
+          "Unloveable Characters",
+          "Weak Character Development",
+          "Childfree",
+          "2023 Release; 2020s; Modern Discovery; Goodreads 2020-2025 Collection; Romance"
+         ],
+         "title": "Love, Theoretically",
+         "users_count": 1601,
+         "users_read_count": 967
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Amor"
+           ],
+           "snippet": "<mark>Amor</mark>, teoricamente"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Love, Theoretically"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Любов на теория"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "אהבה בתאוריה"
+          },
+          {
+           "matched_tokens": [
+            "Amor"
+           ],
+           "snippet": "<mark>Amor</mark>, Teoricamente"
+          },
+          {
+           "matched_tokens": [
+            "Teoria"
+           ],
+           "snippet": "<mark>Teoria</mark> iubirii"
+          },
+          {
+           "matched_tokens": [
+            "La",
+            "teoría",
+            "del",
+            "amor"
+           ],
+           "snippet": "<mark>La</mark> <mark>teoría</mark> <mark>del</mark> <mark>amor</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Ljubezen, teoretično"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Love, theoretically"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Aşk, Teorik Olarak"
+          },
+          {
+           "matched_tokens": [
+            "Teoria",
+            "Amor"
+           ],
+           "snippet": "A <mark>Teoria</mark> do <mark>Amor</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Love Theoretically"
+          },
+          {
+           "matched_tokens": [
+            "La"
+           ],
+           "snippet": "Love, theoretically. <mark>La</mark> fisica dell'amore"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Ali",
+            "Hazelwood"
+           ],
+           "snippet": "<mark>Ali</mark> <mark>Hazelwood</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "alternative_titles",
+          "indices": [
+           6,
+           10,
+           0,
+           4,
+           5
+          ],
+          "matched_tokens": [
+           [
+            "La",
+            "teoría",
+            "del",
+            "amor"
+           ],
+           [
+            "Teoria",
+            "Amor"
+           ],
+           [
+            "Amor"
+           ],
+           [
+            "Amor"
+           ],
+           [
+            "Teoria"
+           ]
+          ],
+          "snippets": [
+           "<mark>La</mark> <mark>teoría</mark> <mark>del</mark> <mark>amor</mark>",
+           "A <mark>Teoria</mark> do <mark>Amor</mark>",
+           "<mark>Amor</mark>, teoricamente",
+           "<mark>Amor</mark>, Teoricamente",
+           "<mark>Teoria</mark> iubirii"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Ali",
+            "Hazelwood"
+           ]
+          ],
+          "snippets": [
+           "<mark>Ali</mark> <mark>Hazelwood</mark>"
+          ]
+         }
+        ],
+        "text_match": 3467815672200298506,
+        "text_match_info": {
+         "best_field_score": "4419510927616",
+         "best_field_weight": 1,
+         "fields_matched": 2,
+         "num_tokens_dropped": 0,
+         "score": "3467815672200298506",
+         "tokens_matched": 6,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690497,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "La teoría del amor Ali Hazelwood",
+       "per_page": 5,
+       "q": "La teoría del amor Ali Hazelwood"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 3
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

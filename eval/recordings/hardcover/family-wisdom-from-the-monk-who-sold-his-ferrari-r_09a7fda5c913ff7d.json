@@ -1,0 +1,472 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "Family Wisdom From The Monk Who Sold His Ferrari Robin Sharma",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 2,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 1,
+         "alternative_titles": [
+          "Family Wisdom from the Monk Who Sold His Ferrari"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "featured_series": {
+          "collection": false,
+          "featured": true,
+          "id": 109227,
+          "series": {
+           "books_count": 17,
+           "id": 45846,
+           "name": "The Monk Who Sold His Ferrari",
+           "primary_books_count": 15,
+           "slug": "the-monk-who-sold-his-ferrari"
+          },
+          "unreleased": false
+         },
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "764578",
+         "image": {},
+         "isbns": [
+          "1401900143",
+          "9781401900144"
+         ],
+         "lists_count": 4,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 2.5,
+         "ratings_count": 1,
+         "release_date": "2000-01-01",
+         "release_year": 2000,
+         "reviews_count": 0,
+         "series_ids": [
+          45846
+         ],
+         "series_names": [
+          "The Monk Who Sold His Ferrari"
+         ],
+         "slug": "family-wisdom-from-the-monk-who-sold-his-ferrari",
+         "tags": [],
+         "title": "Family Wisdom from the Monk Who Sold His Ferrari",
+         "users_count": 6,
+         "users_read_count": 3
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Family",
+            "Wisdom",
+            "from",
+            "the",
+            "Monk",
+            "Who",
+            "Sold",
+            "His",
+            "Ferrari"
+           ],
+           "snippet": "<mark>Family</mark> <mark>Wisdom</mark> <mark>from</mark> <mark>the</mark> <mark>Monk</mark> <mark>Who</mark> <mark>Sold</mark> <mark>His</mark> <mark>Ferrari</mark>"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ],
+         "series_names": [
+          {
+           "matched_tokens": [
+            "The",
+            "Monk",
+            "Who",
+            "Sold",
+            "His",
+            "Ferrari"
+           ],
+           "snippet": "<mark>The</mark> <mark>Monk</mark> <mark>Who</mark> <mark>Sold</mark> <mark>His</mark> <mark>Ferrari</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Family",
+           "Wisdom",
+           "from",
+           "the",
+           "Monk",
+           "Who",
+           "Sold",
+           "His",
+           "Ferrari"
+          ],
+          "snippet": "<mark>Family</mark> <mark>Wisdom</mark> <mark>from</mark> <mark>the</mark> <mark>Monk</mark> <mark>Who</mark> <mark>Sold</mark> <mark>His</mark> <mark>Ferrari</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Family",
+           "Wisdom",
+           "from",
+           "the",
+           "Monk",
+           "Who",
+           "Sold",
+           "His",
+           "Ferrari"
+          ],
+          "snippet": "<mark>Family</mark> <mark>Wisdom</mark> <mark>from</mark> <mark>the</mark> <mark>Monk</mark> <mark>Who</mark> <mark>Sold</mark> <mark>His</mark> <mark>Ferrari</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Family",
+            "Wisdom",
+            "from",
+            "the",
+            "Monk",
+            "Who",
+            "Sold",
+            "His",
+            "Ferrari"
+           ]
+          ],
+          "snippets": [
+           "<mark>Family</mark> <mark>Wisdom</mark> <mark>from</mark> <mark>the</mark> <mark>Monk</mark> <mark>Who</mark> <mark>Sold</mark> <mark>His</mark> <mark>Ferrari</mark>"
+          ]
+         },
+         {
+          "field": "series_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "The",
+            "Monk",
+            "Who",
+            "Sold",
+            "His",
+            "Ferrari"
+           ]
+          ],
+          "snippets": [
+           "<mark>The</mark> <mark>Monk</mark> <mark>Who</mark> <mark>Sold</mark> <mark>His</mark> <mark>Ferrari</mark>"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 6361422412579864620,
+        "text_match_info": {
+         "best_field_score": "9938543575296",
+         "best_field_weight": 5,
+         "fields_matched": 4,
+         "num_tokens_dropped": 0,
+         "score": "6361422412579864620",
+         "tokens_matched": 11,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Family Wisdom From The Monk Who Sold His Ferrari",
+          "Family Wisdom from the Monk Who Sold His Ferrari"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Green",
+         "description": "In the pages of this remarkable book, acclaimed author of the worldwide publishing sensation The Monk Who Sold His Ferrari and internationally renowned leadership guru Robin Sharma reveals a simple yet strikingly effective system that shows you how to liberate that natural leadership potential of your child while creating a richer, more rewarding life for yourself in the process. With profound insight and heartfelt enthusiasm, Robin Sharma teaches you The 5 Masteries Of The Family Leader as well as practical lessons to help you: — Unlock the best talents and highest abilities of your child — Deepen the relationships between you and those you love — Inspire your children to be strong of character and wise of mind — Teach your kids how to dream big dreams and find true success — Bring balance back into your life and live with greater simplicity, joy and peace — Get back to what is most important in life and enjoy its gifts",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "831972",
+         "image": {
+          "color": "#29820f",
+          "color_name": "Green",
+          "height": 197,
+          "id": 1153567,
+          "url": "https://assets.hardcover.app/external_data/59984494/8530487d3e8e61cdac1e44da75bdcd40b5251678.jpeg",
+          "width": 128
+         },
+         "isbns": [
+          "8179922308",
+          "9788179922309",
+          "0007549644",
+          "9780007549641"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 216,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2005-05-15",
+         "release_year": 2005,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "family-wisdom-from-the-monk-who-sold-his-ferrari-2005",
+         "tags": [],
+         "title": "Family Wisdom From The Monk Who Sold His Ferrari",
+         "users_count": 0,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Family",
+            "Wisdom",
+            "From",
+            "The",
+            "Monk",
+            "Who",
+            "Sold",
+            "His",
+            "Ferrari"
+           ],
+           "snippet": "<mark>Family</mark> <mark>Wisdom</mark> <mark>From</mark> <mark>The</mark> <mark>Monk</mark> <mark>Who</mark> <mark>Sold</mark> <mark>His</mark> <mark>Ferrari</mark>"
+          },
+          {
+           "matched_tokens": [
+            "Family",
+            "Wisdom",
+            "from",
+            "the",
+            "Monk",
+            "Who",
+            "Sold",
+            "His",
+            "Ferrari"
+           ],
+           "snippet": "<mark>Family</mark> <mark>Wisdom</mark> <mark>from</mark> <mark>the</mark> <mark>Monk</mark> <mark>Who</mark> <mark>Sold</mark> <mark>His</mark> <mark>Ferrari</mark>"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Family",
+           "Wisdom",
+           "From",
+           "The",
+           "Monk",
+           "Who",
+           "Sold",
+           "His",
+           "Ferrari"
+          ],
+          "snippet": "<mark>Family</mark> <mark>Wisdom</mark> <mark>From</mark> <mark>The</mark> <mark>Monk</mark> <mark>Who</mark> <mark>Sold</mark> <mark>His</mark> <mark>Ferrari</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Family",
+           "Wisdom",
+           "From",
+           "The",
+           "Monk",
+           "Who",
+           "Sold",
+           "His",
+           "Ferrari"
+          ],
+          "snippet": "<mark>Family</mark> <mark>Wisdom</mark> <mark>From</mark> <mark>The</mark> <mark>Monk</mark> <mark>Who</mark> <mark>Sold</mark> <mark>His</mark> <mark>Ferrari</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0,
+           1
+          ],
+          "matched_tokens": [
+           [
+            "Family",
+            "Wisdom",
+            "From",
+            "The",
+            "Monk",
+            "Who",
+            "Sold",
+            "His",
+            "Ferrari"
+           ],
+           [
+            "Family",
+            "Wisdom",
+            "from",
+            "the",
+            "Monk",
+            "Who",
+            "Sold",
+            "His",
+            "Ferrari"
+           ]
+          ],
+          "snippets": [
+           "<mark>Family</mark> <mark>Wisdom</mark> <mark>From</mark> <mark>The</mark> <mark>Monk</mark> <mark>Who</mark> <mark>Sold</mark> <mark>His</mark> <mark>Ferrari</mark>",
+           "<mark>Family</mark> <mark>Wisdom</mark> <mark>from</mark> <mark>the</mark> <mark>Monk</mark> <mark>Who</mark> <mark>Sold</mark> <mark>His</mark> <mark>Ferrari</mark>"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 6361422412579864619,
+        "text_match_info": {
+         "best_field_score": "9938543575296",
+         "best_field_weight": 5,
+         "fields_matched": 3,
+         "num_tokens_dropped": 0,
+         "score": "6361422412579864619",
+         "tokens_matched": 11,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690495,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "Family Wisdom From The Monk Who Sold His Ferrari Robin Sharma",
+       "per_page": 5,
+       "q": "Family Wisdom From The Monk Who Sold His Ferrari Robin Sharma"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 15
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

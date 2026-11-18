@@ -1,0 +1,4783 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": "author_names",
+    "perPage": 25,
+    "query": "Freya North",
+    "sort": "users_count:desc",
+    "typos": "0",
+    "weights": "1"
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 25,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 6,
+         "alternative_titles": [
+          "Pillow talk",
+          "Pillow Talk"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Pink",
+         "description": "Petra Flint is a talented jeweller, crafting beautiful pieces intended to delight and enchant. But she has a troubled past which manifests itself in frequent sleepwalking. She'd love stability, but because of past experiences and the bad example set by her parents, she's understandably cautious. In fact, she doubts true love exists.",
+         "featured_series": {},
+         "genres": [
+          "Romance",
+          "Dating (Social customs)"
+         ],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "60440",
+         "image": {
+          "color": "#e2ddea",
+          "color_name": "Pink",
+          "height": 500,
+          "id": 3005713,
+          "url": "https://assets.hardcover.app/edition/31462270/7960db138207e4df135177c9b3763ea6bfdd1d76.jpeg",
+          "width": 329
+         },
+         "isbns": [
+          "1405619139",
+          "9781405619134",
+          "0007245912",
+          "9780007245918",
+          "0007245920",
+          "9780007245925",
+          "0007261020",
+          "9780007261024",
+          "1402254474",
+          "9781402254475"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "pages": 23,
+         "prompts_count": 0,
+         "rating": 2.916666666666667,
+         "ratings_count": 6,
+         "release_date": "1983-08-01",
+         "release_year": 1983,
+         "reviews_count": 1,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "pillow-talk",
+         "tags": [],
+         "title": "Pillow Talk",
+         "users_count": 10,
+         "users_read_count": 8
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Little Wing"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Blue",
+         "description": "The story of two families over three generations. A novel about resilience, forgiveness and the true meaning of family, about finding one's place in the world and discovering how we all belong somewhere and to someone.",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "864656",
+         "image": {
+          "color": "#0155a2",
+          "color_name": "Blue",
+          "height": 150,
+          "id": 2631909,
+          "url": "https://assets.hardcover.app/external_data/60873312/561758ae5006e0a03f2eee2a845d282dbb45bc20.jpeg",
+          "width": 98
+         },
+         "isbns": [
+          "1802791434",
+          "9781802791433",
+          "1787397629",
+          "9781787397606"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "pages": 400,
+         "prompts_count": 0,
+         "rating": 4.3,
+         "ratings_count": 5,
+         "release_date": "2022-02-01",
+         "release_year": 2022,
+         "reviews_count": 1,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "little-wing-2022",
+         "tags": [],
+         "title": "Little Wing",
+         "users_count": 9,
+         "users_read_count": 5
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "The Turning Point",
+          "The turning point"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "Everyone deserves a new beginning. But sometimes fate isn't on your side...Over one short weekend, when Canadian musician Scott Emerson and British children's author Frankie Shaw meet by chance, a profound connection is made. Their homes are thousands of miles apart: Frankie and her children live by the coast of North Norfolk while Scott's roots lie deep in the mountains of British Columbia. Against all advice, they decide to see where this might go. Over oceans and time zones, they make sacrifices and take risks, discovering along the way new truths about love and family. For the first time in a long while, it seems life could be very good. But fate has a tragic twist in store, one that could destroy all that was hoped for. Poignant, engrossing and moving, The Turning Point is a novel about the importance of seizing happiness and trusting that love will always find a way.",
+         "featured_series": {},
+         "genres": [
+          "Romance"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "92464",
+         "image": {
+          "color": "#e8d3bc",
+          "color_name": "Beige",
+          "height": 500,
+          "id": 7510178,
+          "url": "https://assets.hardcover.app/edition/425689/1f2f63a3dd1796157ef0e8c8baf5c76872262d81.jpeg",
+          "width": 330
+         },
+         "isbns": [
+          "0008163294",
+          "9780008163297",
+          "000746231X",
+          "9780007462315",
+          "0007569556",
+          "9780007569557",
+          "1510014683",
+          "9781510014688"
+         ],
+         "lists_count": 2,
+         "moods": [],
+         "pages": 474,
+         "prompts_count": 0,
+         "rating": 3.75,
+         "ratings_count": 4,
+         "release_date": "2015-06-04",
+         "release_year": 2015,
+         "reviews_count": 1,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-turning-point",
+         "tags": [],
+         "title": "The Turning Point",
+         "users_count": 9,
+         "users_read_count": 5
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "The Book Lovers' Appreciation Society"
+         ],
+         "author_names": [
+          "Cecelia Ahern",
+          "Maeve Binchy",
+          "Mavis Cheek",
+          "Rowan Coleman",
+          "Barbara Erskine",
+          "Jane Fallon",
+          "Katie Fforde",
+          "Anne Fine",
+          "Nicci French",
+          "Philippa Gregory",
+          "Tessa Hadley",
+          "Victoria Hislop",
+          "Wendy  Holden",
+          "Douglas Kennedy",
+          "Sophie Kinsella",
+          "Deborah Lawrenson",
+          "Kathy Lette",
+          "Sarah-Kate Lynch",
+          "Alexander McCall Smith",
+          "Mark Mills",
+          "Santa Montefiore",
+          "Jane Moore",
+          "Kate Mosse",
+          "Jojo Moyes",
+          "Elizabeth Noble",
+          "Freya North",
+          "Hazel Osmond",
+          "Adele Parks",
+          "Anna Ralph",
+          "Jenny Steel",
+          "Rosie Thomas",
+          "Adriana Trigiani",
+          "Joanna Trollope",
+          "Jane Elizabeth Varley",
+          "Geri Halliwell"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author",
+          "Introduction"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 206684,
+            "image": {
+             "color": "#a27867",
+             "color_name": "Gray",
+             "height": 466,
+             "id": 32073,
+             "url": "https://assets.hardcover.app/authors/87299/7252017-L.jpg",
+             "width": 260
+            },
+            "name": "Cecelia Ahern",
+            "slug": "cecelia-ahern"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 206124,
+            "image": {
+             "color": "#814725",
+             "color_name": "Brown",
+             "height": 500,
+             "id": 34493,
+             "url": "https://assets.hardcover.app/authors/184805/7121351-L.jpg",
+             "width": 364
+            },
+            "name": "Maeve Binchy",
+            "slug": "maeve-binchy-662ee258-e1d9-4355-a79e-94f67a643714"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 118435,
+            "image": {},
+            "name": "Mavis Cheek",
+            "slug": "mavis-cheek"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 175413,
+            "image": {
+             "color": "#b2aeaa",
+             "color_name": "Silver",
+             "height": 320,
+             "id": 8041936,
+             "url": "https://assets.hardcover.app/author/175413/bfe568593fd39c743c1242b4da856097ad6e3075.png",
+             "width": 320
+            },
+            "name": "Rowan Coleman",
+            "slug": "rowan-coleman"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 88060,
+            "image": {},
+            "name": "Barbara Erskine",
+            "slug": "barbara-erskine"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 155459,
+            "image": {},
+            "name": "Jane Fallon",
+            "slug": "jane-fallon-7a826819-e6e1-4cbc-8e7f-0ae6aeb8d89d"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 212858,
+            "image": {},
+            "name": "Katie Fforde",
+            "slug": "katie-fforde-68002788-966b-4c62-8d91-e9bbb7007de5"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 197980,
+            "image": {
+             "color": "#0f2996",
+             "color_name": "Blue",
+             "height": 500,
+             "id": 34544,
+             "url": "https://assets.hardcover.app/authors/186342/10510287-L.jpg",
+             "width": 493
+            },
+            "name": "Anne Fine",
+            "slug": "anne-fine-2fa92ae7-33e2-45f5-baa4-a8445ef37442"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 79363,
+            "image": {},
+            "name": "Nicci French",
+            "slug": "nicci-french"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 125672,
+            "image": {
+             "color": "#86775a",
+             "color_name": "Gray",
+             "height": 1707,
+             "id": 6074581,
+             "url": "https://assets.hardcover.app/author/125672/09a3a9fa-57fa-4d56-9210-bb16db1debd0.jpg",
+             "width": 2560
+            },
+            "name": "Philippa Gregory",
+            "slug": "philippa-gregory"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 100250,
+            "image": {},
+            "name": "Tessa Hadley",
+            "slug": "tessa-hadley-5246f38d-6efb-46b1-b22c-376df5d24d21"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 102577,
+            "image": {},
+            "name": "Victoria Hislop",
+            "slug": "victoria-hislop"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 309658,
+            "image": {},
+            "name": "Wendy  Holden",
+            "slug": "wendy-holden-c42f38fc-3eff-4bdf-9b50-6e84a37e6d43"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 93177,
+            "image": {},
+            "name": "Douglas Kennedy",
+            "slug": "douglas-kennedy"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 171291,
+            "image": {
+             "color": "#575455",
+             "color_name": "Purple",
+             "height": 259,
+             "id": 6089521,
+             "url": "https://assets.hardcover.app/author/171291/b65b9795-bbde-4300-a99a-e832ca5c8e38.jpeg",
+             "width": 194
+            },
+            "name": "Sophie Kinsella",
+            "slug": "sophie-kinsella"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 211688,
+            "image": {},
+            "name": "Deborah Lawrenson",
+            "slug": "deborah-lawrenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 203088,
+            "image": {},
+            "name": "Kathy Lette",
+            "slug": "kathy-lette"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 109230,
+            "image": {},
+            "name": "Sarah-Kate Lynch",
+            "slug": "sarah-kate-lynch"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 134168,
+            "image": {
+             "color": "#c5c9d2",
+             "color_name": "Pink",
+             "height": 500,
+             "id": 33254,
+             "url": "https://assets.hardcover.app/authors/134168/7321013-L.jpg",
+             "width": 426
+            },
+            "name": "Alexander McCall Smith",
+            "slug": "alexander-mccall-smith"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 198257,
+            "image": {},
+            "name": "Mark Mills",
+            "slug": "mark-mills"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 173469,
+            "image": {
+             "color": "#ae8261",
+             "color_name": "Gray",
+             "height": 300,
+             "id": 8180396,
+             "url": "https://assets.hardcover.app/author/173469/36764e8e-b4d3-41ee-ae80-186f5620df27.jpg",
+             "width": 300
+            },
+            "name": "Santa Montefiore",
+            "slug": "santa-montefiore-8b8bee8b-ac22-4274-8521-73d7db2c4377"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 346661,
+            "image": {},
+            "name": "Jane Moore",
+            "slug": "jane-moore"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 148209,
+            "image": {
+             "color": "#601d12",
+             "color_name": "Brown",
+             "height": 277,
+             "id": 33614,
+             "url": "https://assets.hardcover.app/authors/148209/9083771-L.jpg",
+             "width": 220
+            },
+            "name": "Kate Mosse",
+            "slug": "kate-mosse"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 236588,
+            "image": {
+             "color": "#b88975",
+             "color_name": "Gray",
+             "height": 299,
+             "id": 33679,
+             "url": "https://assets.hardcover.app/authors/150958/7253123-L.jpg",
+             "width": 224
+            },
+            "name": "Jojo Moyes",
+            "slug": "jojo-moyes-5bfb8743-ea31-4ddd-b0e5-466c476df85e"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 192926,
+            "image": {},
+            "name": "Elizabeth Noble",
+            "slug": "elizabeth-noble"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 83131,
+            "image": {},
+            "name": "Hazel Osmond",
+            "slug": "hazel-osmond"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 92013,
+            "image": {},
+            "name": "Adele Parks",
+            "slug": "adele-parks"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 512315,
+            "image": {},
+            "name": "Anna Ralph",
+            "slug": "anna-ralph"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 644228,
+            "image": {},
+            "name": "Jenny Steel",
+            "slug": "jenny-steel"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 206025,
+            "image": {},
+            "name": "Rosie Thomas",
+            "slug": "rosie-thomas"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 223399,
+            "image": {},
+            "name": "Adriana Trigiani",
+            "slug": "adriana-trigiani"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 205694,
+            "image": {},
+            "name": "Joanna Trollope",
+            "slug": "joanna-trollope-8a53d1b5-9489-4ea7-bab1-7c3bba0637d0"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 644229,
+            "image": {},
+            "name": "Jane Elizabeth Varley",
+            "slug": "jane-elizabeth-varley"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 601092,
+            "image": {},
+            "name": "Geri Halliwell",
+            "slug": "geri-halliwell"
+           },
+           "contribution": "Introduction",
+           "contributor_role_blurb": "An opening section that prepares readers for a work.",
+           "contributor_role_id": 147,
+           "contributor_role_name": "Introduction",
+           "primary": false
+          }
+         ],
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1087331",
+         "image": {},
+         "isbns": [
+          "1409117375",
+          "9781409117377"
+         ],
+         "lists_count": 3,
+         "moods": [],
+         "pages": 410,
+         "prompts_count": 0,
+         "rating": 3.0,
+         "ratings_count": 1,
+         "release_date": "2009-01-01",
+         "release_year": 2009,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-book-lovers-appreciation-society",
+         "tags": [],
+         "title": "The Book Lovers' Appreciation Society",
+         "users_count": 7,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [],
+           "snippet": "Cecelia Ahern"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Maeve Binchy"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Mavis Cheek"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Rowan Coleman"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Barbara Erskine"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Jane Fallon"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Katie Fforde"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Anne Fine"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Nicci French"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Philippa Gregory"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Tessa Hadley"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Victoria Hislop"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Wendy  Holden"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Douglas Kennedy"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Sophie Kinsella"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Deborah Lawrenson"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Kathy Lette"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Sarah-Kate Lynch"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Alexander McCall Smith"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Mark Mills"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Santa Montefiore"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Jane Moore"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Kate Mosse"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Jojo Moyes"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Elizabeth Noble"
+          },
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Hazel Osmond"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Adele Parks"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Anna Ralph"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Jenny Steel"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Rosie Thomas"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Adriana Trigiani"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Joanna Trollope"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Jane Elizabeth Varley"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Geri Halliwell"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           25
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 3,
+         "alternative_titles": [
+          "Secrets"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Pink",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "863273",
+         "image": {
+          "color": "#f79eb3",
+          "color_name": "Pink",
+          "height": 149,
+          "id": 2649920,
+          "url": "https://assets.hardcover.app/external_data/60887594/30464ea2e3a854550ce09775c3c061a1ad142a26.jpeg",
+          "width": 98
+         },
+         "isbns": [],
+         "lists_count": 1,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 3.125,
+         "ratings_count": 4,
+         "reviews_count": 3,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "secrets-c06dfd6b-f295-41cb-b25d-839dd94ab823",
+         "tags": [],
+         "title": "Secrets",
+         "users_count": 6,
+         "users_read_count": 5
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Chloe",
+          "CHLOE"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Pink",
+         "description": "Chloe's beloved godmother dies, leaving her a letter and a map of Britain together with the suggestion that she leaves her job and her boyfriend to embark upon an adventure - a year spent travelling around the four countries of the United Kingdom.",
+         "featured_series": {},
+         "genres": [
+          "Travel"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1199309",
+         "image": {
+          "color": "#acabad",
+          "color_name": "Pink",
+          "height": 800,
+          "id": 7928547,
+          "url": "https://assets.hardcover.app/external_data/4255272/463783e72bed0aed70d229750ade8f741a4cdb33.jpeg",
+          "width": 496
+         },
+         "isbns": [
+          "0099280868",
+          "9780099280866",
+          "0434003964",
+          "9780434003969"
+         ],
+         "lists_count": 2,
+         "moods": [],
+         "pages": 416,
+         "prompts_count": 0,
+         "rating": 2.5,
+         "ratings_count": 2,
+         "release_date": "1997-01-01",
+         "release_year": 1997,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "chloe-1997",
+         "tags": [],
+         "title": "CHLOE",
+         "users_count": 5,
+         "users_read_count": 4
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Cat"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "Cat McCabe is a budding sports journalist who's just been offered the chance of a lifetime - to cover the Tour de France for the Guardian. But recently dumped by her boyfriend, she's feeling a little on the fragile side and lacking confidence. How will she survive the testosterone-fuelled cycling race? Will she succumb to the muscular thighs of the cyclists - and they to her English gorgeousness? Will her ex show up?",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "61854",
+         "image": {
+          "color": "#1e3d59",
+          "color_name": "Purple",
+          "height": 500,
+          "id": 93118,
+          "url": "https://assets.hardcover.app/books/61854/10195100-L.jpg",
+          "width": 319
+         },
+         "isbns": [
+          "0007462247",
+          "9780007462247",
+          "0099446774",
+          "9780099446774"
+         ],
+         "lists_count": 2,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 2,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "cat",
+         "tags": [],
+         "title": "Cat",
+         "users_count": 5,
+         "users_read_count": 3
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "The Unfinished Business of Eadie Browne"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Red",
+         "description": "As the new Millennium beckons, Eadie is turning 30 with a marriage in tatters. She must travel back to where she once lived for a funeral she can't quite comprehend. As she journeys from the North to the South, from the present to the past, Eadie contemplates all that was then - and all that is now.",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1250906",
+         "image": {
+          "color": "#cf1c1c",
+          "color_name": "Red",
+          "height": 150,
+          "id": 1779455,
+          "url": "https://assets.hardcover.app/external_data/60397121/86c86065c9f13b847c2e7a0131343c36d973c48d.jpeg",
+          "width": 98
+         },
+         "isbns": [
+          "1802793003",
+          "9781802793000",
+          "1802793011",
+          "9781802793017",
+          "180279302X",
+          "9781802793024"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 448,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2024-01-01",
+         "release_year": 2024,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-unfinished-business-of-eadie-browne",
+         "tags": [],
+         "title": "The Unfinished Business of Eadie Browne",
+         "users_count": 4,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Fen"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "Fen McCabe, 28, has only ever been in love with one man: a 19th-century sculptor called Julius Fetherstone. As Fen begins a new job, dreaming of her hero and his missing masterpiece, her friends and family harbour a secret hope that she might just meet a living, breathing man instead. Is it possible to fall in love with two very different men at the same time? Sculpture, sexual attraction and severe indecision collide in Freya North's colourful and charming new novel.",
+         "featured_series": {
+          "collection": false,
+          "details": "2",
+          "featured": true,
+          "id": 546832,
+          "position": 2.0,
+          "series": {
+           "books_count": 4,
+           "id": 29665,
+           "name": "McCabe Sisters",
+           "primary_books_count": 4,
+           "slug": "mccabe-sisters"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 2.0,
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "590240",
+         "image": {
+          "color": "#71b4c1",
+          "color_name": "Purple",
+          "height": 475,
+          "id": 773225,
+          "url": "https://assets.hardcover.app/edition/30557584/71555-L.jpg",
+          "width": 311
+         },
+         "isbns": [
+          "0099436485",
+          "9780099436485",
+          "0099278367",
+          "9780099278368"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "pages": 368,
+         "prompts_count": 0,
+         "rating": 4.5,
+         "ratings_count": 2,
+         "release_date": "2001-05-30",
+         "release_year": 2001,
+         "reviews_count": 0,
+         "series_ids": [
+          29665
+         ],
+         "series_names": [
+          "McCabe Sisters"
+         ],
+         "slug": "fen-2001",
+         "tags": [],
+         "title": "Fen",
+         "users_count": 4,
+         "users_read_count": 3
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Love Rules",
+          "LOVE RULES"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "An intelligent, sexy novel about best friends, about settling down and about throwing it all away...When you fall in love do you follow your heart or use your head? Thea Luckmore believes in love – the magic spark of true, old-fashioned, romantic love. She's determined only ever to fall head over heels, or rather, heart over head. Alice Heggarty, her best friend, is always falling in lust – with dashing rogues who invariably break her heart. As yet another disastrous relationship ends, Alice makes a decision. It's time to marry and she knows just the man. For Thea, Saul Mundy promises to be the perfect fit and Thea finds herself falling in love and loving it. But though newly wed Alice encourages Thea to settle down and conform, she finds that she's not as keen as she thought on playing by the rules. Alice starts to break them left, right and centre... At the same time, Thea's world, in which love reigns supreme, is shaken to core. When it comes to love, should you listen to your head, your heart, or your best friend?",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "76683",
+         "image": {
+          "color": "#f7ebcb",
+          "color_name": "Beige",
+          "height": 500,
+          "id": 107428,
+          "url": "https://assets.hardcover.app/books/76683/12434-L.jpg",
+          "width": 329
+         },
+         "isbns": [
+          "0007325770",
+          "9780007325771",
+          "0007180365",
+          "9780007180363"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 3.0,
+         "ratings_count": 1,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "love-rules",
+         "tags": [],
+         "title": "LOVE RULES",
+         "users_count": 4,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Sally"
+         ],
+         "author_names": [
+          "Freya North",
+          "Peter Barnaart"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author",
+          "Translator"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 736807,
+            "image": {},
+            "name": "Peter Barnaart",
+            "slug": "peter-barnaart"
+           },
+           "contribution": "Translator",
+           "contributor_role_blurb": "Renders written content from one language into another.",
+           "contributor_role_id": 64,
+           "contributor_role_name": "Translator",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Pink",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "2947605",
+         "image": {
+          "color": "#ceaebf",
+          "color_name": "Pink",
+          "height": 800,
+          "id": 7928416,
+          "url": "https://assets.hardcover.app/external_data/4255166/59609d93a64c5b1414e98787583cd68e513039a7.jpeg",
+          "width": 489
+         },
+         "isbns": [
+          "9460921485",
+          "9789460921483"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 3.0,
+         "ratings_count": 1,
+         "release_date": "1996-11-04",
+         "release_year": 1996,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "sally-1996",
+         "tags": [],
+         "title": "Sally",
+         "users_count": 3,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Peter Barnaart"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Pip"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Brown",
+         "description": "When Zac and Pip first meet, it is far from love or lust at first sight. What can a clown and an accountant possibly have in common? Against a lively backdrop of parties and parks, hospitals and hotels, they attempt to find out.",
+         "featured_series": {
+          "collection": false,
+          "details": "3",
+          "featured": true,
+          "id": 373147,
+          "position": 3.0,
+          "series": {
+           "books_count": 4,
+           "id": 29665,
+           "name": "McCabe Sisters",
+           "primary_books_count": 4,
+           "slug": "mccabe-sisters"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 3.0,
+         "genres": [
+          "Clowns"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1542689",
+         "image": {
+          "color": "#7a9c3b",
+          "color_name": "Brown",
+          "height": 500,
+          "id": 3898765,
+          "url": "https://assets.hardcover.app/edition/31602180/7a276c12b65275f99c0a7ed0fec67cb25c8c677d.jpeg",
+          "width": 322
+         },
+         "isbns": [
+          "0099278375",
+          "9780099278375"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "pages": 390,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2003-07-28",
+         "release_year": 2003,
+         "reviews_count": 0,
+         "series_ids": [
+          29665
+         ],
+         "series_names": [
+          "McCabe Sisters"
+         ],
+         "slug": "pip-2003",
+         "tags": [],
+         "title": "Pip",
+         "users_count": 3,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 1,
+         "alternative_titles": [
+          "Shifter Time"
+         ],
+         "author_names": [
+          "Gina Kincade",
+          "Erzabet Bishop",
+          "C.D. Gorri",
+          "Cara North",
+          "A.C. James",
+          "Candace Ayers",
+          "Andra Dill",
+          "Cali Mann",
+          "Freya Black",
+          "Elsa Jade",
+          "Jordin Thiele",
+          "Rose Bak",
+          "Kat Parrish",
+          "Asa Maria Bradley",
+          "Tami Lund",
+          "E.J.    Powell",
+          "L.J. Sealey"
+         ],
+         "book_category_id": 8,
+         "compilation": true,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 333586,
+            "image": {},
+            "name": "Gina Kincade",
+            "slug": "gina-kincade"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 317570,
+            "image": {},
+            "name": "Erzabet Bishop",
+            "slug": "erzabet-bishop"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 333587,
+            "image": {},
+            "name": "C.D. Gorri",
+            "slug": "cd-gorri"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 871918,
+            "image": {},
+            "name": "Cara North",
+            "slug": "cara-north"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 666507,
+            "image": {},
+            "name": "A.C. James",
+            "slug": "ac-james"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 322117,
+            "image": {},
+            "name": "Candace Ayers",
+            "slug": "candace-ayers"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 551751,
+            "image": {},
+            "name": "Andra Dill",
+            "slug": "andra-dill"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 474439,
+            "image": {},
+            "name": "Cali Mann",
+            "slug": "cali-mann"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 1061863,
+            "image": {},
+            "name": "Freya Black",
+            "slug": "freya-black-7d1e9d4b-0037-4b26-8648-d0c4b1b60bad"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 321988,
+            "image": {},
+            "name": "Elsa Jade",
+            "slug": "elsa-jade"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 1172210,
+            "image": {},
+            "name": "Jordin Thiele",
+            "slug": "jordin-thiele"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 478421,
+            "image": {},
+            "name": "Rose Bak",
+            "slug": "rose-bak-ba0d83c0-fff2-431f-b2e5-bfe9756a5e17"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 322807,
+            "image": {},
+            "name": "Kat Parrish",
+            "slug": "kat-parrish"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 333597,
+            "image": {},
+            "name": "Asa Maria Bradley",
+            "slug": "asa-maria-bradley"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 474362,
+            "image": {},
+            "name": "Tami Lund",
+            "slug": "tami-lund"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 963106,
+            "image": {},
+            "name": "E.J.    Powell",
+            "slug": "ej-powell"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 718309,
+            "image": {},
+            "name": "L.J. Sealey",
+            "slug": "lj-sealey"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "When the moon is high and hearts are prowling, it’s SHIFTER TIME!\n\n16 of your favorite paranormal romance authors bring you stories of fated mates, passionate kisses, and wild loves that last a lifetime—and beyond. From single dad to second-chance loves to \"no way in heck!\" rejected mates or enemies to lovers, come fly with the dragons and howl with the wolves.",
+         "featured_series": {
+          "collection": false,
+          "details": "16",
+          "featured": true,
+          "id": 570448,
+          "position": 16.0,
+          "series": {
+           "books_count": 3,
+           "id": 53163,
+           "name": "Shifters Unleashed",
+           "primary_books_count": 16,
+           "slug": "shifters-unleashed"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 16.0,
+         "genres": [
+          "Paranormal",
+          "Urban Fantasy",
+          "Romance",
+          "LGBTQ"
+         ],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "1983251",
+         "image": {
+          "color": "#868988",
+          "color_name": "Purple",
+          "height": 147,
+          "id": 5370717,
+          "url": "https://assets.hardcover.app/external_data/848023/45692929b2521b1b4f291a83c0ce5d65c801f256.jpeg",
+          "width": 98
+         },
+         "isbns": [
+          "1773574396",
+          "9781773574394"
+         ],
+         "lists_count": 0,
+         "moods": [
+          "Adventurous",
+          "mysterious",
+          "fast paced"
+         ],
+         "pages": 1311,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2022-09-22",
+         "release_year": 2022,
+         "reviews_count": 0,
+         "series_ids": [
+          53163
+         ],
+         "series_names": [
+          "Shifters Unleashed"
+         ],
+         "slug": "shifter-time",
+         "tags": [
+          "Shifters"
+         ],
+         "title": "Shifter Time",
+         "users_count": 2,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [],
+           "snippet": "Gina Kincade"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Erzabet Bishop"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "C.D. Gorri"
+          },
+          {
+           "matched_tokens": [
+            "North"
+           ],
+           "snippet": "Cara <mark>North</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "A.C. James"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Candace Ayers"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Andra Dill"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Cali Mann"
+          },
+          {
+           "matched_tokens": [
+            "Freya"
+           ],
+           "snippet": "<mark>Freya</mark> Black"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Elsa Jade"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Jordin Thiele"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Rose Bak"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Kat Parrish"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Asa Maria Bradley"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Tami Lund"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "E.J.    Powell"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "L.J. Sealey"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           3,
+           8
+          ],
+          "matched_tokens": [
+           [
+            "North"
+           ],
+           [
+            "Freya"
+           ]
+          ],
+          "snippets": [
+           "Cara <mark>North</mark>",
+           "<mark>Freya</mark> Black"
+          ]
+         }
+        ],
+        "text_match": 1155190875668611081,
+        "text_match_info": {
+         "best_field_score": "1108091338752",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1155190875668611081",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 1,
+         "alternative_titles": [
+          "Analog Science Fiction and Fact, Vol 139, Nos. 7 & 8, July/August 2019"
+         ],
+         "author_names": [
+          "Trevor Quachri",
+          "Robert R. Chase",
+          "Catherine Wells",
+          "Tom Jolly",
+          "John J. Vester",
+          "David L. Clements",
+          "Buzz Dixon",
+          "Leo Vladimirsky",
+          "Phoebe North",
+          "Dan Reade",
+          "Robert Scherrer",
+          "Paul Di Filippo",
+          "Freya Marske",
+          "Leah Cypess",
+          "Steve Rasnic Tem",
+          "Benjamin A. Wilgus",
+          "Joe M. McDermott",
+          "Eric James Stone",
+          "Nick Wolven",
+          "Greg Egan",
+          "C. Stuart Hardwick",
+          "Ken Poyner",
+          "Nelson Adrian Blish",
+          "John G. Cramer",
+          "Don Sakers",
+          "Julie Nováková"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Editor",
+          "Contributor"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 641226,
+            "image": {},
+            "name": "Trevor Quachri",
+            "slug": "trevor-quachri"
+           },
+           "contribution": "Editor",
+           "contributor_role_blurb": "Shapes, organizes or substantively revises content for publication.",
+           "contributor_role_id": 34,
+           "contributor_role_name": "Editor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 666275,
+            "image": {},
+            "name": "Robert R. Chase",
+            "slug": "robert-r-chase"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 637471,
+            "image": {},
+            "name": "Catherine Wells",
+            "slug": "catherine-wells"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 379115,
+            "image": {},
+            "name": "Tom Jolly",
+            "slug": "tom-jolly"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 667467,
+            "image": {},
+            "name": "John J. Vester",
+            "slug": "john-j-vester"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 143979,
+            "image": {},
+            "name": "David L. Clements",
+            "slug": "david-l-clements"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 667472,
+            "image": {},
+            "name": "Buzz Dixon",
+            "slug": "buzz-dixon"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 667473,
+            "image": {},
+            "name": "Leo Vladimirsky",
+            "slug": "leo-vladimirsky"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 103575,
+            "image": {},
+            "name": "Phoebe North",
+            "slug": "phoebe-north"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 667474,
+            "image": {},
+            "name": "Dan Reade",
+            "slug": "dan-reade"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 667475,
+            "image": {},
+            "name": "Robert Scherrer",
+            "slug": "robert-scherrer"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 127990,
+            "image": {
+             "color": "#373735",
+             "color_name": "Brown",
+             "height": 500,
+             "id": 245203,
+             "url": "https://assets.hardcover.app/authors/127990/8668929-L.jpg",
+             "width": 310
+            },
+            "name": "Paul Di Filippo",
+            "slug": "paul-di-filippo"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 242312,
+            "image": {
+             "color": "#b8634c",
+             "color_name": "Gray",
+             "height": 300,
+             "id": 6910296,
+             "url": "https://assets.hardcover.app/author/242312/f2d4c0e6-aacc-4de2-a9aa-903ec069f41f.jpg",
+             "width": 250
+            },
+            "name": "Freya Marske",
+            "slug": "freya-marske"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 199994,
+            "image": {},
+            "name": "Leah Cypess",
+            "slug": "leah-cypess"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 253094,
+            "image": {},
+            "name": "Steve Rasnic Tem",
+            "slug": "steve-rasnic-tem"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 384165,
+            "image": {},
+            "name": "Benjamin A. Wilgus",
+            "slug": "benjamin-a-wilgus"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 421706,
+            "image": {},
+            "name": "Joe M. McDermott",
+            "slug": "joe-m-mcdermott"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 271659,
+            "image": {},
+            "name": "Eric James Stone",
+            "slug": "eric-james-stone"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 253410,
+            "image": {},
+            "name": "Nick Wolven",
+            "slug": "nick-wolven"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 127324,
+            "image": {
+             "color": "#b30002",
+             "color_name": "Purple",
+             "height": 720,
+             "id": 4905853,
+             "url": "https://assets.hardcover.app/author/127324/972fbb6e-bca9-4104-beb4-d6eb010d5051.png",
+             "width": 720
+            },
+            "name": "Greg Egan",
+            "slug": "greg-egan"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 468851,
+            "image": {},
+            "name": "C. Stuart Hardwick",
+            "slug": "c-stuart-hardwick"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 649320,
+            "image": {},
+            "name": "Ken Poyner",
+            "slug": "ken-poyner"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 667476,
+            "image": {},
+            "name": "Nelson Adrian Blish",
+            "slug": "nelson-adrian-blish"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 640329,
+            "image": {},
+            "name": "John G. Cramer",
+            "slug": "john-g-cramer"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 155720,
+            "image": {},
+            "name": "Don Sakers",
+            "slug": "don-sakers"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 251278,
+            "image": {},
+            "name": "Julie Nováková",
+            "slug": "julie-novakova"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          }
+         ],
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1141899",
+         "image": {},
+         "isbns": [],
+         "lists_count": 1,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 1,
+         "release_date": "2019-01-01",
+         "release_year": 2019,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "analog-science-fiction-and-fact-vol-139-nos-7-8-july-august-2019",
+         "tags": [],
+         "title": "Analog Science Fiction and Fact, Vol 139, Nos. 7 & 8, July/August 2019",
+         "users_count": 2,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [],
+           "snippet": "Trevor Quachri"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Robert R. Chase"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Catherine Wells"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Tom Jolly"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "John J. Vester"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "David L. Clements"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Buzz Dixon"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Leo Vladimirsky"
+          },
+          {
+           "matched_tokens": [
+            "North"
+           ],
+           "snippet": "Phoebe <mark>North</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Dan Reade"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Robert Scherrer"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Paul Di Filippo"
+          },
+          {
+           "matched_tokens": [
+            "Freya"
+           ],
+           "snippet": "<mark>Freya</mark> Marske"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Leah Cypess"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Steve Rasnic Tem"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Benjamin A. Wilgus"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Joe M. McDermott"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Eric James Stone"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Nick Wolven"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Greg Egan"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "C. Stuart Hardwick"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Ken Poyner"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Nelson Adrian Blish"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "John G. Cramer"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Don Sakers"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Julie Nováková"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           8,
+           12
+          ],
+          "matched_tokens": [
+           [
+            "North"
+           ],
+           [
+            "Freya"
+           ]
+          ],
+          "snippets": [
+           "Phoebe <mark>North</mark>",
+           "<mark>Freya</mark> Marske"
+          ]
+         }
+        ],
+        "text_match": 1155190875668611081,
+        "text_match_info": {
+         "best_field_score": "1108091338752",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1155190875668611081",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Chloe"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "White",
+         "description": "Chloe Cadwaller's godmother's dying wish was for her goddaughter to travel the four countries of the United Kingdom - one in each season of the year. Join Chloe on the adventure of a lifetime as she learns to celebrate the beauty of Britain and discover love, lust, life (and a man for each season).",
+         "featured_series": {},
+         "genres": [
+          "General",
+          "Great Britain"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "3092681",
+         "image": {
+          "color": "#ebebeb",
+          "color_name": "White",
+          "height": 275,
+          "id": 8219718,
+          "url": "https://assets.hardcover.app/external_data/4562502/76106ea448beda794a10fe0b86535485770b1247.jpeg",
+          "width": 191
+         },
+         "isbns": [
+          "0749323485",
+          "9780749323486"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "pages": 410,
+         "prompts_count": 0,
+         "rating": 3.0,
+         "ratings_count": 1,
+         "release_date": "1997-01-01",
+         "release_year": 1997,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "chloe-5497542a-9d56-49c4-9049-7f2307c28cdc",
+         "tags": [],
+         "title": "Chloe",
+         "users_count": 1,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Chances"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "Vita's gift shop would do better if she ran it as a business, not as somewhere to daydream. But she's not one to tell herself off: she leaves that to Tim, her ex.",
+         "featured_series": {},
+         "genres": [
+          "Romance"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "3050187",
+         "image": {
+          "color": "#f8f2e1",
+          "color_name": "Beige",
+          "height": 250,
+          "id": 8093769,
+          "url": "https://assets.hardcover.app/external_data/4419053/3934b9f14faf060b637a1f993096b6de06d501bd.jpeg",
+          "width": 170
+         },
+         "isbns": [
+          "0007326661",
+          "9780007326662"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 377,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2011-01-01",
+         "release_year": 2011,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "chances-2011",
+         "tags": [],
+         "title": "Chances",
+         "users_count": 1,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Life's Short, Talk Fast: 15 Writers on Why We Can’t Stop Watching Gilmore Girls"
+         ],
+         "author_names": [
+          "Ann Hood",
+          "Ann Hood",
+          "Erin Almond",
+          "Yassmin Abdel-Magied",
+          "Nina de Gramont",
+          "Anjanette Delgado",
+          "Cathi Hanauer",
+          "Annabelle Mei",
+          "Tracey Minkin",
+          "Katie Moulton",
+          "Freya North",
+          "Joanna Rakoff",
+          "Rand Richards Cooper",
+          "Michael Ruhlman",
+          "Sanjena Sathian",
+          "Francesco Sedita"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Editor",
+          "Contributor",
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 167476,
+            "image": {},
+            "name": "Ann Hood",
+            "slug": "ann-hood"
+           },
+           "contribution": "Editor",
+           "contributor_role_blurb": "Shapes, organizes or substantively revises content for publication.",
+           "contributor_role_id": 34,
+           "contributor_role_name": "Editor",
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 167476,
+            "image": {},
+            "name": "Ann Hood",
+            "slug": "ann-hood"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 905154,
+            "image": {},
+            "name": "Erin Almond",
+            "slug": "erin-almond"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 276571,
+            "image": {},
+            "name": "Yassmin Abdel-Magied",
+            "slug": "yassmin-abdel-magied"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 69713,
+            "image": {
+             "color": "#2b4025",
+             "color_name": "Brown",
+             "height": 225,
+             "id": 4860829,
+             "url": "https://assets.hardcover.app/author/69713/f76c07d7-c434-4021-ace4-5e6043838f7e.jpg",
+             "width": 300
+            },
+            "name": "Nina de Gramont",
+            "slug": "nina-de-gramont"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 226166,
+            "image": {},
+            "name": "Anjanette Delgado",
+            "slug": "anjanette-delgado"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 186350,
+            "image": {},
+            "name": "Cathi Hanauer",
+            "slug": "cathi-hanauer"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 1568449,
+            "image": {},
+            "name": "Annabelle Mei",
+            "slug": "annabelle-mei"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 1568451,
+            "image": {},
+            "name": "Tracey Minkin",
+            "slug": "tracey-minkin"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 1065659,
+            "image": {},
+            "name": "Katie Moulton",
+            "slug": "katie-moulton"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 238991,
+            "image": {},
+            "name": "Joanna Rakoff",
+            "slug": "joanna-rakoff"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 1204537,
+            "image": {},
+            "name": "Rand Richards Cooper",
+            "slug": "rand-richards-cooper"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 149161,
+            "image": {},
+            "name": "Michael Ruhlman",
+            "slug": "michael-ruhlman"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 243231,
+            "image": {},
+            "name": "Sanjena Sathian",
+            "slug": "sanjena-sathian"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 159975,
+            "image": {},
+            "name": "Francesco Sedita",
+            "slug": "francesco-sedita"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Brown",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "2964556",
+         "image": {
+          "color": "#711508",
+          "color_name": "Brown",
+          "height": 1195,
+          "id": 7943864,
+          "url": "https://assets.hardcover.app/external_data/4271455/caac35a584e754a9555b112211be6c4a7994ec50.jpeg",
+          "width": 800
+         },
+         "isbns": [
+          "1408749017",
+          "9781408749012"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 194,
+         "prompts_count": 0,
+         "rating": 5.0,
+         "ratings_count": 1,
+         "release_date": "2024-11-14",
+         "release_year": 2024,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "lifes-short-talk-fast-15-writers-on-why-we-cant-stop-watching-gilmore-girls",
+         "subtitle": "15 Writers on Why We Can’t Stop Watching Gilmore Girls",
+         "tags": [],
+         "title": "Life's Short, Talk Fast: 15 Writers on Why We Can’t Stop Watching Gilmore Girls",
+         "users_count": 1,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [],
+           "snippet": "Ann Hood"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Ann Hood"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Erin Almond"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Yassmin Abdel-Magied"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Nina de Gramont"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Anjanette Delgado"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Cathi Hanauer"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Annabelle Mei"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Tracey Minkin"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Katie Moulton"
+          },
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Joanna Rakoff"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Rand Richards Cooper"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Michael Ruhlman"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Sanjena Sathian"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Francesco Sedita"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           10
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Geheimen"
+         ],
+         "author_names": [
+          "Freya North",
+          "Bob Snoijink"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author",
+          "Translator"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 683662,
+            "image": {},
+            "name": "Bob Snoijink",
+            "slug": "bob-snoijink"
+           },
+           "contribution": "Translator",
+           "contributor_role_blurb": "Renders written content from one language into another.",
+           "contributor_role_id": 64,
+           "contributor_role_name": "Translator",
+           "primary": true
+          }
+         ],
+         "cover_color": "Brown",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2947937",
+         "image": {
+          "color": "#452a11",
+          "color_name": "Brown",
+          "height": 180,
+          "id": 7928858,
+          "url": "https://assets.hardcover.app/external_data/4255548/f583157e6bdb013aee03a4a414a5b4def098b212.jpeg",
+          "width": 115
+         },
+         "isbns": [
+          "9022552233",
+          "9789022552230"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 398,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2009-04-01",
+         "release_year": 2009,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "geheimen-2009",
+         "tags": [],
+         "title": "Geheimen",
+         "users_count": 1,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Bob Snoijink"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Zussen"
+         ],
+         "author_names": [
+          "Freya North",
+          "Daphne de Heer",
+          "C. Woudstra"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author",
+          "Translator"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 1538727,
+            "image": {},
+            "name": "Daphne de Heer",
+            "slug": "daphne-de-heer"
+           },
+           "contribution": "Translator",
+           "contributor_role_blurb": "Renders written content from one language into another.",
+           "contributor_role_id": 64,
+           "contributor_role_name": "Translator",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 1538729,
+            "image": {},
+            "name": "C. Woudstra",
+            "slug": "c-woudstra"
+           },
+           "contribution": "Translator",
+           "contributor_role_blurb": "Renders written content from one language into another.",
+           "contributor_role_id": 64,
+           "contributor_role_name": "Translator",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "White",
+         "featured_series": {
+          "collection": false,
+          "details": "4",
+          "featured": true,
+          "id": 866772,
+          "position": 4.0,
+          "series": {
+           "books_count": 4,
+           "id": 29665,
+           "name": "McCabe Sisters",
+           "primary_books_count": 4,
+           "slug": "mccabe-sisters"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 4.0,
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2865043",
+         "image": {
+          "color": "#eae5e5",
+          "color_name": "White",
+          "height": 180,
+          "id": 7813012,
+          "url": "https://assets.hardcover.app/external_data/4139973/7d08758e51f001b71f6eda68675cc50a64f9db96.jpeg",
+          "width": 106
+         },
+         "isbns": [
+          "9022544788",
+          "9789022544785"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 379,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2006-12-01",
+         "release_year": 2006,
+         "reviews_count": 0,
+         "series_ids": [
+          29665
+         ],
+         "series_names": [
+          "McCabe Sisters"
+         ],
+         "slug": "zussen-2006",
+         "tags": [],
+         "title": "Zussen",
+         "users_count": 1,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Daphne de Heer"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "C. Woudstra"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Home Truths",
+          "Home truths"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "Despite their mother having run off with a cowboy from Denver when they were small, and having been brought up in a draughty house in Derbyshire by their eccentric uncle Django, the McCabe girls actually consider themselves very normal and well-adjusted. Pip is stepmother to 10-year-old Tom, Fen has a young baby and Cat has returned to England to start a family. Their mid 30s are promising to be a time of comfort and contentment. However, at their uncle's 75th birthday party, an unexpected guest arrives. Old family secrets are unearthed. Soon new bombshells are dropped. Each sister must confront her own identity crisis and handle the threat this places on relationships.",
+         "featured_series": {
+          "collection": false,
+          "details": "4",
+          "featured": true,
+          "id": 919776,
+          "position": 4.0,
+          "series": {
+           "books_count": 4,
+           "id": 29665,
+           "name": "McCabe Sisters",
+           "primary_books_count": 4,
+           "slug": "mccabe-sisters"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 4.0,
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "345313",
+         "image": {
+          "color": "#184259",
+          "color_name": "Purple",
+          "height": 500,
+          "id": 8094430,
+          "url": "https://assets.hardcover.app/edition/1497534/3a08cb4866c78b6f592f5137ec9c7dfe8e73b7e8.jpeg",
+          "width": 333
+         },
+         "isbns": [
+          "0007180357",
+          "9780007180356",
+          "1405614374",
+          "9781405614375"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 453,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2006-12-01",
+         "release_year": 2006,
+         "reviews_count": 0,
+         "series_ids": [
+          29665
+         ],
+         "series_names": [
+          "McCabe Sisters"
+         ],
+         "slug": "home-truths",
+         "tags": [],
+         "title": "Home Truths",
+         "users_count": 1,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Polly"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Orange",
+         "description": "Polly Fenton loves her job teaching English and her boyfriend Max, but she leaves them both behind on an exchange visit to Vermont. Polly is dazzled and overwhelmed by new experiences in this new world, while Max remains less than faithful at home.",
+         "featured_series": {},
+         "genres": [
+          "Fiction"
+         ],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "189863",
+         "image": {
+          "color": "#f59408",
+          "color_name": "Orange",
+          "height": 800,
+          "id": 7683678,
+          "url": "https://assets.hardcover.app/external_data/3998820/04ced829f069ebb77001b4c830e77d911ba2fbcc.jpeg",
+          "width": 525
+         },
+         "isbns": [
+          "0007462204",
+          "9780007462209"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 400,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "1998-11-18",
+         "release_year": 1998,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "polly-1998",
+         "tags": [],
+         "title": "Polly",
+         "users_count": 1,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Rumours"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "\"The stunning new summer besteller from Freya North. Stunning Georgian estate, Longridge Place, in a quirky Hertfordshire village, is up for sale. The multi-million pound estate is being haggled over by developers who will divide it into plots and destroy its character. Stella, single-mother, ex-art historian and now estate agent by necessity, is desperate for the place to sell! but woodworker Xander, who's lived in the village all his life, wants to oppose the sale and preserve the unique dynamic of the village -- and the livelihoods of the many people who live on the estate. Sparks fly between Stella and Xander, overseen by eccentric Lady Fortescue, the 80-year-old owner, aided and abetted by a cast of colourful local characters. And then a discovery is made which could enable the Fortescues to stay at Longridge!\"--Publisher's description.",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "70611",
+         "image": {
+          "color": "#4b2226",
+          "color_name": "Purple",
+          "height": 500,
+          "id": 101560,
+          "url": "https://assets.hardcover.app/books/70611/10319699-L.jpg",
+          "width": 328
+         },
+         "isbns": [
+          "0007326726",
+          "9780007326723",
+          "1471320359",
+          "9781471320354"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "rumours",
+         "tags": [],
+         "title": "Rumours",
+         "users_count": 1,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Chloe"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Brown",
+         "description": "When Chloe Cadwaller's beloved godmother Jocelyn dies, she leaves Chloe a letter instructing her to give up her job and her boyfriend to travel the four countries of the United Kingdom during the four seasons of the year. Clutching a letter marked 'Wales', Chloe ventures to a farm deep in the Black Mountains where she comes across the best looking man she's ever laid eyes on. And as the seasons unfold, so too does Chloe's journey ...",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "16756",
+         "image": {
+          "color": "#6f5945",
+          "color_name": "Brown",
+          "height": 500,
+          "id": 7347180,
+          "url": "https://assets.hardcover.app/external_data/3347264/f8758bd95e7404f9bfcc1d540ac51837bf43e9f9.jpeg",
+          "width": 318
+         },
+         "isbns": [
+          "9085641950",
+          "9789085641957",
+          "0007462182",
+          "9780007462186"
+         ],
+         "lists_count": 3,
+         "moods": [],
+         "pages": 384,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "1997-01-01",
+         "release_year": 1997,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "chloe",
+         "tags": [],
+         "title": "Chloe",
+         "users_count": 1,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Sally ; Chloë"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Brown",
+         "description": "\"Meet Sally. (Well-mannered English rose of twenty-five.) A primary school teacher from Highgate, Sally's decided to re-invent herself as a femme fatale and all-around sex-goddess. Goodbye Laura Ashley; au revoir M&S undies; hello Erica Jong. Meet Richard. (Six foot two and a bit, perfectly carved and gorgeously chiselled.) Thirty-five-year-old architect from Notting Hill, confirmed bachelor and the unknowing target of Sally's masterplan. She's determined to be the one great erotic heroine of his life. He's going to be her dream affair - no strings, no scone-baking. Just sex and sensuality. Until, that is, a New Year masked ball unmasks more than was intended...Until Richard, unwittingly, threatens all that Sally holds dear. From London Zoo to the Pompidou, from tiramisu to I love you, join Sally and Richard on their roller-coaster ride of self-discovery, self-denial, seduction and spots (proving Sally can't change hers) in this fabulous, fresh and funny first novel.\"--Publisher description.\n\nChloe's beloved godmother dies, leaving her a letter and a map of Britain together with the suggestion that she leaves her job and her boyfriend to embark upon an adventure - a year spent travelling around the four countries of the United Kingdom.",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "382573",
+         "image": {
+          "color": "#4f5550",
+          "color_name": "Brown",
+          "height": 500,
+          "id": 406002,
+          "url": "https://assets.hardcover.app/books/382573/10803741-L.jpg",
+          "width": 314
+         },
+         "isbns": [
+          "0091872022",
+          "9780091872021"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "sally-chloe",
+         "tags": [],
+         "title": "Sally ; Chloë",
+         "users_count": 0,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Home Truths"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "Freya North reunites her popular McCabe girls – sisters Cat, Fen and Pip – in her sexy, funny new novel. Family matters. Doesn't it?Our mother ran off with a cowboy from Denver when we were small. Raised by their loving and eccentric uncle Django, the McCabe sisters assume their mid-thirties would be a time of stability and happiness. However, Cat, the youngest, is home from abroad to begin a new phase of her life – but it's proving more difficult than she thought. Fen is determined to be a better mother to her baby daughter than her own was to her – though her love life is suffering as a result . Pip, the eldest, loves looking after her stepson, her husband, her uncle and her sisters – even if her own needs are sidelined. At Django's 75th birthday party secrets are revealed that throw the amily into chaos. Can heart and home ever be reconciled for the McCabes? After all, what does it mean if suddenly your sisters aren't quite your sisters?",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "363209",
+         "image": {
+          "color": "#f0ecd4",
+          "color_name": "Beige",
+          "height": 180,
+          "id": 387903,
+          "url": "https://assets.hardcover.app/books/363209/12431-L.jpg",
+          "width": 117
+         },
+         "isbns": [
+          "0007180349",
+          "9780007180349",
+          "0007325789",
+          "9780007325788"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "home-truths-by-freya-north",
+         "tags": [],
+         "title": "Home Truths",
+         "users_count": 0,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690497,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "Freya North",
+       "per_page": 25,
+       "q": "Freya North"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 6
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

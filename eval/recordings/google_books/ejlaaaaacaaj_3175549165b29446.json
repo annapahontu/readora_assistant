@@ -1,0 +1,75 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/ejlAAAAAcAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "ejlAAAAAcAAJ",
+   "etag": "yDDMMFv6fGk",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/ejlAAAAAcAAJ",
+   "volumeInfo": {
+    "title": "Professor Hermes und das Anathem",
+    "authors": [
+     "John Greensborough"
+    ],
+    "publisher": "Heyer",
+    "publishedDate": "1837",
+    "readingModes": {
+     "text": false,
+     "image": true
+    },
+    "pageCount": 24,
+    "printedPageCount": 28,
+    "dimensions": {
+     "height": "18.00 cm"
+    },
+    "printType": "BOOK",
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "0.5.7.0.full.1",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=ejlAAAAAcAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE70mP5ADUL5a9bvJ3peQwRyDyA7BchYmxCpaWk5y5i3JOVsqomWy6Pk-IccPa4FpmNsosMenXRMHXZXwc-qocnNhe7Eu90AHX5Ewfdt79K7Xfee8gC_LRxND811x4gpc6iudwSJV&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=ejlAAAAAcAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE73mYd76cYN3g5vRIP3gJafh-zhZ56BiFkgxRFXcpq4zvMtx4BTt1aUg4Aq46DA_ZIILEvvOIWyNi6DDhSMP4NHUMzawr5fEttH_gKVY_eH-Wj1Hbm2TcwDQnTer88mtzNELX7cE&source=gbs_api",
+     "small": "http://books.google.com/books/content?id=ejlAAAAAcAAJ&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE73MY-SAinY_E29hnK36pCrL7u_D59qkCxErC8AHuoaIac0J2u6fI_Js_yK5jJTaxAe_oayqsZ4Dx3SLtR5u0QsPaKaJAkxYI2etE1kA9s6kL8nT7Vd9vlVxy-zlJ5cZ6OVn37MV&source=gbs_api",
+     "medium": "http://books.google.com/books/content?id=ejlAAAAAcAAJ&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE73NmnYR0xcQ8j7DkeZg8qsT5nqXq0VEm1CfAEYoO4DpJwW0KYfgMhGGN7wTe9cS9nVZ7ZvGNHVD0VzJE0rNW78HE_libhvHjUlCxBdnbHJ0EoKZY_A0JlbWaMF0Vg2A8yn_geCw&source=gbs_api",
+     "large": "http://books.google.com/books/content?id=ejlAAAAAcAAJ&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE73jFet4gSKGBWtCIzqIJLPTyD2r3O0oZO1BBf841qdWZxp7KJ8VAqJ8MWQmpeDTc1AaLWznLGYERwTfwt7xKWGpQfRrsC49OYcSW0UY-H5wACXud6cy22WZLMbPTEv5F8hiYGZ9&source=gbs_api"
+    },
+    "language": "de",
+    "previewLink": "http://books.google.es/books?id=ejlAAAAAcAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=ejlAAAAAcAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ejlAAAAAcAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "FREE",
+    "isEbook": true,
+    "buyLink": "https://play.google.com/store/books/details?id=ejlAAAAAcAAJ&rdid=book-ejlAAAAAcAAJ&rdot=1&source=gbs_api"
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "ALL_PAGES",
+    "embeddable": true,
+    "publicDomain": true,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false,
+     "downloadLink": "http://books.google.es/books/download/Professor_Hermes_und_das_Anathem.epub?id=ejlAAAAAcAAJ&hl=&output=epub&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": true,
+     "downloadLink": "http://books.google.es/books/download/Professor_Hermes_und_das_Anathem.pdf?id=ejlAAAAAcAAJ&hl=&output=pdf&sig=ACfU3U30w-4YQqwYSIeu_SP4_d4b5HNi_A&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=ejlAAAAAcAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

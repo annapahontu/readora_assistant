@@ -1,0 +1,40 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query BookReviews($bookId: Int!, $positiveLimit: Int!, $criticalLimit: Int!) { positive: user_books( where: { book_id: {_eq: $bookId} has_review: {_eq: true} review_has_spoilers: {_eq: false} privacy_setting_id: {_eq: 1} rating: {_gte: 4} } order_by: {review_length: desc} limit: $positiveLimit ) { rating review_raw reviewed_at } critical:user_books( where: { book_id: {_eq: $bookId} has_review: {_eq: true} review_has_spoilers: {_eq: false} privacy_setting_id: {_eq: 1} _or: [{rating: {_is_null: true}}, {rating: {_lte: 3}}] } order_by: {review_length: desc} limit: $criticalLimit ) { rating review_raw reviewed_at } }",
+   "variables": {
+    "bookId": 272727,
+    "criticalLimit": 9,
+    "positiveLimit": 15
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "positive": [
+     {
+      "rating": 4.0,
+      "review_raw": "‘Cat on a Hot tin roof'by Tennessee Williams was very interesting, and a fast read [if you really get into it]. The storyline shows a typical southern family in the 1950's. A tyrannical father who might be dying, his wife, an overbearing, overprotective house wife. There son Brick, the protagonists, who gets injured and throws his life away with alcohol and his wife, a woman who Brick doesn't even love. There other son and his family are money smooching sycophants who clearly show no ‘real love' for their family. Its a good book because we really get to follow the relationship that Brick has with each member of the family ever since he became an alcoholic. And the death of a friend who probably was gay just causes more outbursts between the father and himself. You will be able to see the clear differences between their time and ours and how Williams does a great job by digging deep into a typical white southern household during times of segregation and intolerance of alot of things.",
+      "reviewed_at": "2008-09-01T00:00:00"
+     },
+     {
+      "rating": 5.0,
+      "review_raw": "I read it after watching the adaptation with Elizabeth Taylor and Paul Newman and even though Tenessee Williams didn't like it due to the heavy censorship, the casting was on point. \n\nI really love Williams' work in general, not my favourite of his, but as always beautiful tension. It's one of those books where nothing much happens but are mainly a study of human experience. I would love to watch a bookclub discussing these characters in depth. \n",
+      "reviewed_at": "2021-01-20T00:00:00"
+     }
+    ],
+    "critical": [
+     {
+      "rating": 3.0,
+      "review_raw": "I watched the movie back in the 90s when a friend and I were having a Paul Newman marathon (as one does).   And I remember loving it!    At that point, our English class had read and analyzed Williams' “The Glass Menagerie, which I adored, and I'd watched a few other movie adaptations of Williams “Streetcar” and “Baby Doll.”\n\nSo, it may have been my insistence that we read a play for the May 2024 Great Books meeting that lead to selecting “Cat on a Hot Tin Roof.”  This time around, I found the movie and the play far less alluring.   In fact, the characters seem overly histrionic, unbelievable, and spew ridiculously long speeches.  Some of the short back and forth barbs were quite good, though.  \n\nIf you have watched the 1958 movie version, you'll notice that some of Act II moves to the end of the movie. Some of the interchanges between Big Daddy and Brick were the most effective and believable conversations as both men faced turning points in their lives.   \n\nLastly, the stage directions seemed overly specific and almost annoying (or at least I'd find them annoying if I was the director).   \n\nSometimes I ought to leave well enough alone as t it s read tarnished my view of the play.",
+      "reviewed_at": "2024-07-21T00:00:00"
+     }
+    ]
+   }
+  }
+ }
+}

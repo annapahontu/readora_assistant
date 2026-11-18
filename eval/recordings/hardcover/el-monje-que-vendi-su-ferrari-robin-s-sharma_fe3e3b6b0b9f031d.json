@@ -1,0 +1,1279 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "El monje que vendió su Ferrari Robin S. Sharma",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 5,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 69,
+         "alternative_titles": [
+          "The Monk Who Sold His Ferrari: A Remarkable Story About Living Your Dreams",
+          "The Monk Who Sold His Ferrari",
+          "El monje que vendió su Ferrari",
+          "The Monk Who Sold His Ferrari: A Fable About Fulfilling Your Dreams & Reaching Your Destiny",
+          "The Monk Who Sold His Ferrari: A Fable About Fulfilling Your Dreams and Reaching Your Destiny",
+          "O Monge que Vendeu o seu Ferrari",
+          "O Monge Que Vendeu Sua Ferrari",
+          "The Monk Who Sold His Ferrari: A Fable about Fulfilling Your Dreams & Reaching Your Destiny",
+          "The Monk Who Sold His Ferrari: A Fable About Fulfilling Your Dreams And Reaching Your Destiny",
+          "De monnik die zijn Ferrari verkocht",
+          "El Monje Que Vendió Su Ferrari",
+          "Monk Who Sold His Ferrari: A Remarkable Story About Living Your Dreams",
+          "Mnich, který prodal své ferrari",
+          "Monk Who Sold His Ferrari",
+          "Ο μοναχός που πούλησε τη Ferrari του",
+          "Монах, который продал свой \"Феррари\"",
+          "EL Monje Que Vendio Su Ferrari",
+          "MONK WHO SOLD HIS FERRARI"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "Includes a bonus excerpt of Robin Sharma's upcoming The Secret Letters of the Monk Who Sold His Ferrari. With more than four million copies sold in fifty-one languages, The Monk Who Sold His Ferrari launched a bestselling series and continues to help people from every walk of life live with far greater success, happiness and meaning in these times of dramatic uncertainty. The Monk Who Sold His Ferrari celebrates the story of Julian Mantle, a successful but misguided lawyer whose physical and emotional collapse propels him to confront his life. The result is an engaging odyssey on how to release your potential and live with passion, purpose and peace. A brilliant blend of timeless wisdom and cutting-edge success principles, The Monk Who Sold His Ferrari is now, more than ever, a guide for the times, as countless Canadians dedicate themselves to living a life where family, work and personal fulfillment are achieved in harmonious balance.",
+         "featured_series": {
+          "collection": false,
+          "featured": true,
+          "id": 421632,
+          "series": {
+           "books_count": 17,
+           "id": 45846,
+           "name": "The Monk Who Sold His Ferrari",
+           "primary_books_count": 15,
+           "slug": "the-monk-who-sold-his-ferrari"
+          },
+          "unreleased": false
+         },
+         "genres": [
+          "Health & Fitness",
+          "Family",
+          "Life change events",
+          "Philosophy",
+          "Conduct of life",
+          "Classics",
+          "Self-Help",
+          "social science"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "474799",
+         "image": {
+          "color": "#dbe3b5",
+          "color_name": "Beige",
+          "height": 475,
+          "id": 8006332,
+          "url": "https://assets.hardcover.app/external_data/4325785/0bea40ca8ce39085e4a92347c3da1e8acd90c95d.jpeg",
+          "width": 298
+         },
+         "isbns": [
+          "155468594X",
+          "9781554685943",
+          "0007848420",
+          "9780007848423",
+          "0553061151",
+          "9780553061154",
+          "1443411418",
+          "9781443411417",
+          "9727119484",
+          "9789727119486",
+          "8539002086",
+          "9788539002085",
+          "817992162X",
+          "9788179921623",
+          "0062515675",
+          "9780062515674",
+          "1443461768",
+          "9781443461764",
+          "006112589X",
+          "9780061125898",
+          "8499087124",
+          "9788499087122",
+          "9038916426",
+          "9789038916422",
+          "0307274284",
+          "9780307274281",
+          "0002008599",
+          "9780002008594",
+          "8087067851",
+          "9788087067857",
+          "0817992162",
+          "9780817992163",
+          "0007385617",
+          "9780007385614",
+          "960364434X",
+          "9789603644347",
+          "1443461881",
+          "9781443461887",
+          "5955006184",
+          "9785955006185",
+          "0061766151",
+          "9780061766152",
+          "9875665614",
+          "9789875665613",
+          "8179927067",
+          "9788179927069",
+          "8179927822",
+          "9788179927823",
+          "0783897863",
+          "9780783897868"
+         ],
+         "lists_count": 133,
+         "moods": [],
+         "pages": 241,
+         "prompts_count": 0,
+         "rating": 3.311827956989247,
+         "ratings_count": 186,
+         "release_date": "1996-01-01",
+         "release_year": 1996,
+         "reviews_count": 17,
+         "series_ids": [
+          45846
+         ],
+         "series_names": [
+          "The Monk Who Sold His Ferrari"
+         ],
+         "slug": "the-monk-who-sold-his-ferrari",
+         "subtitle": "A Fable About Fulfilling Your Dreams and Reaching Your Destiny",
+         "tags": [
+          "Self-help; Published 1996; 1990s; 20th century",
+          "Self-Help/Philosophy",
+          "Spiritual Fiction",
+          "Apple Books"
+         ],
+         "title": "The Monk Who Sold His Ferrari",
+         "users_count": 418,
+         "users_read_count": 251
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Ferrari"
+           ],
+           "snippet": "The Monk Who Sold His <mark>Ferrari</mark>: A Remarkable Story About Living Your Dreams"
+          },
+          {
+           "matched_tokens": [
+            "Ferrari"
+           ],
+           "snippet": "The Monk Who Sold His <mark>Ferrari</mark>"
+          },
+          {
+           "matched_tokens": [
+            "El",
+            "monje",
+            "que",
+            "vendió",
+            "su",
+            "Ferrari"
+           ],
+           "snippet": "<mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark>"
+          },
+          {
+           "matched_tokens": [
+            "Ferrari"
+           ],
+           "snippet": "The Monk Who Sold His <mark>Ferrari</mark>: A Fable About Fulfilling Your Dreams & Reaching Your Destiny"
+          },
+          {
+           "matched_tokens": [
+            "Ferrari"
+           ],
+           "snippet": "The Monk Who Sold His <mark>Ferrari</mark>: A Fable About Fulfilling Your Dreams and Reaching Your Destiny"
+          },
+          {
+           "matched_tokens": [
+            "que",
+            "Ferrari"
+           ],
+           "snippet": "O Monge <mark>que</mark> Vendeu o seu <mark>Ferrari</mark>"
+          },
+          {
+           "matched_tokens": [
+            "Que",
+            "Ferrari"
+           ],
+           "snippet": "O Monge <mark>Que</mark> Vendeu Sua <mark>Ferrari</mark>"
+          },
+          {
+           "matched_tokens": [
+            "Ferrari"
+           ],
+           "snippet": "The Monk Who Sold His <mark>Ferrari</mark>: A Fable about Fulfilling Your Dreams & Reaching Your Destiny"
+          },
+          {
+           "matched_tokens": [
+            "Ferrari"
+           ],
+           "snippet": "The Monk Who Sold His <mark>Ferrari</mark>: A Fable About Fulfilling Your Dreams And Reaching Your Destiny"
+          },
+          {
+           "matched_tokens": [
+            "Ferrari"
+           ],
+           "snippet": "De monnik die zijn <mark>Ferrari</mark> verkocht"
+          },
+          {
+           "matched_tokens": [
+            "El",
+            "Monje",
+            "Que",
+            "Vendió",
+            "Su",
+            "Ferrari"
+           ],
+           "snippet": "<mark>El</mark> <mark>Monje</mark> <mark>Que</mark> <mark>Vendió</mark> <mark>Su</mark> <mark>Ferrari</mark>"
+          },
+          {
+           "matched_tokens": [
+            "Ferrari"
+           ],
+           "snippet": "Monk Who Sold His <mark>Ferrari</mark>: A Remarkable Story About Living Your Dreams"
+          },
+          {
+           "matched_tokens": [
+            "ferrari"
+           ],
+           "snippet": "Mnich, který prodal své <mark>ferrari</mark>"
+          },
+          {
+           "matched_tokens": [
+            "Ferrari"
+           ],
+           "snippet": "Monk Who Sold His <mark>Ferrari</mark>"
+          },
+          {
+           "matched_tokens": [
+            "Ferrari"
+           ],
+           "snippet": "Ο μοναχός που πούλησε τη <mark>Ferrari</mark> του"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Монах, который продал свой \"Феррари\""
+          },
+          {
+           "matched_tokens": [
+            "EL",
+            "Monje",
+            "Que",
+            "Vendio",
+            "Su",
+            "Ferrari"
+           ],
+           "snippet": "<mark>EL</mark> <mark>Monje</mark> <mark>Que</mark> <mark>Vendio</mark> <mark>Su</mark> <mark>Ferrari</mark>"
+          },
+          {
+           "matched_tokens": [
+            "FERRARI"
+           ],
+           "snippet": "MONK WHO SOLD HIS <mark>FERRARI</mark>"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ],
+         "series_names": [
+          {
+           "matched_tokens": [
+            "Ferrari"
+           ],
+           "snippet": "The Monk Who Sold His <mark>Ferrari</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Ferrari"
+          ],
+          "snippet": "The Monk Who Sold His <mark>Ferrari</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "alternative_titles",
+          "indices": [
+           2,
+           10,
+           16,
+           6,
+           5
+          ],
+          "matched_tokens": [
+           [
+            "El",
+            "monje",
+            "que",
+            "vendió",
+            "su",
+            "Ferrari"
+           ],
+           [
+            "El",
+            "Monje",
+            "Que",
+            "Vendió",
+            "Su",
+            "Ferrari"
+           ],
+           [
+            "EL",
+            "Monje",
+            "Que",
+            "Vendio",
+            "Su",
+            "Ferrari"
+           ],
+           [
+            "Que",
+            "Ferrari"
+           ],
+           [
+            "que",
+            "Ferrari"
+           ]
+          ],
+          "snippets": [
+           "<mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark>",
+           "<mark>El</mark> <mark>Monje</mark> <mark>Que</mark> <mark>Vendió</mark> <mark>Su</mark> <mark>Ferrari</mark>",
+           "<mark>EL</mark> <mark>Monje</mark> <mark>Que</mark> <mark>Vendio</mark> <mark>Su</mark> <mark>Ferrari</mark>",
+           "O Monge <mark>Que</mark> Vendeu Sua <mark>Ferrari</mark>",
+           "O Monge <mark>que</mark> Vendeu o seu <mark>Ferrari</mark>"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         },
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Ferrari"
+          ],
+          "snippet": "The Monk Who Sold His <mark>Ferrari</mark>"
+         },
+         {
+          "field": "series_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Ferrari"
+           ]
+          ],
+          "snippets": [
+           "The Monk Who Sold His <mark>Ferrari</mark>"
+          ]
+         }
+        ],
+        "text_match": 4625258368352124940,
+        "text_match_info": {
+         "best_field_score": "6627123986688",
+         "best_field_weight": 1,
+         "fields_matched": 4,
+         "num_tokens_dropped": 1,
+         "score": "4625258368352124940",
+         "tokens_matched": 8,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 1,
+         "alternative_titles": [
+          "El monje que vendió su Ferrari. Una fábula espiritual"
+         ],
+         "author_names": [
+          "Robin Sharma",
+          "Pedro Fontana"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author",
+          "Translator"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 267825,
+            "image": {},
+            "name": "Pedro Fontana",
+            "slug": "pedro-fontana"
+           },
+           "contribution": "Translator",
+           "contributor_role_blurb": "Renders written content from one language into another.",
+           "contributor_role_id": 64,
+           "contributor_role_name": "Translator",
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "featured_series": {
+          "collection": false,
+          "details": "",
+          "featured": true,
+          "id": 866716,
+          "position": 0.0,
+          "series": {
+           "books_count": 17,
+           "id": 45846,
+           "name": "The Monk Who Sold His Ferrari",
+           "primary_books_count": 15,
+           "slug": "the-monk-who-sold-his-ferrari"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 0.0,
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2864413",
+         "image": {
+          "color": "#8c7e4a",
+          "color_name": "Gray",
+          "height": 475,
+          "id": 7812302,
+          "url": "https://assets.hardcover.app/external_data/4139354/cefa2003bd748db93d7fe40bc5ab891ca7830fb2.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "6073108079",
+          "9786073108072"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 209,
+         "prompts_count": 0,
+         "rating": 3.5,
+         "ratings_count": 2,
+         "release_date": "1996-01-01",
+         "release_year": 1996,
+         "reviews_count": 0,
+         "series_ids": [
+          45846
+         ],
+         "series_names": [
+          "The Monk Who Sold His Ferrari"
+         ],
+         "slug": "el-monje-que-vendio-su-ferrari-una-fabula-espiritual",
+         "tags": [],
+         "title": "El monje que vendió su Ferrari. Una fábula espiritual",
+         "users_count": 2,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "El",
+            "monje",
+            "que",
+            "vendió",
+            "su",
+            "Ferrari"
+           ],
+           "snippet": "<mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark>. Una fábula espiritual"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Pedro Fontana"
+          }
+         ],
+         "series_names": [
+          {
+           "matched_tokens": [
+            "Ferrari"
+           ],
+           "snippet": "The Monk Who Sold His <mark>Ferrari</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "El",
+           "monje",
+           "que",
+           "vendió",
+           "su",
+           "Ferrari"
+          ],
+          "snippet": "<mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark>. Una fábula espiritual"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "El",
+           "monje",
+           "que",
+           "vendió",
+           "su",
+           "Ferrari"
+          ],
+          "snippet": "<mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark>. Una fábula espiritual"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "El",
+            "monje",
+            "que",
+            "vendió",
+            "su",
+            "Ferrari"
+           ]
+          ],
+          "snippets": [
+           "<mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark>. Una fábula espiritual"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         },
+         {
+          "field": "series_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Ferrari"
+           ]
+          ],
+          "snippets": [
+           "The Monk Who Sold His <mark>Ferrari</mark>"
+          ]
+         }
+        ],
+        "text_match": 4625258368351600684,
+        "text_match_info": {
+         "best_field_score": "6627123986432",
+         "best_field_weight": 5,
+         "fields_matched": 4,
+         "num_tokens_dropped": 1,
+         "score": "4625258368351600684",
+         "tokens_matched": 8,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Pack: El monje que vendió su Ferrari: Incluye El monje que vendió su Ferrari y Descubre tu destino con el monje que vendió su Ferrari"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "featured_series": {
+          "collection": false,
+          "featured": true,
+          "id": 718588,
+          "series": {
+           "books_count": 7,
+           "id": 201865,
+           "name": "The Monk Who Sold His Ferrari",
+           "primary_books_count": 6,
+           "slug": "the-monk-who-sold-his-ferrari-robin-sharma"
+          },
+          "unreleased": true
+         },
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "2398406",
+         "image": {},
+         "isbns": [
+          "8425355079",
+          "9788425355073"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "reviews_count": 0,
+         "series_ids": [
+          201865
+         ],
+         "series_names": [
+          "The Monk Who Sold His Ferrari"
+         ],
+         "slug": "pack-el-monje-que-vendio-su-ferrari-incluye-el-monje-que-vendio-su-ferrari-y-descubre-tu-destino-con-el-monje-que-vendio-su-ferrari",
+         "subtitle": "El monje que vendió su Ferrari: Incluye El monje que vendió su Ferrari y Descubre tu destino con el monje que vendió su Ferrari",
+         "tags": [],
+         "title": "Pack: El monje que vendió su Ferrari: Incluye El monje que vendió su Ferrari y Descubre tu destino con el monje que vendió su Ferrari",
+         "users_count": 2,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "El",
+            "monje",
+            "que",
+            "vendió",
+            "su",
+            "Ferrari",
+            "El",
+            "monje",
+            "que",
+            "vendió",
+            "su",
+            "Ferrari",
+            "el",
+            "monje",
+            "que",
+            "vendió",
+            "su",
+            "Ferrari"
+           ],
+           "snippet": "Pack: <mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark>: Incluye <mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark> y Descubre tu destino con <mark>el</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark>"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ],
+         "series_names": [
+          {
+           "matched_tokens": [
+            "Ferrari"
+           ],
+           "snippet": "The Monk Who Sold His <mark>Ferrari</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "El",
+           "monje",
+           "que",
+           "vendió",
+           "su",
+           "Ferrari",
+           "El",
+           "monje",
+           "que",
+           "vendió",
+           "su",
+           "Ferrari",
+           "el",
+           "monje",
+           "que",
+           "vendió",
+           "su",
+           "Ferrari"
+          ],
+          "snippet": "Pack: <mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark>: Incluye <mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark> y Descubre tu destino con <mark>el</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "El",
+           "monje",
+           "que",
+           "vendió",
+           "su",
+           "Ferrari",
+           "El",
+           "monje",
+           "que",
+           "vendió",
+           "su",
+           "Ferrari",
+           "el",
+           "monje",
+           "que",
+           "vendió",
+           "su",
+           "Ferrari"
+          ],
+          "snippet": "Pack: <mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark>: Incluye <mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark> y Descubre tu destino con <mark>el</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "El",
+            "monje",
+            "que",
+            "vendió",
+            "su",
+            "Ferrari",
+            "El",
+            "monje",
+            "que",
+            "vendió",
+            "su",
+            "Ferrari",
+            "el",
+            "monje",
+            "que",
+            "vendió",
+            "su",
+            "Ferrari"
+           ]
+          ],
+          "snippets": [
+           "Pack: <mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark>: Incluye <mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark> y Descubre tu destino con <mark>el</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark>"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         },
+         {
+          "field": "series_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Ferrari"
+           ]
+          ],
+          "snippets": [
+           "The Monk Who Sold His <mark>Ferrari</mark>"
+          ]
+         }
+        ],
+        "text_match": 4625258368351600684,
+        "text_match_info": {
+         "best_field_score": "6627123986432",
+         "best_field_weight": 5,
+         "fields_matched": 4,
+         "num_tokens_dropped": 1,
+         "score": "4625258368351600684",
+         "tokens_matched": 8,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 4,
+         "alternative_titles": [
+          "El monje que vendio su ferrari / The Monk Who Sold His Ferrari: Una fabula espiritual / A Spiritual Fable"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2728302",
+         "image": {},
+         "isbns": [],
+         "lists_count": 0,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 3.0,
+         "ratings_count": 1,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "el-monje-que-vendio-su-ferrari-the-monk-who-sold-his-ferrari",
+         "subtitle": "Una fabula espiritual / A Spiritual Fable",
+         "tags": [],
+         "title": "El monje que vendio su ferrari / The Monk Who Sold His Ferrari: Una fabula espiritual / A Spiritual Fable",
+         "users_count": 3,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "El",
+            "monje",
+            "que",
+            "vendio",
+            "su",
+            "ferrari",
+            "Ferrari"
+           ],
+           "snippet": "<mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendio</mark> <mark>su</mark> <mark>ferrari</mark> / The Monk Who Sold His <mark>Ferrari</mark>: Una fabula espiritual / A Spiritual Fable"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "El",
+           "monje",
+           "que",
+           "vendio",
+           "su",
+           "ferrari",
+           "Ferrari"
+          ],
+          "snippet": "<mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendio</mark> <mark>su</mark> <mark>ferrari</mark> / The Monk Who Sold His <mark>Ferrari</mark>: Una fabula espiritual / A Spiritual Fable"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "El",
+           "monje",
+           "que",
+           "vendio",
+           "su",
+           "ferrari",
+           "Ferrari"
+          ],
+          "snippet": "<mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendio</mark> <mark>su</mark> <mark>ferrari</mark> / The Monk Who Sold His <mark>Ferrari</mark>: Una fabula espiritual / A Spiritual Fable"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "El",
+            "monje",
+            "que",
+            "vendio",
+            "su",
+            "ferrari",
+            "Ferrari"
+           ]
+          ],
+          "snippets": [
+           "<mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendio</mark> <mark>su</mark> <mark>ferrari</mark> / The Monk Who Sold His <mark>Ferrari</mark>: Una fabula espiritual / A Spiritual Fable"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 4625258368351600683,
+        "text_match_info": {
+         "best_field_score": "6627123986432",
+         "best_field_weight": 5,
+         "fields_matched": 3,
+         "num_tokens_dropped": 1,
+         "score": "4625258368351600683",
+         "tokens_matched": 8,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "El monje que vendió su Ferrari (edición limitada): Una fábula espiritual"
+         ],
+         "author_names": [
+          "Robin Sharma",
+          "Pedro Fontana"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author",
+          "Translator"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 267825,
+            "image": {},
+            "name": "Pedro Fontana",
+            "slug": "pedro-fontana"
+           },
+           "contribution": "Translator",
+           "contributor_role_blurb": "Renders written content from one language into another.",
+           "contributor_role_id": 64,
+           "contributor_role_name": "Translator",
+           "primary": true
+          }
+         ],
+         "cover_color": "Silver",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2914831",
+         "image": {
+          "color": "#efcaa2",
+          "color_name": "Silver",
+          "height": 987,
+          "id": 7901208,
+          "url": "https://assets.hardcover.app/external_data/4228204/66bd876b034309564edc607bc162fe7db648aa2f.jpeg",
+          "width": 650
+         },
+         "isbns": [
+          "8466374345",
+          "9788466374347"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 216,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2025-02-13",
+         "release_year": 2025,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "el-monje-que-vendio-su-ferrari-edicion-limitada",
+         "subtitle": "Una fábula espiritual",
+         "tags": [],
+         "title": "El monje que vendió su Ferrari (edición limitada): Una fábula espiritual",
+         "users_count": 0,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "El",
+            "monje",
+            "que",
+            "vendió",
+            "su",
+            "Ferrari"
+           ],
+           "snippet": "<mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark> (edición limitada): Una fábula espiritual"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Robin",
+            "Sharma"
+           ],
+           "snippet": "<mark>Robin</mark> <mark>Sharma</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Pedro Fontana"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "El",
+           "monje",
+           "que",
+           "vendió",
+           "su",
+           "Ferrari"
+          ],
+          "snippet": "<mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark> (edición limitada): Una fábula espiritual"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "El",
+           "monje",
+           "que",
+           "vendió",
+           "su",
+           "Ferrari"
+          ],
+          "snippet": "<mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark> (edición limitada): Una fábula espiritual"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "El",
+            "monje",
+            "que",
+            "vendió",
+            "su",
+            "Ferrari"
+           ]
+          ],
+          "snippets": [
+           "<mark>El</mark> <mark>monje</mark> <mark>que</mark> <mark>vendió</mark> <mark>su</mark> <mark>Ferrari</mark> (edición limitada): Una fábula espiritual"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Robin",
+            "Sharma"
+           ]
+          ],
+          "snippets": [
+           "<mark>Robin</mark> <mark>Sharma</mark>"
+          ]
+         }
+        ],
+        "text_match": 4625258368351600683,
+        "text_match_info": {
+         "best_field_score": "6627123986432",
+         "best_field_weight": 5,
+         "fields_matched": 3,
+         "num_tokens_dropped": 1,
+         "score": "4625258368351600683",
+         "tokens_matched": 8,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690495,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "El monje que vendió su Ferrari Robin S. Sharma",
+       "per_page": 5,
+       "q": "El monje que vendió su Ferrari Robin S. Sharma"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 114
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

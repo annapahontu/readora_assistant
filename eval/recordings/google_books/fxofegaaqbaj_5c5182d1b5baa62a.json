@@ -1,0 +1,116 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/fxofEgAAQBAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "fxofEgAAQBAJ",
+   "etag": "uLoatI2C4IU",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/fxofEgAAQBAJ",
+   "volumeInfo": {
+    "title": "The Love Hypothesis - tie-in",
+    "subtitle": "Il teorema dell'amore",
+    "authors": [
+     "Ali Hazelwood"
+    ],
+    "publisher": "Sperling & Kupfer",
+    "publishedDate": "2026-09-08",
+    "description": "Nuova edizione con contenuti speciali.<br><br>Dottoranda in Biologia, Olive Smith crede nella scienza, non nell'amore. Non le è mai importato granché di avere una relazione e di sicuro non le importa di Jeremy, un ragazzo con cui è uscita un paio di volte in tutto. Si dà il caso, però, che lui piaccia da morire alla sua amica Anh, ed è proprio per convincere quest'ultima che Jeremy appartiene al passato che Olive una sera bacia il primo ragazzo incontrato in laboratorio, fingendo che sia il suo fidanzato. Costui, però, si rivela essere Adam Carlsen, giovanissimo professore sexy, noto per comportarsi sempre da tiranno con tutti. Per questo Olive rimane a bocca aperta quando lui accetta di reggerle il gioco con l'amica, rivelandosi una persona affascinante e gentile. All'improvviso, un appuntamento finto dopo l'altro, il mondo di Olive viene stravolto, tanto che è costretta a mettere il suo cuore sotto un microscopio e ad analizzare i suoi sentimenti per Adam. Riuscirà a comprendere che il teorema dell'amore non segue alcuna dimostrazione?<br>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_13",
+      "identifier": "9791257990923"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": true
+    },
+    "pageCount": 352,
+    "printedPageCount": 359,
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Romance / New Adult",
+     "Fiction / Romance / Contemporary",
+     "Fiction / Romance / General"
+    ],
+    "maturityRating": "MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/publisher/content?id=fxofEgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE71PqJI_IrkoNuzbdSb1fJFjX3CMj2liFFxbpLXjzpAY-dCmMRWv1K_qJIPY7Xrb_dM7nrHDSl0TsHRfW8etnRAgr8o-y1Mb2Fqr_U-U6aYNwO3d24WdR-SIVByHZAbuaL3HQhL1&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/publisher/content?id=fxofEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE702nKfCj-05C7PAQV0fGrgJgskzpaqCzxhB1t8Hm28yKU5D-GptyVPr9Gmmssh9_USuWlBh6m3Byjkii1NagxEl1D30fYbnN-3tm3Q4V8IaePEYdQx72CcSkWk1YBgEAOQvojXC&source=gbs_api",
+     "small": "http://books.google.com/books/publisher/content?id=fxofEgAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE70_VFEXPhNVfQA59Dr4c47OzxYpXcA95ezHJXNJR01qrCH3mkjT5ckmA_qGKv-newrBOeH91T6LX2jIPn4RbhmYkgCxwB4oo22FbmFU2xyZycLzij6C9JAD7t2DELB5YRq9f7cn&source=gbs_api",
+     "medium": "http://books.google.com/books/publisher/content?id=fxofEgAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE72zb2qmnn44XM_0cd9eNzdR201lO1ljxBWttjyrbRy5J4L-ZsYTo9vaQ2oVKULi9bLRqTqcXY530fODBtJHzPjkfFeZApj_cCghI0rdu-jlxLgF8OqSqBgJC2AKcXquaL7vd_A9&source=gbs_api",
+     "large": "http://books.google.com/books/publisher/content?id=fxofEgAAQBAJ&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE72iqRbdmcHK9yFyhqT31283jb1tPK06pFuLH4VKuSbGcDYtkMF4qMTh0A0bn6WJXqUkjS2nh16vhEeWY6tMQ3WYeXj9m2qXzZlcrhE1RrhvYDWvuoArhCrSNXmC_rHCB6FWEa2k&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/publisher/content?id=fxofEgAAQBAJ&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE70wD5qcfmR1ZRE4q9gYNQmLupF807WAUk7tax7ktz_pzyxYfJVw-wjTlJ1FGTjJCp1fGBWqKPYHfm7fvKEoLuRNhlUfq-cPLfJ1qenWOHqfAsCc6AzWU0D4beZW3YVoRLidzzzX&source=gbs_api"
+    },
+    "language": "it",
+    "previewLink": "http://books.google.es/books?id=fxofEgAAQBAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=fxofEgAAQBAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=fxofEgAAQBAJ"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "1"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "FOR_SALE",
+    "isEbook": true,
+    "listPrice": {
+     "amount": 9.99,
+     "currencyCode": "EUR"
+    },
+    "retailPrice": {
+     "amount": 9.99,
+     "currencyCode": "EUR"
+    },
+    "buyLink": "https://play.google.com/store/books/details?id=fxofEgAAQBAJ&rdid=book-fxofEgAAQBAJ&rdot=1&source=gbs_api",
+    "offers": [
+     {
+      "finskyOfferType": 1,
+      "listPrice": {
+       "amountInMicros": 9990000,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amountInMicros": 9990000,
+       "currencyCode": "EUR"
+      },
+      "giftable": true
+     }
+    ]
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/The_Love_Hypothesis_tie_in-sample-epub.acsm?id=fxofEgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/The_Love_Hypothesis_tie_in-sample-pdf.acsm?id=fxofEgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=fxofEgAAQBAJ&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

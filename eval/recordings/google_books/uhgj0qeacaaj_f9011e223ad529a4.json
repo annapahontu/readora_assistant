@@ -1,0 +1,86 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/uHGj0QEACAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "uHGj0QEACAAJ",
+   "etag": "JqZIfF/4ReY",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/uHGj0QEACAAJ",
+   "volumeInfo": {
+    "title": "El Monje Que Vendió Su Ferrari (edición Ilustrada) / the Monk Who Sold His Ferrari (Illustrated Edition)",
+    "authors": [
+     "Robin Sharma"
+    ],
+    "publisher": "Penguin Random House Grupo Editorial",
+    "publishedDate": "2026-03-24",
+    "description": "<b>Por primera vez la fábula de <i>El monje que vendió su Ferrari</i> bellamente ilustrada.<br></b><br> . La fábula que ha cautivado a millones de corazones llega en una edición ilustrada.<br> . Un precioso libro ideal para regalar y para compartir.<br> . Descubre las 7 virtudes que harán de tu vida una vida más plena, más libre y feliz.<br> <br> \"No importa lo que te ocurra en la vida, porque tienes la capacidad de elegir tu reacción. Cuando consigas arraigar el hábito de buscar lo positivo en cada circunstancia, tu vida pasará a sus dimensiones superiores. Es una de las más importantes leyes naturales\".<br> <br> <b>ENGLISH DESCRIPTION</b><br> <br> <b>For the first time, the fable of <i>The Monk Who Sold His Ferrari</i> beautifully illustrated.<br></b><br> · The fable that has captivated millions of hearts arrives in an illustrated edition.<br> · A beautiful book ideal for gifting and sharing.<br> · Discover the 7 virtues that will make your life fuller, freer, and happier.<br> <br> \"No matter what happens to you in life, because you have the ability to choose your reaction. When you manage to root the habit of looking for the positive in every circumstance, your life will move to its higher dimensions. It is one of the most important natural laws.\"",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "8425360579"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9788425360572"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 264,
+    "printedPageCount": 264,
+    "dimensions": {
+     "height": "21.80 cm",
+     "width": "16.80 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Self-Help / Personal Growth / Happiness",
+     "Self-Help / Motivational & Inspirational",
+     "Self-Help / Spiritual"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=uHGj0QEACAAJ&printsec=frontcover&img=1&zoom=5&imgtk=AFLRE72qMc-dAB4Ru6o6Noh7qhbI0pefjYhbDQ5bQ-MS0y3FwJDY7_SVzkjdZrEooMFgveVEyT_nZzzYqbQFIRR_UlvAkxRgN46nSRM_OnfF05UHYijNpJdATtOOZ1K83m1bzyTwDrZV&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=uHGj0QEACAAJ&printsec=frontcover&img=1&zoom=1&imgtk=AFLRE72plr3XeX33PLaQLDNHPDcOmpzPbhwNoFiEMW5jvPs6xRAP6dycf9eJjNdnERP-Nigb5IGaxc65O3FJ1HYjGyjeUAJMEtWwgSB77hJbv9ek-BFrEgy8PDjR0gHGpo9QtGuq5NkQ&source=gbs_api"
+    },
+    "language": "es",
+    "previewLink": "http://books.google.es/books?id=uHGj0QEACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=uHGj0QEACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=uHGj0QEACAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=uHGj0QEACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

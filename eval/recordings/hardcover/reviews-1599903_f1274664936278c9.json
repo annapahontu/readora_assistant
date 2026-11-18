@@ -1,0 +1,135 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query BookReviews($bookId: Int!, $positiveLimit: Int!, $criticalLimit: Int!) { positive: user_books( where: { book_id: {_eq: $bookId} has_review: {_eq: true} review_has_spoilers: {_eq: false} privacy_setting_id: {_eq: 1} rating: {_gte: 4} } order_by: {review_length: desc} limit: $positiveLimit ) { rating review_raw reviewed_at } critical:user_books( where: { book_id: {_eq: $bookId} has_review: {_eq: true} review_has_spoilers: {_eq: false} privacy_setting_id: {_eq: 1} _or: [{rating: {_is_null: true}}, {rating: {_lte: 3}}] } order_by: {review_length: desc} limit: $criticalLimit ) { rating review_raw reviewed_at } }",
+   "variables": {
+    "bookId": 1599903,
+    "criticalLimit": 9,
+    "positiveLimit": 15
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "positive": [
+     {
+      "rating": 5.0,
+      "review_raw": "“They say rain on your wedding day is good luck. Death threats on your wedding day? Probably not so much.” \n\nThe Housemaid's Wedding is a compact psychological thriller that proves Freida McFadden does not need four hundred pages to unravel a reader's nerves. What begins as a long awaited celebration for Millie and Enzo quickly fractures into paranoia, buried trauma, and the suffocating realization that the past never truly stays buried.\n\nMcFadden's signature pacing is razor sharp here, short chapters, escalating tension, and that addictive undercurrent of danger that makes “just one more chapter” impossible. Beneath the suspense, however, is something unexpectedly tender: the fragile humanity between two people who have survived darkness and are still choosing love anyway.\n\nThis novella feels like a heartbeat between storms in the Housemaid series, brief, haunting, and impossible to put down.",
+      "reviewed_at": "2026-05-15T00:00:00"
+     },
+     {
+      "rating": 5.0,
+      "review_raw": "The Housemaid's Wedding  is a short story that keeps readers on the edge of their seats. McFadden masterfully weaves a tale of suspense and unexpected twists in just a few pages that follows the wedding day of Millie and Enzo who are the main characters of her “The Housemaid Trilogy”. The story is centered around a seemingly perfect wedding that unravels dark secrets and hidden motives. The pacing is brisk which makes it a compelling read for fans of the genre.",
+      "reviewed_at": "2024-12-30T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "This was a fun little read to fill us in on how we get from The Housemaid's Secret to the events in The Housemaid is Watching. It's not necessary to read to understand the rest of the Housemaid's series but it is a nice little addition.  \n\nWant full spoilers?  Check out www.spoiltheplot.com",
+      "reviewed_at": "2025-01-04T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "Very quick read! Not necessary in the series but nice to see Enzo and Millie just by themselves. Its nice to see how they are as a couple that constantly protect each other and compliant one another so well. Very suspenseful as every Freida book always is",
+      "reviewed_at": "2025-06-17T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "Enzo is by far my favorite character in the housemaid books. He's hilarious and charming and protective. This was a really sweet and funny short story that fits perfectly in between books 2 and 3 in the series. \n\nThank you Freida!",
+      "reviewed_at": "2024-12-18T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "Libro muy breve pero que relata una historia que me ha mantenido enganchado durante algo menos de una hora.\nHonestamente, mejor este libro de 70 páginas que todo el segundo libro. \nUn 7.",
+      "reviewed_at": "2026-04-12T00:00:00"
+     },
+     {
+      "rating": 5.0,
+      "review_raw": "Short story. Writing this seems longer than the book itself!\n\nIt's cute. Makes me glad she wrote this!! I can say I have read this whole series!!",
+      "reviewed_at": "2026-07-03T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "Wedding Bells\n\nLoved finding out about the wedding and the little bump, Millie and Enzo never let us down and always give us a little twist",
+      "reviewed_at": "2024-11-30T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "Drole. C'est très drôle de voir que les 2 sont vraiment fait pour être ensemble. Et dire que sans Nina ils ne se serait jamais rencontré !",
+      "reviewed_at": "2026-02-22T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "A sweet break. All of the baby-naming scenes were gold, pure comedy.",
+      "reviewed_at": "2025-07-15T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "3.5 rounded up. Short, not necessary but embodies them well.",
+      "reviewed_at": "2024-12-02T00:00:00"
+     },
+     {
+      "rating": 4.5,
+      "review_raw": "Short and fun",
+      "reviewed_at": "2026-01-08T00:00:00"
+     },
+     {
+      "rating": 5.0,
+      "review_raw": "Wow",
+      "reviewed_at": "2025-12-09T00:00:00"
+     }
+    ],
+    "critical": [
+     {
+      "rating": 3.0,
+      "review_raw": "This short story is about Millie, who is getting married, but there's more going on—someone is following and stalking her? \n\nI found this story entertaining, but I did get the impression that a lot of background information was missing. Still, I enjoyed it, so I'm giving it 3 stars!",
+      "reviewed_at": "2025-08-22T00:00:00"
+     },
+     {
+      "rating": 3.0,
+      "review_raw": "I found this a solid all around book but it wasn't long enough for me to be a good enough book.\nIt was a disappointment since in all the books in the housemaid series (apart from this one) I've given 5/5. \nBut I'll still recommend if you liked the housemaid series.",
+      "reviewed_at": "2026-01-01T00:00:00"
+     },
+     {
+      "rating": 2.0,
+      "review_raw": "2.5 !! ★ 💍\n\nfor a short story, it was mid. i would've appreciated more depth in the story, but as i said, it is a short story. it's a quick read to add up to your reading goal, tho\n\n𐙚‎‧₊˚ pre-read 💍 ˚｡⋆\n\ngonna read this real quick hehe",
+      "reviewed_at": "2025-03-07T00:00:00"
+     },
+     {
+      "rating": 3.0,
+      "review_raw": " It is indeed short and sweet. The Housenaid's Wedding is a novella. For those who curious about Enzo anf Millie, then you can read this. ",
+      "reviewed_at": "2025-02-28T00:00:00"
+     },
+     {
+      "rating": 2.0,
+      "review_raw": "Not much to say here it's a short story stuck in the middle of a page turner series. Fun enough but that's all. ",
+      "reviewed_at": "2025-01-07T00:00:00"
+     },
+     {
+      "rating": 3.0,
+      "review_raw": "⭐⭐⭐ (3 STARS)\n\nwhy did I love this and actually enjoyed the ending when everybody is hating on it, though",
+      "reviewed_at": "2025-05-31T00:00:00"
+     },
+     {
+      "rating": 1.0,
+      "review_raw": "I generally love alllll if not most of Freida's books.... This. Should. Not. Have. Been. Written. 😩😩😩",
+      "reviewed_at": "2024-12-06T00:00:00"
+     },
+     {
+      "rating": 1.0,
+      "review_raw": "1.50☆\n\nthis novella was .... nothing. \nily freida but i miss how peak the housemaid was",
+      "reviewed_at": "2025-06-17T00:00:00"
+     },
+     {
+      "rating": 2.0,
+      "review_raw": "The series went on as my rating stars go down. This was short and forgettable.",
+      "reviewed_at": null
+     }
+    ]
+   }
+  }
+ }
+}

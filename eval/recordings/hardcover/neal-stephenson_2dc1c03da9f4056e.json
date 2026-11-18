@@ -1,0 +1,5021 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": "author_names",
+    "perPage": 25,
+    "query": "Neal Stephenson",
+    "sort": "users_count:desc",
+    "typos": "0",
+    "weights": "1"
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 93,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 1421,
+         "alternative_titles": [
+          "Snow Crash",
+          "Sníh",
+          "Snow Crash: Roman",
+          "Лавина",
+          "Snow crash",
+          "Zamieć",
+          "Снігопад",
+          "Nevasca",
+          "Le Samouraï virtuel",
+          "Śnieżyca",
+          "Het Babelvirus",
+          "Lumevaring"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Adult/minor relationship",
+          "Pedophilia",
+          "Rape"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "In Snow Crash, Neal Stephenson rewires the cyberpunk genre, throwing you headfirst into a chaotic, corporatized future where governments have collapsed, the Metaverse reigns supreme, and everything—literally everything—is for sale. Hiro Protagonist, katana-wielding hacker and the world’s most overqualified pizza delivery guy, stumbles onto a digital virus that’s more than just code—it’s a weapon that targets minds, threatening the virtual and real worlds alike. With the help of a badass skateboarding courier named Y.T., Hiro races through a world of hyper-capitalist dystopia, ancient Sumerian mythology, and corporate warfare to stop an apocalypse no one else even sees coming. Wild, prophetic, and way too real, Snow Crash doesn’t just predict the future—it builds it.",
+         "featured_series": {},
+         "genres": [
+          "Science Fiction",
+          "Fantasy",
+          "Cyberpunk",
+          "Science Fiction & Fantasy",
+          "Dystopian",
+          "Adventure",
+          "Hard Science Fiction",
+          "Action & Adventure",
+          "Classics",
+          "science-fiction"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "92854",
+         "image": {
+          "color": "#03535e",
+          "color_name": "Purple",
+          "height": 1500,
+          "id": 4394473,
+          "url": "https://assets.hardcover.app/editions/31794070/6698396023409903.jpg",
+          "width": 987
+         },
+         "isbns": [
+          "3596705592",
+          "9783596705597",
+          "1486246605",
+          "9781486246601",
+          "8576572265",
+          "9788576572268",
+          "807197109X",
+          "9788071971092",
+          "3104913382",
+          "9783104913384",
+          "5040998414",
+          "9785040998418",
+          "0553380958",
+          "9780553380958",
+          "8493066354",
+          "9788493066352",
+          "055308853X",
+          "9780553088533",
+          "8416035830",
+          "9788416035830",
+          "8371505310",
+          "9788371505317",
+          "0141884819",
+          "9780141884813",
+          "0613361628",
+          "9780613361620",
+          "0141884800",
+          "9780141884806",
+          "6177585574",
+          "9786177585571",
+          "8886926197",
+          "9788886926195",
+          "0553562614",
+          "9780553562613",
+          "8576570548",
+          "9788576570547",
+          "1586211110",
+          "9781586211110",
+          "1586211137",
+          "9781586211134",
+          "8835720966",
+          "9788835720966",
+          "344223686X",
+          "9783442236862",
+          "0739480235",
+          "9780739480236",
+          "8576572044",
+          "9788576572046",
+          "0606216367",
+          "9780606216364",
+          "8817016829",
+          "9788817016827",
+          "344245302X",
+          "9783442453023",
+          "8496208621",
+          "9788496208629",
+          "2221079469",
+          "9782221079461",
+          "849620832X",
+          "9788496208322",
+          "2253072214",
+          "9782253072218",
+          "1491515058",
+          "9781491515051",
+          "160393006X",
+          "9781603930062",
+          "5559503886",
+          "9785559503882",
+          "0241629837",
+          "9780241629833",
+          "0553898191",
+          "9780553898194",
+          "1455883700",
+          "9781455883707",
+          "0140230211",
+          "9780140230215",
+          "0241953189",
+          "9780241953181",
+          "0553351923",
+          "9780553351927",
+          "5170202458",
+          "9785170202454",
+          "8374181672",
+          "9788374181679",
+          "0141924047",
+          "9780141924045",
+          "8366409635",
+          "9788366409637",
+          "2253083186",
+          "9782253083184",
+          "8835732417",
+          "9788835732419",
+          "059359973X",
+          "9780593599730",
+          "9634701604",
+          "9789634701606",
+          "9024512174",
+          "9789024512171",
+          "9985306996",
+          "9789985306994",
+          "8804754427",
+          "9788804754428",
+          "973102302X",
+          "9789731023021",
+          "0140232923",
+          "9780140232929",
+          "9024535107",
+          "9789024535101",
+          "2253193445",
+          "9782253193449",
+          "159606157X",
+          "9781596061576",
+          "8374182288",
+          "9788374182287",
+          "8366409112",
+          "9788366409118",
+          "344242450X",
+          "9783442424504"
+         ],
+         "lists_count": 1260,
+         "moods": [
+          "Adventurous",
+          "funny",
+          "dark",
+          "tense",
+          "mysterious",
+          "lighthearted",
+          "challenging",
+          "reflective",
+          "emotional",
+          "medium-paced"
+         ],
+         "pages": 448,
+         "prompts_count": 6,
+         "rating": 4.054669169404035,
+         "ratings_count": 2131,
+         "release_date": "1992-06-01",
+         "release_year": 1992,
+         "reviews_count": 152,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "snow-crash",
+         "tags": [
+          "Diverse Characters",
+          "Weak Character Development",
+          "Plot driven",
+          "Loveable Characters",
+          "Unloveable Characters",
+          "A mix driven",
+          "Not Diverse Characters",
+          "Strong Character Development",
+          "science fiction",
+          "Sci-fi"
+         ],
+         "title": "Snow Crash",
+         "users_count": 5142,
+         "users_read_count": 2811
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 926,
+         "alternative_titles": [
+          "Seveneves",
+          "Sedmeroev",
+          "Amalthea",
+          "Seveneves. Șapte Eve",
+          "Семиевие",
+          "Seven Eves",
+          "Seveneves - A hét Éva",
+          "Seveneves. Siete Evas",
+          "Сімміс",
+          "Seveneves eBook Sampler - pages 3-108: A free excerpt from Seveneves by Neal Stephenson",
+          "Seveneves: A Novel"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "\"What would happen if the world were ending? A catastrophic event renders the earth a ticking time bomb. In a feverish race against the inevitable, nations around the globe band together to devise an ambitious plan to ensure the survival of humanity far beyond our atmosphere, in outer space. But the complexities and unpredictability of human nature coupled with unforeseen challenges and dangers threaten the intrepid pioneers, until only a handful of survivors remain . . . Five thousand years later, their progeny--seven distinct races now three billion strong--embark on yet another audacious journey into the unknown . . . to an alien world utterly transformed by cataclysm and time: Earth\" --",
+         "featured_series": {},
+         "genres": [
+          "Science Fiction",
+          "Fantasy",
+          "Science Fiction & Fantasy",
+          "Classics",
+          "Post-Apocalyptic",
+          "Dystopian",
+          "Genetic engineering",
+          "Political",
+          "Women's Fiction",
+          "Thrillers"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "202496",
+         "image": {
+          "color": "#575757",
+          "color_name": "Gray",
+          "height": 1500,
+          "id": 4394469,
+          "url": "https://assets.hardcover.app/editions/6575988/9743380492518420.jpg",
+          "width": 998
+         },
+         "isbns": [
+          "0062334514",
+          "9780062334510",
+          "8071976881",
+          "9788071976882",
+          "0008148104",
+          "9780008148102",
+          "8466658955",
+          "9788466658959",
+          "3641168759",
+          "9783641168759",
+          "606867391X",
+          "9786068673912",
+          "3442547628",
+          "9783442547623",
+          "0062411411",
+          "9780062411419",
+          "5699998470",
+          "9785699998470",
+          "7508692756",
+          "9787508692753",
+          "1469246864",
+          "9781469246864",
+          "0008132542",
+          "9780008132545",
+          "1501220241",
+          "9781501220241",
+          "6155514453",
+          "9786155514456",
+          "9661053057",
+          "9789661053051",
+          "0008132550",
+          "9780008132552",
+          "0062457780",
+          "9780062457783",
+          "9780008132",
+          "1501237195",
+          "9781501237195",
+          "150122025X",
+          "9781501220258",
+          "0062190377",
+          "9780062190376",
+          "0008132518",
+          "9780008132514",
+          "0008132534",
+          "9780008132538",
+          "8490694354",
+          "9788490694350",
+          "0062190415",
+          "9780062190413",
+          "1469230968",
+          "9781469230962"
+         ],
+         "lists_count": 701,
+         "moods": [
+          "Adventurous",
+          "dark",
+          "tense",
+          "informative",
+          "hopeful",
+          "mysterious",
+          "reflective",
+          "emotional",
+          "challenging",
+          "slow-paced"
+         ],
+         "pages": 867,
+         "prompts_count": 7,
+         "rating": 3.987253289473684,
+         "ratings_count": 1216,
+         "release_date": "2015-05-19",
+         "release_year": 2015,
+         "reviews_count": 151,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "seveneves",
+         "tags": [
+          "Diverse Characters",
+          "A mix driven",
+          "Strong Character Development",
+          "Unloveable Characters",
+          "Loveable Characters",
+          "Weak Character Development",
+          "Plot driven",
+          "Kindle",
+          "Dystopian; Published 2015; 2010s; 21th century",
+          "Calibre Import"
+         ],
+         "title": "Seveneves",
+         "users_count": 2959,
+         "users_read_count": 1553
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 493,
+         "alternative_titles": [
+          "Криптономикон",
+          "Cryptonomicon",
+          "Kryptonomikon",
+          "【中商原版】 编码宝典 英文原版 Cryptonomicon Neal Stephenson 英文文学 科幻小说",
+          "Cryptonomicon by Stephenson, Neal.",
+          "Cryptonomicon: From cracking the Enigma code in WWII to building a modern data haven, two families chase a sunken Nazi sub's deadly secret.",
+          "Criptonomicón",
+          "Cryptonomicon.",
+          "CRYPTONOMICON.",
+          "Cryptonomicon.M4B",
+          "cryptomicon",
+          "Cryptonomicon: Roman"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "In 1942, Lawrence Pritchard Waterhouse—mathematical genius and young Captain in the U.S. Navy—is assigned to detachment 2702. It is an outfit so secret that only a handful of people know it exists, and some of those people have names like Churchill and Roosevelt. The mission of Waterhouse and Detachment 2702—commanded by Marine Raider Bobby Shaftoe-is to keep the Nazis ignorant of the fact that Allied Intelligence has cracked the enemy's fabled Enigma code. It is a game in this work of historical fiction, a cryptographic chess match between Waterhouse and his German counterpart, translated into action by the gung-ho Shaftoe and his forces.\n\nFast-forward to the present, where Waterhouse's crypto-hacker grandson, Randy, is attempting to create a \"data haven\" in Southeast Asia—a place where encrypted data can be stored and exchanged free of repression and scrutiny. As governments and multinationals attack the endeavor, Randy joins forces with Shaftoe's tough-as-nails granddaughter, Amy, to secretly salvage a sunken Nazi submarine that holds the key to keeping the dream of a data haven afloat. But soon their scheme brings to light a massive conspiracy with its roots in Detachment 2702 linked to an unbreakable Nazi code called Arethusa. And it will represent the path to unimaginable riches and a future of personal and digital liberty...or to universal totalitarianism reborn.\n\nA breathtaking tour de force, and Neal Stephenson's most accomplished and affecting work to date, this techno-thriller, Cryptonomicon, is profound and prophetic, hypnotic and hyper-driven, as it leaps forward and back between World War II and the World Wide Web, hinting all the while at a dark day-after-tomorrow. It is a work of great art, thought and creative daring; the product of a truly iconoclastic imagination working with white-hot intensity.",
+         "featured_series": {},
+         "genres": [
+          "Science Fiction",
+          "War",
+          "Thriller",
+          "FICTION/Science Fiction / Hard Science Fiction",
+          "Historical Fiction",
+          "FICTION/Thrillers / Technological",
+          "FICTION/Literary",
+          "Thrillers",
+          "Hard Science Fiction",
+          "History"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "386719",
+         "image": {
+          "color": "#dbe1e3",
+          "color_name": "Beige",
+          "height": 500,
+          "id": 970675,
+          "url": "https://assets.hardcover.app/book_mappings/7332619/2b8c686e09d465bb1b8aa2fd9531be4d6842e9a1.jpeg",
+          "width": 354
+         },
+         "isbns": [
+          "5271395383",
+          "9785271395383",
+          "344254193X",
+          "9783442541935",
+          "8025734374",
+          "9788025734377",
+          "0380973464",
+          "9780380973460",
+          "0380788624",
+          "9780380788620",
+          "8374801883",
+          "9788374801881",
+          "1603935592",
+          "9781603935593",
+          "344245512X",
+          "9783442455126",
+          "157453470X",
+          "9781574534702",
+          "0099410672",
+          "9780099410676",
+          "836735303X",
+          "9788367353038",
+          "8466636595",
+          "9788466636599",
+          "0060575506",
+          "9780060575502",
+          "0434009539",
+          "9780792766537",
+          "3442545293",
+          "9783442545292",
+          "0434008834",
+          "9780434008834",
+          "8799156946",
+          "9788799156948",
+          "0061792578",
+          "9780061792571",
+          "3894806915",
+          "9783894806910",
+          "0060512806",
+          "9780060512804",
+          "0060575484",
+          "9780060575489",
+          "881786580X",
+          "9788817865807",
+          "8799156938",
+          "9788799156931",
+          "8372559082",
+          "9788372559081",
+          "1446440524",
+          "9781446440520",
+          "1713576406",
+          "9781713576402"
+         ],
+         "lists_count": 712,
+         "moods": [
+          "Adventurous",
+          "informative",
+          "mysterious",
+          "challenging",
+          "emotional",
+          "tense",
+          "hopeful",
+          "inspiring",
+          "reflective"
+         ],
+         "pages": 1152,
+         "prompts_count": 3,
+         "rating": 4.222966014418126,
+         "ratings_count": 971,
+         "release_date": "1999-05-01",
+         "release_year": 1999,
+         "reviews_count": 62,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "cryptonomicon",
+         "tags": [
+          "Diverse Characters",
+          "Strong Character Development",
+          "Loveable Characters",
+          "A mix driven",
+          "Plot driven",
+          "evidence-fiction",
+          "mediabox-old-format",
+          "science-fiction",
+          "Historical Fiction; Published 1999; 1990s; 20th century",
+          "Unloveable Characters"
+         ],
+         "title": "Cryptonomicon",
+         "users_count": 2484,
+         "users_read_count": 1307
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 451,
+         "alternative_titles": [
+          "Anathem",
+          "Peanatema",
+          "Anatèm",
+          "Anatema",
+          "Anathem by Stephenson, Neal (2009) Paperback",
+          "Анафем"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "Having lived in a monastery since childhood away from the violent upheavals of the outside world, Raz becomes one of a group of formerly cloistered scholars who are appointed by a fear-driven higher power to avert an impending catastrophe. By the author of Cryptonomicon. 250,000 first printing.",
+         "featured_series": {},
+         "genres": [
+          "Science Fiction",
+          "Fantasy",
+          "Dystopian",
+          "Suspense",
+          "Space",
+          "Contemporary Fiction",
+          "Aliens",
+          "Science Fiction & Fantasy",
+          "Adventure"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "258729",
+         "image": {
+          "color": "#a49c8c",
+          "color_name": "Gray",
+          "height": 500,
+          "id": 2544766,
+          "url": "https://assets.hardcover.app/editions/30402165/1328834015406049.jpg",
+          "width": 338
+         },
+         "isbns": [
+          "6069611012",
+          "9786069611012",
+          "0061474096",
+          "9780061474095",
+          "2226435131",
+          "9782226435132",
+          "3442546605",
+          "9783442546602",
+          "8374801263",
+          "9788374801263",
+          "1603935584",
+          "9781603935586",
+          "0061982482",
+          "9780061982484",
+          "0061701300",
+          "9780061701306",
+          "006147410X",
+          "9780061474101",
+          "0857890484",
+          "9780857890481",
+          "1843549158",
+          "9781843549154",
+          "0061694940",
+          "9780061694943",
+          "2226457003",
+          "9782226457004",
+          "1843549174",
+          "9781843549178",
+          "0061701327",
+          "9780061701320",
+          "8490194750",
+          "9788490194751",
+          "1843549166",
+          "9781843549161",
+          "8466641130",
+          "9788466641135",
+          "3442477948",
+          "9783442477944",
+          "5170665008",
+          "9785170665006",
+          "1427205906",
+          "9781427205902",
+          "0061701319",
+          "9780061701313",
+          "364104412X",
+          "9783641044121",
+          "8374804025",
+          "9788374804028"
+         ],
+         "lists_count": 632,
+         "moods": [
+          "Adventurous",
+          "challenging",
+          "mysterious",
+          "funny",
+          "informative",
+          "reflective",
+          "tense",
+          "sad",
+          "emotional",
+          "dark"
+         ],
+         "pages": 1092,
+         "prompts_count": 7,
+         "rating": 4.245283018867925,
+         "ratings_count": 689,
+         "release_date": "2008-01-01",
+         "release_year": 2008,
+         "reviews_count": 71,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "anathem",
+         "tags": [
+          "Loveable Characters",
+          "Diverse Characters",
+          "Strong Character Development",
+          "A mix driven",
+          "Weak Character Development",
+          "Plot driven",
+          "calvin",
+          "read",
+          "fantlab-import",
+          "#ALL#"
+         ],
+         "title": "Anathem",
+         "users_count": 2072,
+         "users_read_count": 893
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 293,
+         "alternative_titles": [
+          "The Diamond Age",
+          "Алмазный век, или Букварь для благородных девиц",
+          "The Diamond Age: Or, a Young Lady's Illustrated Primer",
+          "The Diamond Age: or, A Young Lady's Illustrated Primer",
+          "Диамантената ера",
+          "Diamond Age: Die Grenzwelt",
+          "Diamantový věk: aneb Obrázková čítanka pro urozené slečny",
+          "L'era del diamante",
+          "La era del diamante: Manual Ilustrado para jovencitas",
+          "The Diamond Age, or, A young lady's illustrated primer",
+          "Epoka diamentu",
+          "L'Âge de diamant",
+          "Diamentowy wiek",
+          "La era del diamante"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Child abuse"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Red",
+         "description": "The story of an engineer who creates a device to raise a girl capable of thinking for herself reveals what happens when a young girl of the poor underclass obtains the device.",
+         "featured_series": {},
+         "genres": [
+          "Science Fiction",
+          "Dystopian",
+          "Science Fiction & Fantasy",
+          "science-fiction",
+          "Fantasy",
+          "Cyberpunk",
+          "Hard Science Fiction",
+          "Post-cyberpunk",
+          "Steampunk",
+          "Adventure"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "82662",
+         "image": {
+          "color": "#c70201",
+          "color_name": "Red",
+          "height": 500,
+          "id": 1903973,
+          "url": "https://assets.hardcover.app/book_mappings/7332970/8f1a10cf5b82f7021430811bb32b40ea88b02552.jpeg",
+          "width": 314
+         },
+         "isbns": [
+          "5170207999",
+          "9785170207992",
+          "0553380966",
+          "9780553380965",
+          "1455883875",
+          "9781455883875",
+          "344245154X",
+          "9783442451548",
+          "0141924055",
+          "9780141924052",
+          "0553573314",
+          "9780553573312",
+          "807197188X",
+          "9788071971887",
+          "8886926316",
+          "9788886926317",
+          "844067919X",
+          "9788440679192",
+          "0553898205",
+          "9780553898200",
+          "1586211145",
+          "9781586211141",
+          "0670864145",
+          "9780670864140",
+          "014027037X",
+          "9780140270372",
+          "0553096095",
+          "9780553096095",
+          "0141884835",
+          "9780141884837",
+          "3442248027",
+          "9783442248025",
+          "0141884827",
+          "9780141884820",
+          "8374809213",
+          "9788374809214",
+          "2253072109",
+          "9782253072102",
+          "0141886285",
+          "9780141886282",
+          "8374181605",
+          "9788374181600",
+          "0451454812",
+          "9780451454812",
+          "1586211129",
+          "9781586211127",
+          "8466617248",
+          "9788466617246",
+          "2743600632",
+          "9782743600631",
+          "8498723647",
+          "9788498723649",
+          "0241953197",
+          "9780241953198",
+          "3442415853",
+          "9783442415854"
+         ],
+         "lists_count": 508,
+         "moods": [
+          "Adventurous",
+          "challenging",
+          "slow-paced",
+          "mysterious",
+          "relaxing",
+          "hopeful",
+          "emotional",
+          "introspective"
+         ],
+         "pages": 536,
+         "prompts_count": 3,
+         "rating": 4.159317211948791,
+         "ratings_count": 703,
+         "release_date": "1995-01-01",
+         "release_year": 1995,
+         "reviews_count": 32,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-diamond-age",
+         "subtitle": "Or, a Young Lady's Illustrated Primer",
+         "tags": [
+          "Strong Character Development",
+          "Character driven",
+          "Loveable Characters",
+          "Diverse Characters",
+          "Revolutions",
+          "Literature & general reading",
+          "have pc",
+          "Hugo Award Winner",
+          "calvin",
+          "Calibre Import"
+         ],
+         "title": "The Diamond Age: Or, A Young Lady's Illustrated Primer",
+         "users_count": 1670,
+         "users_read_count": 931
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 148,
+         "alternative_titles": [
+          "Reamde",
+          "Error"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Brown",
+         "description": "Across the globe, millions of computer screens flicker with the artfully coded world of T'Rain - an addictive internet role-playing game of fantasy and adventure. But backstreet hackers in China have just unleashed a contagious virus called Reamde, and as it rampages through the gaming world spreading from player to player - holding hard drives hostage in the process - the computer of one powerful and dangerous man is infected, causing the carefully mediated violence of the on-line world to spill over into reality. A fast-talking, internet-addicted mafia accountant is brutally silenced by his Russian employers, and Zula - a talented young T'Rain computer programmer - is abducted and bundled on to a private jet. As she is flown across the skies in the company of the terrified boyfriend she broke up with hours before, and a brilliant Hungarian hacker who may be her only hope, she finds herself sucked into a whirl of Chinese Secret Service agents and gun-toting American Survivalists; the Russian criminal underground and an al-Qaeda cell led by a charismatic Welshman; each a strand of a connected world that devastatingly converges in T'Rain. An inimitable and compelling thriller that careers from British Columbia to South-West China via Russia and the fantasy world of T'Rain, Reamde is an irresistible epic from the unique imagination of one of today's most individual writers.",
+         "featured_series": {},
+         "genres": [
+          "Science Fiction",
+          "Thriller",
+          "Mystery",
+          "Adventure",
+          "Cyberpunk",
+          "Fantasy",
+          "Suspense",
+          "Computer games",
+          "science-fiction",
+          "Thrillers"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "347774",
+         "image": {
+          "color": "#ae2b06",
+          "color_name": "Brown",
+          "height": 1500,
+          "id": 4394440,
+          "url": "https://assets.hardcover.app/editions/30451598/5532944589427888.jpg",
+          "width": 996
+         },
+         "isbns": [
+          "1455830399",
+          "9781455830398",
+          "1848874480",
+          "9781848874480",
+          "1455890979",
+          "9781455890972",
+          "0061977969",
+          "9780061977961",
+          "1848874502",
+          "9781848874503",
+          "0062117157",
+          "9780062117151",
+          "3641098394",
+          "9783641098391",
+          "1848874510",
+          "9781848874510",
+          "8466647686",
+          "9788466647687",
+          "9781857894182",
+          "0857894188",
+          "9780857894182",
+          "006210134X",
+          "9780062101341",
+          "837480257X",
+          "9788374802574",
+          "1455830429",
+          "9781455830428",
+          "0062106422",
+          "9780062106421",
+          "3442480787",
+          "9783442480784",
+          "0062191497",
+          "9780062191496"
+         ],
+         "lists_count": 375,
+         "moods": [
+          "Adventurous",
+          "tense",
+          "challenging",
+          "informative",
+          "slow-paced",
+          "lighthearted",
+          "Exciting"
+         ],
+         "pages": 1056,
+         "prompts_count": 1,
+         "rating": 3.94991789819376,
+         "ratings_count": 609,
+         "release_date": "2011-01-01",
+         "release_year": 2011,
+         "reviews_count": 65,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "reamde",
+         "tags": [
+          "Diverse Characters",
+          "Loveable Characters",
+          "A mix driven",
+          "Weak Character Development",
+          "Strong Character Development",
+          "challenging",
+          "Plot driven",
+          "lighthearted",
+          "slow-paced",
+          "Tense"
+         ],
+         "title": "Reamde",
+         "users_count": 1274,
+         "users_read_count": 774
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 103,
+         "alternative_titles": [
+          "Quicksilver",
+          "Żywe srebro, Tom I",
+          "Argento vivo",
+          "Żywe srebro",
+          "BC01 - Quicksilver",
+          "Quicksilver Signed",
+          "Quicksilver: Volume One of the Baroque Cycle",
+          "Ртуть",
+          "Baroque Cycle 1"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": true,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "Quicksilver is the story of Daniel Waterhouse, fearless thinker and conflicted Puritan, pursuing knowledge in the company of the greatest minds of Baroque-era Europe, in a chaotic world where reason wars with the bloody ambitions of the mighty, and where catastrophe, natural or otherwise, can alter the political landscape overnight.\r\n\r\nIt is a chronicle of the breathtaking exploits of \"Half-Cocked Jack\" Shaftoe--London street urchin turned swashbuckling adventurer and legendary King of the Vagabonds--risking life and limb for fortune and love while slowly maddening from the pox.\r\n\r\nAnd it is the tale of Eliza, rescued by Jack from a Turkish harem to become spy, confidante, and pawn of royals in order to reinvent Europe through the newborn power of finance.\r\n\r\nA gloriously rich, entertaining, and endlessly inventive novel that brings a remarkable age and its momentous events to vivid life, Quicksilver is an extraordinary achievement from one of the most original and important literary talents of our time.\r\n\r\nAnd it's just the beginning...\r\n\r\n(back cover)",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 767512,
+          "position": 1.0,
+          "series": {
+           "books_count": 6,
+           "id": 5822,
+           "name": "The Baroque Cycle (3 volume)",
+           "primary_books_count": 3,
+           "slug": "the-baroque-cycle-3-volume"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Historical Fiction",
+          "Historical",
+          "Science Fiction",
+          "Sagas",
+          "Adventure and adventurers",
+          "Fantasy",
+          "Adventure",
+          "Literature & Fiction",
+          "Science Fiction & Fantasy",
+          "War"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "382132",
+         "image": {
+          "color": "#2a3c43",
+          "color_name": "Purple",
+          "height": 500,
+          "id": 4624651,
+          "url": "https://assets.hardcover.app/edition/30402693/76f2c82d4db56619e654ca66b5128dc65608da95.jpeg",
+          "width": 332
+         },
+         "isbns": [
+          "0060593083",
+          "9780060593087",
+          "006079805X",
+          "9780060798055",
+          "3442461839",
+          "9783442461837",
+          "8389004844",
+          "9788389004840",
+          "1491576677",
+          "9781491576670",
+          "8817995126",
+          "9788817995122",
+          "0060721618",
+          "9780060721619",
+          "8374804750",
+          "9788374804752",
+          "5271384314",
+          "9785271384318",
+          "0380977427",
+          "9780380977420",
+          "0060748303",
+          "9780060748302",
+          "0061792772",
+          "9780061792779",
+          "0434885045",
+          "9780434885046",
+          "1417664460",
+          "9781417664467",
+          "3894808454",
+          "9783894808457",
+          "0060599332",
+          "9780060599331",
+          "0099410680",
+          "9780099410683",
+          "1441874976",
+          "9781441874979",
+          "0060833165",
+          "9780060833169",
+          "0641650698",
+          "9780641650697",
+          "7770940559",
+          "9787770940552",
+          "0434008176",
+          "9780434008179",
+          "0434008931",
+          "9780434008933",
+          "3442545684",
+          "9783442545681",
+          "5170682409",
+          "9785170682409",
+          "1603934820",
+          "9781603934824",
+          "1441874984",
+          "9781441874986",
+          "1446440508",
+          "9781446440506",
+          "0060748338",
+          "9780060748333"
+         ],
+         "lists_count": 307,
+         "moods": [
+          "dark",
+          "mysterious",
+          "Adventurous",
+          "challenging",
+          "informative"
+         ],
+         "pages": 917,
+         "prompts_count": 2,
+         "rating": 3.716138328530259,
+         "ratings_count": 347,
+         "release_date": "2003-01-01",
+         "release_year": 2003,
+         "reviews_count": 18,
+         "series_ids": [
+          5822,
+          6918
+         ],
+         "series_names": [
+          "The Baroque Cycle (3 volume)",
+          "The Baroque Cycle (8 volume)"
+         ],
+         "slug": "quicksilver-2003",
+         "subtitle": "Volume One of the Baroque Cycle",
+         "tags": [
+          "A mix driven",
+          "Strong Character Development",
+          "Loveable Characters",
+          "Not Diverse Characters",
+          "Historical Fiction; Published 2003; 2000s; 21th century",
+          "fantlab-import",
+          "Baroque Cycle",
+          "mediabox-old-format"
+         ],
+         "title": "Quicksilver",
+         "users_count": 941,
+         "users_read_count": 472
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 144,
+         "alternative_titles": [
+          "The Rise and Fall of D.O.D.O.",
+          "Wzlot i upadek D.O.D.O.",
+          "Vzestup a pád agentury DODO",
+          "Взлет и падение ДОДО",
+          "Der Aufstieg und Fall des D.O.D.O.",
+          "The Rise and Fall of D.O.D.O.: A Novel"
+         ],
+         "author_names": [
+          "Neal Stephenson",
+          "Nicole Galland"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 98734,
+            "image": {},
+            "name": "Nicole Galland",
+            "slug": "nicole-galland"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "From bestselling author Neal Stephenson and critically acclaimed historical and contemporary commercial novelist Nicole Galland comes a captivating and complex near-future thriller combining history, science, magic, mystery, intrigue, and adventure that questions the very foundations of the modern world.\n\nWhen Melisande Stokes, an expert in linguistics and languages, accidently meets military intelligence operator Tristan Lyons in a hallway at Harvard University, it is the beginning of a chain of events that will alter their lives and human history itself. The young man from a shadowy government entity approaches Mel, a low-level faculty member, with an incredible offer. The only condition: she must sign a nondisclosure agreement in return for the rather large sum of money.\n\nTristan needs Mel to translate some very old documents, which, if authentic, are earth-shattering. They prove that magic actually existed and was practiced for centuries. But the arrival of the scientific revolution and the Age of Enlightenment weakened its power and endangered its practitioners. Magic stopped working altogether in 1851, at the time of the Great Exhibition at London’s Crystal Palace—the world’s fair celebrating the rise of industrial technology and commerce. Something about the modern world \"jams\" the \"frequencies\" used by magic, and it’s up to Tristan to find out why.\n\nAnd so the Department of Diachronic Operations—D.O.D.O. —gets cracking on its real mission: to develop a device that can bring magic back, and send Diachronic Operatives back in time to keep it alive . . . and meddle with a little history at the same time. But while Tristan and his expanding operation master the science and build the technology, they overlook the mercurial—and treacherous—nature of the human heart.\n\nWritten with the genius, complexity, and innovation that characterize all of Neal Stephenson’s work and steeped with the down-to-earth warmth and humor of Nicole Galland’s storytelling style, this exciting and vividly realized work of science fiction will make you believe in the impossible, and take you to places—and times—beyond imagining.",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 306974,
+          "position": 1.0,
+          "series": {
+           "books_count": 2,
+           "id": 1104,
+           "name": "D.O.D.O.",
+           "primary_books_count": 2,
+           "slug": "dodo"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Time Travel",
+          "Science Fiction",
+          "Fantasy",
+          "Literature & Fiction",
+          "Science Fiction & Fantasy",
+          "Adventure",
+          "Women's Fiction"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "427434",
+         "image": {
+          "color": "#2b445e",
+          "color_name": "Purple",
+          "height": 2506,
+          "id": 8091350,
+          "url": "https://assets.hardcover.app/external_data/4416742/93cf9b3ffa4d10d1d81a41cca7c506b04d2db3ef.jpeg",
+          "width": 1569
+         },
+         "isbns": [
+          "0062676989",
+          "9780062676986",
+          "0008132593",
+          "9780008132590",
+          "8366065243",
+          "9788366065246",
+          "8025727351",
+          "9788025727355",
+          "0062670662",
+          "9780062670663",
+          "1538419270",
+          "9781538419274",
+          "0008132577",
+          "9780008132576",
+          "0062409158",
+          "9780062409157",
+          "5040956649",
+          "9785040956647",
+          "1538419254",
+          "9781538419250",
+          "0062409166",
+          "9780062409164",
+          "0008132569",
+          "9780008132569",
+          "006269586X",
+          "9780062695864",
+          "0008132585",
+          "9780008132583",
+          "3641230195",
+          "9783641230197",
+          "0062409174",
+          "9780062409171"
+         ],
+         "lists_count": 240,
+         "moods": [
+          "Adventurous",
+          "tense",
+          "challenging",
+          "funny",
+          "mysterious"
+         ],
+         "pages": 768,
+         "prompts_count": 2,
+         "rating": 3.754985754985755,
+         "ratings_count": 351,
+         "release_date": "2017-06-13",
+         "release_year": 2017,
+         "reviews_count": 38,
+         "series_ids": [
+          1104
+         ],
+         "series_names": [
+          "D.O.D.O."
+         ],
+         "slug": "a-novel-2017",
+         "subtitle": "A Novel",
+         "tags": [
+          "Time Travel",
+          "Diverse Characters",
+          "Weak Character Development",
+          "Paranormal & Urban",
+          "Magic",
+          "Plot driven",
+          "fantasy",
+          "Loveable Characters",
+          "science fiction",
+          "adventure"
+         ],
+         "title": "Взлет и падение ДОДО",
+         "users_count": 857,
+         "users_read_count": 484
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Nicole Galland"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 184,
+         "alternative_titles": [
+          "Fall; or, Dodge in Hell",
+          "Fall or, Dodge in Hell",
+          "Corvus: Roman",
+          "Fall, Or Dodge in Hell",
+          "Fall; Or, Dodge in Hell",
+          "Fall, or Dodge in Hell",
+          "Fall",
+          "Fall; or, Dodge In Hell"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "White",
+         "description": "\"In his youth, Richard \"Dodge\" Forthrast founded Corporation 9592, a gaming company that made him a multibillionaire. Now in his middle years, Dodge appreciates his comfortable, unencumbered life, managing his myriad business interests, and spending time with his beloved niece Zula and her young daughter, Sophia. One beautiful autumn day, while he undergoes a routine medical procedure, something goes irrevocably wrong. Dodge is pronounced brain dead and put on life support, leaving his stunned family and close friends with difficult decisions. Long ago, when a much younger Dodge drew up his will, he directed that his body be given to a cryonics company now owned by enigmatic tech entrepreneur Elmo Shepherd. Legally bound to follow the directive despite their misgivings, Dodge's family has his brain scanned and its data structures uploaded and stored in the cloud, until it can eventually be revived. In the coming years, technology allows Dodge's brain to be turned back on. It is an achievement that is nothing less than the disruption of death itself. An eternal afterlife--the Bitworld--is created, in which humans continue to exist as digital souls. But this brave new immortal world is not the Utopia it might first seem... Fall, or Dodge in Hell is pure, unadulterated fun: a grand drama of analog and digital, man and machine, angels and demons, gods and followers, the finite and the eternal. In this exhilarating epic, Neal Stephenson raises profound existential questions and touches on the revolutionary breakthroughs that are transforming our future. Combining the technological, philosophical, and spiritual in one grand myth, he delivers a mind-blowing speculative literary saga for the modern age.\"--provided by publisher.",
+         "featured_series": {},
+         "genres": [
+          "Fantasy",
+          "Adventure",
+          "Science Fiction",
+          "Dystopian",
+          "Literature & Fiction",
+          "Action & Adventure",
+          "Science Fiction & Fantasy",
+          "Mystery",
+          "Thriller & Suspense"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "434196",
+         "image": {
+          "color": "#e5e5e5",
+          "color_name": "White",
+          "height": 500,
+          "id": 4629779,
+          "url": "https://assets.hardcover.app/edition/30403253/6c762156acff0294f31cf547adb5a55d8c9e8ecb.jpeg",
+          "width": 329
+         },
+         "isbns": [
+          "0062935011",
+          "9780062935014",
+          "0062964534",
+          "9780062964533",
+          "0008168849",
+          "9780008168841",
+          "0062458728",
+          "9780062458728",
+          "3641249872",
+          "9783641249878",
+          "0008168830",
+          "9780008168834",
+          "006245871X",
+          "9780062458711",
+          "151132841X",
+          "9781511328418",
+          "0008168822",
+          "9780008168827",
+          "0062458736",
+          "9780062458735",
+          "0062887467",
+          "9780062887467",
+          "1511328401",
+          "9781511328401",
+          "1460752120",
+          "9781460752128",
+          "1460706994",
+          "9781460706992",
+          "0008168857",
+          "9780008168858"
+         ],
+         "lists_count": 181,
+         "moods": [],
+         "pages": 896,
+         "prompts_count": 0,
+         "rating": 3.451768488745981,
+         "ratings_count": 311,
+         "release_date": "2018-01-01",
+         "release_year": 2018,
+         "reviews_count": 38,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "fall-or-dodge-in-hell",
+         "tags": [
+          "Unloveable Characters",
+          "science fiction",
+          "Cyberpunk",
+          "Technothrillers",
+          "Calibre Import",
+          "Thriller & Suspense",
+          "scary",
+          "suspenseful",
+          "Action & Adventure",
+          "mystery"
+         ],
+         "title": "Fall or, Dodge in Hell",
+         "users_count": 808,
+         "users_read_count": 415
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 150,
+         "alternative_titles": [
+          "Termination Shock"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "One man—visionary billionaire restaurant chain magnate T. R. Schmidt, Ph.D.—has a Big Idea for reversing global warming, a master plan perhaps best described as “elemental.” But will it work? And just as important, what are the consequences for the planet and all of humanity should it be applied?\n\nRanging from the Texas heartland to the Dutch royal palace in the Hague, from the snow-capped peaks of the Himalayas to the sunbaked Chihuahuan Desert, Termination Shock brings together a disparate group of characters from different cultures and continents who grapple with the real-life repercussions of global warming. Ultimately, it asks the question: Might the cure be worse than the disease?",
+         "featured_series": {},
+         "genres": [
+          "Science Fiction",
+          "Dystopian",
+          "Adventure",
+          "Thriller",
+          "English",
+          "Fantasy",
+          "Young Adult",
+          "Genre Fiction",
+          "Technothrillers",
+          "Thriller & Suspense"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "433528",
+         "image": {
+          "color": "#5790a5",
+          "color_name": "Purple",
+          "height": 1500,
+          "id": 4624692,
+          "url": "https://assets.hardcover.app/editions/30401934/2393757528188909.jpg",
+          "width": 993
+         },
+         "isbns": [
+          "0063028069",
+          "9780063028067",
+          "1460759265",
+          "9781460759264",
+          "0008404372",
+          "9780008404376",
+          "0063028050",
+          "9780063028050",
+          "0063028085",
+          "9780063028081",
+          "0063028077",
+          "9780063028074",
+          "0008404402",
+          "9780008404406",
+          "146071296X",
+          "9781460712962",
+          "0008404380",
+          "9780008404383"
+         ],
+         "lists_count": 188,
+         "moods": [
+          "informative",
+          "Adventurous",
+          "challenging",
+          "inspiring",
+          "tense",
+          "funny",
+          "hopeful",
+          "slow-paced",
+          "reflective",
+          "dark"
+         ],
+         "pages": 720,
+         "prompts_count": 1,
+         "rating": 3.776923076923077,
+         "ratings_count": 260,
+         "release_date": "2021-01-01",
+         "release_year": 2021,
+         "reviews_count": 37,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "termination-shock",
+         "subtitle": "A Novel",
+         "tags": [
+          "Diverse Characters",
+          "Loveable Characters",
+          "A mix driven",
+          "Weak Character Development",
+          "Strong Character Development",
+          "Plot driven",
+          "Unloveable Characters",
+          "science fiction",
+          "English",
+          "Genre Fiction"
+         ],
+         "title": "Termination Shock",
+         "users_count": 762,
+         "users_read_count": 367
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 32,
+         "alternative_titles": [
+          "Смешенье",
+          "The Confusion",
+          "Confusion",
+          "Confusione. Ciclo Barocco, Vol. 2",
+          "The Confusion: Volume Two of The Baroque Cycle",
+          "The Confusion: Volume Two of the Baroque Cycle"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": true,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Brown",
+         "description": "Continuing the epic adventure begun in the bestselling QUICKSILVER!In the year 1689, a cabal of Barbary galley slaves -- including one Jack Shaftoe, a.k.a. King of the Vagabonds, a.k.a. Half-Cocked Jack, lately and miraculously cured of the pox -- devises a daring plan to win freedom and fortune. A great adventure ensues, rife with battles, chases, hairbreadth escapes, swashbuckling, bloodletting, and danger -- a perilous race for an enormous prize of silver ... nay, gold ... nay, legendary gold that will place the intrepid band at odds with the mighty and the mad, with alchemists, Jesuits, great navies, pirate queens, and vengeful despots across vast oceans and around the globe.Meanwhile, back in Europe ...The exquisite and resourceful Eliza, Countess de la Zeur, master of markets, pawn and confidante of enemy kings, onetime Turkish harem virgin, is stripped of her immense personal fortune by France's most dashing privateer. Penniless and at risk from those who desire either her or her head (or both), she is caught up in a web of international intrigue, even as she desperately seeks the return of her most precious possession -- her child.While ...Newton and Leibniz continue to propound their grand theories as their infamous rivalry intensifies, stubborn alchemy does battle with the natural sciences, nobles are beheaded, dastardly plots are set in motion, coins are newly minted (or not) in enemy strongholds, father and sons reunite in faraway lands, priests rise from the dead ... and Daniel Waterhouse seeks passage to the Massachusetts colony in hopes of escaping the madness into which his world has descended.",
+         "featured_series": {
+          "collection": false,
+          "details": "2",
+          "featured": true,
+          "id": 468871,
+          "position": 2.0,
+          "series": {
+           "books_count": 6,
+           "id": 5822,
+           "name": "The Baroque Cycle (3 volume)",
+           "primary_books_count": 3,
+           "slug": "the-baroque-cycle-3-volume"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 2.0,
+         "genres": [
+          "Historical Fiction",
+          "Science Fiction",
+          "Adventure",
+          "General",
+          "Fiction:Historical",
+          "Historical",
+          "History",
+          "Literature & Fiction",
+          "Science Fiction & Fantasy",
+          "science-fiction"
+         ],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "377138",
+         "image": {
+          "color": "#6a1f02",
+          "color_name": "Brown",
+          "height": 500,
+          "id": 3241967,
+          "url": "https://assets.hardcover.app/external_data/35434164/4f859da7f0d0b94dc8ecadb0271412be6d879f38.jpeg",
+          "width": 333
+         },
+         "isbns": [
+          "5170678711",
+          "9785170678716",
+          "0434008788",
+          "9780434008780",
+          "3442466628",
+          "9783442466627",
+          "0099410699",
+          "9780099410690",
+          "1446440486",
+          "9781446440483",
+          "8817005738",
+          "9788817005739",
+          "0060733357",
+          "9780060733353",
+          "1501221248",
+          "9781501221248",
+          "0061793388",
+          "9780061793387",
+          "0060751215",
+          "9780060751210",
+          "0641899394",
+          "9780641899393",
+          "0060751193",
+          "9780060751197",
+          "0434012386",
+          "9780434012381",
+          "0060599340",
+          "9780060599348",
+          "0060523867",
+          "9780060523862"
+         ],
+         "lists_count": 180,
+         "moods": [],
+         "pages": 848,
+         "prompts_count": 0,
+         "rating": 4.18298969072165,
+         "ratings_count": 194,
+         "release_date": "2004-01-01",
+         "release_year": 2004,
+         "reviews_count": 6,
+         "series_ids": [
+          5822,
+          6918
+         ],
+         "series_names": [
+          "The Baroque Cycle (3 volume)",
+          "The Baroque Cycle (8 volume)"
+         ],
+         "slug": "the-confusion",
+         "subtitle": "Volume Two of the Baroque Cycle",
+         "tags": [
+          "Baroque Cycle",
+          "Historical Fiction; Published 2004; 2000s; 21th century",
+          "fantlab-import",
+          "mediabox-old-format",
+          "Genre Fiction",
+          "Sea Adventures",
+          "science fiction",
+          "Historical Fiction",
+          "Action & Adventure"
+         ],
+         "title": "The Confusion",
+         "users_count": 437,
+         "users_read_count": 256
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 49,
+         "alternative_titles": [
+          "The System of the World",
+          "The System of the world",
+          "Ustrój Świata",
+          "The System of the World: Volume Three of the Baroque Cycle",
+          "El sistema del mundo",
+          "Система мира",
+          "Ustrój świata, Tom III",
+          "BC07 - The System of the World",
+          "The System Of The World",
+          "Autumn Testament"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": true,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gold",
+         "description": "\"New York Times\" bestselling author Stephenson pens the final volume in his ambitious and compelling epic of intrigue, adventure, and excitement, filled with a remarkable cast of characters in a time of genius, discovery, and change.",
+         "featured_series": {
+          "collection": false,
+          "details": "3",
+          "featured": true,
+          "id": 513811,
+          "position": 3.0,
+          "series": {
+           "books_count": 6,
+           "id": 5822,
+           "name": "The Baroque Cycle (3 volume)",
+           "primary_books_count": 3,
+           "slug": "the-baroque-cycle-3-volume"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 3.0,
+         "genres": [
+          "Historical Fiction",
+          "Science Fiction",
+          "Fantasy",
+          "General",
+          "Romance",
+          "Europe",
+          "Suspense",
+          "Sagas",
+          "Epic",
+          "Historical"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "132082",
+         "image": {
+          "color": "#e69d00",
+          "color_name": "Gold",
+          "height": 1500,
+          "id": 4394468,
+          "url": "https://assets.hardcover.app/editions/31794069/6253227179967211.jpg",
+          "width": 996
+         },
+         "isbns": [
+          "0641840438",
+          "9780641840432",
+          "0060750863",
+          "9780060750862",
+          "8374804394",
+          "9788374804394",
+          "0060788852",
+          "9780060788858",
+          "0060895535",
+          "9780060895532",
+          "8466629726",
+          "9788466629720",
+          "0434011770",
+          "9780434011773",
+          "5170636059",
+          "9785170636051",
+          "8374800720",
+          "9788374800723",
+          "0060523875",
+          "9780060523879",
+          "006179340X",
+          "9780061793400",
+          "0060788844",
+          "9780060788841",
+          "0099463369",
+          "9780099463368",
+          "0641731620",
+          "9780641731624",
+          "5558676051",
+          "9785558676051",
+          "1446440443",
+          "9781446440445",
+          "0705503682",
+          "9780705503686",
+          "0060599359",
+          "9780060599355",
+          "0060788879",
+          "9780060788872"
+         ],
+         "lists_count": 172,
+         "moods": [
+          "informative",
+          "Adventurous"
+         ],
+         "pages": 368,
+         "prompts_count": 0,
+         "rating": 4.225,
+         "ratings_count": 180,
+         "release_date": "1972-01-01",
+         "release_year": 1972,
+         "reviews_count": 7,
+         "series_ids": [
+          5822,
+          6918
+         ],
+         "series_names": [
+          "The Baroque Cycle (3 volume)",
+          "The Baroque Cycle (8 volume)"
+         ],
+         "slug": "the-system-of-the-world",
+         "subtitle": "Volume Three of the Baroque Cycle",
+         "tags": [
+          "Baroque Cycle",
+          "Historical Fiction; Published 2004; 2000s; 21th century",
+          "Not Diverse Characters",
+          "A mix driven",
+          "Unloveable Characters",
+          "Genre Fiction",
+          "Thriller & Suspense",
+          "science fiction",
+          "political",
+          "Historical Fiction"
+         ],
+         "title": "The System of the World",
+         "users_count": 423,
+         "users_read_count": 245
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 87,
+         "alternative_titles": [
+          "Зодиак",
+          "Zodiac",
+          "Zodiac. Un giallo ecoterrorista",
+          "Zodiac: The Eco-Thriller",
+          "Zodiac: An Eco-Thriller"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Brown",
+         "description": "Sangamon Taylor's a New Age Sam Spade who sports a wet suit instead of a trench coat and prefers Jolt from the can to Scotch on the rocks. He knows about chemical sludge the way he knows about evil -- all too intimately. And the toxic trail he follows leads to some high and foul places. Before long Taylor's house is bombed, his every move followed, he's adopted by reservation Indians, moves onto the FBI's most wanted list, makes up with his girlfriend, and plays a starring role in the near-assassination of a presidential candidate. Closing the case with the aid of his burnout roomate, his tofu-eating comrades, three major networks, and a range of unconventional weaponry, Sangamon Taylor pulls off the most startling caper in Boston Harbor since the Tea Party. As he navigates this ecological thriller with hardboiled wit and the biggest outboard motor he can get his hands on, Taylor reveals himself as one of the last of the white-hatted good guys in a very toxic world.",
+         "featured_series": {},
+         "genres": [
+          "Science Fiction",
+          "Adventure",
+          "Thriller",
+          "Dystopian",
+          "Thrillers",
+          "Suspense",
+          "General",
+          "Horror",
+          "Literary",
+          "science-fiction"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "192875",
+         "image": {
+          "color": "#795414",
+          "color_name": "Brown",
+          "height": 198,
+          "id": 1961515,
+          "url": "https://assets.hardcover.app/external_data/59535885/57b6da1e68d43109540181e58f9e810a06599116.jpeg",
+          "width": 128
+         },
+         "isbns": [
+          "5170395876",
+          "9785170395873",
+          "144644046X",
+          "9788371507601",
+          "0802198570",
+          "9780802198570",
+          "8886926510",
+          "9788886926515",
+          "0871131811",
+          "9780871131812",
+          "1596062487",
+          "9781596062481",
+          "1603935606",
+          "9781603935609",
+          "1427225613",
+          "9781427225610",
+          "1713576570",
+          "9781713576570",
+          "0140270388",
+          "9780140270389",
+          "0747502625",
+          "9780747502623",
+          "0099415526",
+          "9780099415527",
+          "2207252647",
+          "9782207252642",
+          "2070336913",
+          "9782070336913",
+          "0451455886",
+          "9780451455888",
+          "0802143156",
+          "9780802143150",
+          "0553573861",
+          "9780553573862",
+          "1427210039",
+          "9781427210036"
+         ],
+         "lists_count": 118,
+         "moods": [
+          "Adventurous",
+          "tense",
+          "dark",
+          "funny",
+          "informative"
+         ],
+         "pages": 304,
+         "prompts_count": 0,
+         "rating": 3.676470588235294,
+         "ratings_count": 204,
+         "release_date": "1988-01-01",
+         "release_year": 1988,
+         "reviews_count": 8,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "zodiac-1988",
+         "subtitle": "The Eco-Thriller",
+         "tags": [
+          "Weak Character Development",
+          "Plot driven",
+          "Not Diverse Characters",
+          "Loveable Characters",
+          "Unloveable Characters",
+          "Cyberpunk; Published 1988; 1980s; 20th century"
+         ],
+         "title": "Zodiac",
+         "users_count": 412,
+         "users_read_count": 277
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 125,
+         "alternative_titles": [
+          "Polostan",
+          "Polostan Book 1",
+          "Polostan: Volume One of Bomb Light"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "What would happen if the world were ending? A catastrophic event renders the earth a ticking time bomb. In a feverish race against the inevitable, nations around the globe band together to devise an ambitious plan to ensure the survival of humanity far beyond our atmosphere, in outer space. But the complexities and unpredictability of human nature coupled with unforeseen challenges and dangers threaten the intrepid pioneers, until only a handful of survivors remain. . . . Five thousand years later, their progeny--seven distinct races now three billion strong--embark on yet another audacious journey into the unknown . . . to an alien world utterly transformed by cataclysm and time: Earth. A writer of dazzling genius and imaginative vision, Neal Stephenson combines science, philosophy, technology, psychology, and literature in a magnificent work of speculative fiction that offers a portrait of a future that is both extraordinary and eerily recognizable. As he did in Anathem, Cryptonomicon, the Baroque Cycle, and Reamde, Stephenson explores some of our biggest ideas and perplexing challenges in a breathtaking saga that is daring, engrossing, and altogether brilliant.",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 608380,
+          "position": 1.0,
+          "series": {
+           "books_count": 3,
+           "id": 94699,
+           "name": "Bomb Light",
+           "primary_books_count": 2,
+           "slug": "bomb-light"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Action & Adventure",
+          "Politique",
+          "文芸小説",
+          "20世紀",
+          "Azione e avventura",
+          "Politica",
+          "Literary Fiction",
+          "20th Century",
+          "アクション・冒険",
+          "Alternative histories (Fiction)"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "1154541",
+         "image": {
+          "color": "#ac0506",
+          "color_name": "Purple",
+          "height": 529,
+          "id": 1729098,
+          "url": "https://assets.hardcover.app/editions/31178686/4025867652433248.webp",
+          "width": 350
+         },
+         "isbns": [
+          "0008447233",
+          "9780008447236",
+          "0063397447",
+          "9780063397446",
+          "0008262616",
+          "9798874801328",
+          "0062334492",
+          "9780062334497",
+          "0062334522",
+          "9780062334527",
+          "0062190385",
+          "9780062190383"
+         ],
+         "lists_count": 45,
+         "moods": [
+          "informative",
+          "mysterious",
+          "reflective",
+          "funny",
+          "dark",
+          "Adventurous",
+          "tense",
+          "sad"
+         ],
+         "pages": 320,
+         "prompts_count": 1,
+         "rating": 3.677083333333333,
+         "ratings_count": 96,
+         "release_date": "2020-01-01",
+         "release_year": 2020,
+         "reviews_count": 17,
+         "series_ids": [
+          94699
+         ],
+         "series_names": [
+          "Bomb Light"
+         ],
+         "slug": "polostan",
+         "tags": [
+          "Diverse Characters",
+          "Weak Character Development",
+          "Unloveable Characters",
+          "Character driven",
+          "Loveable Characters",
+          "Plot driven",
+          "Strong Character Development",
+          "Google Play Books",
+          "A mix driven",
+          "Not Diverse Characters"
+         ],
+         "title": "Polostan",
+         "users_count": 322,
+         "users_read_count": 139
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 36,
+         "alternative_titles": [
+          "In the Beginning was the Command Line",
+          "In the Beginning...Was the Command Line",
+          "In the Beginning... Was the Command Line",
+          "En el principio... fue la línea de comandos",
+          "Die Diktatur des schönen Scheins: wie grafische Oberflächen den Computernutzer entmündigen"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "This is \"the Word\" -- one man's word, certainly -- about the art (and artifice) of the state of our computer-centric existence. And considering that the \"one man\" is Neal Stephenson, \"the hacker Hemingway\" (Newsweek) -- acclaimed novelist, pragmatist, seer, nerd-friendly philosopher, and nationally bestselling author of groundbreaking literary works (Snow Crash, Cryptonomicon, etc., etc.) -- the word is well worth hearing. Mostly well-reasoned examination and partial rant, Stephenson's In the Beginning...was the Command Line is a thoughtful, irreverent, hilarious treatise on the cyber-culture past and present; on operating system tyrannies and downloaded popular revolutions; on the Internet, Disney World, Big Bangs, not to mention the meaning of life itself.",
+         "featured_series": {},
+         "genres": [
+          "Computers",
+          "Science Fiction",
+          "General",
+          "Non-fiction:Humor"
+         ],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "1441692",
+         "image": {
+          "color": "#f3f2ea",
+          "color_name": "Beige",
+          "height": 500,
+          "id": 2651544,
+          "url": "https://assets.hardcover.app/external_data/25800301/7999572b67d564d8306870746133a2df29e915cd.jpeg",
+          "width": 375
+         },
+         "isbns": [
+          "0613917375",
+          "9780613917377",
+          "8493298220",
+          "9788493298227",
+          "0061832901",
+          "9780061832901",
+          "3442151775",
+          "9783442151776",
+          "0380815931",
+          "9780380815937",
+          "0061568716",
+          "9780061568718"
+         ],
+         "lists_count": 70,
+         "moods": [
+          "funny",
+          "informative",
+          "inspiring"
+         ],
+         "pages": 151,
+         "prompts_count": 1,
+         "rating": 3.649122807017544,
+         "ratings_count": 114,
+         "release_date": "1999-01-01",
+         "release_year": 1999,
+         "reviews_count": 5,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "in-the-beginningwas-the-command-line",
+         "subtitle": "wie grafische Oberflächen den Computernutzer entmündigen",
+         "tags": [
+          "mediabox-old-format"
+         ],
+         "title": "In the Beginning...Was the Command Line",
+         "users_count": 253,
+         "users_read_count": 167
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 50,
+         "alternative_titles": [
+          "The Mongoliad: Book One",
+          "The Mongoliad",
+          "The Mongoliad: Book One Collector's Edition"
+         ],
+         "author_names": [
+          "Neal Stephenson",
+          "Greg Bear",
+          "Mark Teppo",
+          "Erik Bear",
+          "Joseph Brassey",
+          "Cooper Moo",
+          "Nicole Galland",
+          "Mike Grell"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author",
+          "Illustrator"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 101832,
+            "image": {
+             "color": "#581e08",
+             "color_name": "Brown",
+             "height": 440,
+             "id": 32421,
+             "url": "https://assets.hardcover.app/authors/101832/5971154-L.jpg",
+             "width": 379
+            },
+            "name": "Greg Bear",
+            "slug": "greg-bear"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 250829,
+            "image": {},
+            "name": "Mark Teppo",
+            "slug": "mark-teppo"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 257628,
+            "image": {},
+            "name": "Erik Bear",
+            "slug": "erik-bear"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 250832,
+            "image": {},
+            "name": "Joseph Brassey",
+            "slug": "joseph-brassey"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 250834,
+            "image": {},
+            "name": "Cooper Moo",
+            "slug": "cooper-moo"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 98734,
+            "image": {},
+            "name": "Nicole Galland",
+            "slug": "nicole-galland"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 261208,
+            "image": {},
+            "name": "Mike Grell",
+            "slug": "mike-grell"
+           },
+           "contribution": "Illustrator",
+           "contributor_role_blurb": "Creates illustrations that accompany or interpret written content.",
+           "contributor_role_id": 70,
+           "contributor_role_name": "Illustrator",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          }
+         ],
+         "cover_color": "Black",
+         "description": "Fusing historical events with a gripping fictional narrative, this first book in the Mongoliad trilogy reveals a secret history of Europe in the thirteenth century. As the Mongols swept across Asia and were poised to invade Europe in 1241, a small band of warriors, inheritors of an ancient secret tradition, conceived a desperate plan to stop the attack. They must kill the Khan of Khans; if they fail, all of Christendom will be destroyed. In the late nineteenth century a mysterious group of English martial arts aficionados provided Sir Richard F. Burton, well-known expert on exotic languages and historical swordsmanship, a collection of long-lost manuscripts to translate--the lost chronicles of this desperate fight to save Europe. Burton's translations were lost, until a team of amateur archaeologists discovered them in the ruins of a mansion in Trieste. From the translations and from the original source material, the epic tale of The Mongoliad was recreated.",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 531064,
+          "position": 1.0,
+          "series": {
+           "books_count": 22,
+           "id": 7855,
+           "name": "The Foreworld Saga",
+           "primary_books_count": 5,
+           "slug": "the-foreworld-saga"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Alternative histories (Fiction)",
+          "Fantasy",
+          "Adventure",
+          "Science Fiction",
+          "War",
+          "Short stories"
+         ],
+         "has_audiobook": true,
+         "has_ebook": false,
+         "id": "460868",
+         "image": {
+          "color": "#192217",
+          "color_name": "Black",
+          "height": 500,
+          "id": 5049754,
+          "url": "https://assets.hardcover.app/edition/30412318/5e5ffede908e8ce684347eeec9faf694ef3b6100.jpeg",
+          "width": 346
+         },
+         "isbns": [
+          "1491593164",
+          "9781491593165",
+          "1612182364",
+          "9781612182360",
+          "1455887056",
+          "9781455887057",
+          "1455879819",
+          "9781455879816",
+          "1491541709",
+          "9781491541708",
+          "1612187447",
+          "9781612187440"
+         ],
+         "lists_count": 74,
+         "moods": [],
+         "pages": 434,
+         "prompts_count": 0,
+         "rating": 3.5625,
+         "ratings_count": 88,
+         "release_date": "2012-04-24",
+         "release_year": 2012,
+         "reviews_count": 11,
+         "series_ids": [
+          7855
+         ],
+         "series_names": [
+          "The Foreworld Saga"
+         ],
+         "slug": "the-mongoliad-5d947057-3853-4e4f-9cc3-622ca4f6c2bf",
+         "subtitle": "Book One",
+         "tags": [
+          "2025 Wishlist"
+         ],
+         "title": "The Mongoliad",
+         "users_count": 234,
+         "users_read_count": 116
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Greg Bear"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Mark Teppo"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Erik Bear"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Joseph Brassey"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Cooper Moo"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Nicole Galland"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Mike Grell"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 59,
+         "alternative_titles": [
+          "Interface"
+         ],
+         "author_names": [
+          "Neal Stephenson",
+          "George F. Jewsbury",
+          "Stephen  Bury"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 270204,
+            "image": {},
+            "name": "George F. Jewsbury",
+            "slug": "george-f-jewsbury"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 270205,
+            "image": {},
+            "name": "Stephen  Bury",
+            "slug": "stephen-bury"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Pink",
+         "description": "From his triumphant debut with Snow Crash to the stunning success of his latest novel, Quicksilver, Neal Stephenson has quickly become the voice of a generation. In this now-classic thriller, he and fellow author J. Frederick George tell a shocking tale with an all-too plausible premise. There's no way William A. Cozzano can lose the upcoming presidential election. He's a likable midwestern governor with one insidious advantage--an advantage provided by a shadowy group of backers. A biochip implanted in his head hardwires him to a computerized polling system. The mood of the electorate is channeled directly into his brain. Forget issues. Forget policy. Cozzano is more than the perfect candidate. He's a special effect. \"Complex, entertaining, frequently funny.\"--Publishers Weekly\"Qualifies as the sleeper of the year, the rare kind of science-fiction thriller that evokes genuine laughter while simultaneously keeping the level of suspense cranked to the max.\"-- San Diego Union-Tribune\"A Manchurian Candidate for the computer age.\" --Seattle WeeklyFrom the Trade Paperback edition.",
+         "featured_series": {},
+         "genres": [
+          "Fantasy",
+          "Adventure",
+          "Science Fiction",
+          "Dystopian",
+          "American fiction",
+          "Thriller",
+          "Political campaigns"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "350628",
+         "image": {
+          "color": "#f2f1f2",
+          "color_name": "Pink",
+          "height": 500,
+          "id": 4877186,
+          "url": "https://assets.hardcover.app/edition/29607710/42e6b829d97808f7f3c9aad64ab9704d7a8f41cf.jpeg",
+          "width": 314
+         },
+         "isbns": [
+          "1603934901",
+          "9781603934909",
+          "0553901613",
+          "9780553901610",
+          "0451454839",
+          "9780451454836",
+          "5551460142",
+          "9785551460145",
+          "0553383434",
+          "9780553383430",
+          "5551460150",
+          "9785551460152",
+          "0099427753",
+          "9780099427759"
+         ],
+         "lists_count": 54,
+         "moods": [],
+         "pages": 640,
+         "prompts_count": 0,
+         "rating": 3.619718309859155,
+         "ratings_count": 71,
+         "release_date": "1994-01-01",
+         "release_year": 1994,
+         "reviews_count": 3,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "interface",
+         "subtitle": "A Novel",
+         "tags": [
+          "mediabox-old-format"
+         ],
+         "title": "Interface",
+         "users_count": 173,
+         "users_read_count": 106
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "George F. Jewsbury"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Stephen  Bury"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 12,
+         "alternative_titles": [
+          "The Big U",
+          "BIG U"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "The New York Times Book Review called Neal Stephenson's most recent novel \"electrifying\" and \"hilarious\"...but if you want to know Stephenson was doing twenty years before he wrote the epic Cryptonomicon, it's back-to-school time. Back to The Big U, that is, a hilarious send-up of American college life starring after years our of print, The Big U is required reading for anyone interested in the early work of this singular writer.",
+         "featured_series": {},
+         "genres": [
+          "Fantasy",
+          "Young Adult",
+          "Science Fiction",
+          "Dystopian",
+          "Literature"
+         ],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "268414",
+         "image": {
+          "color": "#556567",
+          "color_name": "Purple",
+          "height": 500,
+          "id": 4793414,
+          "url": "https://assets.hardcover.app/edition/27072719/d6b63068bc29efa3a1d69dd6333aa6ccc7210ea3.jpeg",
+          "width": 328
+         },
+         "isbns": [
+          "0061847380",
+          "9780061847387",
+          "0380816032",
+          "9780380816033",
+          "0061568619",
+          "9780061568619",
+          "3924959692",
+          "9783924959692",
+          "0394723627",
+          "9780394723624"
+         ],
+         "lists_count": 58,
+         "moods": [],
+         "pages": 320,
+         "prompts_count": 0,
+         "rating": 3.057692307692307,
+         "ratings_count": 52,
+         "release_date": "1984-01-01",
+         "release_year": 1984,
+         "reviews_count": 5,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-big-u",
+         "tags": [
+          "mediabox-old-format"
+         ],
+         "title": "The Big U",
+         "users_count": 137,
+         "users_read_count": 85
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 13,
+         "alternative_titles": [
+          "The Mongoliad: Book Two",
+          "The Mongoliad, Book Two"
+         ],
+         "author_names": [
+          "Neal Stephenson",
+          "Erik Bear",
+          "Greg Bear",
+          "Joseph Brassey",
+          "Nicole Galland",
+          "Cooper Moo",
+          "Mark Teppo",
+          "Mike Grell"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author",
+          "Illustrator"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 257628,
+            "image": {},
+            "name": "Erik Bear",
+            "slug": "erik-bear"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 101832,
+            "image": {
+             "color": "#581e08",
+             "color_name": "Brown",
+             "height": 440,
+             "id": 32421,
+             "url": "https://assets.hardcover.app/authors/101832/5971154-L.jpg",
+             "width": 379
+            },
+            "name": "Greg Bear",
+            "slug": "greg-bear"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 250832,
+            "image": {},
+            "name": "Joseph Brassey",
+            "slug": "joseph-brassey"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 98734,
+            "image": {},
+            "name": "Nicole Galland",
+            "slug": "nicole-galland"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 250834,
+            "image": {},
+            "name": "Cooper Moo",
+            "slug": "cooper-moo"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 250829,
+            "image": {},
+            "name": "Mark Teppo",
+            "slug": "mark-teppo"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 261208,
+            "image": {},
+            "name": "Mike Grell",
+            "slug": "mike-grell"
+           },
+           "contribution": "Illustrator",
+           "contributor_role_blurb": "Creates illustrations that accompany or interpret written content.",
+           "contributor_role_id": 70,
+           "contributor_role_name": "Illustrator",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          }
+         ],
+         "cover_color": "Brown",
+         "description": "In the aftermath of the world-shattering Mongolian invasion of 1241, Shield Brethren, an order of warrior monks, search for a way to overthrow the horde; Haakon must prove his mettle or lose his life in the ring; and Father Rodrigo takes up arms in the name of his Lord.",
+         "featured_series": {
+          "collection": false,
+          "details": "2",
+          "featured": true,
+          "id": 531065,
+          "position": 2.0,
+          "series": {
+           "books_count": 22,
+           "id": 7855,
+           "name": "The Foreworld Saga",
+           "primary_books_count": 5,
+           "slug": "the-foreworld-saga"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 2.0,
+         "genres": [
+          "Fantasy",
+          "Science Fiction",
+          "Adventure",
+          "War",
+          "Mongols",
+          "Short stories"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "460870",
+         "image": {
+          "color": "#76452a",
+          "color_name": "Brown",
+          "height": 147,
+          "id": 2442721,
+          "url": "https://assets.hardcover.app/external_data/59413832/99a478d54fb3cc29d7f7ec1aad1436d3f3219ade.jpeg",
+          "width": 98
+         },
+         "isbns": [
+          "1469256754",
+          "9781469256757",
+          "1455879797",
+          "9781455879793",
+          "1612187455",
+          "9781612187457",
+          "1612182372",
+          "9781612182377"
+         ],
+         "lists_count": 28,
+         "moods": [],
+         "pages": 464,
+         "prompts_count": 0,
+         "rating": 3.535714285714286,
+         "ratings_count": 42,
+         "release_date": "2012-01-01",
+         "release_year": 2012,
+         "reviews_count": 0,
+         "series_ids": [
+          7855
+         ],
+         "series_names": [
+          "The Foreworld Saga"
+         ],
+         "slug": "the-mongoliad-book-two",
+         "subtitle": "Book Two",
+         "tags": [],
+         "title": "The Mongoliad: Book Two",
+         "users_count": 109,
+         "users_read_count": 56
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Erik Bear"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Greg Bear"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Joseph Brassey"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Nicole Galland"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Cooper Moo"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Mark Teppo"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Mike Grell"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 11,
+         "alternative_titles": [
+          "The Mongoliad: Book Three",
+          "The Mongoliad : Book Three"
+         ],
+         "author_names": [
+          "Neal Stephenson",
+          "Greg Bear",
+          "Mark Teppo",
+          "Nicole Galland",
+          "Erik Bear",
+          "Joseph Brassey",
+          "Cooper Moo",
+          "Mike Grell"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author",
+          "Illustrator"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 101832,
+            "image": {
+             "color": "#581e08",
+             "color_name": "Brown",
+             "height": 440,
+             "id": 32421,
+             "url": "https://assets.hardcover.app/authors/101832/5971154-L.jpg",
+             "width": 379
+            },
+            "name": "Greg Bear",
+            "slug": "greg-bear"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 250829,
+            "image": {},
+            "name": "Mark Teppo",
+            "slug": "mark-teppo"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 98734,
+            "image": {},
+            "name": "Nicole Galland",
+            "slug": "nicole-galland"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 257628,
+            "image": {},
+            "name": "Erik Bear",
+            "slug": "erik-bear"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 250832,
+            "image": {},
+            "name": "Joseph Brassey",
+            "slug": "joseph-brassey"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 250834,
+            "image": {},
+            "name": "Cooper Moo",
+            "slug": "cooper-moo"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 261208,
+            "image": {},
+            "name": "Mike Grell",
+            "slug": "mike-grell"
+           },
+           "contribution": "Illustrator",
+           "contributor_role_blurb": "Creates illustrations that accompany or interpret written content.",
+           "contributor_role_id": 70,
+           "contributor_role_name": "Illustrator",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          }
+         ],
+         "cover_color": "Green",
+         "description": "The conclusion of the epic adventures of the Shield-Brethren.",
+         "featured_series": {
+          "collection": false,
+          "details": "3",
+          "featured": true,
+          "id": 460153,
+          "position": 3.0,
+          "series": {
+           "books_count": 22,
+           "id": 7855,
+           "name": "The Foreworld Saga",
+           "primary_books_count": 5,
+           "slug": "the-foreworld-saga"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 3.0,
+         "genres": [
+          "Fantasy",
+          "Adventure",
+          "Science Fiction",
+          "War"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "51616",
+         "image": {
+          "color": "#1b3f2d",
+          "color_name": "Green",
+          "height": 147,
+          "id": 2442720,
+          "url": "https://assets.hardcover.app/external_data/59413831/3e6230d1806eedcf7ef5a94e146abb33f1d62354.jpeg",
+          "width": 98
+         },
+         "isbns": [
+          "1612187463",
+          "9781612187464",
+          "1491512164",
+          "9781491512166",
+          "1612187242",
+          "9781612187242",
+          "1455867276",
+          "9781455867271",
+          "1455879800",
+          "9781455879809",
+          "1612182380",
+          "9781612182384"
+         ],
+         "lists_count": 21,
+         "moods": [],
+         "pages": 804,
+         "prompts_count": 0,
+         "rating": 3.826923076923077,
+         "ratings_count": 26,
+         "release_date": "2012-01-01",
+         "release_year": 2012,
+         "reviews_count": 2,
+         "series_ids": [
+          7855
+         ],
+         "series_names": [
+          "The Foreworld Saga"
+         ],
+         "slug": "the-mongoliad-book-three",
+         "subtitle": "Book Three",
+         "tags": [],
+         "title": "The Mongoliad: Book Three",
+         "users_count": 92,
+         "users_read_count": 44
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Greg Bear"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Mark Teppo"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Nicole Galland"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Erik Bear"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Joseph Brassey"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Cooper Moo"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Mike Grell"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 8,
+         "alternative_titles": [
+          "The Cobweb",
+          "Cobweb",
+          "La Telaraña",
+          "The Cobweb: A Novel"
+         ],
+         "author_names": [
+          "Neal Stephenson",
+          "George F. Jewsbury",
+          "Stephen  Bury",
+          "J. Frederick George"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 270204,
+            "image": {},
+            "name": "George F. Jewsbury",
+            "slug": "george-f-jewsbury"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 270205,
+            "image": {},
+            "name": "Stephen  Bury",
+            "slug": "stephen-bury"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 365478,
+            "image": {},
+            "name": "J. Frederick George",
+            "slug": "j-frederick-george"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Brown",
+         "description": "From his triumphant debut with Snow Crash to the stunning success of his latest novel, Quicksilver, Neal Stephenson has quickly become the voice of a generation. In this now-classic political thriller, he and fellow author J. Frederick George tell a savagely witty, chillingly topical tale set in the tense moments of the Gulf War.When a foreign exchange student is found murdered at an Iowa University, Deputy Sheriff Clyde Banks finds that his investigation extends far beyond the small college town--all the way to the Middle East. Shady events at the school reveal that a powerful department is using federal grant money for highly dubious research. And what it's producing is a very nasty bug. Navigating a plot that leads from his own backyard to Washington, D.C., to the Gulf, where his Army Reservist wife has been called to duty, Banks realizes he may be the only person who can stop the wholesale slaughtering of thousands of Americans. It's a lesson in foreign policy he'll never forget.From the Trade Paperback edition.",
+         "featured_series": {},
+         "genres": [
+          "Science Fiction",
+          "War",
+          "Adventure",
+          "Thriller",
+          "Suspense",
+          "Political"
+         ],
+         "has_audiobook": true,
+         "has_ebook": false,
+         "id": "32118",
+         "image": {
+          "color": "#4e291f",
+          "color_name": "Brown",
+          "height": 500,
+          "id": 6828013,
+          "url": "https://assets.hardcover.app/external_data/2645568/0a71449ab87cacf9a931cc684af92b71233eada9.jpeg",
+          "width": 325
+         },
+         "isbns": [
+          "0553378287",
+          "9780553378283",
+          "0099478854",
+          "9780099478850",
+          "0553901621",
+          "9780553901627",
+          "0553383442",
+          "9780553383447",
+          "8466637788",
+          "9788466637787",
+          "1603934898",
+          "9781603934893"
+         ],
+         "lists_count": 31,
+         "moods": [],
+         "pages": 402,
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 32,
+         "release_date": "1996-01-01",
+         "release_year": 1996,
+         "reviews_count": 3,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "cobweb-3795bcd1-34dd-4530-af8f-058d60609cf6",
+         "tags": [
+          "Strong Character Development",
+          "Not Diverse Characters",
+          "Plot driven",
+          "Loveable Characters"
+         ],
+         "title": "Cobweb",
+         "users_count": 90,
+         "users_read_count": 53
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "George F. Jewsbury"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Stephen  Bury"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "J. Frederick George"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 11,
+         "alternative_titles": [
+          "Atmosphæra Incognita",
+          "Atmosphaera Incognita"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Black",
+         "description": "\"Dust jacket and interior illustrations ... by Patrick Arrasmith\"--Copyright page.",
+         "featured_series": {},
+         "genres": [
+          "Outer space",
+          "Science Fiction"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "684372",
+         "image": {
+          "color": "#3e3433",
+          "color_name": "Black",
+          "height": 500,
+          "id": 5328115,
+          "url": "https://assets.hardcover.app/external_data/797466/bc19e392156e493fd68482f0423ea230d532b739.jpeg",
+          "width": 311
+         },
+         "isbns": [
+          "1596069260",
+          "9781596069268",
+          "1596069198",
+          "9781596069190"
+         ],
+         "lists_count": 16,
+         "moods": [
+          "informative",
+          "Adventurous",
+          "challenging"
+         ],
+         "pages": 104,
+         "prompts_count": 0,
+         "rating": 3.775862068965517,
+         "ratings_count": 29,
+         "release_date": "2019-07-31",
+         "release_year": 2019,
+         "reviews_count": 5,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "atmosphaera-incognita-2019",
+         "tags": [
+          "Loveable Characters"
+         ],
+         "title": "Atmosphaera Incognita",
+         "users_count": 83,
+         "users_read_count": 42
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 7,
+         "alternative_titles": [
+          "Some Remarks: Essays and Other Writing",
+          "Some Remarks: Essays and Other Writing – A Brilliant Collection on Science and Technology from Newton to Star Wars",
+          "Some Remarks",
+          "Some Remarks - Essays and Other Writing"
+         ],
+         "author_names": [
+          "Neal Stephenson",
+          "Jeff Cummings"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author",
+          "Narrator"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 255669,
+            "image": {},
+            "name": "Jeff Cummings",
+            "slug": "jeff-cummings"
+           },
+           "contribution": "Narrator",
+           "contributor_role_blurb": "Provides narrative voice for an audio or spoken work.",
+           "contributor_role_id": 96,
+           "contributor_role_name": "Narrator",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          }
+         ],
+         "cover_color": "Pink",
+         "description": "\"A collection of essays from #1 New York Times bestselling author Neal Stephenson\"--",
+         "featured_series": {},
+         "genres": [
+          "Literary Collections",
+          "Science Fiction",
+          "American essays"
+         ],
+         "has_audiobook": true,
+         "has_ebook": false,
+         "id": "22048",
+         "image": {
+          "color": "#b1afb8",
+          "color_name": "Pink",
+          "height": 500,
+          "id": 3551876,
+          "url": "https://assets.hardcover.app/external_data/49457769/ee2452b8dd533b78312e9f612cbfa8c8a4055742.jpeg",
+          "width": 340
+         },
+         "isbns": [
+          "0062024434",
+          "9780062024435",
+          "0062024442",
+          "9780062024442",
+          "1848878559",
+          "9781848878556",
+          "1469216248",
+          "9781469216249",
+          "0857898485",
+          "9780857898487"
+         ],
+         "lists_count": 19,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 3.612903225806452,
+         "ratings_count": 31,
+         "release_date": "1994-02-01",
+         "release_year": 1994,
+         "reviews_count": 6,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "some-remarks",
+         "subtitle": "Essays and Other Writing",
+         "tags": [],
+         "title": "Some Remarks: Essays and Other Writing",
+         "users_count": 82,
+         "users_read_count": 43
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Jeff Cummings"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 23,
+         "alternative_titles": [
+          "King of the Vagabonds",
+          "BC02 - The King of the Vagabonds",
+          "Żywe srebro, Tom II"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Green",
+         "description": "A chronicle of the breathtaking exploits of \"Half-Cocked Jack\" Shaftoe -- London street urchin-turned-legendary swashbuckling adventurer -- risking life and limb for fortune and love while slowly maddening from the pox. . . and Eliza, rescued by Jack from a Turkish harem to become spy, confidante, and pawn of royals in order to reinvent a contentious continent through the newborn power of finance.\r\n--back cover",
+         "featured_series": {
+          "collection": false,
+          "details": "2",
+          "featured": true,
+          "id": 767505,
+          "position": 2.0,
+          "series": {
+           "books_count": 13,
+           "id": 6918,
+           "name": "The Baroque Cycle (8 volume)",
+           "primary_books_count": 7,
+           "slug": "the-baroque-cycle-8-volume"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 2.0,
+         "genres": [
+          "Fantasy",
+          "Adventure",
+          "Science Fiction",
+          "Literature & Fiction",
+          "Science Fiction & Fantasy",
+          "History"
+         ],
+         "has_audiobook": true,
+         "has_ebook": false,
+         "id": "312090",
+         "image": {
+          "color": "#086441",
+          "color_name": "Green",
+          "height": 500,
+          "id": 6869657,
+          "url": "https://assets.hardcover.app/edition/7273065/8b5d83684c323dfa535879b7ba9f674adc2e196f.jpeg",
+          "width": 310
+         },
+         "isbns": [
+          "1603934839",
+          "9781603934831",
+          "1501263498",
+          "9781501263491",
+          "0060833173",
+          "9780060833176",
+          "1441876510",
+          "9781441876515",
+          "8374800003",
+          "9788374800006"
+         ],
+         "lists_count": 17,
+         "moods": [],
+         "pages": 377,
+         "prompts_count": 0,
+         "rating": 4.28,
+         "ratings_count": 25,
+         "release_date": "2004-01-01",
+         "release_year": 2004,
+         "reviews_count": 1,
+         "series_ids": [
+          6918
+         ],
+         "series_names": [
+          "The Baroque Cycle (8 volume)"
+         ],
+         "slug": "king-of-the-vagabonds",
+         "tags": [
+          "fantasy",
+          "science fiction",
+          "historical",
+          "Action & Adventure",
+          "Genre Fiction",
+          "Sagas"
+         ],
+         "title": "King of the Vagabonds",
+         "users_count": 60,
+         "users_read_count": 39
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 16,
+         "alternative_titles": [
+          "Odalisque",
+          "Odalisque: The Baroque Cycle #3",
+          "Żywe srebro, Tom III",
+          "BC03 - Odalisque"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Brown",
+         "description": "The trials of Dr. Daniel Waterhouse and the Natural Philosophers increase one hundredfold in an England plagued by the impending war and royal insecurities -- as the beautiful and ambitious Eliza plays a most dangerous game as double agent and confidante of enemy kings.",
+         "featured_series": {
+          "collection": false,
+          "details": "3",
+          "featured": true,
+          "id": 748951,
+          "position": 3.0,
+          "series": {
+           "books_count": 13,
+           "id": 6918,
+           "name": "The Baroque Cycle (8 volume)",
+           "primary_books_count": 7,
+           "slug": "the-baroque-cycle-8-volume"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 3.0,
+         "genres": [
+          "Fantasy",
+          "Science Fiction",
+          "Adventure",
+          "Literature & Fiction",
+          "Science Fiction & Fantasy"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "380982",
+         "image": {
+          "color": "#a50e07",
+          "color_name": "Brown",
+          "height": 500,
+          "id": 5599373,
+          "url": "https://assets.hardcover.app/edition/8629512/00283e85bb5d9dd7e9b5e96f6981a46b49083b1e.jpeg",
+          "width": 310
+         },
+         "isbns": [
+          "1501270478",
+          "9781501270475",
+          "0060833181",
+          "9780060833183",
+          "8374800062",
+          "9788374800068",
+          "1501263579",
+          "9781501263576",
+          "161106225X",
+          "9781611062250"
+         ],
+         "lists_count": 15,
+         "moods": [],
+         "pages": 464,
+         "prompts_count": 0,
+         "rating": 4.425,
+         "ratings_count": 20,
+         "release_date": "2005-01-01",
+         "release_year": 2005,
+         "reviews_count": 1,
+         "series_ids": [
+          6918
+         ],
+         "series_names": [
+          "The Baroque Cycle (8 volume)"
+         ],
+         "slug": "odalisque-2005",
+         "subtitle": "The Baroque Cycle #3",
+         "tags": [],
+         "title": "Odalisque",
+         "users_count": 56,
+         "users_read_count": 34
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Neal",
+            "Stephenson"
+           ],
+           "snippet": "<mark>Neal</mark> <mark>Stephenson</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Neal",
+            "Stephenson"
+           ]
+          ],
+          "snippets": [
+           "<mark>Neal</mark> <mark>Stephenson</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690498,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "Neal Stephenson",
+       "per_page": 25,
+       "q": "Neal Stephenson"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 5
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

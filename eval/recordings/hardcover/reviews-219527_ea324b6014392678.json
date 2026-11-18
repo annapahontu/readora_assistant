@@ -1,0 +1,95 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query BookReviews($bookId: Int!, $positiveLimit: Int!, $criticalLimit: Int!) { positive: user_books( where: { book_id: {_eq: $bookId} has_review: {_eq: true} review_has_spoilers: {_eq: false} privacy_setting_id: {_eq: 1} rating: {_gte: 4} } order_by: {review_length: desc} limit: $positiveLimit ) { rating review_raw reviewed_at } critical:user_books( where: { book_id: {_eq: $bookId} has_review: {_eq: true} review_has_spoilers: {_eq: false} privacy_setting_id: {_eq: 1} _or: [{rating: {_is_null: true}}, {rating: {_lte: 3}}] } order_by: {review_length: desc} limit: $criticalLimit ) { rating review_raw reviewed_at } }",
+   "variables": {
+    "bookId": 219527,
+    "criticalLimit": 9,
+    "positiveLimit": 15
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "positive": [
+     {
+      "rating": 4.0,
+      "review_raw": "It's hard to believe that this is the same  guy who wrote The Wasteland, but I guess when you're writing for your godchildren, it's good to be more cheerful and even surprisingly silly. My favorites are Song of the Jellicles (which I once knew by heart) and The Naming of Cats. I tried a couple of years ago to read this to my son, who was then 5, but though he adores cats, he doesn't think much of poetry. He's a boy who likes a plot. He did use Jellicle as the the name for a stuffed cat though. I don't think a single person he told the name to got the reference, which is a sad indication that this book is not so widely read these days. That's too bad, as I think it's wittier and more fun to read aloud than, say, Edward Lear or Dr Suess or even Jack Prelutsky, who gets on my nerves after a while. In fact, I think I'll go home, pull it off the shelf, and try reading it aloud again. At the very least, I'll certainly enjoy it.",
+      "reviewed_at": null
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "We bought a copy of this book for my daughter as she has just played the character of Skimbleshanks (the railway cat) in a youth theatre production of Cats. This was obviously the basis for Andrew Lloyd Webber writing the stage show of Cats... and while much of the content of this book is word for word, there are sections in there that were not carried through to the stage show (well at least the youth version) and plenty of content added in to make it a continuous narrative.\n\nI have no idea how to rate or really even review this short book, but I read it through and now know a few more of the lyrics that despite seeing the show several times I couldn't pick up.\n\nWell this will likely be the only book of poetry I read this year, but regardless I quite like the rhyming song lyrics (as they have been for me), and didn't dislike this at all.\n\n4 stars",
+      "reviewed_at": "2025-07-03T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "Very cute, and any fan of the musical “Cats” needs to read this. I enjoyed most of the poems a lot. There were some parts of some of them, though, that didn't age as well. Those had – regardless of what the original intent was – racist tones that kept me from enjoying them. Still, overall this is a really cute book of poems. Chances are, even if you don't know the musical based off this work, you have heard some references to it without realizing it.",
+      "reviewed_at": "2017-11-07T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "Adorable poems with delightful turns of phrase (other than some racial language that sends you crashing back to the 1930s). Some of the greatest cat names ever imagined. If you're hoping for some additional context to help make sense of the musical, though, you won't find any.",
+      "reviewed_at": "2024-05-11T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "Well a book is a book, \nAnd a cat is a cat.\nAnd calling the former the latter,\nThere's just no good in that! \n\nThis book is so famous,\nFor Eliotism. \nAnd yet he still shames us, \nWith too much racism...",
+      "reviewed_at": "2020-08-29T00:00:00"
+     },
+     {
+      "rating": 5.0,
+      "review_raw": "This brought so much joy and laughter into my soul. The Ad-dressing of a Cat was hands down my favorite. So true! Recommend for all lovers of poetry or cats or both!",
+      "reviewed_at": "2022-01-14T00:00:00"
+     },
+     {
+      "rating": 5.0,
+      "review_raw": "The Poems are hilarious and the illustrations are beautiful. It's the perfect book for a cat lover. Great to read and re-read.",
+      "reviewed_at": "2020-01-15T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "I think 30 years is a decent span of time between seeing “Cats,” the musical and finally reading the poems, don't you?",
+      "reviewed_at": null
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "Unexpectedly simple. Quietly true. And it's all poems. By T. S. Eliot, no less. And all about cats.",
+      "reviewed_at": "2012-12-31T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "It's no “Ode to Spot”.",
+      "reviewed_at": "2024-07-13T00:00:00"
+     }
+    ],
+    "critical": [
+     {
+      "rating": 3.0,
+      "review_raw": "Sopravvalutato, ottima opera poetica, molto musicale. Interessante e carino, ma forse non sono riuscito a cogliere quello che c'è sotto",
+      "reviewed_at": "2020-08-19T00:00:00"
+     },
+     {
+      "rating": null,
+      "review_raw": "“Skimbleshanks: The Railway Cat” has the same meter as Lightnin' Rod's “Hustler's Convention” lol",
+      "reviewed_at": null
+     },
+     {
+      "rating": 3.0,
+      "review_raw": "It's like the musical, but with more racism!",
+      "reviewed_at": "2021-12-30T00:00:00"
+     },
+     {
+      "rating": null,
+      "review_raw": "Cure and funny.",
+      "reviewed_at": "2022-08-31T00:00:00"
+     }
+    ]
+   }
+  }
+ }
+}

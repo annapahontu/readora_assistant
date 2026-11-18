@@ -1,0 +1,428 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": "isbns",
+    "perPage": 5,
+    "query": "9783442477944",
+    "sort": null,
+    "typos": "0",
+    "weights": "1"
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 1,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 451,
+         "alternative_titles": [
+          "Anathem",
+          "Peanatema",
+          "Anatèm",
+          "Anatema",
+          "Anathem by Stephenson, Neal (2009) Paperback",
+          "Анафем"
+         ],
+         "author_names": [
+          "Neal Stephenson"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "Having lived in a monastery since childhood away from the violent upheavals of the outside world, Raz becomes one of a group of formerly cloistered scholars who are appointed by a fear-driven higher power to avert an impending catastrophe. By the author of Cryptonomicon. 250,000 first printing.",
+         "featured_series": {},
+         "genres": [
+          "Science Fiction",
+          "Fantasy",
+          "Dystopian",
+          "Suspense",
+          "Space",
+          "Contemporary Fiction",
+          "Aliens",
+          "Science Fiction & Fantasy",
+          "Adventure"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "258729",
+         "image": {
+          "color": "#a49c8c",
+          "color_name": "Gray",
+          "height": 500,
+          "id": 2544766,
+          "url": "https://assets.hardcover.app/editions/30402165/1328834015406049.jpg",
+          "width": 338
+         },
+         "isbns": [
+          "6069611012",
+          "9786069611012",
+          "0061474096",
+          "9780061474095",
+          "2226435131",
+          "9782226435132",
+          "3442546605",
+          "9783442546602",
+          "8374801263",
+          "9788374801263",
+          "1603935584",
+          "9781603935586",
+          "0061982482",
+          "9780061982484",
+          "0061701300",
+          "9780061701306",
+          "006147410X",
+          "9780061474101",
+          "0857890484",
+          "9780857890481",
+          "1843549158",
+          "9781843549154",
+          "0061694940",
+          "9780061694943",
+          "2226457003",
+          "9782226457004",
+          "1843549174",
+          "9781843549178",
+          "0061701327",
+          "9780061701320",
+          "8490194750",
+          "9788490194751",
+          "1843549166",
+          "9781843549161",
+          "8466641130",
+          "9788466641135",
+          "3442477948",
+          "9783442477944",
+          "5170665008",
+          "9785170665006",
+          "1427205906",
+          "9781427205902",
+          "0061701319",
+          "9780061701313",
+          "364104412X",
+          "9783641044121",
+          "8374804025",
+          "9788374804028"
+         ],
+         "lists_count": 632,
+         "moods": [
+          "Adventurous",
+          "challenging",
+          "mysterious",
+          "funny",
+          "informative",
+          "reflective",
+          "tense",
+          "sad",
+          "emotional",
+          "dark"
+         ],
+         "pages": 1092,
+         "prompts_count": 7,
+         "rating": 4.245283018867925,
+         "ratings_count": 689,
+         "release_date": "2008-01-01",
+         "release_year": 2008,
+         "reviews_count": 71,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "anathem",
+         "tags": [
+          "Loveable Characters",
+          "Diverse Characters",
+          "Strong Character Development",
+          "A mix driven",
+          "Weak Character Development",
+          "Plot driven",
+          "calvin",
+          "read",
+          "fantlab-import",
+          "#ALL#"
+         ],
+         "title": "Anathem",
+         "users_count": 2072,
+         "users_read_count": 893
+        },
+        "highlight": {
+         "isbns": [
+          {
+           "matched_tokens": [],
+           "snippet": "6069611012"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786069611012"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0061474096"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780061474095"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "2226435131"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9782226435132"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "3442546605"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9783442546602"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8374801263"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788374801263"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1603935584"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781603935586"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0061982482"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780061982484"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0061701300"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780061701306"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "006147410X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780061474101"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0857890484"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780857890481"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1843549158"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781843549154"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0061694940"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780061694943"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "2226457003"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9782226457004"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1843549174"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781843549178"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0061701327"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780061701320"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8490194750"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788490194751"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1843549166"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781843549161"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8466641130"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788466641135"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "3442477948"
+          },
+          {
+           "matched_tokens": [
+            "9783442477944"
+           ],
+           "snippet": "<mark>9783442477944</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "5170665008"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9785170665006"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1427205906"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781427205902"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0061701319"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780061701313"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "364104412X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9783641044121"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8374804025"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788374804028"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "isbns",
+          "indices": [
+           37
+          ],
+          "matched_tokens": [
+           [
+            "9783442477944"
+           ]
+          ],
+          "snippets": [
+           "<mark>9783442477944</mark>"
+          ]
+         }
+        ],
+        "text_match": 578730123365711881,
+        "text_match_info": {
+         "best_field_score": "1108091339008",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "578730123365711881",
+         "tokens_matched": 1,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690498,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "9783442477944",
+       "per_page": 5,
+       "q": "9783442477944"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 0
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

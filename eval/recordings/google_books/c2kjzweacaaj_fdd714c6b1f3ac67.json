@@ -1,0 +1,89 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/c2kjzwEACAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "c2kjzwEACAAJ",
+   "etag": "izUeVoHf2vU",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/c2kjzwEACAAJ",
+   "volumeInfo": {
+    "title": "The Housemaid",
+    "authors": [
+     "Freida McFadden"
+    ],
+    "publisher": "Bookouture",
+    "publishedDate": "2022-04",
+    "description": "<p>\"Welcome to the family,\" Nina Winchester says as I shake her elegant, manicured hand. I smile politely, gazing around the marble hallway. Working here is my last chance to start fresh. I can pretend to be whoever I like. But I'll soon learn that the Winchesters' secrets are far more dangerous than my own...</p><p> </p><p>Every day I clean the Winchesters' beautiful house top to bottom. I collect their daughter from school. And I cook a delicious meal for the whole family before heading up to eat alone in my tiny room on the top floor.</p><p> </p><p>I try to ignore how Nina makes a mess just to watch me clean it up. How she tells strange lies about her own daughter. And how her husband Andrew seems more broken every day. But as I look into Andrew's handsome brown eyes, so full of pain, it's hard not to imagine what it would be like to live Nina's life. The walk-in closet, the fancy car, the perfect husband.</p><p> </p><p>I only try on one of Nina's pristine white dresses once. Just to see what it's like. But she soon finds out... and by the time I realize my attic bedroom door only locks from the outside, it's far too late.</p><p> </p><p>But I reassure myself: the Winchesters don't know who I really am.</p><p> </p><p>They don't know what I'm capable of...</p><p> </p><p>An unbelievably twisty read that will have you glued to the pages late into the night. Anyone who loves The Woman in the Window, The Wife Between Us and The Girl on the Train won't be able to put this down!</p><p> </p><p>Read what everyone's saying about The Housemaid: </p><p> </p><p>\"I could NOT put it down!... An incredible roller-coaster ride... This book left me hungry for more and I could not believe the ending!!\" Goodreads reviewer, ⭐⭐⭐⭐⭐</p><p> </p><p>\"One wild ride!... So many twists and turns... I was hooked right away - I even read my Kindle while waiting in my kid's school pick-up line so I wouldn't have to put this book down!... addictive... pure perfection!\" Goodreads reviewer, ⭐⭐⭐⭐⭐</p><p> </p><p>\"Terrific! Finished The Housemaid in one night, totally compulsively readable... the ending packs a wallop!\" NetGalley reviewer, ⭐⭐⭐⭐⭐</p><p> </p><p>\"Wow what an amazing book! I couldn't put this down until the very last page... a perfect five stars. This one is by far my favorite book by this author yet.\" Bookishfirst, ⭐⭐⭐⭐⭐</p><p> </p><p>\"I've yet to read a book by Freida McFadden that didn't blow me away! I finished this in one sitting, couldn't tear my eyes away... I did not see the plot twist coming at all! The ending was so satisfying but left me wanting even more.\" @bookscoffeemorebooks, ⭐⭐⭐⭐⭐</p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "1803144386"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9781803144382"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 334,
+    "printedPageCount": 334,
+    "dimensions": {
+     "height": "19.80 cm",
+     "width": "12.90 cm",
+     "thickness": "1.90 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Literary",
+     "Fiction / Thrillers / Crime",
+     "Fiction / Thrillers / Psychological",
+     "Fiction / Thrillers / Domestic",
+     "Fiction / Family Life / General"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=c2kjzwEACAAJ&printsec=frontcover&img=1&zoom=5&imgtk=AFLRE71iDoMWxSPjczAali1E_dtzMbIi_B9cs7Zx-UocCViOibmbvQCqFYnjkgx4DTkZAkKXFtE-aesr3kIfP9cEx_PS4jl8YkU4RinBQn1vExwJMWRLEoMbBbVhoXe16kvDQXmHwzU9&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=c2kjzwEACAAJ&printsec=frontcover&img=1&zoom=1&imgtk=AFLRE71MVmrGbNc1ptKw2nqIFCY3PGO0usHPcvEv06gRW-W4s53yw8y8LnenYnR0J7TMVOb28RbZa5CcGsmx3loZNi9CzrVqhyM_ANuCCn7paWSSqQsJ5LhW07qv1AJlz9JNIXmEAgJx&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=c2kjzwEACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=c2kjzwEACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=c2kjzwEACAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=c2kjzwEACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

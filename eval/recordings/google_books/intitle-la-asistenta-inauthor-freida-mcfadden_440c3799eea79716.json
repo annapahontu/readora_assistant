@@ -1,0 +1,883 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "intitle:La asistenta inauthor:Freida McFadden"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 15,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "On7xEAAAQBAJ",
+     "etag": "SUYczwJogA4",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/On7xEAAAQBAJ",
+     "volumeInfo": {
+      "title": "La empleada",
+      "subtitle": "El adictivo thriller viral que está arrasando internacionalmente",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "SUMA",
+      "publishedDate": "2024-02-01",
+      "description": "EL LIBRO DEL QUE TODO EL MUNDO HABLA El thriller psicológico más adictivo y viral de Freida McFadden. Novela ganadora del Premio Valencia Negra en la categoría Best Novel. Todos los días friego la preciosa casa de los Winchester de arriba abajo. Recojo a su hija del colegio y preparo deliciosas comidas para toda la familia antes de subir a cenar sola en mi minúscula habitación del piso superior. Intento no prestar atención a Nina cuando lo ensucia todo simplemente para ver cómo lo limpio. A las extrañas mentiras que cuenta sobre su propia hija. A su marido, que cada día parece más abatido. Pero cuando miro a Andrew a los ojos, castaños, encantadores y llenos de dolor, no me resulta difícil imaginar cómo sería vivir en la piel de Nina. El gran vestidor, el coche de lujo, el esposo perfecto. Hasta que un día no me resisto a probarme uno de sus maravillosos vestidos blancos. Solo quiero saber qué se siente. Pero ella pronto lo descubre, y cuando me doy cuenta de que la puerta de mi habitación solo se cierra por fuera ya es demasiado tarde. Algo me reconforta: los Winchester no saben quién soy en realidad. No saben de lo que soy capaz... «McFadden es la mega bestseller mundial actual». El Confidencial ***Y tampoco te puedes perder El secreto de la asistenta (Premio Goodreads 2023 al mejor thriller del año), La asistenta te vigila y la historia breve La boda de la asistenta .*** Los lectores comentan: «¡No podía dejarlo!... ¡Una montaña rusa increíble!». «Adictivo... Pura perfección». «¡Fantástico!... Me lo leí en una sola noche de lectura compulsiva... El final te deja noqueado». «¡Increíble!... ¡Alucinante!... Una absoluta delicia con una oscura guarnición de exquisiteces. ¡Es todo y más!». «No te vas a poder creer la dirección que toma este libro... Sus giros te dejan con la boca abierta... ¡Un thriller deslumbrante!». «¡Un cinco estrellas perfecto!». «¡Todavía no he leído una novela de Freida McFadden que no me vuele la cabeza! Esta me la acabé en una sentada. El final fue absolutamente perfecto y me dejó con ganas de más». «Oscuro y retorcido, no podrás dejar de pasar páginas hasta su escalofriantemente delicioso final. ¡Cinco estrellas supermerecidas!».",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788491298724"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "849129872X"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 386,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "0.6.5.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=On7xEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=On7xEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=On7xEAAAQBAJ&printsec=frontcover&dq=intitle:La+asistenta+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=On7xEAAAQBAJ&dq=intitle:La+asistenta+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/La_empleada.html?hl=&id=On7xEAAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_empleada-sample-epub.acsm?id=On7xEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_empleada-sample-pdf.acsm?id=On7xEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=On7xEAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "EL LIBRO DEL QUE TODO EL MUNDO HABLA El thriller psicológico más adictivo y viral de Freida McFadden."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "-y38EAAAQBAJ",
+     "etag": "HfZeejAoG7Q",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/-y38EAAAQBAJ",
+     "volumeInfo": {
+      "title": "El secreto de la asistenta (La asistenta 2)",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "SUMA",
+      "publishedDate": "2024-05-09",
+      "description": "LA ASISTENTA NO HA ACABADO DE LIMPIAR... La explosiva secuela del thriller que está arrasando en redes sociales. *Premio Goodreads a la mejor novela de suspense* Es difícil encontrar a alguien que te dé trabajo sin preguntar demasiado sobre tu pasado. Así que le agradezco al universo que, milagrosamente, los Garrick me hayan dado empleo limpiando su impresionante ático con vistas a todo Manhattan y preparándoles comidas sofisticadas en su inmensa cocina. Puedo trabajar aquí durante un tiempo, ser discreta hasta conseguir lo que quiero. Es casi perfecto. Sin embargo, todavía no he conocido a la señora Garrick ni he podido ver lo que hay dentro de la habitación de invitados. Estoy segura de que la oigo llorar. Veo las pequeñas manchas de sangre en el cuello de sus camisones blancos cuando hago la colada. Y, un día, no puedo evitar llamar a su puerta. Cuando esta se abre lentamente, lo que veo lo cambia todo... Es entonces cuando hago una promesa. Douglas Garrick se ha equivocado. Y va a pagar. Es todo una cuestión de hasta dónde estoy dispuesta a llegar... «McFadden es la mega bestseller mundial actual». El Confidencial ***Y tampoco te puedes perder La asistenta, La asistenta te vigila y la historia breve La boda de la asistenta.***",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788419835741"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8419835749"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 357,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.5.5.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=-y38EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=-y38EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=-y38EAAAQBAJ&printsec=frontcover&dq=intitle:La+asistenta+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=-y38EAAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=-y38EAAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 9.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 9.49,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=-y38EAAAQBAJ&rdid=book--y38EAAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 9990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 9490000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/El_secreto_de_la_asistenta_La_asistenta-sample-epub.acsm?id=-y38EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/El_secreto_de_la_asistenta_La_asistenta-sample-pdf.acsm?id=-y38EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=-y38EAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "LA ASISTENTA NO HA ACABADO DE LIMPIAR."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "cT4NEQAAQBAJ",
+     "etag": "DU9KymQA4lU",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/cT4NEQAAQBAJ",
+     "volumeInfo": {
+      "title": "La asistenta te vigila (La asistenta 3)",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "SUMA",
+      "publishedDate": "2024-07-11",
+      "description": "Vuelve la asistenta que ha revolucionado el thriller. Una nueva y adictiva novela de la serie más viral del momento. Yo solía trabajar limpiando las casas de otras personas, ahora apenas puedo creerme que este sea mi hogar. La encantadora cocina, la calle tranquila, el enorme jardín en el que los niños pueden jugar. Mi marido y yo hemos ahorrado durante años para que mis hijos tengan la vida que se merecen. Aunque siento algo de recelo hacia nuestra vecina, la señora Lowell, veo su invitación a cenar como una oportunidad para hacer amigos. Cuando su doncella abre la puerta con un delantal blanco y el pelo recogido en un moño tirante, sé exactamente cómo se siente. Pero su gélida mirada me produce escalofríos... La doncella de los Lowell no es lo único extraño de nuestra calle. Estoy convencida de que alguien nos observa. Y cuando conozco a la mujer que vive enfrente, sus palabras me dejan petrificada: «Ten cuidado con tus vecinos». ¿Cometí un terrible error mudándome aquí con mi familia? Pensaba que había dejado atrás mis secretos oscuros. Pero ¿podría ser este apacible barrio residencial el sitio más peligroso de todos? Número 1 en las listas de best sellers de The New York Times, Publishers Weekly, Amazon Charts, Audible y Kindle en Estados Unidos y el Reino Unido. «McFadden es la mega bestseller mundial actual». El Confidencial ***Y tampoco te puedes perder La asistenta, El secreto de la asistenta (Premio Goodreads 2023 al mejor thriller del año) y la historia breve La boda de la asistenta. ***",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788410257191"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "841025719X"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 393,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.6.6.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=cT4NEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=cT4NEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=cT4NEQAAQBAJ&printsec=frontcover&dq=intitle:La+asistenta+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=cT4NEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=cT4NEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 9.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 9.49,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=cT4NEQAAQBAJ&rdid=book-cT4NEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 9990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 9490000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_asistenta_te_vigila_La_asistenta_3-sample-epub.acsm?id=cT4NEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_asistenta_te_vigila_La_asistenta_3-sample-pdf.acsm?id=cT4NEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=cT4NEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Vuelve la asistenta que ha revolucionado el thriller."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "ucZREQAAQBAJ",
+     "etag": "9xxY0TrWp28",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/ucZREQAAQBAJ",
+     "volumeInfo": {
+      "title": "La boda de la asistenta (La asistenta)",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "SUMA",
+      "publishedDate": "2025-05-22",
+      "description": "Un trepidante relato que completa la serie best seller La Asistenta. Para los lectores que se quedaron con ganas de saber más sobre la historia de Millie y Enzo, llega una emocionante sorpresa... Hoy debería ser el día más feliz de mi vida. Estoy prometida con el hombre de mis sueños y, en unas pocas horas, vamos a vernos delante de un juez que nos declarará marido y mujer hasta que la muerte nos separe. Pese a que el camino no ha sido fácil, este día es todo lo que siempre he deseado. Solo hay un problema. Ahí fuera hay alguien que no quiere que viva lo suficiente para dar el «sí, quiero». Y, si no tengo cuidado, podría salirse con la suya. ***Nota del editor: La boda de la asistenta es una historia corta que puede leerse entre la segunda parte ( El secreto de la asistenta ) y la tercera ( La asistenta te vigila ) o al acabar la serie.***",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788491299653"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8491299653"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 73,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.4.4.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=ucZREQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=ucZREQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=ucZREQAAQBAJ&printsec=frontcover&dq=intitle:La+asistenta+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=ucZREQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ucZREQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 3.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 3.79,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=ucZREQAAQBAJ&rdid=book-ucZREQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 3990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 3790000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_boda_de_la_asistenta_La_asistenta-sample-epub.acsm?id=ucZREQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_boda_de_la_asistenta_La_asistenta-sample-pdf.acsm?id=ucZREQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=ucZREQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Un trepidante relato que completa la serie best seller La Asistenta."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "mHhxEQAAQBAJ",
+     "etag": "wmUUWbHF5v8",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/mHhxEQAAQBAJ",
+     "volumeInfo": {
+      "title": "La profesora",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "SUMA",
+      "publishedDate": "2025-09-17",
+      "description": "De la autora superventas de La asistenta llega una historia de retorcidos secretos y una venganza largamente esperada. Primera lección: No confíes en nadie. Eve está contenta con su vida. Se levanta cada día, recibe un beso de su marido, Nate, y se va a dar clases de Matemáticas en un centro de secundaria. Todo va como debería. Solo que... El año pasado, el Instituto Caseham se vio sacudido por el escándalo de una relación entre un profesor y una estudiante, con la adolescente Addie en el centro de la polémica. Pero Eve sabe que hay mucho más detrás de esos horribles rumores. No se puede confiar en Addie. Miente. Hace daño a la gente. Arruina vidas. Al menos, eso es lo que todos dicen. Pero nadie conoce a la verdadera Addie. Nadie conoce los secretos que podrían destruirla. Y Addie hará lo que sea para mantenerlos a salvo. **Número 1 de la lista de The New York Times** Sobre la novela han dicho: «Fantástico... Entusiasmará a sus lectores». Publishers Weekly « La profesora es un thriller psicológico con giros y sorpresas hábilmente ejecutados pensado para mantener a los lectores y a los personajes moviéndose desconcertados y tambaleantes de principio a fin. McFadden ha afinado su arte hasta casi la perfección, especialmente en lo que se refiere a las sorpresas de última hora que nadie ve venir. En ese aspecto, La profesora es la crème de la crème de los thrillers psicológicos: una obra maestra». Mystery and Suspense Magazine «McFadden va acumulando secretos y mentiras, desgranando lentamente la verdad hasta la explosiva conclusión, y luego, cuando el polvo se ha asentado, revela una bomba más que lo cambia todo». Booklist «Esta oscura y adictiva novela de McFadden tiene un giro inesperado y brillantemente ejecutado al final. Una lectura obligada para los amantes del thriller psicológico». Library Journal «Los secretos están por todas partes en esta chispeante novela que se mueve a la velocidad de un tren bala japonés, ofreciendo abundantes sorpresas por el camino». First Clue",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788491299714"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8491299718"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 381,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.4.4.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=mHhxEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=mHhxEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=mHhxEQAAQBAJ&printsec=frontcover&dq=intitle:La+asistenta+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=mHhxEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=mHhxEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 8.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 8.54,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=mHhxEQAAQBAJ&rdid=book-mHhxEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 8990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 8540000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_profesora-sample-epub.acsm?id=mHhxEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_profesora-sample-pdf.acsm?id=mHhxEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=mHhxEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "En ese aspecto, La profesora es la crème de la crème de los thrillers psicológicos: una obra maestra.» Mystery and Suspense Magazine «McFadden va acumulando secretos y mentiras, desgranando lentamente la verdad hasta la explosiva ..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "lBkzEQAAQBAJ",
+     "etag": "5/qMJbw2NeI",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/lBkzEQAAQBAJ",
+     "volumeInfo": {
+      "title": "Pack La asistenta (Contiene: La asistenta | El secreto de la asistenta | La asistenta te vigila)",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "SUMA",
+      "publishedDate": "2024-11-22",
+      "description": "LOS LIBROS DE LOS QUE TODO EL MUNDO HABLA AHORA JUNTOS EN ESTE PACK EXCLUSIVO EN EBOOK. La asistenta Todos los días friego la preciosa casa de los Winchester de arriba abajo. Recojo a su hija del colegio y preparo deliciosas comidas para toda la familia antes de subir a cenar sola en mi minúscula habitación del piso superior. Intento no prestar atención a Nina cuando lo ensucia todo simplemente para ver cómo lo limpio. A las extrañas mentiras que cuenta sobre su propia hija. A su marido, que cada día parece más abatido. Pero cuando miro a Andrew a los ojos, castaños, encantadores y llenos de dolor, no me resulta difícil imaginar cómo sería vivir en la piel de Nina. El gran vestidor, el coche de lujo, el esposo perfecto. Hasta que un día no me resisto a probarme uno de sus maravillosos vestidos blancos. Solo quiero saber qué se siente. Pero ella pronto lo descubre, y cuando me doy cuenta de que la puerta de mi habitación solo se cierra por fuera ya es demasiado tarde. Algo me reconforta: los Winchester no saben quién soy en realidad. No saben de lo que soy capaz... ________________________________ El secreto de la asistenta Es difícil encontrar a alguien que te dé trabajo sin preguntar demasiado sobre tu pasado. Así que le agradezco al universo que, milagrosamente, los Garrick me hayan dado empleo limpiando su impresionante ático con vistas a todo Manhattan y preparándoles comidas sofisticadas en su inmensa cocina. Puedo trabajar aquí durante un tiempo, ser discreta hasta conseguir lo que quiero. Es casi perfecto. Sin embargo, todavía no he conocido a la señora Garrick ni he podido ver lo que hay dentro de la habitación de invitados. Estoy segura de que la oigo llorar. Veo las pequeñas manchas de sangre en el cuello de sus camisones blancos cuando hago la colada. Y, un día, no puedo evitar llamar a su puerta. Cuando esta se abre lentamente, lo que veo lo cambia todo... Es entonces cuando hago una promesa. Douglas Garrick se ha equivocado. Y va a pagar. Es todo una cuestión de hasta dónde estoy dispuesta a llegar... __________________________________ La asistenta te vigila Yo solía trabajar limpiando las casas de otras personas, ahora apenas puedo creerme que este sea mi hogar. La encantadora cocina, la calle tranquila, el enorme jardín en el que los niños pueden jugar. Mi marido y yo hemos ahorrado durante años para que mis hijos tengan la vida que se merecen. Aunque siento algo de recelo hacia nuestra vecina, la señora Lowell, veo su invitación a cenar como una oportunidad para hacer amigos. Cuando su doncella abre la puerta con un delantal blanco y el pelo recogido en un moño tirante, sé exactamente cómo se siente. Pero su gélida mirada me produce escalofríos... La doncella de los Lowell no es lo único extraño de nuestra calle. Estoy convencida de que alguien nos observa. Y cuando conozco a la mujer que vive enfrente, sus palabras me dejan petrificada: «Ten cuidado con tus vecinos». ¿Cometí un terrible error mudándome aquí con mi familia? Pensaba que había dejado atrás mis secretos oscuros. Pero ¿podría ser este apacible barrio residencial el sitio más peligroso de todos?",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9791387512170"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 1115,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.4.3.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=lBkzEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=lBkzEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=lBkzEQAAQBAJ&printsec=frontcover&dq=intitle:La+asistenta+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=lBkzEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=lBkzEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 28.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 27.54,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=lBkzEQAAQBAJ&rdid=book-lBkzEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 28990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 27540000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Pack_La_asistenta_Contiene_La_asistenta-sample-epub.acsm?id=lBkzEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Pack_La_asistenta_Contiene_La_asistenta-sample-pdf.acsm?id=lBkzEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=lBkzEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "LOS LIBROS DE LOS QUE TODO EL MUNDO HABLA AHORA JUNTOS EN ESTE PACK EXCLUSIVO EN EBOOK."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "HnyPEQAAQBAJ",
+     "etag": "6Aj5YbRxMfA",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/HnyPEQAAQBAJ",
+     "volumeInfo": {
+      "title": "La boda de la empleada doméstica (La empleada doméstica)",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "SUMA",
+      "publishedDate": "2025-10-15",
+      "description": "Un trepidante relato que completa la serie best seller La Asistenta. Para los lectores que se quedaron con ganas de saber más sobre la historia de Millie y Enzo, llega una emocionante sorpresa... Hoy debería ser el día más feliz de mi vida. Estoy prometida con el hombre de mis sueños y, en unas pocas horas, vamos a vernos delante de un juez que nos declarará marido y mujer hasta que la muerte nos separe. Pese a que el camino no ha sido fácil, este día es todo lo que siempre he deseado. Solo hay un problema. Ahí fuera hay alguien que no quiere que viva lo suficiente para dar el «sí, quiero». Y, si no tengo cuidado, podría salirse con la suya. ***Nota del editor: La boda de la asistenta es una historia corta que puede leerse entre la segunda parte ( El secreto de la asistenta ) y la tercera ( La asistenta te vigila ) o al acabar la serie.***",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9791387845278"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 73,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=HnyPEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=HnyPEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=HnyPEQAAQBAJ&printsec=frontcover&dq=intitle:La+asistenta+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=7&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=HnyPEQAAQBAJ&dq=intitle:La+asistenta+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/La_boda_de_la_empleada_dom%C3%A9stica_La_emp.html?hl=&id=HnyPEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_boda_de_la_empleada_dom%C3%A9stica_La_emp-sample-epub.acsm?id=HnyPEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_boda_de_la_empleada_dom%C3%A9stica_La_emp-sample-pdf.acsm?id=HnyPEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=HnyPEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Un trepidante relato que completa la serie best seller La Asistenta."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "IHyPEQAAQBAJ",
+     "etag": "63PxIBfKgUg",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/IHyPEQAAQBAJ",
+     "volumeInfo": {
+      "title": "La boda de la empleada (La empleada)",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "SUMA",
+      "publishedDate": "2025-10-15",
+      "description": "Un trepidante relato que completa la serie best seller La Asistenta. Para los lectores que se quedaron con ganas de saber más sobre la historia de Millie y Enzo, llega una emocionante sorpresa... Hoy debería ser el día más feliz de mi vida. Estoy prometida con el hombre de mis sueños y, en unas pocas horas, vamos a vernos delante de un juez que nos declarará marido y mujer hasta que la muerte nos separe. Pese a que el camino no ha sido fácil, este día es todo lo que siempre he deseado. Solo hay un problema. Ahí fuera hay alguien que no quiere que viva lo suficiente para dar el «sí, quiero». Y, si no tengo cuidado, podría salirse con la suya. ***Nota del editor: La boda de la asistenta es una historia corta que puede leerse entre la segunda parte ( El secreto de la asistenta ) y la tercera ( La asistenta te vigila ) o al acabar la serie.***",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9791387845261"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 73,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=IHyPEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=IHyPEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=IHyPEQAAQBAJ&printsec=frontcover&dq=intitle:La+asistenta+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=8&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=IHyPEQAAQBAJ&dq=intitle:La+asistenta+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/La_boda_de_la_empleada_La_empleada.html?hl=&id=IHyPEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_boda_de_la_empleada_La_empleada-sample-epub.acsm?id=IHyPEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_boda_de_la_empleada_La_empleada-sample-pdf.acsm?id=IHyPEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=IHyPEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Un trepidante relato que completa la serie best seller La Asistenta."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "lopEEQAAQBAJ",
+     "etag": "fPJjB3hDuxc",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/lopEEQAAQBAJ",
+     "volumeInfo": {
+      "title": "Tras la puerta",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "SUMA",
+      "publishedDate": "2025-04-10",
+      "description": "De la autora best seller de La asistenta, llega un nuevo y fascinante thriller sobre secretos, culpa... y si es posible dejar atrás lo que corre por tus venas. Mientras de niña Nora Davis dedicaba las tardes a hacer los deberes en su habitación, no tenía ni idea de que su padre estaba asesinando a mujeres en el sótano. Hasta el día en que la policía llamó a la puerta. Décadas más tarde, el padre de Nora pasa su vida entre rejas y ella es una cirujana de éxito con una existencia tranquila y solitaria. Nadie sabe que su padre es un famoso asesino en serie. Y ella está dispuesta a todo para que siga siendo así. Entonces Nora descubre que una de sus jóvenes pacientes ha sido asesinada. De la misma horrible y peculiar manera en la que su padre mataba a sus víctimas. Alguien sabe quién es Nora. Alguien quiere que cargue con la culpa de su espantoso crimen. Pero ella no es una asesina como su padre. La policía no puede acusarla de nada. Siempre y cuando no mire en su sótano...",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788410257740"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8410257742"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 319,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.5.5.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=lopEEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=lopEEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=lopEEQAAQBAJ&printsec=frontcover&dq=intitle:La+asistenta+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=9&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=lopEEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=lopEEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 8.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 8.54,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=lopEEQAAQBAJ&rdid=book-lopEEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 8990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 8540000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Tras_la_puerta-sample-epub.acsm?id=lopEEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Tras_la_puerta-sample-pdf.acsm?id=lopEEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=lopEEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "De la autora best seller de La asistenta, llega un nuevo y fascinante thriller sobre secretos, culpa... y si es posible dejar atrás lo que corre por tus venas."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "vmcp0AEACAAJ",
+     "etag": "wFwofAuFzG0",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/vmcp0AEACAAJ",
+     "volumeInfo": {
+      "title": "La asistenta",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8491294287"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788491294283"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=vmcp0AEACAAJ&dq=intitle:La+asistenta+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=10&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=vmcp0AEACAAJ&dq=intitle:La+asistenta+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/La_asistenta.html?hl=&id=vmcp0AEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=vmcp0AEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Todos los días limpio la preciosa casa de los Winchester de arriba abajo."
+     }
+    }
+   ]
+  }
+ }
+}

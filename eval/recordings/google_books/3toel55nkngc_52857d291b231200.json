@@ -1,0 +1,94 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/3tOeL55nkNgC"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "3tOeL55nkNgC",
+   "etag": "CqVODkiXsi0",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/3tOeL55nkNgC",
+   "volumeInfo": {
+    "title": "Anathem. Il pellegrino",
+    "authors": [
+     "Neal Stephenson"
+    ],
+    "publisher": "Rizzoli",
+    "publishedDate": "2013-06-24",
+    "description": "<p>La fantascienza<br> è un’avventura<br> straordinaria.<br> Se la sai leggere.</p> <p> </p> <p> </p> <p>“L’ultima notte del 3689 sognai che qualcosa turbava fraa Orolo e che tutti se ne erano accorti, ma nessuno, per nessuna ragione, ne avrebbe parlato apertamente. Un mistero, dunque. Eppure tutti sapevano di cosa si trattava: i pianeti stavano deviando dal loro corso e l’orologio forniva indicazioni sbagliate. Infatti parte di esso era un planetario meccanico, un modello del sistema solare che mostrava la posizione attuale dei pianeti e di molte delle loro lune. Si trovava nel nartece o vestibolo, tra il cancello diurno e la navata a settentrione. Aveva funzionato alla perfezione per trentaquattro secoli , ma adesso perdeva colpi ; qualcosa era accaduto.”</p> <p> </p> <p> </p> <p>È l’anno 3689 e il pianeta Arbre vive un periodo di pace e serenità. Nel suo passato ci sono imperi, colpi di stato militari, gli Eventi Tragici e la Ricostituzione, il Primo, il Secondo e il Terzo Sacco, ma nei secoli è stato raggiunto un equilibrio. Gli scienziati, i matematici, i filosofi vivono chiusi nei loro “concenti”, e si dedicano alla pura speculazione teorica senza avere nessun contatto con la tecnologia, che invece segna l’esistenza del resto della popolazione: gli “extramuros”, sottoposti al Potere Secolare. Ma qualcosa minaccia l’ordine perfetto di Arbre: lo dimostra l’espulsione dal concento di Saunt Edhar, al canto struggente dell’Anathem, del sapiente Orolo, che osservando il cielo ha scoperto un oggetto luminoso in avvicinamento. Sarà il suo allievo prediletto, il diciottenne fraa Erasmas, ad avere una parte cruciale nel dramma che sta per svolgersi su Arbre. E toccherà a lui, alla compagna Ala e agli altri novizi esplorare il mondo di fuori: sino ai confini più estremi. Anathem. Il nuovo cielo - secondo e ultimo volume - uscirà a settembre 2010.</p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "8858648854"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9788858648858"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": true
+    },
+    "pageCount": 646,
+    "printedPageCount": 795,
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Fantasy / General"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": true,
+    "contentVersion": "0.14.13.0.preview.3",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=3tOeL55nkNgC&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE71Z3F_U8fWbBxTwBcihHrBD9UBfgnW5Re5prxfyXRzT68_Nat-YbOpgGTwRT8KxdnxMaU1jd_oDnzKx9hatD5_I37Zl1c5uExwn8RcblsPuMnrW90LSTYv-asbWPUXzl9NWYYKl&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=3tOeL55nkNgC&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE70-xX1cdFN5BDJbjffYWy8w5hhPFZ-FRux3le7w_O-M6Ajqp000bzVdAdpikJXPmFsKTViFrRHQWYY0nZDUfxq-Fc6crwbmqM6Sg9dZ7J8MC2nH9D7AhmO1F_8ulW-mlhBjdFQ8&source=gbs_api",
+     "small": "http://books.google.com/books/content?id=3tOeL55nkNgC&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE70-b0wT_llyjQqg_92M31wvC2ETFj6oaHZzMP5FK__Dq_6lTcEa_kQNOsxV4RbyVYh65e3yp549yBBo9D87e8bK8M5P26uXWgpBDjWbjNpYWrCC6ow0V7SkOhMnxfk6Z-nPOtQO&source=gbs_api",
+     "medium": "http://books.google.com/books/content?id=3tOeL55nkNgC&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE719bWN2ynd_n5osJ6Dnm4rZ_uNNA7IkggOGX47I57a9VWpHzsV0ozUsr65InPvTdYU8Y2ObI2YgL45k0sAJkC7wFdcXnFfI0at5o0TdRf19CRbF2ymbeZtMFUP339ydiDrZDDlj&source=gbs_api",
+     "large": "http://books.google.com/books/content?id=3tOeL55nkNgC&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE72BKvoJL1dhpXmBh3S6DCPCxJm2hMBrvstDtE9BiEqrCF7ES-FrM0iZAYe-73rj8TXOrcxyJr9rF9iDGY52l41uJspKi7b6G3Yw9dhREQCeHSywP0pvrWVeTw3sdumUuw0XPqZd&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/content?id=3tOeL55nkNgC&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE725SCTE_m2hqjKwb8kzoDMjA7jRp-K9PRDGtPycFfwG1c7nrnsQUdQtvBF_e01D0LQymhLdER2a7JokUkNzei_izauLIZYKSQ-D6au5p6l1rI8-ZsKYHiAwkZebizYz_914uAy1&source=gbs_api"
+    },
+    "language": "it",
+    "previewLink": "http://books.google.es/books?id=3tOeL55nkNgC&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=3tOeL55nkNgC&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=3tOeL55nkNgC"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "19"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/Anathem_Il_pellegrino-sample-epub.acsm?id=3tOeL55nkNgC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/Anathem_Il_pellegrino-sample-pdf.acsm?id=3tOeL55nkNgC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=3tOeL55nkNgC&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

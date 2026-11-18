@@ -1,0 +1,88 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/Arhj0QEACAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "Arhj0QEACAAJ",
+   "etag": "pkAR8pwsEBg",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/Arhj0QEACAAJ",
+   "volumeInfo": {
+    "title": "The Housemaid",
+    "subtitle": "An Absolutely Addictive Psychological Thriller with a Jaw-Dropping Twist",
+    "authors": [
+     "Freida McFadden"
+    ],
+    "publisher": "Bookouture",
+    "publishedDate": "2025-11-06",
+    "description": "<b>THE <i>SUNDAY TIMES</i> AND <i>NEW YORK TIMES</i> BESTSELLER</b> <p><b>\"Welcome to the family,\" Nina Winchester says as I shake her elegant, manicured hand. I smile politely, gazing around the marble hallway. Working here is my last chance to start fresh. I can pretend to be whoever I like. But I''ll soon learn that the Winchesters'' secrets are far more dangerous than my own...</b></p> <p>Every day I clean the Winchesters'' beautiful house top to bottom. I collect their daughter from school. And I cook a delicious meal for the whole family before heading up to eat alone in my tiny room on the top floor.</p> <p>I try to ignore how Nina makes a mess just to watch me clean it up. How she tells strange lies about her own daughter. And how her husband Andrew seems more broken every day. But as I look into Andrew''s handsome brown eyes, so full of pain, it''s hard not to imagine what it would be like to live Nina''s life. The walk-in closet, the fancy car, the perfect husband.</p> <p>I only try on one of Nina''s pristine white dresses once. Just to see what it''s like. But she soon finds out... and by the time I realize my attic bedroom door only locks from the outside, <b>it''s far too late.</b></p> <p>But I reassure myself: <b>the Winchesters don''t know who I really am.</b><br> <b><br> They don''t know what I''m capable of...</b><br> <b><br> Soon to be a major motion picture starring Sydney Sweeney and Amanda Seyfried * A No.1 <i>New York Times</i> bestseller * A <i>Sunday Times</i> bestseller * A <i>USA Today</i> and <i>Wall Street Journal</i> bestseller * 5 million copies sold *</b> <b>20-million-copy bestselling author</b></p> <p><b>This unbelievably twisty read will have you glued to the pages late into the night. Anyone who loves <i>The Girl on the Train</i> won''t be able to put down <i>The Housemaid</i>!</b></p> <p>Read what everyone''s saying about <i>The Housemaid</i>:</p> <p>\"I got <b>severe whiplash</b> from the <b>twistiest turns</b>... Every time I thought I had it figured out... <b>WRONG!!!</b>... I am <b>still reeling</b>... <b>outstanding</b>... If you love <b>a top notch psychological thriller</b> that will have you <b>questioning your own sanity</b>, then <b>this 5 star read is for you</b>.\" NetGalley reviewer, ⭐ ⭐ ⭐ ⭐ ⭐</p> <p>\"<b>What a wild ride!!!</b> Freida definitely delivered <b>the best twisty ending</b>... <b>Gripping from start to finish</b>... honestly, <b>I just could not put it</b> down... An <b>absolutely mind-blowing shocker</b> that <b>kept me guessing</b> and <b>on the edge of my seat</b> literally until the very end.\" Goodreads reviewer, ⭐ ⭐ ⭐ ⭐ ⭐</p> <p>\"<b>One wild ride!</b>... <b>So many twists and turns</b>... I was <b>hooked</b> <b>right away</b> - <b>I even read my Kindle while waiting in my kid''s school pick-up line so I wouldn''t have to put this book down!</b>... addictive... pure perfection!\" Goodreads reviewer, ⭐ ⭐ ⭐ ⭐ ⭐</p> <p>\"<b>Wow!!!</b>... Blimey! <b>What a roller-coaster ride this was!</b> It had me <b>sitting on the edge of my seat!</b>... <b>Superb</b> book!... <b>Fantastic ending!!!!</b>... I <b>highly recommend</b>... fantastic... Big fat 5 stars from me.\" Goodreads reviewer, ⭐ ⭐ ⭐ ⭐ ⭐</p> <p>\"<b>SO GOOD</b>... I <b>didn''t want to put it down!</b> I read <b>70% in one sitting</b>... I was <b>on the edge of my seat</b>... <b>you will not see the ending coming! Drop what you are doing and pick up this book!</b>\" <i>@Thriller_book_sisters</i>, ⭐ ⭐ ⭐ ⭐ ⭐</p> <p>\"<b>You will NOT believe</b> the direction this book takes... A <b>jaw-dropping</b> twist... A truly <b>stunning</b> thriller that <b>I could not read quickly enough</b>.\" <i>@carriereadsthem_all</i>, ⭐ ⭐ ⭐ ⭐ ⭐</p> <p>\"I was <b>obsessed</b> with this story... couldn''t get through the story fast enough... I was <b>continuously gasping or saying \"noooooo\" out loud</b>.\" <i>Sarah in Readerland</i></p> <p>\"I <b>could NOT put it down</b>!... An <b>incredible</b> <b>roller-coaster ride</b>... This book <b>left me hungry for more</b> and <b>I could not believe the ending!!</b>\" Goodreads reviewer, ⭐ ⭐ ⭐ ⭐ ⭐</p> <p>\"<b>Terrific!</b> Finished <i>The Housemaid</i> in one night, <b>totally compulsively readable</b>... <b>the ending packs a wallop!</b>\" NetGalley reviewer, ⭐ ⭐ ⭐ ⭐ ⭐</p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "0349132887"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9780349132884"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 352,
+    "printedPageCount": 352,
+    "dimensions": {
+     "height": "19.60 cm",
+     "width": "12.60 cm",
+     "thickness": "2.80 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / General",
+     "Fiction / Thrillers / Suspense",
+     "Fiction / Thrillers / Psychological"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=Arhj0QEACAAJ&printsec=frontcover&img=1&zoom=5&imgtk=AFLRE71U5OdhWK6EIY4-VWiz9nTIdxTKxMWl4ZKID0iijOzaMgaO1fjtzh4Gv8vtxoh1pElAntRNcAOd6wq8_at37PSHryU2TojX1lasSgYh8wMdY-miKoANiQsCp6knbJRThRVOD-9z&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=Arhj0QEACAAJ&printsec=frontcover&img=1&zoom=1&imgtk=AFLRE73ro2zhQWTtzNxkdW7DaqbNq37wDNqOOsbgo6UTw2uCnDstecF233_P51kYFWrFFLB2gYO8jz8bxjLBozT654lrRT9cUUXRmeMb_BwFiiqr0RBaPO86UlRVGL21b4JsAVlnxc3F&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=Arhj0QEACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=Arhj0QEACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Arhj0QEACAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=Arhj0QEACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

@@ -1,0 +1,834 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "Anathema Leonid Andreyev",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 37,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 228,
+         "alternative_titles": [
+          "The Eating Woods, Tome 1 : Anathema",
+          "Anathema",
+          "Anatema",
+          "Anatema / Anathema"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "spider",
+          "Animal-Consumption",
+          "Crimes-Flaying",
+          "Phobias-Spiders",
+          "Crimes-Choking",
+          "Crimes-Torture",
+          "Animal-Death",
+          "Abuse-Child",
+          "sexual trauma",
+          "Rape"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "\"There are whispers about what lurks in Witch Knell—the forest where sinners go to die. The villagers call it The Eating Woods because what's taken is never given back. Only those who've lost their senses would dare to go near it.\n\nOr the banished.\n\nMaevyth Bronwick knows better than to breach the misty labyrinth of trees, but a tragic turn of events compels her beyond the archway of bones to a boundary no mortal has crossed before. One that cloaks a dark and fantastical world that's as dangerous as it is alluring.\n\nIt's there that he dwells, the cursed lord of Eidolon. The one tasked to keep her hidden from the magehood that seeks to crucify her in the name of an arcane prophecy. Zevander Rydainn, known to his prey as The Scorpion, is the coldest, most calculated assassin in all of Aethyria, and he'd sooner toss his feisty ward to a pack of vicious fyredrakes than keep her safe.\n\nIf only he could.\n\nMaevyth's blood is the key to breaking his despised curse and vanquishing the slumbering evil in Witch Knell. Unfortunately for Lord Rydainn, fate has other plans for the irresistible little enchantress. And his growing obsession with her threatens to destroy everything.\n\nIncluding himself.\"-- Provided by Amazon",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 919105,
+          "position": 1.0,
+          "series": {
+           "books_count": 3,
+           "id": 205672,
+           "name": "The Eating Woods",
+           "primary_books_count": 3,
+           "slug": "the-eating-woods"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Fantasy",
+          "Romance"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "1348343",
+         "image": {
+          "color": "#696f71",
+          "color_name": "Purple",
+          "height": 1500,
+          "id": 3740596,
+          "url": "https://assets.hardcover.app/editions/31373319/413384724645225.jpg",
+          "width": 985
+         },
+         "isbns": [
+          "201729375X",
+          "9782017293750",
+          "1464261172",
+          "9781464261176",
+          "9798890985729",
+          "9798338704387",
+          "8401038286",
+          "9788401038280",
+          "1464261164",
+          "9781464261169"
+         ],
+         "lists_count": 141,
+         "moods": [
+          "dark",
+          "mysterious",
+          "Adventurous",
+          "tense",
+          "emotional",
+          "hopeful",
+          "funny"
+         ],
+         "pages": 599,
+         "prompts_count": 1,
+         "rating": 4.025925925925926,
+         "ratings_count": 135,
+         "release_date": "2024-09-08",
+         "release_year": 2024,
+         "reviews_count": 27,
+         "series_ids": [
+          205672
+         ],
+         "series_names": [
+          "The Eating Woods"
+         ],
+         "slug": "anathema-2024",
+         "tags": [
+          "Strong Character Development",
+          "Not Diverse Characters",
+          "A mix driven",
+          "Loveable Characters",
+          "Unloveable Characters",
+          "Plot driven",
+          "Diverse Characters",
+          "Phobias-Spiders",
+          "Crimes-Torture",
+          "Crimes-Flaying"
+         ],
+         "title": "Anathema",
+         "users_count": 628,
+         "users_read_count": 190
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Anathema"
+           ],
+           "snippet": "The Eating Woods, Tome 1 : <mark>Anathema</mark>"
+          },
+          {
+           "matched_tokens": [
+            "Anathema"
+           ],
+           "snippet": "<mark>Anathema</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Anatema"
+          },
+          {
+           "matched_tokens": [
+            "Anathema"
+           ],
+           "snippet": "Anatema / <mark>Anathema</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Anathema"
+          ],
+          "snippet": "<mark>Anathema</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Anathema"
+          ],
+          "snippet": "<mark>Anathema</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           1,
+           0,
+           3
+          ],
+          "matched_tokens": [
+           [
+            "Anathema"
+           ],
+           [
+            "Anathema"
+           ],
+           [
+            "Anathema"
+           ]
+          ],
+          "snippets": [
+           "<mark>Anathema</mark>",
+           "The Eating Woods, Tome 1 : <mark>Anathema</mark>",
+           "Anatema / <mark>Anathema</mark>"
+          ]
+         }
+        ],
+        "text_match": 578730123365711914,
+        "text_match_info": {
+         "best_field_score": "1108091339008",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 2,
+         "score": "578730123365711914",
+         "tokens_matched": 1,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 5,
+         "alternative_titles": [
+          "Anathema"
+         ],
+         "author_names": [
+          "Nick Roberts"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 230449,
+            "image": {
+             "color": "#9ea6be",
+             "color_name": "Purple",
+             "height": 2400,
+             "id": 5775920,
+             "url": "https://assets.hardcover.app/author/298160/ee2cdf46-aec6-459c-9c42-ca1962ffa2ff.jpg",
+             "width": 1600
+            },
+            "name": "Nick Roberts",
+            "slug": "nick-roberts-d352dcaa-ddf2-4482-a34d-68cfd04cf0b0"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "Bryan and Ellie Stockton hope they left behind their demons when they move to their idyllic new home in southern West Virginia. Above all, they want a fresh start for their young son, Derrick, who witnessed the tumultuous first years of their marriage – years that were rife with substance abuse, rage, and resentment. Their bright hope for the future is darkened when a child disappears from their neighborhood. The couple becomes suspicious of a reclusive resident with a degenerative brain disorder. Strange events begin to happen in their house just as Derrick tells them about a new friend who visits him at night. Their son may be acting out from the trauma he endured, or he could be the obsession of something much more sinister.",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": false,
+          "id": 617123,
+          "position": 1.0,
+          "series": {
+           "books_count": 3,
+           "id": 155993,
+           "name": "Anathema",
+           "primary_books_count": 2,
+           "slug": "anathema"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1218544",
+         "image": {
+          "color": "#4c2224",
+          "color_name": "Purple",
+          "height": 1500,
+          "id": 5775930,
+          "url": "https://assets.hardcover.app/edition/31243617/51b27d41-063a-4302-95c9-d25e685abf7d.jpg",
+          "width": 1015
+         },
+         "isbns": [
+          "9798615802874"
+         ],
+         "lists_count": 8,
+         "moods": [
+          "dark",
+          "emotional",
+          "sad",
+          "tense"
+         ],
+         "pages": 352,
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 9,
+         "release_date": "2020-02-20",
+         "release_year": 2020,
+         "reviews_count": 3,
+         "series_ids": [
+          155993
+         ],
+         "series_names": [
+          "Anathema"
+         ],
+         "slug": "anathema-99c83853-b133-43bf-8c93-49aed9c72b1b",
+         "tags": [
+          "Character driven",
+          "Strong Character Development",
+          "Loveable Characters",
+          "Not Diverse Characters"
+         ],
+         "title": "Anathema",
+         "users_count": 31,
+         "users_read_count": 11
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Anathema"
+           ],
+           "snippet": "<mark>Anathema</mark>"
+          }
+         ],
+         "series_names": [
+          {
+           "matched_tokens": [
+            "Anathema"
+           ],
+           "snippet": "<mark>Anathema</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Anathema"
+          ],
+          "snippet": "<mark>Anathema</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Anathema"
+          ],
+          "snippet": "<mark>Anathema</mark>"
+         },
+         {
+          "field": "series_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Anathema"
+           ]
+          ],
+          "snippets": [
+           "<mark>Anathema</mark>"
+          ]
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Anathema"
+           ]
+          ],
+          "snippets": [
+           "<mark>Anathema</mark>"
+          ]
+         }
+        ],
+        "text_match": 578730123365711915,
+        "text_match_info": {
+         "best_field_score": "1108091339008",
+         "best_field_weight": 5,
+         "fields_matched": 3,
+         "num_tokens_dropped": 2,
+         "score": "578730123365711915",
+         "tokens_matched": 1,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 2,
+         "alternative_titles": [
+          "Anathema"
+         ],
+         "author_names": [
+          "Megg Jensen"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 238999,
+            "image": {},
+            "name": "Megg Jensen",
+            "slug": "megg-jensen"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Silver",
+         "featured_series": {
+          "details": "1",
+          "featured": false,
+          "id": 24513,
+          "position": 1.0,
+          "series": {
+           "books_count": 4,
+           "id": 12426,
+           "name": "Cloud Prophet Trilogy",
+           "primary_books_count": 3,
+           "slug": "cloud-prophet-trilogy"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Fantasy",
+          "Young Adult",
+          "Science fiction",
+          "Dystopian"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "441133",
+         "image": {
+          "color": "#ddc5bc",
+          "color_name": "Silver",
+          "height": 500,
+          "id": 603318,
+          "url": "https://assets.hardcover.app/edition/3162158/10713586-L.jpg",
+          "width": 324
+         },
+         "isbns": [
+          "1460905091",
+          "2940012078469"
+         ],
+         "lists_count": 15,
+         "moods": [],
+         "pages": 206,
+         "prompts_count": 0,
+         "rating": 3.0,
+         "ratings_count": 6,
+         "release_date": "2011-02-04",
+         "release_year": 2011,
+         "reviews_count": 2,
+         "series_ids": [
+          12426,
+          12427
+         ],
+         "series_names": [
+          "Cloud Prophet Trilogy",
+          "The Song of Eloh Saga"
+         ],
+         "slug": "anathema",
+         "subtitle": "Cloud Prophet Trilogy",
+         "tags": [],
+         "title": "Anathema",
+         "users_count": 24,
+         "users_read_count": 8
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Anathema"
+           ],
+           "snippet": "<mark>Anathema</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Anathema"
+          ],
+          "snippet": "<mark>Anathema</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Anathema"
+          ],
+          "snippet": "<mark>Anathema</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Anathema"
+           ]
+          ],
+          "snippets": [
+           "<mark>Anathema</mark>"
+          ]
+         }
+        ],
+        "text_match": 578730123365711914,
+        "text_match_info": {
+         "best_field_score": "1108091339008",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 2,
+         "score": "578730123365711914",
+         "tokens_matched": 1,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Anathema"
+         ],
+         "author_names": [
+          "K. A. Tucker"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234451,
+            "image": {},
+            "name": "K. A. Tucker",
+            "slug": "k-a-tucker-5491b8f7-b11a-423c-b6a1-db96762f90b2"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The principal author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "588842",
+         "image": {},
+         "isbns": [
+          "0986915505",
+          "9780986915505"
+         ],
+         "lists_count": 9,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "anathema-289634b5-3a30-4bda-b6b4-a9a0199cf7ac",
+         "tags": [],
+         "title": "Anathema",
+         "users_count": 12,
+         "users_read_count": 4
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Anathema"
+           ],
+           "snippet": "<mark>Anathema</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Anathema"
+          ],
+          "snippet": "<mark>Anathema</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Anathema"
+          ],
+          "snippet": "<mark>Anathema</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Anathema"
+           ]
+          ],
+          "snippets": [
+           "<mark>Anathema</mark>"
+          ]
+         }
+        ],
+        "text_match": 578730123365711914,
+        "text_match_info": {
+         "best_field_score": "1108091339008",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 2,
+         "score": "578730123365711914",
+         "tokens_matched": 1,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Anathema"
+         ],
+         "author_names": [
+          "K.A. Tucker"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 238743,
+            "image": {
+             "color": "#3f3c46",
+             "color_name": "Purple",
+             "height": 255,
+             "id": 4238826,
+             "url": "https://assets.hardcover.app/author/238743/5188301347167643.jpg",
+             "width": 198
+            },
+            "name": "K.A. Tucker",
+            "slug": "k-a-tucker"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 627935,
+          "position": 1.0,
+          "series": {
+           "books_count": 5,
+           "id": 108435,
+           "name": "Causal Enchantment",
+           "primary_books_count": 4,
+           "slug": "causal-enchantment"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Young Adult",
+          "Fantasy",
+          "Dystopian",
+          "Adventure"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1305111",
+         "image": {
+          "color": "#d1d5d5",
+          "color_name": "Beige",
+          "height": 150,
+          "id": 5870891,
+          "url": "https://assets.hardcover.app/external_data/1440640/a5d094129939e9c8af7dfd990999eaad82347797.jpeg",
+          "width": 98
+         },
+         "isbns": [
+          "0986915513",
+          "9780986915512"
+         ],
+         "lists_count": 4,
+         "moods": [],
+         "pages": 284,
+         "prompts_count": 0,
+         "rating": 3.0,
+         "ratings_count": 1,
+         "release_date": "2011-05-25",
+         "release_year": 2011,
+         "reviews_count": 0,
+         "series_ids": [
+          108435
+         ],
+         "series_names": [
+          "Causal Enchantment"
+         ],
+         "slug": "anathema-2011",
+         "tags": [],
+         "title": "Anathema",
+         "users_count": 10,
+         "users_read_count": 3
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Anathema"
+           ],
+           "snippet": "<mark>Anathema</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Anathema"
+          ],
+          "snippet": "<mark>Anathema</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Anathema"
+          ],
+          "snippet": "<mark>Anathema</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Anathema"
+           ]
+          ],
+          "snippets": [
+           "<mark>Anathema</mark>"
+          ]
+         }
+        ],
+        "text_match": 578730123365711914,
+        "text_match_info": {
+         "best_field_score": "1108091339008",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 2,
+         "score": "578730123365711914",
+         "tokens_matched": 1,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690498,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "Anathema Leonid Andreyev",
+       "per_page": 5,
+       "q": "Anathema Leonid Andreyev"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 66
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

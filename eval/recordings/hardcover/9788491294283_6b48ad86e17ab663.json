@@ -1,0 +1,818 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": "isbns",
+    "perPage": 5,
+    "query": "9788491294283",
+    "sort": null,
+    "typos": "0",
+    "weights": "1"
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 1,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 2128,
+         "alternative_titles": [
+          "Menajera",
+          "The Housemaid",
+          "Hembiträdet",
+          "Hizmetçi",
+          "Hushjælpen",
+          "The Housemaid - Di Balik Pintu Loteng",
+          "Wenn sie wüsste",
+          "La asistenta",
+          "Kotiapulainen",
+          "De hulp",
+          "家弒服務",
+          "A Criada",
+          "De Hul",
+          "Koduabiline",
+          "Una di famiglia",
+          "The Housemaid...",
+          "La empleada",
+          "La femme de ménage",
+          "Прислужницата",
+          "Kućna pomoćnica",
+          "housemaid thai edition",
+          "La Femme de mÃ©nage",
+          "Η αγγελία",
+          "A téboly otthona",
+          "A empregada",
+          "A Empregada: Bem-vinda à família",
+          "הסוד של עוזרת הבית",
+          "Pomoc domowa",
+          "L'assistenta",
+          "La Asistenta",
+          "A Empregada",
+          "الخادمة",
+          "Cô hầu gái",
+          "La femme de ménage: La femme de ménage - Tome 1",
+          "Hushjelpen",
+          "Pomocnice",
+          "The Housemaid: An absolutely addictive psychological thriller with a jaw-dropping twist",
+          "家弒服務【電影書封限時版】",
+          "The Housemaid and the Parlourmaid: what They Have to Do. ... New Edition, Enlarged, by an Experienced Housekeeper",
+          "เฮาส์เมด",
+          "The Housemaid Book 1",
+          "La Femme de ménage"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Domestic abuse",
+          "Torture",
+          "gaslighting",
+          "Murder",
+          "Toxic relationship",
+          "Infidelity",
+          "Death",
+          "Sexual assault",
+          "confinement",
+          "Fatphobia2"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "Every day I clean the Winchesters’ beautiful house top to bottom. I collect their daughter from school. And I cook a delicious meal for the whole family before heading up to eat alone in my tiny room on the top floor.\n\nI try to ignore how Nina makes a mess just to watch me clean it up. How she tells strange lies about her own daughter. And how her husband Andrew seems more broken every day. But as I look into Andrew’s handsome brown eyes, so full of pain, it’s hard not to imagine what it would be like to live Nina’s life. The walk-in closet, the fancy car, the perfect husband.\n\nI only try on one of Nina’s pristine white dresses once. Just to see what it’s like. But she soon finds out… and by the time I realize my attic bedroom door only locks from the outside, it’s far too late.\n\nBut I reassure myself: the Winchesters don’t know who I really am.\n\nThey don’t know what I’m capable of…",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 268108,
+          "position": 1.0,
+          "series": {
+           "books_count": 6,
+           "id": 29232,
+           "name": "The Housemaid",
+           "primary_books_count": 3,
+           "slug": "the-housemaid"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Thriller",
+          "Mystery",
+          "Suspense",
+          "Thriller & Suspense",
+          "Romance",
+          "Women",
+          "Thrillers",
+          "Audiobook",
+          "Book Club",
+          "Crime"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "511526",
+         "image": {
+          "color": "#98867e",
+          "color_name": "Gray",
+          "height": 500,
+          "id": 3638427,
+          "url": "https://assets.hardcover.app/edition/30793259/4ce04b693c8025f739ba67460aaff16f1e417b8a.jpeg",
+          "width": 324
+         },
+         "isbns": [
+          "6303050476",
+          "9786303050478",
+          "1538777932",
+          "9781538777930",
+          "9180940838",
+          "9789180940832",
+          "8742606683",
+          "9788742606681",
+          "6020685144",
+          "9786020685144",
+          "1803144394",
+          "9781803144399",
+          "3641305268",
+          "9783641305260",
+          "6171701424",
+          "9789511462712",
+          "9032520334",
+          "9789032520335",
+          "6269673380",
+          "9786269673384",
+          "6289582135",
+          "9786289582130",
+          "9895701128",
+          "9789895701124",
+          "9032520261",
+          "9789032520267",
+          "9916703213",
+          "9789916703212",
+          "8822772342",
+          "9788822772343",
+          "1408728516",
+          "9781408728512",
+          "1538742578",
+          "9781538742570",
+          "9032520288",
+          "9789032520281",
+          "1538767465",
+          "9781538767467",
+          "8491294287",
+          "9788491294283",
+          "0349132852",
+          "9780349132853",
+          "1644739070",
+          "9781644739075",
+          "9531325707",
+          "9789531325707",
+          "9181330782",
+          "9789181330786",
+          "8742606675",
+          "9788742606674",
+          "6161868210",
+          "9786161868215",
+          "2290391174",
+          "9782290391174",
+          "6182201126",
+          "9786182201121",
+          "9635704968",
+          "9789635704965",
+          "6555655062",
+          "9786555655063",
+          "1538766833",
+          "9781538766835",
+          "6555655070",
+          "9786555655070",
+          "918094602X",
+          "9789180946025",
+          "918094082X",
+          "9789180940825",
+          "8368263298",
+          "9788368263299",
+          "9916703221",
+          "9789916703229",
+          "2824637161",
+          "9782824637167",
+          "956619028X",
+          "9789566190288",
+          "1803144378",
+          "9781803144375",
+          "3453471903",
+          "9783453471900",
+          "6140135389",
+          "9786140135383",
+          "1538768542",
+          "9781538768549",
+          "6043949814",
+          "9786043949810",
+          "9791036631573",
+          "014346115X",
+          "9780143461159",
+          "8202782597",
+          "9788202782597",
+          "9788491294287",
+          "8742606667",
+          "9788742606667",
+          "8024288729",
+          "9788024288727",
+          "1803144386",
+          "9781803144382",
+          "6269673399",
+          "9786269673391",
+          "8367815882",
+          "9788367815888",
+          "8491298355",
+          "9788491298359",
+          "6161868520",
+          "9786161868529",
+          "8202803241",
+          "9788202803247",
+          "9798868702501",
+          "8491298657",
+          "9788491298656",
+          "2824626968",
+          "9782824626963"
+         ],
+         "lists_count": 880,
+         "moods": [
+          "tense",
+          "mysterious",
+          "dark",
+          "emotional",
+          "Adventurous",
+          "challenging",
+          "sad",
+          "reflective",
+          "hopeful",
+          "funny"
+         ],
+         "pages": 334,
+         "prompts_count": 3,
+         "rating": 3.885488647581441,
+         "ratings_count": 2026,
+         "release_date": "2022-04-26",
+         "release_year": 2022,
+         "reviews_count": 305,
+         "series_ids": [
+          29232
+         ],
+         "series_names": [
+          "The Housemaid"
+         ],
+         "slug": "the-housemaid",
+         "subtitle": "An Absolutely Addictive Psychological Thriller with a Jaw-dropping Twist",
+         "tags": [
+          "Unloveable Characters",
+          "Not Diverse Characters",
+          "Weak Character Development",
+          "A mix driven",
+          "Strong Character Development",
+          "Plot driven",
+          "Character driven",
+          "Diverse Characters",
+          "Loveable Characters",
+          "audiobook"
+         ],
+         "title": "The Housemaid",
+         "users_count": 3910,
+         "users_read_count": 2641
+        },
+        "highlight": {
+         "isbns": [
+          {
+           "matched_tokens": [],
+           "snippet": "6303050476"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786303050478"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1538777932"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781538777930"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9180940838"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789180940832"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8742606683"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788742606681"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6020685144"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786020685144"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1803144394"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781803144399"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "3641305268"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9783641305260"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6171701424"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789511462712"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9032520334"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789032520335"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6269673380"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786269673384"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6289582135"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786289582130"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9895701128"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789895701124"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9032520261"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789032520267"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9916703213"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789916703212"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8822772342"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788822772343"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1408728516"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781408728512"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1538742578"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781538742570"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9032520288"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789032520281"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1538767465"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781538767467"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8491294287"
+          },
+          {
+           "matched_tokens": [
+            "9788491294283"
+           ],
+           "snippet": "<mark>9788491294283</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0349132852"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780349132853"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1644739070"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781644739075"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9531325707"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789531325707"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9181330782"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789181330786"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8742606675"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788742606674"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6161868210"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786161868215"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "2290391174"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9782290391174"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6182201126"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786182201121"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9635704968"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789635704965"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6555655062"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786555655063"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1538766833"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781538766835"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6555655070"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786555655070"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "918094602X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789180946025"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "918094082X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789180940825"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8368263298"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788368263299"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9916703221"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789916703229"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "2824637161"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9782824637167"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "956619028X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789566190288"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1803144378"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781803144375"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "3453471903"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9783453471900"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6140135389"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786140135383"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1538768542"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781538768549"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6043949814"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786043949810"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9791036631573"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "014346115X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780143461159"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8202782597"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788202782597"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788491294287"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8742606667"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788742606667"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8024288729"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788024288727"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1803144386"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781803144382"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6269673399"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786269673391"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8367815882"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788367815888"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8491298355"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788491298359"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6161868520"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786161868529"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8202803241"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788202803247"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9798868702501"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8491298657"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788491298656"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "2824626968"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9782824626963"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "isbns",
+          "indices": [
+           39
+          ],
+          "matched_tokens": [
+           [
+            "9788491294283"
+           ]
+          ],
+          "snippets": [
+           "<mark>9788491294283</mark>"
+          ]
+         }
+        ],
+        "text_match": 578730123365711881,
+        "text_match_info": {
+         "best_field_score": "1108091339008",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "578730123365711881",
+         "tokens_matched": 1,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690497,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "9788491294283",
+       "per_page": 5,
+       "q": "9788491294283"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 1
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

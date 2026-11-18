@@ -1,0 +1,145 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query BookReviews($bookId: Int!, $positiveLimit: Int!, $criticalLimit: Int!) { positive: user_books( where: { book_id: {_eq: $bookId} has_review: {_eq: true} review_has_spoilers: {_eq: false} privacy_setting_id: {_eq: 1} rating: {_gte: 4} } order_by: {review_length: desc} limit: $positiveLimit ) { rating review_raw reviewed_at } critical:user_books( where: { book_id: {_eq: $bookId} has_review: {_eq: true} review_has_spoilers: {_eq: false} privacy_setting_id: {_eq: 1} _or: [{rating: {_is_null: true}}, {rating: {_lte: 3}}] } order_by: {review_length: desc} limit: $criticalLimit ) { rating review_raw reviewed_at } }",
+   "variables": {
+    "bookId": 1348343,
+    "criticalLimit": 9,
+    "positiveLimit": 15
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "positive": [
+     {
+      "rating": 4.0,
+      "review_raw": "Okay, so this was my first dark fantasy and... yeah. I'm hooked. Consider me converted.\n\nThe world-building is so immersive and eerie — like, you can feel the grit, the magic, and the danger in every shadow. The Eating Woods? Straight-up nightmare fuel. It took me a minute to wrap my head around the monster situation (still not 100% sure I get it?), but I need to know more. Keri Lake, I'm watching you 👀\n\nOur main female character has layers, and I just know there's way more to uncover. She's strong, haunted, and a little mysterious — my kind of heroine. And then there's the MMC... whew. Things get dark with him. I'd never read anything like that before, but it didn't feel like shock value for the sake of it. Lake walks that line carefully, and for me, it worked.\n\nAlso... that ending?? Um, excuse me?! I turned the last page like, “No, no, no, that's not where we're stopping!”\n\nIf you're into dark, gritty worlds with magic, mystery, tension, and just the right amount of “what the hell did I just read” — this is your next obsession.",
+      "reviewed_at": "2025-06-10T00:00:00"
+     },
+     {
+      "rating": 5.0,
+      "review_raw": "If Kerri Lake writes it, I will read it. \nNo other author has been able to conjure such complex, tortured souls, with so much personality and so different from any other characters I've read before. Her ability when it comes to character creation is unmatched. Not to mention the gothic elements and terrible injustices that occur which are always to be expected in her books. And without fail, Kerri delivers. \n\nZevander... I need more MMC's like him. The care, craftmanship and expertise to which Kerri creates men like him should be studied. He may even dethrone Dr Death and thats saying a lot! \n\nHowever, as I know this is the author's first book, leaning more into fantasy elements, I felt this was the weakest of the plot. Many elements felt thrown in and forgotten about and I am still unclear what the true plot of the story is, outside of the FMC and MMC finding love and learning to love.",
+      "reviewed_at": "2026-01-10T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "Anathema is a richly atmospheric gothic fantasy that skillfully blends dark magic, suspense, and slow-burn romance. Maevyth and Zevander's dynamic is tense and captivating, with danger and desire constantly interwoven, making their interactions electric and emotionally engaging. The world beyond Witch Knell is hauntingly imaginative, full of grotesque creatures and eerie landscapes that heighten the story's sense of peril. While a few plot threads felt slightly dense and occasionally slowed the pacing, the unique magic system, compelling characters, and immersive world-building make this a thoroughly enjoyable read for fans of dark fantasy and twisted romance.",
+      "reviewed_at": "2025-01-05T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "Fantasía gótica con una ambientación muy potente y un sistema de magia bien trabajado. La trama me ha gustado mucho: el mundo se siente oscuro, coherente y con personalidad propia. Al principio me costó entender cómo funcionaba la magia, pero una vez encaja, la construcción es sólida y se disfruta ver cómo todo va tomando forma poco a poco.\n\nEl punto flojo para mí han sido los últimos capítulos. Ahí la historia se me ha enfriado un poco y he notado una bajada de ritmo que me sacó emocionalmente. Aun así, el final funciona como gancho y consigue lo más importante: empujarme a leer el segundo libro de la trilogía, El bosque voraz.",
+      "reviewed_at": "2026-01-08T00:00:00"
+     },
+     {
+      "rating": 5.0,
+      "review_raw": "This is an amazingly written book. I see why there is so much hype behind this book. Maevyth, left by the wood as a baby, raised in a town who considered her cursed, learns she is so much more than meets the eye. Zevander, a cursed royal from the other side of the vale, sent to kill her but finds that he can't. She's different, the last of her kind, and the prominent Royals are determined to kill her. This book has you hooked from the beginning to end. They both have a past, but the future, it's about them both.",
+      "reviewed_at": "2025-11-16T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "I overall liked the book, but there were some weird parts to the story + what was with the spicy ending? Why put it towards the end where literally monsters are behind the window? .. And nevertheless, I'm looking forward to the next one.",
+      "reviewed_at": null
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "Love the writing. Zevander is hot and freaky, love that. Maevyth is weird and goth. Also great. I didn't realize it was a series. Loved the horror aspects. Slow start, strong finish.",
+      "reviewed_at": "2025-10-13T00:00:00"
+     },
+     {
+      "rating": 4.5,
+      "review_raw": "Excellent read. A little too much bugs for my liking but sooooo good. There were some parts of the writing that felt like there were plot holes but great storyline overall. ",
+      "reviewed_at": "2024-10-02T00:00:00"
+     },
+     {
+      "rating": 5.0,
+      "review_raw": "5 STARS\n\n“Everything is poison with the proper dose. Even you.”\n\n",
+      "reviewed_at": "2025-09-30T00:00:00"
+     },
+     {
+      "rating": 5.0,
+      "review_raw": "Can't wait for book 2! Great world building!",
+      "reviewed_at": "2025-05-18T00:00:00"
+     },
+     {
+      "rating": 5.0,
+      "review_raw": "Can't wait for book 2! Great world building!",
+      "reviewed_at": "2025-05-18T00:00:00"
+     },
+     {
+      "rating": 5.0,
+      "review_raw": "I loved it. So creepy. 4.5 stars",
+      "reviewed_at": "2025-03-22T00:00:00"
+     },
+     {
+      "rating": 5.0,
+      "review_raw": "Superb !!!",
+      "reviewed_at": "2026-05-10T00:00:00"
+     },
+     {
+      "rating": 5.0,
+      "review_raw": "nice",
+      "reviewed_at": "2026-05-13T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "3.5",
+      "reviewed_at": "2024-12-28T00:00:00"
+     }
+    ],
+    "critical": [
+     {
+      "rating": 3.0,
+      "review_raw": "• slow-burn\n• violence\n• child SA\n• enemies-to-lovers (kinda)\n• other woman (briefly)\n\nI considered quitting when I couldn't get into it at 7%, but I'm glad I stuck with it at least with the first book of the series.. This is a super slow-burn, 20-hour book packed with world-building of immortals and magic. While I don't mind that aspect, the lack of tension and suspense often causes me to tune out. The graphic depictions of numerous rapes and murders were deeply disturbing. The lack of interaction (relative to the length of the book) between the MCs in the beginning makes it hard for me to feel any chemistry and at this rate, I might not even read the second book.\n\nThe MCs do not officially meet until 35% in. Maeve and Zevander each face their own struggles: hers involves an arranged marriage and the misogyny of her village, while his centers on a curse of dark power. Both share the common burden of protecting their sister. Zev feels an instant, predatory attraction toward her, though Maeve remains unaware that they have met before. Maeve is the sole survivor of her bloodline and her sacrifice is the key to breaking Zev's generational curse. \n\nAt 50%, their relationship shows little development. I struggle to understand his animosity toward her. So what if she is a mortal with the powers of an immortal. They acknowledge their attraction internally, yet none are ready to admit it to each other. Finally, they're communicating at 63%, followed by a brief sexual encounter (masturbating together) at 75% (Ch51)!",
+      "reviewed_at": "2026-07-23T00:00:00"
+     },
+     {
+      "rating": 2.0,
+      "review_raw": "Don't let the ranking fool you, I did enjoy this book to some extent. I am just trying to be realistic in terms of my other book ratings. This book would be a solid 3 or maybe even 4 stars if the author just took a little more time to explain the world and the magic. It is different than most systems I see in fantasy world building currently, and I did enjoy the glossary / index to help distinguish between “species” or fields of magic. I will admit the lower ranking is because personally I am a little lost on what is even happening when the book ends. Which it does end very abruptly after the main characters try to attempt to come together. One thing I liked which — trigger warning — was the discussion of male sexual trauma and not sugar coating it, plus it also references how some people self harm or have addictions to mask the pain they feel. Which one is refreshing to have a book acknowledge the darkness we experience as humans but even in this books case of immortals. I would not recommend to anyone under the age of 20 or to people who cannot handle adult themes. I do think I will keep reading this series just to see if it gets better with more time inside the world the author is building.",
+      "reviewed_at": "2024-10-09T00:00:00"
+     },
+     {
+      "rating": 3.0,
+      "review_raw": "Well...I don't know. I'm a bit disappointed, I would definitely call this overhyped. \nThe beginning, as well as other parts were a bit too harsh for my taste. I guess dark/gothic theme may not be right for me. Too many threats of sexual abuse, apparently that's all people in this world think about. \nHalfway through the book becomes a bit more fun, so I cannot say I didn't enjoy it. \nAnd in the end, there's only spice. Then more spice. A bit too much spice. And literally nothing happens in the end. It kind of felt like part 1 of a movie, which I cannot support in a book. Even if it's a duology, there should be something happening in every book. \nAnyway... I'll still read the second one to find out what the deal is, but it's better compensate for all the lack of action.",
+      "reviewed_at": "2025-03-06T00:00:00"
+     },
+     {
+      "rating": 3.0,
+      "review_raw": "Spoiler free\n\nI listened to the audiobook. The voices are pretty amazing.\n\nDual POV in first person.\n\nSpice: 🌶️🌶️🌶️/5 (explicit description + more than 3 scenes).\n\nThis is a plot-driven story, and the FMC lacks enough agency for my taste. I must say that the “poor innocent virgin” is not my favorite MC type.\n\nThe two main characters from Anathema and Nocticadia are very similar. For me, that was negative, but if you liked Nocticadia, you'll like the MC of Anathema too.\n\nWill I read book 2, Eldritch? Maybe. The end of book 1 is intriguing, but I don't think I'll be picking up more books from this author. It's just not my vibe.",
+      "reviewed_at": "2026-04-19T00:00:00"
+     },
+     {
+      "rating": 3.0,
+      "review_raw": "Endless sexual trauma/abuse and taboo subjects doesn't make a book gothic neither does the FMC wearing black dresses and a choker. Dark fantasy can be written without weird sexual violence to literally all the characters, just to give them an ~edgy background and depth ~ \n\nHowever, the atmosphere was excellent and the beloved Branimir \n\nYes I will be reading the second one because I love torturing myself",
+      "reviewed_at": "2026-03-21T00:00:00"
+     },
+     {
+      "rating": 3.0,
+      "review_raw": "3.5/5⭐️\nI think I enjoyed the relationship between Maevyth and Rykaia more than her and Zevander. \nMy biggest gripe... the last 30 pages are plot paused sexy time after almost being raped and the other also going through some kind of sexual trauma. \nShould be illegal to end a book on such a cliff hanger. Will be reading book 2.",
+      "reviewed_at": "2026-03-31T00:00:00"
+     },
+     {
+      "rating": null,
+      "review_raw": "There is a time and place for dark backstories and traumatic on page and off page events. It's when it  adds to the character, character development or the plot. This was just an obscene amount for shock factor with no payout and no NEED. I'm not entertaining this. ",
+      "reviewed_at": null
+     },
+     {
+      "rating": null,
+      "review_raw": "We're out here putting rods in our main characters' dicks? We're observing necrophilia and invest within pages of each other?\n\nWhat is this lol. This is not how I want to spend my free time. My tbr is too long to be dealing with SA rod penises.\n\nBye.",
+      "reviewed_at": null
+     },
+     {
+      "rating": 2.0,
+      "review_raw": "Los peores nombres de lugares y de personajes, obviando a Zevander y a la chica, nada memorable la historia, palabras complicadas, un estilo barroco? Que no aporta ninguna claridad en la construcción ambiental",
+      "reviewed_at": null
+     }
+    ]
+   }
+  }
+ }
+}

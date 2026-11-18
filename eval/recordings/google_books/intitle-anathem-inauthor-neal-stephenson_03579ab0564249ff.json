@@ -1,0 +1,399 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "intitle:Anathem inauthor:Neal Stephenson"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 5,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "amDTAdDGW74C",
+     "etag": "9C91gFwelfI",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/amDTAdDGW74C",
+     "volumeInfo": {
+      "title": "Anathem",
+      "authors": [
+       "Neal Stephenson"
+      ],
+      "publisher": "Atlantic Books Ltd",
+      "publishedDate": "2010-08-01",
+      "description": "The latest magnificent creation from the award-winning author of Cryptonomicon and the Baroque Cycle trilogy. Erasmas, 'Raz', is a young avout living in the Concent, a sanctuary for mathematicians, scientists, and philosophers. Three times during history's darkest epochs, violence has invaded and devastated the cloistered community. Yet the avout have always managed to adapt in the wake of catastrophe. But they now prepare to open the Concent's gates to the outside world, in celebration of a once-a-decade rite. Suddenly, Erasmas finds himself a major player in a drama that will determine the future of his world - as he sets out on an extraordinary odyssey that will carry him to the most dangerous, inhospitable corners of the planet...and beyond.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9780857890481"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "0857890484"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 721,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "2.26.28.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=amDTAdDGW74C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=amDTAdDGW74C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=amDTAdDGW74C&printsec=frontcover&dq=intitle:Anathem+inauthor:Neal+Stephenson&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=amDTAdDGW74C&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=amDTAdDGW74C"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 12.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 12.34,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=amDTAdDGW74C&rdid=book-amDTAdDGW74C&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 12990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 12340000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Anathem-sample-epub.acsm?id=amDTAdDGW74C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Anathem-sample-pdf.acsm?id=amDTAdDGW74C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=amDTAdDGW74C&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "The latest magnificent creation from the award-winning author of Cryptonomicon and the Baroque Cycle trilogy."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "3tOeL55nkNgC",
+     "etag": "zwxt1tsFZWM",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/3tOeL55nkNgC",
+     "volumeInfo": {
+      "title": "Anathem. Il pellegrino",
+      "authors": [
+       "Neal Stephenson"
+      ],
+      "publisher": "Rizzoli",
+      "publishedDate": "2013-06-24",
+      "description": "La fantascienza è un’avventura straordinaria. Se la sai leggere. “L’ultima notte del 3689 sognai che qualcosa turbava fraa Orolo e che tutti se ne erano accorti, ma nessuno, per nessuna ragione, ne avrebbe parlato apertamente. Un mistero, dunque. Eppure tutti sapevano di cosa si trattava: i pianeti stavano deviando dal loro corso e l’orologio forniva indicazioni sbagliate. Infatti parte di esso era un planetario meccanico, un modello del sistema solare che mostrava la posizione attuale dei pianeti e di molte delle loro lune. Si trovava nel nartece o vestibolo, tra il cancello diurno e la navata a settentrione. Aveva funzionato alla perfezione per trentaquattro secoli , ma adesso perdeva colpi ; qualcosa era accaduto.” È l’anno 3689 e il pianeta Arbre vive un periodo di pace e serenità. Nel suo passato ci sono imperi, colpi di stato militari, gli Eventi Tragici e la Ricostituzione, il Primo, il Secondo e il Terzo Sacco, ma nei secoli è stato raggiunto un equilibrio. Gli scienziati, i matematici, i filosofi vivono chiusi nei loro “concenti”, e si dedicano alla pura speculazione teorica senza avere nessun contatto con la tecnologia, che invece segna l’esistenza del resto della popolazione: gli “extramuros”, sottoposti al Potere Secolare. Ma qualcosa minaccia l’ordine perfetto di Arbre: lo dimostra l’espulsione dal concento di Saunt Edhar, al canto struggente dell’Anathem, del sapiente Orolo, che osservando il cielo ha scoperto un oggetto luminoso in avvicinamento. Sarà il suo allievo prediletto, il diciottenne fraa Erasmas, ad avere una parte cruciale nel dramma che sta per svolgersi su Arbre. E toccherà a lui, alla compagna Ala e agli altri novizi esplorare il mondo di fuori: sino ai confini più estremi. Anathem. Il nuovo cielo - secondo e ultimo volume - uscirà a settembre 2010.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788858648858"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8858648854"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 795,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "0.14.13.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=3tOeL55nkNgC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=3tOeL55nkNgC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "it",
+      "previewLink": "http://books.google.es/books?id=3tOeL55nkNgC&printsec=frontcover&dq=intitle:Anathem+inauthor:Neal+Stephenson&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=3tOeL55nkNgC&dq=intitle:Anathem+inauthor:Neal+Stephenson&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anathem_Il_pellegrino.html?hl=&id=3tOeL55nkNgC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Anathem_Il_pellegrino-sample-epub.acsm?id=3tOeL55nkNgC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Anathem_Il_pellegrino-sample-pdf.acsm?id=3tOeL55nkNgC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=3tOeL55nkNgC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "La fantascienza è un’avventura straordinaria."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "2Ov-pwAACAAJ",
+     "etag": "bFwWRvAKmg0",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/2Ov-pwAACAAJ",
+     "volumeInfo": {
+      "title": "Anathem",
+      "subtitle": "Roman",
+      "authors": [
+       "Neal Stephenson"
+      ],
+      "publishedDate": "2012",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "3442477948"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9783442477944"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 1022,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=2Ov-pwAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=2Ov-pwAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "de",
+      "previewLink": "http://books.google.es/books?id=2Ov-pwAACAAJ&dq=intitle:Anathem+inauthor:Neal+Stephenson&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=2Ov-pwAACAAJ&dq=intitle:Anathem+inauthor:Neal+Stephenson&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anathem.html?hl=&id=2Ov-pwAACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=2Ov-pwAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "c9P1XBn_oCoC",
+     "etag": "hRPzKn3jq+8",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/c9P1XBn_oCoC",
+     "volumeInfo": {
+      "title": "Anathem. Il nuovo cielo",
+      "authors": [
+       "Neal Stephenson"
+      ],
+      "publisher": "Rizzoli",
+      "publishedDate": "2013-06-24",
+      "description": "Pianeta Arbre, anno 3689: lo spazio e il tempo non sono più gli stessi. “Ero riuscito ad arrivare in un punto da cui potevo vedere Jules Verne Durand. Ero sbalordito, ero scioccato come tutti quelli che prima di me l’avevano guardato. Non si possono descrivere le sensazioni che provavo in quel momento: stavo fissando un essere venuto da un’altro cosmo.” Il mondo in cui è cresciuto il giovane Erasmas non esiste più. Tutto è cambiato nel corso delle avventure vissute nel primo volume della saga di Anathem. Non più la serena vita di studio e riflessione all’interno del convento, ma un viaggio fuori dalle mura, nelle terre governate dal Potere Secolare, verso l’evento più sconvolgente della storia millenaria del pianeta Arbre: il contatto con una civiltà aliena. I Geometri – così chiamati perché sulla loro astronave è disegnato il più famoso dei teoremi – non sono fisicamente molto diversi dagli arbriani, hanno elaborato, grazie ai loro sapienti, analoghe teorie sul tempo, lo spazio e gli universi paralleli, e soprattutto sono divisi dagli stessi conflitti che attraversano Arbre. La posta in gioco è una trattativa che dice salvezza o distruzione. Stephenson ha scritto un romanzo che fa di­menticare al lettore ogni cosa, trascinandolo in un’apnea degna della grande letteratura d’avventura.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788858648834"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8858648838"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 460,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "0.13.13.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=c9P1XBn_oCoC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=c9P1XBn_oCoC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "it",
+      "previewLink": "http://books.google.es/books?id=c9P1XBn_oCoC&printsec=frontcover&dq=intitle:Anathem+inauthor:Neal+Stephenson&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=c9P1XBn_oCoC&dq=intitle:Anathem+inauthor:Neal+Stephenson&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anathem_Il_nuovo_cielo.html?hl=&id=c9P1XBn_oCoC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Anathem_Il_nuovo_cielo-sample-epub.acsm?id=c9P1XBn_oCoC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Anathem_Il_nuovo_cielo-sample-pdf.acsm?id=c9P1XBn_oCoC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=c9P1XBn_oCoC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "La posta in gioco è una trattativa che dice salvezza o distruzione. Stephenson ha scritto un romanzo che fa di­menticare al lettore ogni cosa, trascinandolo in un’apnea degna della grande letteratura d’avventura."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "r1l0RAAACAAJ",
+     "etag": "YV+N7XnMQS4",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/r1l0RAAACAAJ",
+     "volumeInfo": {
+      "title": "Il pellegrino. Anathem",
+      "authors": [
+       "Neal Stephenson"
+      ],
+      "publishedDate": "2010",
+      "description": "Raz, a mathematician, is among a cohort of secluded scientists and philosophers who are called upon to save the world from impending catastrophe.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8817041173"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788817041171"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 643,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=r1l0RAAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=r1l0RAAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "it",
+      "previewLink": "http://books.google.es/books?id=r1l0RAAACAAJ&dq=intitle:Anathem+inauthor:Neal+Stephenson&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=r1l0RAAACAAJ&dq=intitle:Anathem+inauthor:Neal+Stephenson&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Il_pellegrino_Anathem.html?hl=&id=r1l0RAAACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=r1l0RAAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Raz, a mathematician, is among a cohort of secluded scientists and philosophers who are called upon to save the world from impending catastrophe."
+     }
+    }
+   ]
+  }
+ }
+}

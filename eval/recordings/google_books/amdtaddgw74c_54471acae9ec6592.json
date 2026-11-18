@@ -1,0 +1,122 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/amDTAdDGW74C"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "amDTAdDGW74C",
+   "etag": "+P3dAxjviWU",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/amDTAdDGW74C",
+   "volumeInfo": {
+    "title": "Anathem",
+    "authors": [
+     "Neal Stephenson"
+    ],
+    "publisher": "Atlantic Books Ltd",
+    "publishedDate": "2010-08-01",
+    "description": "<p> <b>The latest magnificent creation from the award-winning author of <i>Cryptonomicon</i> and the <i>Baroque Cycle</i> trilogy. </b> <br> <br> Erasmas, 'Raz', is a young avout living in the Concent, a sanctuary for mathematicians, scientists, and philosophers. Three times during history's darkest epochs, violence has invaded and devastated the cloistered community. Yet the avout have always managed to adapt in the wake of catastrophe. <br> <br> But they now prepare to open the Concent's gates to the outside world, in celebration of a once-a-decade rite. Suddenly, Erasmas finds himself a major player in a drama that will determine the future of his world - as he sets out on an extraordinary odyssey that will carry him to the most dangerous, inhospitable corners of the planet...and beyond.</p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_13",
+      "identifier": "9780857890481"
+     },
+     {
+      "type": "ISBN_10",
+      "identifier": "0857890484"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": true
+    },
+    "pageCount": 1008,
+    "printedPageCount": 721,
+    "dimensions": {
+     "height": "20.30 cm",
+     "width": "12.70 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Dystopian",
+     "Fiction / Political"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": true,
+    "contentVersion": "2.26.28.0.preview.3",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=amDTAdDGW74C&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE71f4bSLKN80oCUKxaS_popEawD2l3ArIWrR7abTJ-9jK6TutLenymxiKxZxSRJo1TVbnBY_xGMGHmg9z6EmtdRlGhoY-whiaAQKjFzXJO4lXl2QUurl941lXsGbJyYKqFnA-2X6&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=amDTAdDGW74C&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE70zjxaXVwdKq-ijOfUC862E5ba75J9M3yOb_e10w_i0QdOg1QCmKFJvFCPFctUnbgLhlNAPRmduuORQNZXUr8ZJrn9bk4ln13gv8wIrHPr_3o4jB3R55K4Y8Lt7n1bQuR-tmUNm&source=gbs_api",
+     "small": "http://books.google.com/books/content?id=amDTAdDGW74C&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE735N7hkHd0Ph5NnIHeLPIZ4Lue3dUnu7COhvxTXyO6nHAHVrqrrAZLFe4q57zm9QEu2oKReu4g-Vtg3TPRIzbM4QdgZtQaY2nKSZ_Mfgep47NHbIomghtSzkvhfcLPS1YJ8wqbd&source=gbs_api",
+     "medium": "http://books.google.com/books/content?id=amDTAdDGW74C&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE72o-OVDTVPyUDw4ewFG2Q9Cc9GMW3aasJFDTB0c0f2BiahR-K2xh7pdu7w69zeFqOLx5XYZh3-CnT3sqy1HD0YKrIMeI2ipXoV65KRyHWD3C_mXZASjuqk3cokaOWNTM7yfSq4L&source=gbs_api",
+     "large": "http://books.google.com/books/content?id=amDTAdDGW74C&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE70PmKfJeR4uw0vIs67Maw7Qh3bXgYVWKN-dJe5H-cLYsbZCCBtfV_WdMROHDTqCe19uMsjMGyqPemH1vqVdxBFbTqD6DfkftzxxolqrpV0jIRkqJThKzSkKIu_ZQBYsA31PQbZ0&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/content?id=amDTAdDGW74C&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE70GT08PewiASKHpRB_Sn5gd9Pr0KFXFDzIHRhW_Nb-1yvj16AR1EmW47Mc_IAVWr3H1ydHJsY4Yz0NgMQtVSX7gGJ7KgH6R0-y2pCwEvkdUjjcsouiMgBXUK8R6bnJ8ySKvlgUg&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=amDTAdDGW74C&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=amDTAdDGW74C&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=amDTAdDGW74C"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "32"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "FOR_SALE",
+    "isEbook": true,
+    "listPrice": {
+     "amount": 12.99,
+     "currencyCode": "EUR"
+    },
+    "retailPrice": {
+     "amount": 12.34,
+     "currencyCode": "EUR"
+    },
+    "buyLink": "https://play.google.com/store/books/details?id=amDTAdDGW74C&rdid=book-amDTAdDGW74C&rdot=1&source=gbs_api",
+    "offers": [
+     {
+      "finskyOfferType": 1,
+      "listPrice": {
+       "amountInMicros": 12990000,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amountInMicros": 12340000,
+       "currencyCode": "EUR"
+      },
+      "giftable": true
+     }
+    ]
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/Anathem-sample-epub.acsm?id=amDTAdDGW74C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/Anathem-sample-pdf.acsm?id=amDTAdDGW74C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=amDTAdDGW74C&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

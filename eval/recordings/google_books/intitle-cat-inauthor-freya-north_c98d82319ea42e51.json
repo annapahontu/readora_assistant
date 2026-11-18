@@ -1,0 +1,436 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "intitle:Cat inauthor:Freya North"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 6,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "M8IrWV2mzmEC",
+     "etag": "nhFjiy6fioI",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/M8IrWV2mzmEC",
+     "volumeInfo": {
+      "title": "Freya North 3-Book Collection: Cat, Fen, Pip",
+      "authors": [
+       "Freya North"
+      ],
+      "publisher": "HarperCollins UK",
+      "publishedDate": "2012-08-30",
+      "description": "Available for the first time as an ebook bundle, three sassy novels following the fun and fortunes of the McCabe sisters.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9780007502202"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "0007502206"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 1104,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.7.7.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=M8IrWV2mzmEC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=M8IrWV2mzmEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=M8IrWV2mzmEC&printsec=frontcover&dq=intitle:Cat+inauthor:Freya+North&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=M8IrWV2mzmEC&dq=intitle:Cat+inauthor:Freya+North&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Freya_North_3_Book_Collection_Cat_Fen_Pi.html?hl=&id=M8IrWV2mzmEC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Freya_North_3_Book_Collection_Cat_Fen_Pi-sample-epub.acsm?id=M8IrWV2mzmEC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=M8IrWV2mzmEC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Available for the first time as an ebook bundle, three sassy novels following the fun and fortunes of the McCabe sisters."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "_b8x9YF0ZOcC",
+     "etag": "uJX8qw3UNKc",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/_b8x9YF0ZOcC",
+     "volumeInfo": {
+      "title": "Cat",
+      "authors": [
+       "Freya North"
+      ],
+      "publisher": "HarperCollins UK",
+      "publishedDate": "2012-06-21",
+      "description": "NEW on ebook for the first time with NEW author afterword.She’s in for the ride of her life.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9780007462247"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "0007462247"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 409,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.3.4.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=_b8x9YF0ZOcC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=_b8x9YF0ZOcC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=_b8x9YF0ZOcC&printsec=frontcover&dq=intitle:Cat+inauthor:Freya+North&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=_b8x9YF0ZOcC&dq=intitle:Cat+inauthor:Freya+North&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Cat.html?hl=&id=_b8x9YF0ZOcC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Cat-sample-epub.acsm?id=_b8x9YF0ZOcC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=_b8x9YF0ZOcC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "NEW on ebook for the first time with NEW author afterword.She’s in for the ride of her life."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "GA0oCgAAQBAJ",
+     "etag": "jD4zHvO/hfs",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/GA0oCgAAQBAJ",
+     "volumeInfo": {
+      "title": "The McCabe Girls Complete Collection: Cat, Fen, Pip, Home Truths",
+      "authors": [
+       "Freya North"
+      ],
+      "publisher": "HarperCollins UK",
+      "publishedDate": "2015-09-17",
+      "description": "Available for the first time as an ebook bundle, four novels following the fun and fortunes of the McCabe sisters – and of course the incomparable Uncle Django. Includes an extract from The Way Back Home",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9780008160098"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "0008160090"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 1487,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.6.7.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=GA0oCgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=GA0oCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=GA0oCgAAQBAJ&printsec=frontcover&dq=intitle:Cat+inauthor:Freya+North&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=GA0oCgAAQBAJ&dq=intitle:Cat+inauthor:Freya+North&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_McCabe_Girls_Complete_Collection_Cat.html?hl=&id=GA0oCgAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/The_McCabe_Girls_Complete_Collection_Cat-sample-epub.acsm?id=GA0oCgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=GA0oCgAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Available for the first time as an ebook bundle, four novels following the fun and fortunes of the McCabe sisters – and of course the incomparable Uncle Django. Includes an extract from The Way Back Home"
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "RvqeAAAACAAJ",
+     "etag": "fF9SwMvQ/18",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/RvqeAAAACAAJ",
+     "volumeInfo": {
+      "title": "Polly/Cat Omnibus",
+      "authors": [
+       "Freya North"
+      ],
+      "publisher": "William Heinemann",
+      "publishedDate": "2001-09-01",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "0091881366"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9780091881368"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=RvqeAAAACAAJ&dq=intitle:Cat+inauthor:Freya+North&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=RvqeAAAACAAJ&dq=intitle:Cat+inauthor:Freya+North&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Polly_Cat_Omnibus.html?hl=&id=RvqeAAAACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=RvqeAAAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "zFtf0QEACAAJ",
+     "etag": "iN70E7oTk+0",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/zFtf0QEACAAJ",
+     "volumeInfo": {
+      "title": "My Cat's a Secret Agent",
+      "authors": [
+       "Freya And Mick Jobe"
+      ],
+      "publishedDate": "2025-05-03",
+      "description": "My Cat's a Secret Agent is a thrilling spy adventure featuring a team of unlikely heroes-led by Whiskers, a fearless feline with a passion for justice. When a dangerous global network known as the Omen Group threatens to control everything from governments to the global economy, it's up to Whiskers and her animal team to infiltrate, expose, and dismantle their operations. With clever espionage, high-stakes missions, and unexpected twists, Whiskers must navigate a world of hidden agendas, encrypted secrets, and deadly traps. From breaking into high-security vaults to tracking financial empires, the team's journey is full of daring heists, tense showdowns, and thrilling escapes. But as they get closer to the truth, the Omen Group will stop at nothing to protect their power. Packed with action, suspense, and heart-pounding moments, My Cat's a Secret Agent combines the excitement of classic spy stories with a fresh, imaginative twist. Follow Whiskers and her companions as they risk it all to take down a secret empire and reveal the truth to the world-before it's too late.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9798227874771"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=zFtf0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=zFtf0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=zFtf0QEACAAJ&dq=intitle:Cat+inauthor:Freya+North&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=zFtf0QEACAAJ&dq=intitle:Cat+inauthor:Freya+North&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/My_Cat_s_a_Secret_Agent.html?hl=&id=zFtf0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=zFtf0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "My Cat&#39;s a Secret Agent is a thrilling spy adventure featuring a team of unlikely heroes-led by Whiskers, a fearless feline with a passion for justice."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "IpHj0AEACAAJ",
+     "etag": "pOGpDsq+byA",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/IpHj0AEACAAJ",
+     "volumeInfo": {
+      "title": "The Time Travelling Cat",
+      "authors": [
+       "Freya And Mick Jobe"
+      ],
+      "publishedDate": "2024-09-08",
+      "description": "Meet Whiskers, an ordinary-looking tabby with an extraordinary secret: the ability to travel through time. For young Alex, Whiskers' owner, life takes an unexpected turn when the curious feline transports them across centuries, from ancient Egypt to the Renaissance, from the dawn of flight to the civil rights movement. Together, Alex and Whiskers find themselves at the heart of some of history's most pivotal moments-meeting Cleopatra in her court, helping Galileo defend his groundbreaking discoveries, and witnessing the Wright brothers' first flight. With each leap, they navigate challenges, prevent disasters, and preserve the integrity of the timeline against unseen forces determined to alter history's course. The Time-Traveling Cat is a captivating adventure through history where the past holds mysteries, the future teeters on the brink, and a brave young traveler and a remarkable feline guide discover that the smallest actions can change the course of time.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9798227853134"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=IpHj0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=IpHj0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=IpHj0AEACAAJ&dq=intitle:Cat+inauthor:Freya+North&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=IpHj0AEACAAJ&dq=intitle:Cat+inauthor:Freya+North&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Time_Travelling_Cat.html?hl=&id=IpHj0AEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=IpHj0AEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "The Time-Traveling Cat is a captivating adventure through history where the past holds mysteries, the future teeters on the brink, and a brave young traveler and a remarkable feline guide discover that the smallest actions can change the ..."
+     }
+    }
+   ]
+  }
+ }
+}
