@@ -1,28 +1,28 @@
-"""Chat con el agente de Readora.
-
-ask() es la ÚNICA puerta de entrada al agente: el resto de la aplicación
-no debe importar Agent Framework directamente.
-
-Cada conversación tiene una sesión del framework (AgentSession) que guarda en
-memoria todos los mensajes, incluidas las llamadas a tools y sus resultados.
-Así, en los mensajes siguientes el agente reutiliza lo que ya consultó en vez
-de volver a buscarlo.
-"""
-
 import json
 import logging
 import threading
 import uuid
 
+from agent_framework.exceptions import AgentFrameworkException, ChatClientContentFilterException
 from cachetools import TTLCache
 
-from app.agents.readora_agent import create_agent
+from app.agents.readora_agent import AgentConfigError, create_agent
 
 BOOK_TOOLS = {"get_book_details", "get_reviews"}
+FILTERED_ANSWER = (
+    "Lo siento, no puedo ayudarte con eso. Soy Readora, un asistente de lectura: "
+    "si quieres, pregúntame por un libro, su sinopsis, su extensión o lo que opinan los lectores."
+)
+UNAVAILABLE_MESSAGE = "El chat no está disponible temporalmente, prueba en unos segundos"
 SESSION_TTL = 2 * 60 * 60     # una conversación sin actividad durante 2 h se olvida
 MAX_SESSIONS = 500
 
 logger = logging.getLogger(__name__)
+
+
+class ChatUnavailableError(Exception):
+    """El agente no puede responder (falta configuración o Foundry falla). El mensaje es seguro para el usuario."""
+
 
 _agent = None
 _sessions = TTLCache(maxsize=MAX_SESSIONS, ttl=SESSION_TTL)
@@ -122,10 +122,37 @@ async def ask(message: str, session_id: str | None = None) -> dict:
     session_id: el devuelto por la llamada anterior para seguir la misma conversación,
     o None para empezar una nueva. Si no existe o ha caducado, se empieza una nueva.
     Devuelve session_id, answer, tools (solo de este mensaje, en orden y con argumentos),
-    books (book_id, title, author) y tokens.
+    tool_results (lo mismo más el texto que devolvió cada tool, útil para evaluar),
+    books (book_id, title, author), tokens y content_filtered.
+
+    Si el filtro de contenido de Azure bloquea el mensaje, no se lanza una excepción: se devuelve
+    una respuesta amable con content_filtered=True (el mensaje no ha llegado al modelo).
+    Si falta la configuración o Foundry no responde, se lanza ChatUnavailableError.
     """
-    session = _get_session(session_id)
-    response = await _get_agent().run(message, session=session)
+    try:
+        session = _get_session(session_id)
+    except AgentConfigError as exc:
+        logger.error("El agente no está configurado: revisa FOUNDRY_ENDPOINT, FOUNDRY_KEY y FOUNDRY_CHAT_DEPLOYMENT")
+        raise ChatUnavailableError(UNAVAILABLE_MESSAGE) from exc
+
+    try:
+        response = await _get_agent().run(message, session=session)
+    except ChatClientContentFilterException:
+        # No se registra el texto del usuario, solo que se ha bloqueado.
+        logger.warning("Mensaje bloqueado por el filtro de contenido de Azure (sesión %s)", session.session_id)
+        return {
+            "session_id": session.session_id,
+            "answer": FILTERED_ANSWER,
+            "tools": [],
+            "tool_results": [],
+            "books": [],
+            "tokens": None,
+            "content_filtered": True,
+        }
+    except AgentFrameworkException as exc:
+        # Solo el tipo de error: el mensaje del framework puede llevar datos de la petición.
+        logger.warning("Foundry no ha podido responder (%s, sesión %s)", type(exc).__name__, session.session_id)
+        raise ChatUnavailableError(UNAVAILABLE_MESSAGE) from exc
 
     calls, results = _tool_activity(response)
     for call in calls:
@@ -138,6 +165,11 @@ async def ask(message: str, session_id: str | None = None) -> dict:
         "session_id": session.session_id,
         "answer": response.text,
         "tools": [{"name": c["name"], "arguments": c["arguments"]} for c in calls],
+        "tool_results": [
+            {"name": c["name"], "arguments": c["arguments"], "result": results.get(c["call_id"])}
+            for c in calls
+        ],
         "books": _consulted_books(calls, results),
         "tokens": tokens,
+        "content_filtered": False,
     }

@@ -35,7 +35,11 @@ async def main() -> None:
             print("(Conversación nueva)")
             continue
 
-        result = await chat_service.ask(message, session_id)
+        try:
+            result = await chat_service.ask(message, session_id)
+        except chat_service.ChatUnavailableError as exc:
+            print(f"\n({exc})")
+            continue
         session_id = result["session_id"]
         print(f"\nReadora: {result['answer']}")
 
