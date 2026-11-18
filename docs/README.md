@@ -1,9 +1,10 @@
 # Documentación técnica de Readora
 
-El [README principal](../README.md) da la visión general del proyecto: qué es, en qué estado está y cómo arrancarlo. Esta carpeta explica cómo está hecho y por qué.
+El [README principal](../README.md) describe el proyecto y cómo ponerlo en marcha. Aquí se explica cómo está hecho.
 
-- [Arquitectura](arquitectura/arquitectura.md): capas, recorrido de una pregunta al chat, sesiones de conversación y qué partes son de esta fase y cuáles futuras.
-- [Decisiones técnicas](decisiones.md): registro de decisiones (ADR) con su contexto, las alternativas descartadas y sus consecuencias.
-- [Tools del agente](tools.md): qué hace cada tool, cuándo la usa el agente, ejemplos y cómo añadir una nueva.
-- [Agente](agente.md): reglas de las instrucciones y por qué existen, opciones del agente y cómo probarlo.
-- [Pruebas](pruebas.md): organización de las pruebas, cómo se simulan las APIs y Foundry, comandos y cobertura.
+- [Arquitectura](arquitectura.md): capas, flujo de una pregunta al chat, sesiones y caché.
+- [Decisiones técnicas](decisiones.md): decisiones principales, con sus alternativas y consecuencias.
+- [Tools del agente](tools.md): qué hace cada tool, cuándo la usa el agente y cómo añadir una nueva.
+- [Agente](agente.md): opciones del modelo, endpoint `POST /chat` y reglas de las instrucciones.
+- [Pruebas](pruebas.md): organización de las pruebas, cómo se simulan las APIs y Foundry, y cobertura.
+- [Evaluación del agente](../eval/README.md): dataset, métricas de DeepEval y cómo ejecutar la evaluación.

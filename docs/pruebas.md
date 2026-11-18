@@ -12,10 +12,13 @@ Las pruebas están en `tests/`, organizadas por capas igual que `app/`, con un a
 | `repositories/test_hardcover_repository.py` | Búsqueda por ISBN y, si no aparece, por título y autor; elección de la ficha con más lectores; envío de `weights` y `typos`; errores en `errors` y en `search.error` con status 200; sin token; reviews (longitud mínima, duplicados, positivas y críticas con su límite) y libros de un autor. |
 | `repositories/test_cache.py` | Segunda llamada desde caché, errores y pasos intermedios fallidos que no se guardan, "no encontrado" que sí se guarda, resultados que no modifican la caché, caducidad y regresión de `/books/isbn`. |
 | `services/test_book_service.py` | Búsqueda por ISBN, reintento con texto libre, ficha que combina Google Books y Hardcover, edición sin autor ni sinopsis, libro sin ISBN, Hardcover caído o sin token y reviews de libros que no están en Hardcover. |
-| `controllers/test_book_controller.py` | Traducción de cada error a 400, 404, 502 o 503 con su mensaje, y que ningún mensaje contiene claves, tokens ni URLs. |
-| `api/test_api_books.py` | Endpoints con el `TestClient` de FastAPI: códigos, forma de las respuestas, validación de parámetros y que `/books/search` y `/books/isbn/{isbn}` no choquen con `/books/{book_id}`. |
+| `controllers/test_book_controller.py` | Traducción de cada error a 400, 404, 502 o 503 con su mensaje, que los errores inesperados no se traducen, y que ningún mensaje contiene claves, tokens ni URLs. |
+| `services/test_errors.py` | Clasificación de cada tipo de error de las APIs (tipo y mensaje) y que los mensajes no llevan claves ni URLs. Lo usan los controllers y las tools, así que dicen lo mismo. |
+| `api/test_api_books.py` | Endpoints de libros con el `TestClient` de FastAPI: códigos, forma de las respuestas, validación de parámetros y que `/books/search` y `/books/isbn/{isbn}` no choquen con `/books/{book_id}`. |
+| `api/test_api_chat.py` | `POST /chat` con el agente simulado: que la respuesta tiene todos los campos que necesita la evaluación, sesiones, validación del mensaje (vacío, con espacios o de más de 1000 caracteres), filtro de contenido y los 503 cuando Foundry falla o falta configuración. |
 | `tools/test_book_tools.py` | Esquema de cada tool (nombre, descripción, parámetros), su JSON para el modelo (sin URLs ni precios, reviews recortadas, avisos solo si se piden) y que nunca lanza excepciones ante ningún fallo. |
 | `agents/test_chat_service.py` | Construcción del agente (tools, instrucciones, temperatura, límite de tokens y de vueltas), `chat_service.ask` (respuesta, tools, libros, tokens y log), sesiones y su caducidad. |
+| `eval/` (`tests/eval/`) | El ejecutor de la evaluación con `chat_service.ask` simulado, y las métricas de DeepEval (deterministas y el juez con un cliente simulado). No gastan tokens. |
 
 ## Cómo se simulan las APIs y Foundry
 
@@ -62,8 +65,6 @@ La cobertura actual es del 100 % de `app/`. Si un cambio la baja, la columna `Mi
 
 ## Pruebas automáticas y evaluación del LLM
 
-Estas pruebas comprueban **nuestro código**: que las APIs se consultan bien, que los datos se combinan y limpian, que los errores se traducen, que las tools devuelven lo correcto y que el agente se construye con su configuración. Son rápidas, gratis y deterministas: dan siempre el mismo resultado.
+Estas pruebas comprueban **nuestro código**: que las APIs se consultan bien, que los datos se combinan y limpian, que los errores se traducen, que las tools devuelven lo correcto y que el agente se construye con su configuración. Son rápidas, gratis y deterministas.
 
-Lo que **no** comprueban es la calidad de las respuestas del modelo: si elige la tool adecuada, si sigue las instrucciones, si inventa datos o si responde bien. Eso no se puede probar con un agente simulado, porque depende del modelo real y su resultado varía de una ejecución a otra.
-
-Para eso se hará una **evaluación del LLM** en `eval/`, una fase posterior: un conjunto de preguntas con lo que se espera de cada respuesta, ejecutado contra el modelo real para medir aciertos, fallos y coste. Mientras tanto, el comportamiento del modelo se revisa a mano con `scripts/try_agent.py` y `scripts/chat.py` (ver [agente](agente.md)).
+No comprueban la calidad de las respuestas del modelo: si elige la tool adecuada, si sigue las instrucciones o si responde bien. Eso depende del modelo real y lo mide la evaluación en `eval/` (ver [eval/README.md](../eval/README.md)).
