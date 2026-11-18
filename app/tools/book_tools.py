@@ -3,12 +3,10 @@ import json
 import logging
 from typing import Annotated
 
-import httpx
 from agent_framework import tool
 from pydantic import Field
 
-from app.repositories.hardcover_repository import HardcoverError
-from app.services import book_service
+from app.services import book_service, errors
 
 REVIEW_MAX_CHARS = 600
 
@@ -34,21 +32,9 @@ def _error(message: str) -> str:
 
 
 def _error_from_exception(exc: Exception) -> str:
-    """Traduce una excepción a un mensaje claro, sin claves ni URLs."""
-    if isinstance(exc, httpx.HTTPStatusError):
-        status = exc.response.status_code
-        if status == 404:
-            return _error("Libro no encontrado")
-        if status in (429, 403):
-            return _error("Se ha alcanzado el límite de peticiones, prueba más tarde")
-        if status >= 500:
-            return _error("Servicio no disponible temporalmente, prueba en unos segundos")
-        return _error(f"Error del proveedor de datos ({status})")
-    if isinstance(exc, httpx.HTTPError):
-        return _error("Error de conexión con el proveedor de datos")
-    if isinstance(exc, HardcoverError):
-        return _error("Error al consultar Hardcover")
-    return _error("Error inesperado al obtener los datos")
+    """Traduce una excepción a un mensaje claro, sin claves ni URLs (mismos textos que el controller)."""
+    found = errors.classify(exc)
+    return _error(found[1] if found else "Error inesperado al obtener los datos")
 
 
 def _year(date: str | None) -> str | None:
@@ -68,6 +54,9 @@ def search_books(
     coincidencia con el título y el autor pedidos: el primero es el que mejor encaja.
     Si los candidatos son ediciones del mismo libro (mismo título y autor, aunque cambie el año,
     el idioma o la edición), usa el primero sin preguntar.
+    Un candidato con "note" ("otra entrega de la saga" o "pack de varios libros") no es el libro
+    pedido. Si solo aparecen candidatos así, dilo al usuario en vez de describir uno de ellos
+    como si fuera el que pidió.
     Pregunta al usuario solo si aparecen libros realmente distintos (otro título u otro autor)
     que podrían ser el que busca.
     No la uses para listar todos los libros de un autor, para eso está get_books_by_author.
@@ -83,15 +72,15 @@ def search_books(
     if not books:
         return _error(f"No se ha encontrado ningún libro con el título '{title}'")
 
-    results = [
-        _compact({
+    results = []
+    for book in books:
+        results.append(_compact({
             "book_id": book.id,
             "title": book.title,
             "authors": book.authors,
             "year": _year(book.published_date),
-        })
-        for book in books
-    ]
+            "note": book_service.ranking_note(book.title, title),
+        }))
     return _to_json({"results": results})
 
 

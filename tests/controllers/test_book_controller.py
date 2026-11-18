@@ -89,3 +89,9 @@ def test_reviews_y_isbn_tambien_traducen_errores(monkeypatch):
         book_controller.search_by_isbn("123")
     assert reviews.value.status_code == 404
     assert isbn.value.status_code == 503
+
+
+def test_error_inesperado_no_se_traduce_y_sigue_su_curso(monkeypatch):
+    monkeypatch.setattr(book_service, "get_details", _raise(ValueError("bug")))
+    with pytest.raises(ValueError):
+        book_controller.get_book_details("abc")

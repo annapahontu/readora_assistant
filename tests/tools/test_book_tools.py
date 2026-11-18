@@ -4,8 +4,11 @@ import json
 
 import httpx
 import pytest
+from fastapi import HTTPException
 
+from app.controllers import book_controller
 from app.repositories import google_books_repository, hardcover_repository
+from app.services import book_service, errors
 from app.tools import book_tools
 from app.tools.book_tools import READORA_TOOLS
 
@@ -249,7 +252,7 @@ def test_get_books_by_author_limite_de_peticiones(monkeypatch):
 
     monkeypatch.setattr(hardcover_repository, "_search", boom)
     result = _call(book_tools.get_books_by_author, author="Keri Lake")
-    assert result == {"error": "Se ha alcanzado el límite de peticiones, prueba más tarde"}
+    assert result == {"error": errors.MESSAGES[errors.LIMIT]}
 
 
 def test_search_envia_pesos_y_detecta_error_de_busqueda(monkeypatch):
@@ -276,6 +279,18 @@ def test_search_books_ordena_por_coincidencia(monkeypatch):
     monkeypatch.setattr(google_books_repository, "search_books", fake_search)
     result = _call(book_tools.search_books, title="Anathema", author="Keri Lake")
     assert [r["book_id"] for r in result["results"]] == ["saga", "es", "otro"]
+
+
+@pytest.mark.parametrize("status", [400, 403, 404, 429, 500])
+def test_la_tool_y_el_controller_dan_el_mismo_mensaje(monkeypatch, status):
+    def failing(*args, **kwargs):
+        raise _http_error(status)
+
+    monkeypatch.setattr(book_service, "get_details", failing)
+    tool_message = _call(book_tools.get_book_details, book_id="abc")["error"]
+    with pytest.raises(HTTPException) as info:
+        book_controller.get_book_details("abc")
+    assert info.value.detail == tool_message
 
 
 
@@ -368,3 +383,15 @@ def test_get_book_details_paginas_iguales_una_sola_cifra(monkeypatch):
     monkeypatch.setattr(google_books_repository, "get_book_details", lambda book_id: dict(GOOGLE_BOOK))
     monkeypatch.setattr(hardcover_repository, "_search", lambda *a, **k: [{**HARDCOVER_DOC, "pages": 480}])
     assert _call(book_tools.get_book_details, book_id="x")["pages"] == 480
+
+
+def test_search_books_marca_otras_entregas_y_packs(monkeypatch):
+    monkeypatch.setattr(google_books_repository, "search_books", lambda *a, **k: [
+        {"id": "dos", "title": "El secreto de la asistenta (La asistenta 2)", "authors": ["Freida McFadden"]},
+        {"id": "pack", "title": "Pack La asistenta (Contiene: La asistenta)", "authors": ["Freida McFadden"]},
+        {"id": "uno", "title": "Alas de sangre (Empíreo 1)", "authors": ["Rebecca Yarros"]},
+    ])
+    results = {r["book_id"]: r for r in _call(book_tools.search_books, title="La asistenta")["results"]}
+    assert results["dos"]["note"] == "otra entrega de la saga"
+    assert results["pack"]["note"] == "pack de varios libros"
+    assert "note" not in results["uno"]

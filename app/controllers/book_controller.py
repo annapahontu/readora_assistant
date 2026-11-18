@@ -1,26 +1,26 @@
-import httpx
 from fastapi import HTTPException
 
-from app.repositories.hardcover_repository import HardcoverError
-from app.services import book_service
+from app.services import book_service, errors
+
+HTTP_STATUS = {
+    errors.NOT_FOUND: 404,
+    errors.LIMIT: 503,
+    errors.UNAVAILABLE: 503,
+    errors.CONNECTION: 502,
+    errors.HARDCOVER: 502,
+    errors.PROVIDER: 502,
+}
 
 
 def _handle(func, *args, **kwargs):
     try:
         return func(*args, **kwargs)
-    except httpx.HTTPStatusError as e:
-        status = e.response.status_code
-        if status == 404:
-            raise HTTPException(status_code=404, detail="Libro no encontrado")
-        if status in (429, 403):
-            raise HTTPException(status_code=503, detail="Límite de peticiones alcanzado, prueba más tarde")
-        if status >= 500:
-            raise HTTPException(status_code=503, detail="Servicio no disponible temporalmente, prueba en unos segundos")
-        raise HTTPException(status_code=502, detail=f"Error del proveedor de datos ({status})")
-    except httpx.HTTPError:
-        raise HTTPException(status_code=502, detail="Error de conexión con el proveedor de datos")
-    except HardcoverError:
-        raise HTTPException(status_code=502, detail="Error al consultar Hardcover")
+    except Exception as exc:
+        found = errors.classify(exc)
+        if found is None:
+            raise       # error inesperado: que lo vea el servidor, no el usuario
+        kind, message = found
+        raise HTTPException(status_code=HTTP_STATUS[kind], detail=message)
 
 
 def search_books(
