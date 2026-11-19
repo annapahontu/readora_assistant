@@ -10,3 +10,4 @@ htmlcov/
 .github/
 eval/results/*
 !eval/results/.gitkeep
+deploy.zip
