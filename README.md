@@ -14,7 +14,7 @@ La documentación técnica (arquitectura, agente, tools, pruebas y decisiones) e
 | Chat con el agente (`POST /chat`) | Implementado |
 | Evaluación del agente con DeepEval | Implementada |
 | Interfaz gráfica con NiceGUI | Pendiente |
-| Despliegue en Azure App Service | Pendiente |
+| Despliegue en Azure App Service | Implementado (https://readora-e7e9a7a5etbchvgw.swedencentral-01.azurewebsites.net/docs) |
 | Identificación de libros por foto de portada | Ampliación |
 | Recomendaciones con RAG (Azure AI Search) | Ampliación |
 
