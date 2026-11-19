@@ -25,7 +25,7 @@ steps:
     displayName: 'Instalar dependencias'
 
   - script: |
-      pytest tests --cov=app --cov-report=xml --junitxml=test-results.xml
+      python -m pytest tests --cov=app --cov-report=xml --junitxml=test-results.xml
     displayName: 'Ejecutar tests'
 
   - task: PublishTestResults@2
