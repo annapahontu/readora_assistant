@@ -1,14 +1,7 @@
 fastapi
 uvicorn[standard]
 httpx
+gunicorn
 python-dotenv
 cachetools
 agent-framework-foundry==1.16.1
-
-# Pruebas
-pytest==9.2.0
-pytest-cov==7.1.0
-respx==0.23.1
-
-# Evaluación del agente (eval/)
-deepeval==4.3.4
