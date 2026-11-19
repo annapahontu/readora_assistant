@@ -1,0 +1,446 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": "isbns",
+    "perPage": 5,
+    "query": "9788179927823",
+    "sort": null,
+    "typos": "0",
+    "weights": "1"
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 1,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 69,
+         "alternative_titles": [
+          "The Monk Who Sold His Ferrari: A Remarkable Story About Living Your Dreams",
+          "The Monk Who Sold His Ferrari",
+          "El monje que vendió su Ferrari",
+          "The Monk Who Sold His Ferrari: A Fable About Fulfilling Your Dreams & Reaching Your Destiny",
+          "The Monk Who Sold His Ferrari: A Fable About Fulfilling Your Dreams and Reaching Your Destiny",
+          "O Monge que Vendeu o seu Ferrari",
+          "O Monge Que Vendeu Sua Ferrari",
+          "The Monk Who Sold His Ferrari: A Fable about Fulfilling Your Dreams & Reaching Your Destiny",
+          "The Monk Who Sold His Ferrari: A Fable About Fulfilling Your Dreams And Reaching Your Destiny",
+          "De monnik die zijn Ferrari verkocht",
+          "El Monje Que Vendió Su Ferrari",
+          "Monk Who Sold His Ferrari: A Remarkable Story About Living Your Dreams",
+          "Mnich, který prodal své ferrari",
+          "Monk Who Sold His Ferrari",
+          "Ο μοναχός που πούλησε τη Ferrari του",
+          "Монах, который продал свой \"Феррари\"",
+          "EL Monje Que Vendio Su Ferrari",
+          "MONK WHO SOLD HIS FERRARI"
+         ],
+         "author_names": [
+          "Robin Sharma"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 290566,
+            "image": {
+             "color": "#c05822",
+             "color_name": "Brown",
+             "height": 450,
+             "id": 5217076,
+             "url": "https://assets.hardcover.app/author/205005/e5ab37c2-8ec2-4ba5-8dc0-f2e326ab73c6.jpg",
+             "width": 450
+            },
+            "name": "Robin Sharma",
+            "slug": "robin-sharma"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "Includes a bonus excerpt of Robin Sharma's upcoming The Secret Letters of the Monk Who Sold His Ferrari. With more than four million copies sold in fifty-one languages, The Monk Who Sold His Ferrari launched a bestselling series and continues to help people from every walk of life live with far greater success, happiness and meaning in these times of dramatic uncertainty. The Monk Who Sold His Ferrari celebrates the story of Julian Mantle, a successful but misguided lawyer whose physical and emotional collapse propels him to confront his life. The result is an engaging odyssey on how to release your potential and live with passion, purpose and peace. A brilliant blend of timeless wisdom and cutting-edge success principles, The Monk Who Sold His Ferrari is now, more than ever, a guide for the times, as countless Canadians dedicate themselves to living a life where family, work and personal fulfillment are achieved in harmonious balance.",
+         "featured_series": {
+          "collection": false,
+          "featured": true,
+          "id": 421632,
+          "series": {
+           "books_count": 17,
+           "id": 45846,
+           "name": "The Monk Who Sold His Ferrari",
+           "primary_books_count": 15,
+           "slug": "the-monk-who-sold-his-ferrari"
+          },
+          "unreleased": false
+         },
+         "genres": [
+          "Health & Fitness",
+          "Family",
+          "Life change events",
+          "Philosophy",
+          "Conduct of life",
+          "Classics",
+          "Self-Help",
+          "social science"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "474799",
+         "image": {
+          "color": "#dbe3b5",
+          "color_name": "Beige",
+          "height": 475,
+          "id": 8006332,
+          "url": "https://assets.hardcover.app/external_data/4325785/0bea40ca8ce39085e4a92347c3da1e8acd90c95d.jpeg",
+          "width": 298
+         },
+         "isbns": [
+          "155468594X",
+          "9781554685943",
+          "0007848420",
+          "9780007848423",
+          "0553061151",
+          "9780553061154",
+          "1443411418",
+          "9781443411417",
+          "9727119484",
+          "9789727119486",
+          "8539002086",
+          "9788539002085",
+          "817992162X",
+          "9788179921623",
+          "0062515675",
+          "9780062515674",
+          "1443461768",
+          "9781443461764",
+          "006112589X",
+          "9780061125898",
+          "8499087124",
+          "9788499087122",
+          "9038916426",
+          "9789038916422",
+          "0307274284",
+          "9780307274281",
+          "0002008599",
+          "9780002008594",
+          "8087067851",
+          "9788087067857",
+          "0817992162",
+          "9780817992163",
+          "0007385617",
+          "9780007385614",
+          "960364434X",
+          "9789603644347",
+          "1443461881",
+          "9781443461887",
+          "5955006184",
+          "9785955006185",
+          "0061766151",
+          "9780061766152",
+          "9875665614",
+          "9789875665613",
+          "8179927067",
+          "9788179927069",
+          "8179927822",
+          "9788179927823",
+          "0783897863",
+          "9780783897868"
+         ],
+         "lists_count": 133,
+         "moods": [],
+         "pages": 241,
+         "prompts_count": 0,
+         "rating": 3.311827956989247,
+         "ratings_count": 186,
+         "release_date": "1996-01-01",
+         "release_year": 1996,
+         "reviews_count": 17,
+         "series_ids": [
+          45846
+         ],
+         "series_names": [
+          "The Monk Who Sold His Ferrari"
+         ],
+         "slug": "the-monk-who-sold-his-ferrari",
+         "subtitle": "A Fable About Fulfilling Your Dreams and Reaching Your Destiny",
+         "tags": [
+          "Self-help; Published 1996; 1990s; 20th century",
+          "Self-Help/Philosophy",
+          "Spiritual Fiction",
+          "Apple Books"
+         ],
+         "title": "The Monk Who Sold His Ferrari",
+         "users_count": 418,
+         "users_read_count": 251
+        },
+        "highlight": {
+         "isbns": [
+          {
+           "matched_tokens": [],
+           "snippet": "155468594X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781554685943"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0007848420"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780007848423"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0553061151"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780553061154"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1443411418"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781443411417"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9727119484"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789727119486"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8539002086"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788539002085"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "817992162X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788179921623"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0062515675"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780062515674"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1443461768"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781443461764"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "006112589X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780061125898"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8499087124"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788499087122"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9038916426"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789038916422"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0307274284"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780307274281"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0002008599"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780002008594"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8087067851"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788087067857"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0817992162"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780817992163"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0007385617"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780007385614"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "960364434X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789603644347"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1443461881"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781443461887"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "5955006184"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9785955006185"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0061766151"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780061766152"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9875665614"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789875665613"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8179927067"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788179927069"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8179927822"
+          },
+          {
+           "matched_tokens": [
+            "9788179927823"
+           ],
+           "snippet": "<mark>9788179927823</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0783897863"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780783897868"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "isbns",
+          "indices": [
+           47
+          ],
+          "matched_tokens": [
+           [
+            "9788179927823"
+           ]
+          ],
+          "snippets": [
+           "<mark>9788179927823</mark>"
+          ]
+         }
+        ],
+        "text_match": 578730123365711881,
+        "text_match_info": {
+         "best_field_score": "1108091339008",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "578730123365711881",
+         "tokens_matched": 1,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690495,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "9788179927823",
+       "per_page": 5,
+       "q": "9788179927823"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 1
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

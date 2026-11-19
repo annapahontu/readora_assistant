@@ -1,0 +1,117 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/AW-gEQAAQBAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "AW-gEQAAQBAJ",
+   "etag": "IrB3yep7JEg",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/AW-gEQAAQBAJ",
+   "volumeInfo": {
+    "title": "La teoría del amor",
+    "authors": [
+     "Ali Hazelwood"
+    ],
+    "publisher": "Contraluz Editorial",
+    "publishedDate": "2023-06-22",
+    "description": "En esta fantástica comedia romántica de la autora de La hipótesis del amor y La química del amor, dos físicos rivales chocan en una vorágine de disputas académicas y relaciones falsas. Las múltiples vidas de la física teórica Elsie Hannaway han acabado atrapándola. De día es profesora adjunta. Se afana en corregir exámenes y enseñar termodinámica con la esperanza de, algún día, conseguir la titularidad. De noche, complementa su inexistente sueldo ofreciendo el servicio de ser una novia falsa, lo cual lleva a cabo con éxito gracias a sus habilidades para caerle bien a la gente y encarnar cualquier versión de sí misma que necesite el cliente. Lo cierto es que es un trabajo estupendo... hasta que el Elsie-verso que tanto le ha costado construir se viene abajo. Jack Smith, el hermano arrogante e irritantemente atractivo de su cliente favorito, resulta ser el físico experimentalista sin corazón que arruinó la carrera de su mentor y minó la reputación de los teóricos a nivel mundial. Y ese mismo Jack Smith, que es quien dirige el departamento de Física del MIT, se interpone ahora entre Elsie y el trabajo de sus sueños. Ella está dispuesta a poner en marcha una guerra de sabotaje académico, pero... ¿qué son esas miradas tan largas y penetrantes? ¿Cómo es que, cuando está con él, no tiene que ser una versión diferente de sí misma? ¿Caer en la órbita de un experimentalista conseguirá que, por fin, ponga en práctica todas sus teorías sobre el amor?",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "8418945710"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9788418945717"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": true
+    },
+    "pageCount": 520,
+    "printedPageCount": 419,
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Romance / General"
+    ],
+    "maturityRating": "MATURE",
+    "allowAnonLogging": true,
+    "contentVersion": "1.1.1.0.preview.3",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/publisher/content?id=AW-gEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE704nFpaEQ7ZY8zLLzOAtYgssAFkkbaOrYDwJa3M0fqjyb8_Xps5tfhXWm-1mk_UB74tE5rEwcPvxZRE_0i7dqjTtr28xEAskroFeQUYy_JqvKeHY1w9kdzGcgrUEyYlBZz2dddv&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/publisher/content?id=AW-gEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE7070sFNOapUKiSkzQgiL6HYDYD8F983TWFHr9BunLLZ95tMnkv2otELYAJ2InCX3nHJUqBH6q9RcXjG9eItZUC9AfjEHqg9hzjof0j3IhEUPeCB-YfFbgZOdvtn27dM60KxiDuj&source=gbs_api",
+     "small": "http://books.google.com/books/publisher/content?id=AW-gEQAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE722FH505luUPN_FoG3_DOvemKrIqupL6zSMLNgD_y1498nZByFz28pJKMZcqCpZlBHYtWfR1oV2L8o_Oecd8zk7zfcYhxtRUeJTNuWrwIZoEm7UKs1DBL6jd3TNaH826BszbDIc&source=gbs_api",
+     "medium": "http://books.google.com/books/publisher/content?id=AW-gEQAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE71oCSCH0U3xmK2BUmgzkpcuqGB2UOjRBhIH12TPJNq-GQ7-tmOaDh_9ag7M-drRKqKx2SB6V_RqySPanrF69du4dtylNFG5Sf3AQs5MRZNeUrfmkxh35LkY9EdtQ5A8sTPHpIaM&source=gbs_api",
+     "large": "http://books.google.com/books/publisher/content?id=AW-gEQAAQBAJ&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE72aH1DJM7vyCsEgyBPG7st_WK4GKyGCvnmils-SD3Ov654Y5V8ivMRkT_mWjEDANv30bwqve0jcQngEEmKtGG14bLtyJPASJIPbMrtRd5UfiaAz7I3_w5pHWa9ZjVgauRGEVazb&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/publisher/content?id=AW-gEQAAQBAJ&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE722wZsmgEIzqvVfOvsg3nzjda5hze71ENcv0NR5_3bOaKD_xndEDlBFz-ORSGSJLHrJ4VimWBth2Lzhs76S95TBVkgKTfjNV5vaqDPP6JTrpl5SmGMqulWuL1Xx3gY688Cxa4I8&source=gbs_api"
+    },
+    "language": "es",
+    "previewLink": "http://books.google.es/books?id=AW-gEQAAQBAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=AW-gEQAAQBAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=AW-gEQAAQBAJ"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "2"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "FOR_SALE",
+    "isEbook": true,
+    "listPrice": {
+     "amount": 6.99,
+     "currencyCode": "EUR"
+    },
+    "retailPrice": {
+     "amount": 6.99,
+     "currencyCode": "EUR"
+    },
+    "buyLink": "https://play.google.com/store/books/details?id=AW-gEQAAQBAJ&rdid=book-AW-gEQAAQBAJ&rdot=1&source=gbs_api",
+    "offers": [
+     {
+      "finskyOfferType": 1,
+      "listPrice": {
+       "amountInMicros": 6990000,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amountInMicros": 6990000,
+       "currencyCode": "EUR"
+      },
+      "giftable": true
+     }
+    ]
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/La_teor%C3%ADa_del_amor-sample-epub.acsm?id=AW-gEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/La_teor%C3%ADa_del_amor-sample-pdf.acsm?id=AW-gEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=AW-gEQAAQBAJ&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

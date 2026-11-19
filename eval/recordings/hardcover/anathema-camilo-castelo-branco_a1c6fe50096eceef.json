@@ -1,0 +1,192 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "Anathema Camilo Castelo Branco",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 1,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Anátema"
+         ],
+         "author_names": [
+          "Camilo Castelo Branco"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 315580,
+            "image": {
+             "color": "#56595b",
+             "color_name": "Purple",
+             "height": 1754,
+             "id": 6882890,
+             "url": "https://assets.hardcover.app/author/315580/56f8a2e7-aac2-4832-b7ef-bf3d8bbade41.png",
+             "width": 1280
+            },
+            "name": "Camilo Castelo Branco",
+            "slug": "camilo-castelo-branco"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "featured_series": {},
+         "genres": [
+          "Classics"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2480021",
+         "image": {
+          "color": "#ebeddb",
+          "color_name": "Beige",
+          "height": 160,
+          "id": 6872998,
+          "url": "https://assets.hardcover.app/external_data/2707242/c894bd0479e0f5cfc3280b8e17b1285fc71b950f.jpeg",
+          "width": 96
+         },
+         "isbns": [],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 371,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "1851-01-01",
+         "release_year": 1851,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "anatema-1851",
+         "tags": [],
+         "title": "Anátema",
+         "users_count": 1,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Anátema"
+           ],
+           "snippet": "<mark>Anátema</mark>"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Camilo",
+            "Castelo",
+            "Branco"
+           ],
+           "snippet": "<mark>Camilo</mark> <mark>Castelo</mark> <mark>Branco</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Anátema"
+          ],
+          "snippet": "<mark>Anátema</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Camilo",
+            "Castelo",
+            "Branco"
+           ]
+          ],
+          "snippets": [
+           "<mark>Camilo</mark> <mark>Castelo</mark> <mark>Branco</mark>"
+          ]
+         },
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Anátema"
+          ],
+          "snippet": "<mark>Anátema</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Anátema"
+           ]
+          ],
+          "snippets": [
+           "<mark>Anátema</mark>"
+          ]
+         }
+        ],
+        "text_match": 2312633503101485067,
+        "text_match_info": {
+         "best_field_score": "3315670843648",
+         "best_field_weight": 1,
+         "fields_matched": 3,
+         "num_tokens_dropped": 0,
+         "score": "2312633503101485067",
+         "tokens_matched": 4,
+         "typo_prefix_score": 2
+        }
+       }
+      ],
+      "out_of": 2690498,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "Anathema Camilo Castelo Branco",
+       "per_page": 5,
+       "q": "Anathema Camilo Castelo Branco"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 73
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

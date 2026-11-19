@@ -1,0 +1,856 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "Freya North 3-Book Collection: Cat, Fen, Pip Freya North",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 1,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "The Book Lovers' Appreciation Society"
+         ],
+         "author_names": [
+          "Cecelia Ahern",
+          "Maeve Binchy",
+          "Mavis Cheek",
+          "Rowan Coleman",
+          "Barbara Erskine",
+          "Jane Fallon",
+          "Katie Fforde",
+          "Anne Fine",
+          "Nicci French",
+          "Philippa Gregory",
+          "Tessa Hadley",
+          "Victoria Hislop",
+          "Wendy  Holden",
+          "Douglas Kennedy",
+          "Sophie Kinsella",
+          "Deborah Lawrenson",
+          "Kathy Lette",
+          "Sarah-Kate Lynch",
+          "Alexander McCall Smith",
+          "Mark Mills",
+          "Santa Montefiore",
+          "Jane Moore",
+          "Kate Mosse",
+          "Jojo Moyes",
+          "Elizabeth Noble",
+          "Freya North",
+          "Hazel Osmond",
+          "Adele Parks",
+          "Anna Ralph",
+          "Jenny Steel",
+          "Rosie Thomas",
+          "Adriana Trigiani",
+          "Joanna Trollope",
+          "Jane Elizabeth Varley",
+          "Geri Halliwell"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author",
+          "Introduction"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 206684,
+            "image": {
+             "color": "#a27867",
+             "color_name": "Gray",
+             "height": 466,
+             "id": 32073,
+             "url": "https://assets.hardcover.app/authors/87299/7252017-L.jpg",
+             "width": 260
+            },
+            "name": "Cecelia Ahern",
+            "slug": "cecelia-ahern"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 206124,
+            "image": {
+             "color": "#814725",
+             "color_name": "Brown",
+             "height": 500,
+             "id": 34493,
+             "url": "https://assets.hardcover.app/authors/184805/7121351-L.jpg",
+             "width": 364
+            },
+            "name": "Maeve Binchy",
+            "slug": "maeve-binchy-662ee258-e1d9-4355-a79e-94f67a643714"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 118435,
+            "image": {},
+            "name": "Mavis Cheek",
+            "slug": "mavis-cheek"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 175413,
+            "image": {
+             "color": "#b2aeaa",
+             "color_name": "Silver",
+             "height": 320,
+             "id": 8041936,
+             "url": "https://assets.hardcover.app/author/175413/bfe568593fd39c743c1242b4da856097ad6e3075.png",
+             "width": 320
+            },
+            "name": "Rowan Coleman",
+            "slug": "rowan-coleman"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 88060,
+            "image": {},
+            "name": "Barbara Erskine",
+            "slug": "barbara-erskine"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 155459,
+            "image": {},
+            "name": "Jane Fallon",
+            "slug": "jane-fallon-7a826819-e6e1-4cbc-8e7f-0ae6aeb8d89d"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 212858,
+            "image": {},
+            "name": "Katie Fforde",
+            "slug": "katie-fforde-68002788-966b-4c62-8d91-e9bbb7007de5"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 197980,
+            "image": {
+             "color": "#0f2996",
+             "color_name": "Blue",
+             "height": 500,
+             "id": 34544,
+             "url": "https://assets.hardcover.app/authors/186342/10510287-L.jpg",
+             "width": 493
+            },
+            "name": "Anne Fine",
+            "slug": "anne-fine-2fa92ae7-33e2-45f5-baa4-a8445ef37442"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 79363,
+            "image": {},
+            "name": "Nicci French",
+            "slug": "nicci-french"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 125672,
+            "image": {
+             "color": "#86775a",
+             "color_name": "Gray",
+             "height": 1707,
+             "id": 6074581,
+             "url": "https://assets.hardcover.app/author/125672/09a3a9fa-57fa-4d56-9210-bb16db1debd0.jpg",
+             "width": 2560
+            },
+            "name": "Philippa Gregory",
+            "slug": "philippa-gregory"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 100250,
+            "image": {},
+            "name": "Tessa Hadley",
+            "slug": "tessa-hadley-5246f38d-6efb-46b1-b22c-376df5d24d21"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 102577,
+            "image": {},
+            "name": "Victoria Hislop",
+            "slug": "victoria-hislop"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 309658,
+            "image": {},
+            "name": "Wendy  Holden",
+            "slug": "wendy-holden-c42f38fc-3eff-4bdf-9b50-6e84a37e6d43"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 93177,
+            "image": {},
+            "name": "Douglas Kennedy",
+            "slug": "douglas-kennedy"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 171291,
+            "image": {
+             "color": "#575455",
+             "color_name": "Purple",
+             "height": 259,
+             "id": 6089521,
+             "url": "https://assets.hardcover.app/author/171291/b65b9795-bbde-4300-a99a-e832ca5c8e38.jpeg",
+             "width": 194
+            },
+            "name": "Sophie Kinsella",
+            "slug": "sophie-kinsella"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 211688,
+            "image": {},
+            "name": "Deborah Lawrenson",
+            "slug": "deborah-lawrenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 203088,
+            "image": {},
+            "name": "Kathy Lette",
+            "slug": "kathy-lette"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 109230,
+            "image": {},
+            "name": "Sarah-Kate Lynch",
+            "slug": "sarah-kate-lynch"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 134168,
+            "image": {
+             "color": "#c5c9d2",
+             "color_name": "Pink",
+             "height": 500,
+             "id": 33254,
+             "url": "https://assets.hardcover.app/authors/134168/7321013-L.jpg",
+             "width": 426
+            },
+            "name": "Alexander McCall Smith",
+            "slug": "alexander-mccall-smith"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 198257,
+            "image": {},
+            "name": "Mark Mills",
+            "slug": "mark-mills"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 173469,
+            "image": {
+             "color": "#ae8261",
+             "color_name": "Gray",
+             "height": 300,
+             "id": 8180396,
+             "url": "https://assets.hardcover.app/author/173469/36764e8e-b4d3-41ee-ae80-186f5620df27.jpg",
+             "width": 300
+            },
+            "name": "Santa Montefiore",
+            "slug": "santa-montefiore-8b8bee8b-ac22-4274-8521-73d7db2c4377"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 346661,
+            "image": {},
+            "name": "Jane Moore",
+            "slug": "jane-moore"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 148209,
+            "image": {
+             "color": "#601d12",
+             "color_name": "Brown",
+             "height": 277,
+             "id": 33614,
+             "url": "https://assets.hardcover.app/authors/148209/9083771-L.jpg",
+             "width": 220
+            },
+            "name": "Kate Mosse",
+            "slug": "kate-mosse"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 236588,
+            "image": {
+             "color": "#b88975",
+             "color_name": "Gray",
+             "height": 299,
+             "id": 33679,
+             "url": "https://assets.hardcover.app/authors/150958/7253123-L.jpg",
+             "width": 224
+            },
+            "name": "Jojo Moyes",
+            "slug": "jojo-moyes-5bfb8743-ea31-4ddd-b0e5-466c476df85e"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 192926,
+            "image": {},
+            "name": "Elizabeth Noble",
+            "slug": "elizabeth-noble"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 83131,
+            "image": {},
+            "name": "Hazel Osmond",
+            "slug": "hazel-osmond"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 92013,
+            "image": {},
+            "name": "Adele Parks",
+            "slug": "adele-parks"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 512315,
+            "image": {},
+            "name": "Anna Ralph",
+            "slug": "anna-ralph"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 644228,
+            "image": {},
+            "name": "Jenny Steel",
+            "slug": "jenny-steel"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 206025,
+            "image": {},
+            "name": "Rosie Thomas",
+            "slug": "rosie-thomas"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 223399,
+            "image": {},
+            "name": "Adriana Trigiani",
+            "slug": "adriana-trigiani"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 205694,
+            "image": {},
+            "name": "Joanna Trollope",
+            "slug": "joanna-trollope-8a53d1b5-9489-4ea7-bab1-7c3bba0637d0"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 644229,
+            "image": {},
+            "name": "Jane Elizabeth Varley",
+            "slug": "jane-elizabeth-varley"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 601092,
+            "image": {},
+            "name": "Geri Halliwell",
+            "slug": "geri-halliwell"
+           },
+           "contribution": "Introduction",
+           "contributor_role_blurb": "An opening section that prepares readers for a work.",
+           "contributor_role_id": 147,
+           "contributor_role_name": "Introduction",
+           "primary": false
+          }
+         ],
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1087331",
+         "image": {},
+         "isbns": [
+          "1409117375",
+          "9781409117377"
+         ],
+         "lists_count": 3,
+         "moods": [],
+         "pages": 410,
+         "prompts_count": 0,
+         "rating": 3.0,
+         "ratings_count": 1,
+         "release_date": "2009-01-01",
+         "release_year": 2009,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-book-lovers-appreciation-society",
+         "tags": [],
+         "title": "The Book Lovers' Appreciation Society",
+         "users_count": 7,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Book"
+           ],
+           "snippet": "The <mark>Book</mark> Lovers' Appreciation Society"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [],
+           "snippet": "Cecelia Ahern"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Maeve Binchy"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Mavis Cheek"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Rowan Coleman"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Barbara Erskine"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Jane Fallon"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Katie Fforde"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Anne Fine"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Nicci French"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Philippa Gregory"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Tessa Hadley"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Victoria Hislop"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Wendy  Holden"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Douglas Kennedy"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Sophie Kinsella"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Deborah Lawrenson"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Kathy Lette"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Sarah-Kate Lynch"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Alexander McCall Smith"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Mark Mills"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Santa Montefiore"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Jane Moore"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Kate Mosse"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Jojo Moyes"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Elizabeth Noble"
+          },
+          {
+           "matched_tokens": [
+            "Freya",
+            "North"
+           ],
+           "snippet": "<mark>Freya</mark> <mark>North</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Hazel Osmond"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Adele Parks"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Anna Ralph"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Jenny Steel"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Rosie Thomas"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Adriana Trigiani"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Joanna Trollope"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Jane Elizabeth Varley"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Geri Halliwell"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Book"
+          ],
+          "snippet": "The <mark>Book</mark> Lovers' Appreciation Society"
+         }
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           25
+          ],
+          "matched_tokens": [
+           [
+            "Freya",
+            "North"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freya</mark> <mark>North</mark>"
+          ]
+         },
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Book"
+          ],
+          "snippet": "The <mark>Book</mark> Lovers' Appreciation Society"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Book"
+           ]
+          ],
+          "snippets": [
+           "The <mark>Book</mark> Lovers' Appreciation Society"
+          ]
+         }
+        ],
+        "text_match": 2891354851445309451,
+        "text_match_info": {
+         "best_field_score": "4419477504000",
+         "best_field_weight": 1,
+         "fields_matched": 3,
+         "num_tokens_dropped": 4,
+         "score": "2891354851445309451",
+         "tokens_matched": 5,
+         "typo_prefix_score": 2
+        }
+       }
+      ],
+      "out_of": 2690497,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "Freya North 3-Book Collection: Cat, Fen, Pip Freya North",
+       "per_page": 5,
+       "q": "Freya North 3-Book Collection: Cat, Fen, Pip Freya North"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 271
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

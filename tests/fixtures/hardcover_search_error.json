@@ -1,0 +1,8 @@
+{
+  "data": {
+    "search": {
+      "results": null,
+      "error": "Number of weights in `query_by_weights` does not match number of `query_by` fields."
+    }
+  }
+}

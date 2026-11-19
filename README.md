@@ -1,20 +1,115 @@
-# Introduction 
-TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project. 
+# Readora
 
-# Getting Started
-TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
-1.	Installation process
-2.	Software dependencies
-3.	Latest releases
-4.	API references
+Readora es un asistente de lectura. Responde preguntas sobre libros con datos de Google Books y Hardcover, incluida la opinión de los lectores.
 
-# Build and Test
-TODO: Describe and show how to build your code and run the tests. 
+La documentación técnica (arquitectura, agente, tools, pruebas y decisiones) está en [docs/](docs/README.md). La evaluación del agente está en [eval/](eval/README.md).
 
-# Contribute
-TODO: Explain how other users and developers can contribute to make your code better. 
+## Funcionalidades
 
-If you want to learn more about creating good readme files then refer the following [guidelines](https://docs.microsoft.com/en-us/azure/devops/repos/git/create-a-readme?view=azure-devops). You can also seek inspiration from the below readme files:
-- [ASP.NET Core](https://github.com/aspnet/Home)
-- [Visual Studio Code](https://github.com/Microsoft/vscode)
-- [Chakra Core](https://github.com/Microsoft/ChakraCore)
+| Funcionalidad | Estado |
+| --- | --- |
+| Búsqueda por texto, título, autor o ISBN | Implementada |
+| Ficha completa con el bloque de Hardcover | Implementada |
+| Reviews de lectores de Hardcover | Implementada |
+| Chat con el agente (`POST /chat`) | Implementado |
+| Evaluación del agente con DeepEval | Implementada |
+| Interfaz gráfica con NiceGUI | Pendiente |
+| Despliegue en Azure App Service | Implementado (https://readora-e7e9a7a5etbchvgw.swedencentral-01.azurewebsites.net/docs) |
+| Identificación de libros por foto de portada | Ampliación |
+| Recomendaciones con RAG (Azure AI Search) | Ampliación |
+
+## Puesta en marcha
+
+### Requisitos
+
+- Python 3.12.
+- Clave de Google Books y token de Hardcover.
+- Un despliegue de chat en Azure AI Foundry.
+
+### Instalación (Windows, PowerShell)
+
+Desde la raíz del proyecto:
+
+```powershell
+py -3.12 -m venv .venv
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
+.venv\Scripts\activate
+python -m pip install -r requirements.txt
+```
+
+### Archivo `.env`
+
+Crea un archivo `.env` en la raíz con estas variables. No se sube al repositorio.
+
+```env
+GOOGLE_BOOKS_API_KEY=
+HARDCOVER_TOKEN=
+FOUNDRY_ENDPOINT=
+FOUNDRY_KEY=
+FOUNDRY_CHAT_DEPLOYMENT=gpt-4.1-mini
+FOUNDRY_JUDGE_DEPLOYMENT=
+FOUNDRY_JUDGE_ENDPOINT=
+FOUNDRY_JUDGE_KEY=
+LOG_LEVEL=INFO
+```
+
+- `FOUNDRY_ENDPOINT` es el endpoint v1 de Azure OpenAI (`…openai.azure.com/openai/v1`).
+- `FOUNDRY_JUDGE_DEPLOYMENT` es el modelo que juzga la evaluación. Solo lo usa `eval/`.
+- `FOUNDRY_JUDGE_ENDPOINT` y `FOUNDRY_JUDGE_KEY` son opcionales. Si no se indican, el juez usa los mismos de Foundry.
+
+### Arrancar el servidor
+
+```powershell
+python -m uvicorn app.main:app --reload --port 8000
+```
+
+La documentación interactiva está en <http://localhost:8000/docs>.
+
+## Endpoints
+
+| Método | Ruta | Descripción |
+| --- | --- | --- |
+| GET | `/books/search` | Busca libros por `query`, `title`, `author` (al menos uno), `lang` y `order_by` |
+| GET | `/books/isbn/{isbn}` | Busca un libro por ISBN |
+| GET | `/books/{book_id}` | Ficha completa, con el bloque `hardcover` (o `null` si Hardcover no responde) |
+| GET | `/books/{book_id}/reviews` | Hasta 5 reviews positivas y 3 críticas, sin spoilers |
+| POST | `/chat` | Conversa con el agente. Body: `message` (1–1000 caracteres) y `session_id` opcional |
+
+Ejemplo de búsqueda desde PowerShell:
+
+```powershell
+Invoke-RestMethod "http://localhost:8000/books/search?title=Anathema&author=Keri%20Lake"
+```
+
+Ejemplo de chat:
+
+```powershell
+$body = @{ message = "¿Cuántas páginas tiene Anathema de Keri Lake?" } | ConvertTo-Json
+Invoke-RestMethod -Uri http://localhost:8000/chat -Method Post -ContentType "application/json" -Body $body
+```
+
+La respuesta de `/chat` incluye `answer`, `session_id`, las `tools` usadas, su resultado (`tool_results`), los `books` consultados, los `tokens` y `content_filtered`. Para seguir la conversación, envía el `session_id` en la siguiente petición.
+
+Los errores devuelven un mensaje claro: 404 si el libro no existe, 503 si hay límite de peticiones o el servicio no responde, y 422 si el mensaje no es válido.
+
+## Pruebas
+
+```powershell
+python -m pytest                                   # todas
+python -m pytest tests/api                         # una carpeta
+python -m pytest --cov --cov-report=term-missing   # con cobertura de app/
+```
+
+Las pruebas no llaman a ninguna API ni a Foundry: las APIs se simulan con `respx` y el agente con un cliente falso. Las pruebas de cada capa están en `tests/`, con un archivo por módulo.
+
+Para probar el agente con el modelo real, hay dos scripts. Gastan tokens de Foundry:
+
+```powershell
+python -m scripts.chat       # conversación interactiva en la terminal
+python -m scripts.try_agent  # batería de preguntas de referencia
+```
+
+## Fuentes de datos
+
+- **Google Books**: la ficha del libro (título, autores, sinopsis, ISBN, páginas, editorial, fecha, géneros y portada).
+- **Hardcover**: la nota media, el número de lectores, los moods, los tags, los avisos de contenido, la saga y las reviews. Los datos de Hardcover se muestran siempre indicando su origen, por ejemplo "4,0 en Hardcover".

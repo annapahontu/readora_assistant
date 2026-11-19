@@ -1,0 +1,105 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query BookReviews($bookId: Int!, $positiveLimit: Int!, $criticalLimit: Int!) { positive: user_books( where: { book_id: {_eq: $bookId} has_review: {_eq: true} review_has_spoilers: {_eq: false} privacy_setting_id: {_eq: 1} rating: {_gte: 4} } order_by: {review_length: desc} limit: $positiveLimit ) { rating review_raw reviewed_at } critical:user_books( where: { book_id: {_eq: $bookId} has_review: {_eq: true} review_has_spoilers: {_eq: false} privacy_setting_id: {_eq: 1} _or: [{rating: {_is_null: true}}, {rating: {_lte: 3}}] } order_by: {review_length: desc} limit: $criticalLimit ) { rating review_raw reviewed_at } }",
+   "variables": {
+    "bookId": 474799,
+    "criticalLimit": 9,
+    "positiveLimit": 15
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "positive": [
+     {
+      "rating": 5.0,
+      "review_raw": "This book is a great fable about a man who realizes that though he had wealth and success, he wasn't living a fulfilling life.  The book gives the reader the tools to live the meaningful life.  Sharma gives some great advice and teaches the reader to truly analyze one's current life as well as the life one can live.  He teaches us to: eliminate negative thoughts and think positive thoughts, live the life you were meant to live, develop self discipline, value your time and nourish your relationships, and truly live the fullest life you can, one day at a time.  At first read it can feel overwhelming to take on the lifestyle he encourages.  However, he teaches us how to break it down into pieces and take baby steps towards living this amazing and fulfilling life.  There are great summaries at the end of each chapter that nicely outline each lesson and technique.  I highly recommend this for anyone and everyone.",
+      "reviewed_at": "2011-01-28T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "An interesting story that gives us some interesting tips on how to improve the quality of our life.\nThe title can be misleading, but the contents reveal to be very helpful, it tells us a story of Julien, a successful lawyer, that was rich and famous, with a mansion, a private jet, and a Ferrari, but he wasn't satisfied, wanting more fame and money, that cost him his time for his family, he got divorced since he barely interacted with his family, then he got a heart attack.\nAfter that he realized that money wasn't everything, so he sold everything he owned, including his Ferrari and got to India to discover the true meaning of life, he then turned into a monk. \nHe learned about the principles of life, with the condition to not keep that knowledge to himself, and so he did. That's what we discover on the rest of the book.  \n",
+      "reviewed_at": "2019-03-10T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "\n\nA story about a successful and wealthy lawyer named Julian Mantle, whose life takes an unexpected turn after he suffers a heart attack. This incident makes him question his lifestyle and priorities, eventually leading him to leave his luxurious life behind and travel to the Himalayas in search of a deeper meaning of life. After discovering a different way of living, he returns and shares his experiences and life lessons with his former colleague and friend.\n\nWhat I like about this book is how it explores the importance of inner peace, self-discipline, happiness, time management, and finding purpose in life. It reminds us that success and material wealth aren't everything and that sometimes we need to change our perspective to understand what truly matters. An inspiring and meaningful read!",
+      "reviewed_at": "2026-11-11T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "Libro de crecimiento personal. Diria nada nuevo bajo el sol, pero a veces es bueno tener a alguien o algo que te diga las cosas obvias. Me encanta que se divida por puntos y que sean medidos, nada es extremo y te permite aplicarlo en la medida que puedas en tu vida. Algunas cosas ya las estoy intentando aplicar, otras aun me cuesta. Quería darle 3.5 estrellas pero redondeo a 4 porque lo leí justo en un momento donde me siento un poco perdida y vacía, me ayuda a enfocar un poco que cosas me gustaría hacer o ser y agradecer por todo lo que tengo.",
+      "reviewed_at": "2024-02-06T00:00:00"
+     },
+     {
+      "rating": 5.0,
+      "review_raw": "It's a very good book about how to fulfill your life. There are many things that you already know but I bet some of them are hidden for the most people. I didn't try to practice things in this book, yet. But I am going to try. If it really works - then it will be easiest thing I've done to improve my life. If not, well - at least I tried.",
+      "reviewed_at": "2018-09-01T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "While the plot line about a hotshot who's found redemption through a new found meaning of life has been done before AND story can get sometimes a bit cliché, the lessons shared by Julian are, in this humble reader's opinion, packed with sensible and even profound messages of wisdom for a better, fuller life.",
+      "reviewed_at": "2021-06-18T00:00:00"
+     },
+     {
+      "rating": 4.0,
+      "review_raw": "It was good enough but not “wow”. I already implement most of the things described in the book into my life. There is still work to do of course but I have a feeling the book could be a little boring for people who already have some level of spirituality.",
+      "reviewed_at": "2024-06-13T00:00:00"
+     }
+    ],
+    "critical": [
+     {
+      "rating": 1.0,
+      "review_raw": "TLDR read Why Buddhism is True by Robert Wright instead. I promise you'll get way more wisdom out of it.\nMediocre message you could get from any self-help book or TED Talk wrapped in language that I stopped liking at 8. The book tries to present itself as non-fiction but uses so much fantastical imagery and nonsensical elements that it just sounds stupid, like a parent non-ironically trying to convince their adult child that Santa is real. It had potential to be good, even with the message. I mean, go read fanfiction if you need proof that good writing can make even the worst content feel like the best thing you've ever read. \nBut if you're gonna talk about the Sages of Sivana and how this random guy found them after decades of people failing, gets enlightened about the most basic self-help knowledge possible, and then returns a transformed man, that's been done before. It's a sex cult called NXIVM. Seriously though, I skimmed the second half of the book because I gave up, but the author seems to have given up on plot after the initial setup. Not that I liked what little plot he had at the beginning, but at least it felt like he was trying to make this a work of fiction. It very quickly devolves into a monologue with two participants, and the other is just there to interject the stream of consciousness by agreeing with everything the monologue-r just said. \nIf you need life guidance, read Why Buddhism is True. If you need a good fiction book and you're under 18, read Six of Crows by Leigh Bardugo, or These Violent Delights by Chloe Gong. If you want to know about a real life monk who passed up on inheriting billions, read about Ven Ajahn Siripanyo. Regardless, you don't need this book.",
+      "reviewed_at": null
+     },
+     {
+      "rating": 1.0,
+      "review_raw": "\n    \n      And this is why I should listen to friend's reviews.I really thought it cannot be THAT bad.It is not that I don't like fables. In fact when used correctly like [b:The Phoenix Project: A Novel About IT, DevOps, and Helping Your Business Win\n      17255186\n      The Phoenix Project  A Novel About IT, DevOps, and Helping Your Business Win\n      Gene Kim\n      https://images.gr-assets.com/books/1361113128s/17255186.jpg\n      23848838] and [b:The Five Dysfunctions of a Team: A Leadership Fable\n      21343\n      The Five Dysfunctions of a Team  A Leadership Fable\n      Patrick Lencioni\n      https://images.gr-assets.com/books/1400841022s/21343.jpg\n      22516] they are absolutely amazing.This one however made me cringe a bit.Not sure if the book is dated, but the knowledge contained seemed pretty obvious and should be part of everyone's life.Let me summarize:- Look after yourself and your health- Think positive thoughts- Spend as much time as possible with family and loved ones- Ovoid stress/anxiety- Exercise\n    \n  ",
+      "reviewed_at": "2018-06-26T00:00:00"
+     },
+     {
+      "rating": 3.0,
+      "review_raw": "This is a self-development book under a very attractive title.\nI had a very good time listening to the audiobook while driving, It was a long conversation between two friends, one of them is a former millionaire lawyer who wanted to change the way he lives. He sold his Ferarri, or to put it in another way, he let go of his old self and chose to live like a Monk.\nThrowout the book he shares the knowledge he gained with his friend, to change his perspective of living.\nThe ideas in this book weren't particularly new, I was expecting to see more spiritual aspects instead of the normal self-development ones because I am not into the whole You are strong ! you can do it! change your life before it's too late Things. so maybe if it had another title I wouldn't have bought it I guess. But overall it was a good read that gave audiobooks another chance with me.",
+      "reviewed_at": "2019-12-05T00:00:00"
+     },
+     {
+      "rating": 2.0,
+      "review_raw": "Having had a recommendation for this book, I finished reading this with very unimpressed emotions. I wasn't keen on the delivery of this book in the first place, as a discussion of profound importance which kept both parties up for a full night as the monk shared his wisdom. Whilst, sure, there were some helpful suggestions as part of his teachings, there were others that made my cringe and hope people do not take it at face value. ‘Monk' or not, even in literature, certain advice should be taken from medical or other trained professionals only.",
+      "reviewed_at": "2023-11-16T00:00:00"
+     },
+     {
+      "rating": 3.0,
+      "review_raw": "Message and ideas on how to change your own life are perfect. The biggest issue with this book is that it's fake. The author made up the story about the monk and even screwed up the title, as it should be instead: The millionaire who sold his Ferrari and became a monk.\n\nIt would be much easier to read if the author went with just a simple set of conversations between friends without using a fake plot, which brings no value to book.",
+      "reviewed_at": "2022-07-30T00:00:00"
+     },
+     {
+      "rating": 2.0,
+      "review_raw": "This is a hard book to read. I had tried previously (a couple of years ago) and I couldnt. \nThis time I decided I would.. And now I feel divided. If you consider the story or writing, it is an awful book (honestly). \nOn the other hand if you consider the message or accessibility of this book, then you might consider it good - I do think the messages are good, simple, clear and understandable. The format is just not for me..",
+      "reviewed_at": "2016-10-17T00:00:00"
+     },
+     {
+      "rating": 2.0,
+      "review_raw": "This book is providing very common western self-help philosophies in an eastern wrapper, and it just doesn't work.  Robin clearly has no idea what eastern philosophies are and what it means to be enlightened.\n\nI felt it was fair to give 2 stars because the common western philosophies are valid but very disorganized in this wrapper.  There are way better books on this topic.\n\nSide note, I did really enjoy the narrator.",
+      "reviewed_at": "2025-01-16T00:00:00"
+     },
+     {
+      "rating": 2.0,
+      "review_raw": "There is lots of good advice in this book, but the writing is absolutely atrocious. The Monk Who Sold His Ferrari would would be significantly improved by getting rid of the Mary Sue dialogue and instead just being a no-nonsense nonfiction book in the vein of The 7 Habits of Highly Successful People.\n\nI can't give it 1 star in good conscience, but I wish I could.",
+      "reviewed_at": "2019-12-06T00:00:00"
+     },
+     {
+      "rating": 3.0,
+      "review_raw": "The book is not very practical. There is a lot of “water”. But if you use this book for learning second language this book is very useful. All thought repeats many time, the language itself is very understandable. I've read a book in order to enhance my skill of reading comprehension.",
+      "reviewed_at": null
+     }
+    ]
+   }
+  }
+ }
+}

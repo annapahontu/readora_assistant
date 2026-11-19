@@ -1,0 +1,915 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "La boda de la empleada doméstica Freida McFadden",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 17,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 272,
+         "alternative_titles": [
+          "De bruiloft van de hulp",
+          "El casament de l'assistenta",
+          "O Casamento da Criada",
+          "The Housemaid's Wedding A Short Story",
+          "Weil sie dich kennt",
+          "The Housemaid's Wedding",
+          "Finché morte non ci separi",
+          "The Housemaid’s Wedding – A menyasszony otthona",
+          "La femme de ménage se marie",
+          "La Femme de ménage se marie",
+          "La femme de ménage se marie: Une nouvelle de Freida McFadden",
+          "Сватбата на прислужницата",
+          "Nunta Menajerei",
+          "O casamento da empregada",
+          "La boda de la asistenta"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 2,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Pink",
+         "description": "<b>Jusqu'à ce que la mort les sépare... <br />La femme de ménage a l'immense joie de vous inviter à son mariage. La noce sera célébrée par un trio de comédiens pour une lecture immersive et haletante.</b> <br /> <p>Aujourd'hui est censé être le plus beau jour de la vie de Millie. La femme de ménage se marie avec Enzo, l'homme de ses rêves, et rien ne peut gâcher son bonheur. D'autant que ses parents, avec lesquels elle est brouillée depuis quinze ans, ont promis d'assister à la cérémonie. Mais alors qu'elle devrait se préoccuper uniquement de sa robe et de sa coiffure, Millie est confrontée à un sérieux problème : quelqu'un ne veut pas qu'elle vive assez longtemps pour prononcer ses vœux. Quelqu'un qui épie ses faits et gestes, jusque dans sa chambre. Prise au piège, Millie décide pourtant de ne pas se laisser intimider. Elle se mariera coûte que coûte, pour le meilleur et pour le pire. Mais le pire pourrait bien arriver plus tôt que prévu... Et si la femme de ménage avait un ultime secret à révéler ?</p>",
+         "featured_series": {
+          "collection": false,
+          "details": "2.5",
+          "featured": true,
+          "id": 395678,
+          "position": 2.5,
+          "series": {
+           "books_count": 6,
+           "id": 29232,
+           "name": "The Housemaid",
+           "primary_books_count": 3,
+           "slug": "the-housemaid"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 2.5,
+         "genres": [
+          "Mystery",
+          "Suspense",
+          "Crime",
+          "Thriller & Suspense",
+          "Thriller"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "1599903",
+         "image": {
+          "color": "#a9a2ae",
+          "color_name": "Pink",
+          "height": 500,
+          "id": 4077587,
+          "url": "https://assets.hardcover.app/edition/31672511/82cdfed48ba9820e481b72041e31cd36eeec8942.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "9032521527",
+          "9789032521523",
+          "8419756989",
+          "9788419756985",
+          "9895703775",
+          "9789895703777",
+          "3641335140",
+          "9783641335144",
+          "9798344920047",
+          "882279415X",
+          "9788822794154",
+          "9636831386",
+          "9789636831387",
+          "2824629878",
+          "9782824629872",
+          "2824629428",
+          "9782824629421",
+          "9791036643354",
+          "6303054528",
+          "9786303054520",
+          "6555657553",
+          "9786555657555",
+          "8491299645",
+          "9788491299646",
+          "1666698660",
+          "9781666698664"
+         ],
+         "lists_count": 63,
+         "moods": [
+          "mysterious",
+          "tense",
+          "dark",
+          "emotional",
+          "hopeful",
+          "relaxing",
+          "lighthearted"
+         ],
+         "pages": 74,
+         "prompts_count": 0,
+         "rating": 3.160975609756098,
+         "ratings_count": 205,
+         "release_date": "2024-11-22",
+         "release_year": 2024,
+         "reviews_count": 25,
+         "series_ids": [
+          29232
+         ],
+         "series_names": [
+          "The Housemaid"
+         ],
+         "slug": "the-housemaids-wedding",
+         "subtitle": "A Short Story",
+         "tags": [
+          "Not Diverse Characters",
+          "Weak Character Development",
+          "Loveable Characters",
+          "Plot driven",
+          "A mix driven",
+          "Strong Character Development",
+          "Unloveable Characters",
+          "Single POV"
+         ],
+         "title": "The Housemaid's Wedding",
+         "users_count": 431,
+         "users_read_count": 301
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "De",
+            "de"
+           ],
+           "snippet": "<mark>De</mark> bruiloft van <mark>de</mark> hulp"
+          },
+          {
+           "matched_tokens": [
+            "de"
+           ],
+           "snippet": "El casament <mark>de</mark> l'assistenta"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "O Casamento da Criada"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "The Housemaid's Wedding A Short Story"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Weil sie dich kennt"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "The Housemaid's Wedding"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Finché morte non ci separi"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "The Housemaid’s Wedding – A menyasszony otthona"
+          },
+          {
+           "matched_tokens": [
+            "La",
+            "de"
+           ],
+           "snippet": "<mark>La</mark> femme <mark>de</mark> ménage se marie"
+          },
+          {
+           "matched_tokens": [
+            "La",
+            "de"
+           ],
+           "snippet": "<mark>La</mark> Femme <mark>de</mark> ménage se marie"
+          },
+          {
+           "matched_tokens": [
+            "La",
+            "de",
+            "de",
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>La</mark> femme <mark>de</mark> ménage se marie: Une nouvelle <mark>de</mark> <mark>Freida</mark> <mark>McFadden</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Сватбата на прислужницата"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Nunta Menajerei"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "O casamento da empregada"
+          },
+          {
+           "matched_tokens": [
+            "La",
+            "boda",
+            "de",
+            "la"
+           ],
+           "snippet": "<mark>La</mark> <mark>boda</mark> <mark>de</mark> <mark>la</mark> asistenta"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "alternative_titles",
+          "indices": [
+           10,
+           14,
+           8,
+           9,
+           0
+          ],
+          "matched_tokens": [
+           [
+            "La",
+            "de",
+            "de",
+            "Freida",
+            "McFadden"
+           ],
+           [
+            "La",
+            "boda",
+            "de",
+            "la"
+           ],
+           [
+            "La",
+            "de"
+           ],
+           [
+            "La",
+            "de"
+           ],
+           [
+            "De",
+            "de"
+           ]
+          ],
+          "snippets": [
+           "<mark>La</mark> femme <mark>de</mark> ménage se marie: Une nouvelle <mark>de</mark> <mark>Freida</mark> <mark>McFadden</mark>",
+           "<mark>La</mark> <mark>boda</mark> <mark>de</mark> <mark>la</mark> asistenta",
+           "<mark>La</mark> femme <mark>de</mark> ménage se marie",
+           "<mark>La</mark> Femme <mark>de</mark> ménage se marie",
+           "<mark>De</mark> bruiloft van <mark>de</mark> hulp"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 3470076267166957578,
+        "text_match_info": {
+         "best_field_score": "5523317063680",
+         "best_field_weight": 1,
+         "fields_matched": 2,
+         "num_tokens_dropped": 2,
+         "score": "3470076267166957578",
+         "tokens_matched": 6,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "La boda de Zayn: y otros cuentos"
+         ],
+         "author_names": [
+          "Tayyeb Saleh"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 1230840,
+            "image": {},
+            "name": "Tayyeb Saleh",
+            "slug": "tayyeb-saleh"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gold",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2984022",
+         "image": {
+          "color": "#fab63b",
+          "color_name": "Gold",
+          "height": 150,
+          "id": 7975863,
+          "url": "https://assets.hardcover.app/external_data/4298682/ddb217e8fa57ed40c67ddd14925d8ba78a4968ff.jpeg",
+          "width": 95
+         },
+         "isbns": [
+          "8483746018",
+          "9788483746011"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 128,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2007-01-01",
+         "release_year": 2007,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "la-boda-de-zayn",
+         "subtitle": "y otros cuentos",
+         "tags": [],
+         "title": "La boda de Zayn: y otros cuentos",
+         "users_count": 1,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "La",
+            "boda",
+            "de"
+           ],
+           "snippet": "<mark>La</mark> <mark>boda</mark> <mark>de</mark> Zayn: y otros cuentos"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "La",
+           "boda",
+           "de"
+          ],
+          "snippet": "<mark>La</mark> <mark>boda</mark> <mark>de</mark> Zayn: y otros cuentos"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "La",
+           "boda",
+           "de"
+          ],
+          "snippet": "<mark>La</mark> <mark>boda</mark> <mark>de</mark> Zayn: y otros cuentos"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "La",
+            "boda",
+            "de"
+           ]
+          ],
+          "snippets": [
+           "<mark>La</mark> <mark>boda</mark> <mark>de</mark> Zayn: y otros cuentos"
+          ]
+         }
+        ],
+        "text_match": 2314894167727145002,
+        "text_match_info": {
+         "best_field_score": "4419510992896",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 4,
+         "score": "2314894167727145002",
+         "tokens_matched": 4,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "La chica de la boda"
+         ],
+         "author_names": [
+          "Eva Gonzay"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 880065,
+            "image": {},
+            "name": "Eva Gonzay",
+            "slug": "eva-gonzay"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "2284358",
+         "image": {},
+         "isbns": [],
+         "lists_count": 0,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 1,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "la-chica-de-la-boda",
+         "tags": [],
+         "title": "La chica de la boda",
+         "users_count": 1,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "La",
+            "de",
+            "la",
+            "boda"
+           ],
+           "snippet": "<mark>La</mark> chica <mark>de</mark> <mark>la</mark> <mark>boda</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "La",
+           "de",
+           "la",
+           "boda"
+          ],
+          "snippet": "<mark>La</mark> chica <mark>de</mark> <mark>la</mark> <mark>boda</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "La",
+           "de",
+           "la",
+           "boda"
+          ],
+          "snippet": "<mark>La</mark> chica <mark>de</mark> <mark>la</mark> <mark>boda</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "La",
+            "de",
+            "la",
+            "boda"
+           ]
+          ],
+          "snippets": [
+           "<mark>La</mark> chica <mark>de</mark> <mark>la</mark> <mark>boda</mark>"
+          ]
+         }
+        ],
+        "text_match": 2314894167727145002,
+        "text_match_info": {
+         "best_field_score": "4419510992896",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 4,
+         "score": "2314894167727145002",
+         "tokens_matched": 4,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "La boda de Leonor"
+         ],
+         "author_names": [
+          "Mireille Calmel"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 152320,
+            "image": {},
+            "name": "Mireille Calmel",
+            "slug": "mireille-calmel"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 436426,
+          "position": 1.0,
+          "series": {
+           "books_count": 2,
+           "id": 154493,
+           "name": "Le lit d'Aliénor",
+           "primary_books_count": 1,
+           "slug": "le-lit-dalienor"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Fantasy"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1699583",
+         "image": {
+          "color": "#c1cbb1",
+          "color_name": "Beige",
+          "height": 500,
+          "id": 4395409,
+          "url": "https://assets.hardcover.app/edition/31794302/1346836e753f6ae84bb0dd9f57f40f25107b6fec.jpeg",
+          "width": 299
+         },
+         "isbns": [
+          "8422690667",
+          "9788422690665"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 639,
+         "prompts_count": 0,
+         "rating": 3.0,
+         "ratings_count": 1,
+         "release_date": "2001-01-01",
+         "release_year": 2001,
+         "reviews_count": 0,
+         "series_ids": [
+          154493
+         ],
+         "series_names": [
+          "Le lit d'Aliénor"
+         ],
+         "slug": "la-boda-de-leonor",
+         "tags": [],
+         "title": "La boda de Leonor",
+         "users_count": 1,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "La",
+            "boda",
+            "de"
+           ],
+           "snippet": "<mark>La</mark> <mark>boda</mark> <mark>de</mark> Leonor"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "La",
+           "boda",
+           "de"
+          ],
+          "snippet": "<mark>La</mark> <mark>boda</mark> <mark>de</mark> Leonor"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "La",
+           "boda",
+           "de"
+          ],
+          "snippet": "<mark>La</mark> <mark>boda</mark> <mark>de</mark> Leonor"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "La",
+            "boda",
+            "de"
+           ]
+          ],
+          "snippets": [
+           "<mark>La</mark> <mark>boda</mark> <mark>de</mark> Leonor"
+          ]
+         }
+        ],
+        "text_match": 2314894167727145002,
+        "text_match_info": {
+         "best_field_score": "4419510992896",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 4,
+         "score": "2314894167727145002",
+         "tokens_matched": 4,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "La boda de Superman"
+         ],
+         "author_names": [
+          "Dan Jurgens"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 286658,
+            "image": {},
+            "name": "Dan Jurgens",
+            "slug": "dan-jurgens"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gold",
+         "featured_series": {
+          "collection": false,
+          "details": "63",
+          "featured": false,
+          "id": 333836,
+          "position": 63.0,
+          "series": {
+           "books_count": 48,
+           "id": 31616,
+           "name": "Superman: The Man of Steel (1991-2003)",
+           "primary_books_count": 98,
+           "slug": "superman-the-man-of-steel-1991-2003"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 63.0,
+         "genres": [
+          "Fantasy",
+          "Adventure",
+          "Science Fiction",
+          "Comics",
+          "Juvenile Fiction"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1440935",
+         "image": {
+          "color": "#c6c864",
+          "color_name": "Gold",
+          "height": 500,
+          "id": 3229982,
+          "url": "https://assets.hardcover.app/edition/31480322/559b076d8903eda5dbe268e75788ee11c99e0dbc.jpeg",
+          "width": 334
+         },
+         "isbns": [
+          "8467464496",
+          "9788467464498"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "pages": 192,
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 1,
+         "release_date": "1996-01-01",
+         "release_year": 1996,
+         "reviews_count": 0,
+         "series_ids": [
+          60382,
+          31616,
+          47331
+         ],
+         "series_names": [
+          "Superman Post-Crisis",
+          "Superman: The Man of Steel (1991-2003)",
+          "Post-Crisis Superman (Collected Editions)"
+         ],
+         "slug": "la-boda-de-superman",
+         "tags": [],
+         "title": "La boda de Superman",
+         "users_count": 1,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "La",
+            "boda",
+            "de"
+           ],
+           "snippet": "<mark>La</mark> <mark>boda</mark> <mark>de</mark> Superman"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "La",
+           "boda",
+           "de"
+          ],
+          "snippet": "<mark>La</mark> <mark>boda</mark> <mark>de</mark> Superman"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "La",
+           "boda",
+           "de"
+          ],
+          "snippet": "<mark>La</mark> <mark>boda</mark> <mark>de</mark> Superman"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "La",
+            "boda",
+            "de"
+           ]
+          ],
+          "snippets": [
+           "<mark>La</mark> <mark>boda</mark> <mark>de</mark> Superman"
+          ]
+         }
+        ],
+        "text_match": 2314894167727145002,
+        "text_match_info": {
+         "best_field_score": "4419510992896",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 4,
+         "score": "2314894167727145002",
+         "tokens_matched": 4,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690497,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "La boda de la empleada doméstica Freida McFadden",
+       "per_page": 5,
+       "q": "La boda de la empleada doméstica Freida McFadden"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 184
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

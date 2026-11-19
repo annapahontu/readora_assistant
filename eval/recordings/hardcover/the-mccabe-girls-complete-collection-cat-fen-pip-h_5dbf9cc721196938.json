@@ -1,0 +1,205 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "The McCabe Girls Complete Collection: Cat, Fen, Pip, Home Truths Freya North",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 1,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "The Girl in the Glass"
+         ],
+         "author_names": [
+          "James Hayman"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 168236,
+            "image": {},
+            "name": "James Hayman",
+            "slug": "james-hayman"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "featured_series": {
+          "collection": false,
+          "details": "4",
+          "featured": true,
+          "id": 234440,
+          "position": 4.0,
+          "series": {
+           "books_count": 6,
+           "id": 88627,
+           "name": "McCabe & Savage Thriller",
+           "primary_books_count": 6,
+           "slug": "mccabe-savage-thriller"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 4.0,
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1232947",
+         "image": {
+          "color": "#69859e",
+          "color_name": "Purple",
+          "height": 148,
+          "id": 1768255,
+          "url": "https://assets.hardcover.app/external_data/60385962/2220c6d082df0a32978a7a369638c76ca0405451.jpeg",
+          "width": 98
+         },
+         "isbns": [],
+         "lists_count": 9,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 6,
+         "release_date": "2015-08-25",
+         "release_year": 2015,
+         "reviews_count": 0,
+         "series_ids": [
+          88627
+         ],
+         "series_names": [
+          "McCabe & Savage Thriller"
+         ],
+         "slug": "the-girl-in-the-glass-2015",
+         "tags": [],
+         "title": "The Girl in the Glass",
+         "users_count": 12,
+         "users_read_count": 8
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "The",
+            "Girl",
+            "the"
+           ],
+           "snippet": "<mark>The</mark> <mark>Girl</mark> in <mark>the</mark> Glass"
+          }
+         ],
+         "series_names": [
+          {
+           "matched_tokens": [
+            "McCabe"
+           ],
+           "snippet": "<mark>McCabe</mark> & Savage Thriller"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "The",
+           "Girl",
+           "the"
+          ],
+          "snippet": "<mark>The</mark> <mark>Girl</mark> in <mark>the</mark> Glass"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "The",
+           "Girl",
+           "the"
+          ],
+          "snippet": "<mark>The</mark> <mark>Girl</mark> in <mark>the</mark> Glass"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "The",
+            "Girl",
+            "the"
+           ]
+          ],
+          "snippets": [
+           "<mark>The</mark> <mark>Girl</mark> in <mark>the</mark> Glass"
+          ]
+         },
+         {
+          "field": "series_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "McCabe"
+           ]
+          ],
+          "snippets": [
+           "<mark>McCabe</mark> & Savage Thriller"
+          ]
+         }
+        ],
+        "text_match": 1733912155025047595,
+        "text_match_info": {
+         "best_field_score": "2211864313856",
+         "best_field_weight": 5,
+         "fields_matched": 3,
+         "num_tokens_dropped": 9,
+         "score": "1733912155025047595",
+         "tokens_matched": 3,
+         "typo_prefix_score": 2
+        }
+       }
+      ],
+      "out_of": 2690497,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "The McCabe Girls Complete Collection: Cat, Fen, Pip, Home Truths Freya North",
+       "per_page": 5,
+       "q": "The McCabe Girls Complete Collection: Cat, Fen, Pip, Home Truths Freya North"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 1060
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

@@ -1,3 +1,4 @@
+import copy
 import html
 import logging
 import re
@@ -28,12 +29,15 @@ def _params(extra: dict | None = None) -> dict:
 
 
 def _get(url: str, params: dict, retries: int = 2) -> dict:
-    for attempt in range(retries + 1):
+    """GET con hasta `retries` reintentos ante errores 5xx (esperando 1 s, 2 s...)."""
+    attempt = 0
+    while True:
         response = httpx.get(url, params=params, timeout=30)
         if response.status_code < 500 or attempt == retries:
             response.raise_for_status()
             return response.json()
         time.sleep(1 + attempt)
+        attempt += 1
 
 
 def _isbn(info: dict, kind: str) -> str | None:
@@ -94,13 +98,13 @@ def get_book_details(book_id: str) -> dict:
         cached = _details_cache.get(book_id)
     if cached is not None:
         logger.debug("Ficha de Google Books %s desde caché", book_id)
-        return dict(cached)
+        return copy.deepcopy(cached)
 
     logger.debug("Ficha de Google Books %s desde la API", book_id)
     details = _fetch_book_details(book_id)
     with _cache_lock:
         _details_cache[book_id] = details
-    return dict(details)
+    return copy.deepcopy(details)   # copia: quien la reciba puede modificarla sin tocar la caché
 
 
 def _fetch_book_details(book_id: str) -> dict:

@@ -1,0 +1,117 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/mHhxEQAAQBAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "mHhxEQAAQBAJ",
+   "etag": "FHdtGaBit4g",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/mHhxEQAAQBAJ",
+   "volumeInfo": {
+    "title": "La profesora",
+    "authors": [
+     "Freida McFadden"
+    ],
+    "publisher": "SUMA",
+    "publishedDate": "2025-09-17",
+    "description": "<p> <b>De la autora superventas de </b> <i> <b>La asistenta </b> </i> <b>llega una historia de retorcidos secretos y una venganza largamente esperada.</b> </p> <p> <b>Primera lección: No confíes en nadie.</b> </p> <p>Eve está contenta con su vida. Se levanta cada día, recibe un beso de su marido, Nate, y se va a dar clases de Matemáticas en un centro de secundaria. Todo va como debería. Solo que...</p> <p>El año pasado, el Instituto Caseham se vio sacudido por el escándalo de una relación entre un profesor y una estudiante, con la adolescente Addie en el centro de la polémica. Pero Eve sabe que hay mucho más detrás de esos horribles rumores.</p> <p>No se puede confiar en Addie. Miente. Hace daño a la gente. Arruina vidas. Al menos, eso es lo que todos dicen.</p> <p>Pero nadie conoce a la verdadera Addie. Nadie conoce los secretos que podrían destruirla.</p> <p>Y Addie hará lo que sea para mantenerlos a salvo.</p> <p> <b>**Número 1 de la lista de <i>The New York Times</i>**</b> </p> <p> <b>Sobre la novela han dicho:</b> <br> «Fantástico... Entusiasmará a sus lectores.» <br> <i>Publishers Weekly</i> </p> <p>« <i>La profesora</i> es un thriller psicológico con giros y sorpresas hábilmente ejecutados pensado para mantener a los lectores y a los personajes moviéndose desconcertados y tambaleantes de principio a fin. McFadden ha afinado su arte hasta casi la perfección, especialmente en lo que se refiere a las sorpresas de última hora que nadie ve venir. En ese aspecto, <i>La profesora</i> es la <i>crème de la crème</i> de los thrillers psicológicos: una obra maestra.» <br> <i>Mystery and Suspense Magazine</i> </p> <p>«McFadden va acumulando secretos y mentiras, desgranando lentamente la verdad hasta la explosiva conclusión, y luego, cuando el polvo se ha asentado, revela una bomba más que lo cambia todo.» <br> <i>Booklist</i> </p> <p>«Esta oscura y adictiva novela de McFadden tiene un giro inesperado y brillantemente ejecutado al final. Una lectura obligada para los amantes del thriller psicológico.» <br> <i>Library Journal</i> </p> <p>«Los secretos están por todas partes en esta chispeante novela que se mueve a la velocidad de un tren bala japonés, ofreciendo abundantes sorpresas por el camino.» <br> <i>First Clue</i> </p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "8491299718"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9788491299714"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": true
+    },
+    "pageCount": 360,
+    "printedPageCount": 381,
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Thrillers / Psychological"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": true,
+    "contentVersion": "1.4.4.0.preview.3",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/publisher/content?id=mHhxEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE7315LB7qBXSaKp-h8LdJevW3r7Og1skeNvslA4SdZutDpoJKvlJIg2w-QkV_dLenqfu33WnyOxvMoFsueBJH83Fav175IwcCrTeoj_grbak0bWEfKgTk6k4m15JrBlI7VG46VQO&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/publisher/content?id=mHhxEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE71kEdIu4NSwAPAkMc1FEMmmwf304xq2H-53S2ZQ0I8Siv9D8uCEWXJWq2oF2f3UlgF-vakNwiHbkb9j2IOHqY7qpHkPaC2LV1F_1ku8xdQKWK3D-gsGE6gIjUor50xuRE8ySSbz&source=gbs_api",
+     "small": "http://books.google.com/books/publisher/content?id=mHhxEQAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE73GB8oAR6Hpuv3V8wNKUoR2Vq-fxLFjlD8VX0zPqxWg_siCjhQ1KMyYRJP8Fi3KrdYNZ7aBXzaUpMFWk7RIZZdEGwfv7IFns9ZAnUmcIx-E9YpJdsHwgR7rSnDyREaxCTiKouMs&source=gbs_api",
+     "medium": "http://books.google.com/books/publisher/content?id=mHhxEQAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE71AU8ChfHPw2YyNZqZWVY_q6fYZ2Epu4-utBv4X91mLdWT4yplMKpgkMyR0XwHo1KehGT0vF4Vn5AYZovuAbXNcxjv180N0DGICGTmRC2KGX1SfLCYNljVPPuXkP8JSR2TjOS0L&source=gbs_api",
+     "large": "http://books.google.com/books/publisher/content?id=mHhxEQAAQBAJ&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE71oEZ03eKW3ALJubGIJc42WxhJ29cse9XCkqbJcFuTNjPIXvbuEztJ8X0Ka1oPQ2V4_4Bm_43bt9fIP3UMYyPFyZf-18XiXIZ9snYspBu_dW0kA8vY07gs7qlR903aNYqjkN10u&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/publisher/content?id=mHhxEQAAQBAJ&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE73rHw2T2DvDIUtqa8SWiD0_VMawtco6desnkl0Pbz9WmR3iSB3x4ADGeNNEVY_pTjQ7NAtCsPE6PP5KbZ3RUk1v7MqR06yl9MYvHc1akktQcTGu8T_Fe7GsVQ_D8wk6J5nMti8a&source=gbs_api"
+    },
+    "language": "es",
+    "previewLink": "http://books.google.es/books?id=mHhxEQAAQBAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=mHhxEQAAQBAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=mHhxEQAAQBAJ"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "8"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "FOR_SALE",
+    "isEbook": true,
+    "listPrice": {
+     "amount": 8.99,
+     "currencyCode": "EUR"
+    },
+    "retailPrice": {
+     "amount": 8.54,
+     "currencyCode": "EUR"
+    },
+    "buyLink": "https://play.google.com/store/books/details?id=mHhxEQAAQBAJ&rdid=book-mHhxEQAAQBAJ&rdot=1&source=gbs_api",
+    "offers": [
+     {
+      "finskyOfferType": 1,
+      "listPrice": {
+       "amountInMicros": 8990000,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amountInMicros": 8540000,
+       "currencyCode": "EUR"
+      },
+      "giftable": true
+     }
+    ]
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/La_profesora-sample-epub.acsm?id=mHhxEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/La_profesora-sample-pdf.acsm?id=mHhxEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=mHhxEQAAQBAJ&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

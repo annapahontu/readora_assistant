@@ -1,0 +1,89 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/tEsAMggMKoMC"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "tEsAMggMKoMC",
+   "etag": "8ukzkmdoAUQ",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/tEsAMggMKoMC",
+   "volumeInfo": {
+    "title": "キーボード配列QWERTYの謎",
+    "authors": [
+     "安岡孝一",
+     "安岡素子"
+    ],
+    "publisher": "NTT出版",
+    "publishedDate": "2008-03",
+    "description": "タイプライターの父、クリストファー・レイサム・ショールズによる発明から、私たちが毎日触れるコンピュータのキーボードに至るまで、図版124点余、開発時のエピソード満載で、キー配列140年の謎を解明する。",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "4757141769"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9784757141766"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": true
+    },
+    "pageCount": 211,
+    "printedPageCount": 234,
+    "dimensions": {
+     "height": "21.00 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Reference / General"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "0.7.10.0.preview.1",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=tEsAMggMKoMC&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE71wAviMmoXfrYxGHhBRgYQ0M6YHY8xyjySvh_M6D6jjThjOm29CdIhXPn3TgtBWcXQeDMwLBoBNcAn0RU77vbhq3IBL-j8SWvaV1vHRviijU72a_IwA05FtO0OSdQ59CRHwjIhF&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=tEsAMggMKoMC&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE72E_ZUSEdjBpr5Uvz4rMOWDBeK5Ybo8RnnI2sl2K2TkqxhBeI6_fmyfCoE5HgYZyaia6IOF_nBnVP4Pn4Qh3iaOX_VJT9rMbAUkKMFOBeYbbstflwhEw-Oe1l_ljEBuA8rVyNzU&source=gbs_api",
+     "small": "http://books.google.com/books/content?id=tEsAMggMKoMC&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE71KJOnVOoW1HnbFZ34uX2T4zktSUrWwEdg6NUndsKGl8ujbwfhLpmSnwYlsdt8n4yeLji_2kuhADb50CbwtrWtWjLihV8Osg1rM1-oDdpr1gYguzgKPJOYbfx7zhTeZBcOiPjoY&source=gbs_api",
+     "medium": "http://books.google.com/books/content?id=tEsAMggMKoMC&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE71wPT5yjziOWsn2qc_dQW0jMmk5lM4wST47LIKEcwcnjQgYxKYHofcR1Lkvsnt5HB5bDhFd2VPcosvRtkcPSFR8edSwckLpiUc-U82-kwJAM4q7MjEAjs-j2EeUTOqrN-aEWXgR&source=gbs_api",
+     "large": "http://books.google.com/books/content?id=tEsAMggMKoMC&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE73IqbwAfMJ6Kff-rKQJ27ugEwHjNh6DHGmKECwuYTBhelIEXDcyDh8c5KGdNKnYAXTgIMn2slzzx0z3urf3gyWX7qVbo1oja9KKJ3w1rCsrf8jdYGFxtPq1aFGqvhRyDbA0i-CS&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/content?id=tEsAMggMKoMC&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE728vWly9orFNZhbi2W97fYwjSlgFPEkSAL4Fw0ZkAyYMpdqFzduX6aE4aixDURqO8q9L-HMjwxVmRuwx2t19X8JKYH7F8Mh0CuMy_X3nnEzHiQypnqSZyIRPN8ABjCax7DX0-Bv&source=gbs_api"
+    },
+    "language": "ja",
+    "previewLink": "http://books.google.es/books?id=tEsAMggMKoMC&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=tEsAMggMKoMC&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=tEsAMggMKoMC"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E9%85%8D%E5%88%97QWERTY%E3%81%AE%E8%AC%8E-sample-pdf.acsm?id=tEsAMggMKoMC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=tEsAMggMKoMC&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

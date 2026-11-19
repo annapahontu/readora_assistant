@@ -1,0 +1,93 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/-c0zEQAAQBAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "-c0zEQAAQBAJ",
+   "etag": "rMTTGq+JHWk",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/-c0zEQAAQBAJ",
+   "volumeInfo": {
+    "title": "The Love Hypothesis",
+    "subtitle": "Collector's Edition",
+    "authors": [
+     "Ali Hazelwood"
+    ],
+    "publisher": "Penguin Group",
+    "publishedDate": "2025-06-10",
+    "description": "<b>A stunning hardcover collector’s edition of Ali Hazelwood’s instant <i>New York Times</i> bestseller and TikTok sensation featuring:<br><br>• A shimmering, revamped cover<br>• Endpapers with all new art from Lilith Saur featuring Olive and Adam<br>• STEM stenciled spredges<br>• A sunny, foil stamped case<br>• Fun additional chapter heading doodles throughout, and...<br>• A brand new bonus chapter featuring THAT KISS from Adam’s point of view<br><br>When a fake relationship between scientists meets the irresistible force of attraction, it throws one woman's carefully calculated theories on love into chaos.</b><br><br>As a third-year Ph.D. candidate, Olive Smith doesn't believe in lasting romantic relationships—but her best friend does, and that's what got her into this situation. Convincing Anh that Olive is dating and well on her way to a happily ever after was always going to take more than hand-wavy Jedi mind tricks: Scientists require proof. So, like any self-respecting biologist, Olive panics and kisses the first man she sees.<br><br>That man is none other than Adam Carlsen, a young hotshot professor—and well-known ass. Which is why Olive is positively floored when Stanford's reigning lab tyrant agrees to keep her charade a secret and be her fake boyfriend. But when a big science conference goes haywire, putting Olive's career on the Bunsen burner, Adam surprises her again with his unyielding support and even more unyielding...six-pack abs.<br><br>Suddenly their little experiment feels dangerously close to combustion. And Olive discovers that the only thing more complicated than a hypothesis on love is putting her own heart under the microscope.",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "0593953819"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9780593953815"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": true
+    },
+    "pageCount": 416,
+    "printedPageCount": 417,
+    "dimensions": {
+     "height": "22.00 cm",
+     "width": "14.80 cm",
+     "thickness": "2.90 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Romance / Romantic Comedy",
+     "Fiction / Romance / Workplace",
+     "Fiction / Romance / Contemporary"
+    ],
+    "maturityRating": "MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "1.1.1.0.preview.1",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/publisher/content?id=-c0zEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE70kFaph_SsHVXKzzLIDuWo-b7PYhY1XdOVHl_tUfJiu32MFWx4OT7CTSBmGqTAM4kRC9dq93YQoBLygpbAso4l6AZbJBqUI1RdJGuiX7FkzJnbmNERBymBYY6V18MPj2lkP26ml&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/publisher/content?id=-c0zEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE73arA1bv69RlTpoeFtpnO9ZCLTuiS_JyqWegVrXwWvFgp3vAuv2MLAKSKc9-eHMWpkoPpK8GiW4H24TnhpaP2qktU2eJV4YstSZzJgWh7YEjcnwzl_2jTKSemMLwpabf7DTlIHj&source=gbs_api",
+     "small": "http://books.google.com/books/publisher/content?id=-c0zEQAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE71nyhwppPj9_NdJBqaNlvzxZK2kdWyMqonlz9G7SYJdLgN1noE5M4dxAvsQZ3-59w38_Cxo_Rl-d_lQhSWBGW3H2LZQxzXA-jj9itCe5CHGvS3iRH_CqcK0nvk-TAhl_QA0NQ-u&source=gbs_api",
+     "medium": "http://books.google.com/books/publisher/content?id=-c0zEQAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE73QKOjLt6vivaa3RbbnavFqc-Z7E1N5PbEZio7EW48PNc22Ga58AeiwK6ZtYJKi9y-bKNl3_b8PE3tUxfBWeAp8RVy9lNXZI8UZsiKknw99TpUl03mT5JeNgslxMrOq0_89simG&source=gbs_api",
+     "large": "http://books.google.com/books/publisher/content?id=-c0zEQAAQBAJ&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE72K31XJZoHjox_y-D6BQI98Nmwrq63F_a9YzYhJ_CBkZlBwNVTdjjRD8bwQjrLH3oCK_kKhuBRGuHVSjWE2D0RBsOPYUkatYzz_PIuNhUrrhj4EkwWfZmNFVXz3DAn9OheWZG7R&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/publisher/content?id=-c0zEQAAQBAJ&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE73mRWLYB7DBARuJTIL0pOsLisOoM1AuzRe_8mTJz-N4HYNVNpaOdRkYnni-CW7pdV6d1Bj8ZxB339ru1V329ZAz3AFx7y-6ksZltOkrxGK-3tbNUhCWBj2KQqXAw1UFIO8xyxuV&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=-c0zEQAAQBAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=-c0zEQAAQBAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=-c0zEQAAQBAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/The_Love_Hypothesis-sample-pdf.acsm?id=-c0zEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=-c0zEQAAQBAJ&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

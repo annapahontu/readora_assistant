@@ -1,0 +1,256 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": "isbns",
+    "perPage": 5,
+    "query": "9781464261176",
+    "sort": null,
+    "typos": "0",
+    "weights": "1"
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 1,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 228,
+         "alternative_titles": [
+          "The Eating Woods, Tome 1 : Anathema",
+          "Anathema",
+          "Anatema",
+          "Anatema / Anathema"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "spider",
+          "Animal-Consumption",
+          "Crimes-Flaying",
+          "Phobias-Spiders",
+          "Crimes-Choking",
+          "Crimes-Torture",
+          "Animal-Death",
+          "Abuse-Child",
+          "sexual trauma",
+          "Rape"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "\"There are whispers about what lurks in Witch Knell—the forest where sinners go to die. The villagers call it The Eating Woods because what's taken is never given back. Only those who've lost their senses would dare to go near it.\n\nOr the banished.\n\nMaevyth Bronwick knows better than to breach the misty labyrinth of trees, but a tragic turn of events compels her beyond the archway of bones to a boundary no mortal has crossed before. One that cloaks a dark and fantastical world that's as dangerous as it is alluring.\n\nIt's there that he dwells, the cursed lord of Eidolon. The one tasked to keep her hidden from the magehood that seeks to crucify her in the name of an arcane prophecy. Zevander Rydainn, known to his prey as The Scorpion, is the coldest, most calculated assassin in all of Aethyria, and he'd sooner toss his feisty ward to a pack of vicious fyredrakes than keep her safe.\n\nIf only he could.\n\nMaevyth's blood is the key to breaking his despised curse and vanquishing the slumbering evil in Witch Knell. Unfortunately for Lord Rydainn, fate has other plans for the irresistible little enchantress. And his growing obsession with her threatens to destroy everything.\n\nIncluding himself.\"-- Provided by Amazon",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 919105,
+          "position": 1.0,
+          "series": {
+           "books_count": 3,
+           "id": 205672,
+           "name": "The Eating Woods",
+           "primary_books_count": 3,
+           "slug": "the-eating-woods"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Fantasy",
+          "Romance"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "1348343",
+         "image": {
+          "color": "#696f71",
+          "color_name": "Purple",
+          "height": 1500,
+          "id": 3740596,
+          "url": "https://assets.hardcover.app/editions/31373319/413384724645225.jpg",
+          "width": 985
+         },
+         "isbns": [
+          "201729375X",
+          "9782017293750",
+          "1464261172",
+          "9781464261176",
+          "9798890985729",
+          "9798338704387",
+          "8401038286",
+          "9788401038280",
+          "1464261164",
+          "9781464261169"
+         ],
+         "lists_count": 141,
+         "moods": [
+          "dark",
+          "mysterious",
+          "Adventurous",
+          "tense",
+          "emotional",
+          "hopeful",
+          "funny"
+         ],
+         "pages": 599,
+         "prompts_count": 1,
+         "rating": 4.025925925925926,
+         "ratings_count": 135,
+         "release_date": "2024-09-08",
+         "release_year": 2024,
+         "reviews_count": 27,
+         "series_ids": [
+          205672
+         ],
+         "series_names": [
+          "The Eating Woods"
+         ],
+         "slug": "anathema-2024",
+         "tags": [
+          "Strong Character Development",
+          "Not Diverse Characters",
+          "A mix driven",
+          "Loveable Characters",
+          "Unloveable Characters",
+          "Plot driven",
+          "Diverse Characters",
+          "Phobias-Spiders",
+          "Crimes-Torture",
+          "Crimes-Flaying"
+         ],
+         "title": "Anathema",
+         "users_count": 628,
+         "users_read_count": 190
+        },
+        "highlight": {
+         "isbns": [
+          {
+           "matched_tokens": [],
+           "snippet": "201729375X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9782017293750"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1464261172"
+          },
+          {
+           "matched_tokens": [
+            "9781464261176"
+           ],
+           "snippet": "<mark>9781464261176</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9798890985729"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9798338704387"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8401038286"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788401038280"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1464261164"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781464261169"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "isbns",
+          "indices": [
+           3
+          ],
+          "matched_tokens": [
+           [
+            "9781464261176"
+           ]
+          ],
+          "snippets": [
+           "<mark>9781464261176</mark>"
+          ]
+         }
+        ],
+        "text_match": 578730123365711881,
+        "text_match_info": {
+         "best_field_score": "1108091339008",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "578730123365711881",
+         "tokens_matched": 1,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690498,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "9781464261176",
+       "per_page": 5,
+       "q": "9781464261176"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 1
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

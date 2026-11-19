@@ -1,0 +1,88 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/UnL-EQAAQBAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "UnL-EQAAQBAJ",
+   "etag": "KdYILc3Hi5Q",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/UnL-EQAAQBAJ",
+   "volumeInfo": {
+    "title": "The Love Hypothesis (Prime Tie-In)",
+    "authors": [
+     "Ali Hazelwood"
+    ],
+    "publisher": "Penguin Group",
+    "publishedDate": "2026-09-08",
+    "description": "<b>Ali Hazelwood’s swoony instant <i>New York Times </i>bestselling novel—now in a beautiful movie tie-in edition featuring:<br></b><br>• An all-new foreword from Lili Reinhart<br>• A cover with exclusive movie art<br>• Adorable art printed inside the front and back covers<br>• Both bonus chapters from Adam’s perspective<br><br><b><i>A fake relationship between scientists meets the irresistible force of attraction.</i></b><i><br></i><br>As a third-year Ph.D. candidate, Olive Smith doesn't believe in lasting romantic relationships—but her best friend does, and that's what got her into this situation. Convincing Anh that Olive is dating and well on her way to a happily ever after was always going to take more than hand-wavy Jedi mind tricks: Scientists require proof. So, like any self-respecting biologist, Olive panics and kisses the first man she sees.<br><br>That man is none other than Adam Carlsen, a young hotshot professor—and well-known ass. Which is why Olive is positively floored when Stanford's reigning lab tyrant agrees to keep her charade a secret and be her fake boyfriend. But when a big science conference goes haywire, putting Olive's career on the Bunsen burner, Adam surprises her again with his unyielding support and even more unyielding...six-pack abs.<br><br>Suddenly their little experiment feels dangerously close to combustion. And Olive discovers that the only thing more complicated than a hypothesis on love is putting her own heart under the microscope.",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_13",
+      "identifier": "9798217195633"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": true
+    },
+    "pageCount": 416,
+    "printedPageCount": 417,
+    "dimensions": {
+     "height": "21.00 cm",
+     "width": "14.00 cm",
+     "thickness": "2.10 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Romance / Romantic Comedy",
+     "Fiction / Romance / Workplace",
+     "Fiction / Romance / Contemporary"
+    ],
+    "maturityRating": "MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "1.1.1.0.preview.1",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/publisher/content?id=UnL-EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE71MVB-pp7zJxotrHH_6pQ6uVnoASlcYcFq2D7d95VkWEBecp_5PXv0QrMogxQ4b3qvlf-B8OjM_yej1jKStjhUkf_dWt9y7cCvqspsrQ2GPU-usn3kqNdBgdpVlgryvkwhN25WT&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/publisher/content?id=UnL-EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE70BFTTmAhuqo_Pv6Laat0Miis31iCT1SC8D2dV7pnPqJVB6mqGoJi5iNyAY5iKkZiA-2IHw4rgIHY30YzQs6YE1WrrnPikuNNU-3HmkkxPYxHiRWQ0Kh1xGkOnns2kt6OLTadB3&source=gbs_api",
+     "small": "http://books.google.com/books/publisher/content?id=UnL-EQAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE70ALIEQ6kACcNwHkHrF1dIf2t-g-3Tlj8GL8jGffq7YXUEEQQfKJCwS41EkVvIPQd-ask61PS_Oo5ArryXCvdXG7gLTj6ujnIKt7Y7w6h6nhYWkW8maRdDxfbgSBvrunNunHUvb&source=gbs_api",
+     "medium": "http://books.google.com/books/publisher/content?id=UnL-EQAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE73JZaG5EkSWjfFCLkA8GgT15Lb5Ol8ov6hhTlsoYzcqTL5ajdslLyfqlYBTtfLesITWXGmTKcV_xylnjkE9MfVTIPKoylAEMMAh7qGDnmHOL3JPC7okoXKgqd5Ek6soSQAdT-mK&source=gbs_api",
+     "large": "http://books.google.com/books/publisher/content?id=UnL-EQAAQBAJ&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE72b2GgwTb8YQ5XUXysfi5gI7Cd2SOdwN1hZCye4IyfuRAYK6f_TzP30GOxclQw8eRaxNmAszmHSPiDKRWFIyG83WS0yuVpEvDTPm60lbgjOb__TNW8hsFHtFvAVtYWH5KwcVwrD&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/publisher/content?id=UnL-EQAAQBAJ&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE72hT-aIRcdiIGMgiV-hz96dqETmtdQyNBK5-YFq3oFTRYsPQW9YUyDLiPh8oJAa7AmWv7evKlXHH6yKB3CmBMHUnbX3V9Lv38Q_xGCwRJzO6eab6NFVNeZtVzcWS3AvKSHVjyw-&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=UnL-EQAAQBAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=UnL-EQAAQBAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=UnL-EQAAQBAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/The_Love_Hypothesis_Prime_Tie_In-sample-pdf.acsm?id=UnL-EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=UnL-EQAAQBAJ&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

@@ -1,0 +1,772 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "intitle:Cat"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 200,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "89PZAAAAMAAJ",
+     "etag": "tzZmCPdT/Bw",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/89PZAAAAMAAJ",
+     "volumeInfo": {
+      "title": "Cat on a Hot Tin Roof",
+      "authors": [
+       "Tennessee Williams"
+      ],
+      "publisher": "Signet",
+      "publishedDate": "1955",
+      "description": "For use in schools and libraries only. Maggie the Cat fights for the lives of her damaged and drinking husband Brick, herself, and their unborn children in the revised version of the dramatization of Big Daddy's birthday and deathday party and family gathering.",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "PSU:000029589722"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 172,
+      "printType": "BOOK",
+      "categories": [
+       "Drama"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "1.5.4.0.preview.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=89PZAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=89PZAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=89PZAAAAMAAJ&dq=intitle:Cat&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=89PZAAAAMAAJ&dq=intitle:Cat&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Cat_on_a_Hot_Tin_Roof.html?hl=&id=89PZAAAAMAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=89PZAAAAMAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "For use in schools and libraries only."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "AjXwDwAAQBAJ",
+     "etag": "IsosWGOkTdk",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/AjXwDwAAQBAJ",
+     "volumeInfo": {
+      "title": "The Mystery of the Pantomime Cat",
+      "subtitle": "Book 7",
+      "authors": [
+       "Enid Blyton"
+      ],
+      "publisher": "Hachette UK",
+      "publishedDate": "2021-03-11",
+      "description": "A brilliant mystery series from bestselling author Enid Blyton, perfect for fans of The Secret Seven. Mr Goon is on holiday and there's a new policeman in town. While the Find-Outers are up to their usual games, he stumbles upon a puzzling mystery: the theatre safe has been robbed! The top suspect is Boysie, the pantomime cat, but Fatty, Larry, Daisy, Pip and Bets aren't convinced. Who could the real thief be? First published in 1949, this edition contains the original text and is unillustrated.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9781444960488"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "1444960482"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 174,
+      "printType": "BOOK",
+      "categories": [
+       "Juvenile Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.2.2.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=AjXwDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=AjXwDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=AjXwDwAAQBAJ&printsec=frontcover&dq=intitle:Cat&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=AjXwDwAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=AjXwDwAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 2.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 2.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=AjXwDwAAQBAJ&rdid=book-AjXwDwAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 2990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 2990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/The_Mystery_of_the_Pantomime_Cat-sample-epub.acsm?id=AjXwDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=AjXwDwAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "The top suspect is Boysie, the pantomime cat, but Fatty, Larry, Daisy, Pip and Bets aren&#39;t convinced. Who could the real thief be? First published in 1949, this edition contains the original text and is unillustrated."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "4PD1xwEACAAJ",
+     "etag": "saAaFFmR3A8",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/4PD1xwEACAAJ",
+     "volumeInfo": {
+      "title": "OLD POSSUM'S BOOK OF PRACTICAL CAT",
+      "authors": [
+       "T. S. Eliot"
+      ],
+      "publishedDate": "1965",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "OCLC:1106841803"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 56,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=4PD1xwEACAAJ&dq=intitle:Cat&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=4PD1xwEACAAJ&dq=intitle:Cat&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/OLD_POSSUM_S_BOOK_OF_PRACTICAL_CAT.html?hl=&id=4PD1xwEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=4PD1xwEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "ZGThAAAAMAAJ",
+     "etag": "FjAVkUGEKQ8",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/ZGThAAAAMAAJ",
+     "volumeInfo": {
+      "title": "The Owl and the Pussy-cat",
+      "authors": [
+       "Edward Lear"
+      ],
+      "publishedDate": "1961",
+      "description": "After a courtship voyage of a year and a day, Owl and Pussy finally buy a ring from Piggy and are blissfully married.",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "UOM:39015014545258"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 32,
+      "printType": "BOOK",
+      "categories": [
+       "Animals"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.8.2.0.preview.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=ZGThAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=ZGThAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=ZGThAAAAMAAJ&dq=intitle:Cat&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=ZGThAAAAMAAJ&dq=intitle:Cat&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Owl_and_the_Pussy_cat.html?hl=&id=ZGThAAAAMAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=ZGThAAAAMAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "After a courtship voyage of a year and a day, Owl and Pussy finally buy a ring from Piggy and are blissfully married."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "RWrmXwAACAAJ",
+     "etag": "hoOjvZRsM8M",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/RWrmXwAACAAJ",
+     "volumeInfo": {
+      "title": "Textbook of veterinary internal medicine",
+      "subtitle": "diseases of the dog and cat",
+      "authors": [
+       "Stephen J. Ettinger",
+       "Edward C. Feldman"
+      ],
+      "publishedDate": "2004",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "0721601170"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9780721601175"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 1991,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=RWrmXwAACAAJ&dq=intitle:Cat&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=RWrmXwAACAAJ&dq=intitle:Cat&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Textbook_of_veterinary_internal_medicine.html?hl=&id=RWrmXwAACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=RWrmXwAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "This edition includes a companion CD-ROM with references and web links."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "DJipDwAAQBAJ",
+     "etag": "Sbu8cdNfEko",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/DJipDwAAQBAJ",
+     "volumeInfo": {
+      "title": "String Figures and How to Make Them",
+      "subtitle": "A Study of Cat's Cradle in Many Lands",
+      "authors": [
+       "Caroline F. Jayne"
+      ],
+      "publisher": "Ravenio Books",
+      "description": "This book may be regarded as an introduction to the study of String Figures—games which are widespread among primitive peoples, and played by weaving on the hands a single loop of string in order to produce intricate patterns supposed to represent certain familiar objects. I have gathered together the facts already known concerning these games, and, adding my own studies and the unpublished records of other observers, I have here described and illustrated the methods whereby about one hundred string figures are made. My purpose has been twofold: to interest other students in the subject, in order that additional figures and their methods may be collected among various tribes and races; and to reach a still larger public, that more people may share in the fascinations of the games themselves. The games are certainly fascinating, appealing as they do to young and to old, and to those debarred from all pastimes demanding physical exertion. Moreover, they are not unduly difficult; and, capable as they are of infinite variations, their charm ought to be inexhaustible.",
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 651,
+      "printType": "BOOK",
+      "categories": [
+       "Games & Activities"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "1.2.2.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=DJipDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=DJipDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=DJipDwAAQBAJ&printsec=frontcover&dq=intitle:Cat&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=DJipDwAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=DJipDwAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 13.51,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 13.51,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=DJipDwAAQBAJ&rdid=book-DJipDwAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 13510000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 13510000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/String_Figures_and_How_to_Make_Them-sample-epub.acsm?id=DJipDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/String_Figures_and_How_to_Make_Them-sample-pdf.acsm?id=DJipDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=DJipDwAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "This book may be regarded as an introduction to the study of String Figures—games which are widespread among primitive peoples, and played by weaving on the hands a single loop of string in order to produce intricate patterns supposed to ..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "GtFcAAAAMAAJ",
+     "etag": "ROUEmSBl9+E",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/GtFcAAAAMAAJ",
+     "volumeInfo": {
+      "title": "The Cat",
+      "authors": [
+       "Georges Simenon"
+      ],
+      "publisher": "New York : Harcourt, Brace & World",
+      "publishedDate": "1967",
+      "description": "Psychological novel of a husband and wife, both past 70, whose affection has turned to hate.",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "UOM:39015048787041"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 200,
+      "printType": "BOOK",
+      "categories": [
+       "Belgian fiction (French)"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.5.1.0.preview.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=GtFcAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=GtFcAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=GtFcAAAAMAAJ&dq=intitle:Cat&hl=&as_pt=BOOKS&cd=7&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=GtFcAAAAMAAJ&dq=intitle:Cat&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Cat.html?hl=&id=GtFcAAAAMAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=GtFcAAAAMAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Psychological novel of a husband and wife, both past 70, whose affection has turned to hate."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "KOZsEAAAQBAJ",
+     "etag": "jckeQyIdd0s",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/KOZsEAAAQBAJ",
+     "volumeInfo": {
+      "title": "Humor amb bigoti.cat",
+      "authors": [
+       "Albert Roig"
+      ],
+      "publisher": "fanbooks",
+      "publishedDate": "2022-05-25",
+      "description": "Humor i sarcasme en català. I amb bigoti. El llibre del tiktoker del moment. Tot el que ha de saber un bon català per anar per la vida moderna. Un llibre amb un sentit de l'humor delirant i ple de curiositats. Humor i sarcasme en català. I amb bigoti. El llibre del tiktoker del moment.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788419150103"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "841915010X"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 163,
+      "printType": "BOOK",
+      "categories": [
+       "Humor"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "1.8.7.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=KOZsEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=KOZsEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "ca",
+      "previewLink": "http://books.google.es/books?id=KOZsEAAAQBAJ&printsec=frontcover&dq=intitle:Cat&hl=&as_pt=BOOKS&cd=8&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=KOZsEAAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=KOZsEAAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 8.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 8.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=KOZsEAAAQBAJ&rdid=book-KOZsEAAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 8990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 8990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Humor_amb_bigoti_cat-sample-epub.acsm?id=KOZsEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Humor_amb_bigoti_cat-sample-pdf.acsm?id=KOZsEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=KOZsEAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Humor i sarcasme en català."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "dvcjzQEACAAJ",
+     "etag": "E0EWYdxG+BY",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/dvcjzQEACAAJ",
+     "volumeInfo": {
+      "title": "The Cat in the Hat",
+      "authors": [
+       "Dr. Seuss"
+      ],
+      "publishedDate": "2003",
+      "description": "When the Cat in the Hat steps in on the mat, Sally and her brother are in for a roller-coaster ride of havoc and mayhem.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "0007775539"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9780007775538"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 61,
+      "printType": "BOOK",
+      "categories": [
+       "Amusements"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=dvcjzQEACAAJ&dq=intitle:Cat&hl=&as_pt=BOOKS&cd=9&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=dvcjzQEACAAJ&dq=intitle:Cat&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Cat_in_the_Hat.html?hl=&id=dvcjzQEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=dvcjzQEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "When the Cat in the Hat steps in on the mat, Sally and her brother are in for a roller-coaster ride of havoc and mayhem."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "tx3PyQEACAAJ",
+     "etag": "P86JjYilFag",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/tx3PyQEACAAJ",
+     "volumeInfo": {
+      "title": "Cat Lover",
+      "subtitle": "Cat Journal Notebook, Cat Journal Hardcover, Cat Notebooks and Journals, Cat Journal Blank, Cat Journal for Kids, Cat Journal Book, Cat Dotted Journal, i Love Cats Journal, Mini Cat Journal, Cat Journal Planner, Cat Theme Journal",
+      "authors": [
+       "Cat Lovers Journal"
+      ],
+      "publishedDate": "2019-09-18",
+      "description": "Journal Details: Book Size 6'x9' 100 Pages 50 Sheets Blanked Lined College Ruled Journal Notebook This extra special Cat Lovers Appreciation Notebook or Journal is the perfect way to express your gratitude to the best Cat Lovers ever! Filled with 50 double sided sheets (100 writing pages!) of lined paper, this Motivational and Inspirational Notebook with quote makes a Memorable and useful gift for Cat Lovers. With the Heartwarming quote on the full-color matte SOFT Cover, This Notebook will help remind a Cat Lover that their work is truly appreciated. With custom sized pages(6'x9') this notebook with chalk style lettering is the perfect size to tuck into a purse, keep on a desk or as a cherished bedside companion. Give a gift to Cat Lovers they'll remember you! Cute NoteBooks for Cat Lover are also Perfect for: Cat Lovers Appreciation Gifts Cat Lovers christmas Gifts Cat Lovers Thank You Gifts Cat Mom Gift Cat Dad Gift",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "1694042219"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9781694042217"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 102,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=tx3PyQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=tx3PyQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=tx3PyQEACAAJ&dq=intitle:Cat&hl=&as_pt=BOOKS&cd=10&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=tx3PyQEACAAJ&dq=intitle:Cat&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Cat_Lover.html?hl=&id=tx3PyQEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=tx3PyQEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Give a gift to Cat Lovers they&#39;ll remember you! Cute NoteBooks for Cat Lover are also Perfect for: Cat Lovers Appreciation Gifts Cat Lovers christmas Gifts Cat Lovers Thank You Gifts Cat Mom Gift Cat Dad Gift"
+     }
+    }
+   ]
+  }
+ }
+}

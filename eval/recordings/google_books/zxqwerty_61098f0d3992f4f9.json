@@ -1,0 +1,719 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "Zxqwerty"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 660,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "wcQKngEACAAJ",
+     "etag": "uMgph//hUOg",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/wcQKngEACAAJ",
+     "volumeInfo": {
+      "title": "The Extraordinary Mr. Qwerty",
+      "authors": [
+       "Karla Strambini"
+      ],
+      "publisher": "Candlewick Press (MA)",
+      "publishedDate": "2014",
+      "description": "Mr. Qwerty worries that his ideas might seem strange, so he keeps them under his hat. But extraordinary ideas refuse to stay hidden for long. Norman Qwerty is a man of many ideas, and none of them are the least bit ordinary. He’s quite certain that no one else thinks the way he does, and this makes him keep to himself. But when his ideas get too big to hold in, he builds the most extraordinary thing! Soon the beloved Mr. Qwerty is never alone (unless he wants to be), and the world will never be the same. In a simple story whose intricate, quirky illustrations are teeming with fanciful inventions, Karla Strambini encourages creative kids to let their ideas out from under their hats and show the world what amazing things they have to share.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "0763673242"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9780763673246"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Children's stories"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=wcQKngEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=wcQKngEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=wcQKngEACAAJ&dq=Zxqwerty&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=wcQKngEACAAJ&dq=Zxqwerty&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Extraordinary_Mr_Qwerty.html?hl=&id=wcQKngEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=wcQKngEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "In a simple story whose intricate, quirky illustrations are teeming with fanciful inventions, Karla Strambini encourages creative kids to let their ideas out from under their hats and show the world what amazing things they have to share."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "tEsAMggMKoMC",
+     "etag": "QBmJtfbvOfU",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/tEsAMggMKoMC",
+     "volumeInfo": {
+      "title": "キーボード配列QWERTYの謎",
+      "authors": [
+       "安岡孝一",
+       "安岡素子"
+      ],
+      "publisher": "NTT出版",
+      "publishedDate": "2008-03",
+      "description": "タイプライターの父、クリストファー・レイサム・ショールズによる発明から、私たちが毎日触れるコンピュータのキーボードに至るまで、図版124点余、開発時のエピソード満載で、キー配列140年の謎を解明する。",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "4757141769"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9784757141766"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 234,
+      "printType": "BOOK",
+      "categories": [
+       "Reference"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.7.10.0.preview.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=tEsAMggMKoMC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=tEsAMggMKoMC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "ja",
+      "previewLink": "http://books.google.es/books?id=tEsAMggMKoMC&pg=PA171&dq=Zxqwerty&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=tEsAMggMKoMC&dq=Zxqwerty&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E9%85%8D%E5%88%97QWERTY%E3%81%AE%E8%AC%8E.html?hl=&id=tEsAMggMKoMC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E9%85%8D%E5%88%97QWERTY%E3%81%AE%E8%AC%8E-sample-pdf.acsm?id=tEsAMggMKoMC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=tEsAMggMKoMC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "... <b>QWERTY</b> 配列が市場を独占している理由を、説明しようとした。<b>QWERTY</b> 配列を使う人が増えると、メーカーも <b>QWERTY</b> 配列を多く生産するようになる。メーカーが <b>QWERTY</b> 配列を多く生産すると、またさらに <b>QWERTY</b> 配列を使う人が増える。そうやって、いくつも&nbsp;..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "g3NLEQAAQBAJ",
+     "etag": "66sbr7BjeZg",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/g3NLEQAAQBAJ",
+     "volumeInfo": {
+      "title": "QWERTY vs Dvorak",
+      "authors": [
+       "Lucas Lee",
+       "AI"
+      ],
+      "publisher": "Publifye AS",
+      "publishedDate": "2025-02-25",
+      "description": "QWERTY vs Dvorak explores the curious case of the QWERTY keyboard, a layout designed to prevent typewriter jams that has stubbornly persisted despite the emergence of more efficient alternatives like the Dvorak Simplified Keyboard. This book examines why QWERTY remains the standard, even though studies suggest Dvorak allows for faster typing speeds and reduced error rates. It delves into the history and technical aspects of both layouts, considering factors like ergonomics and human-computer interaction. The central argument highlights path dependency, illustrating how an initial advantage can lock in a technology, regardless of later innovations. Network effects and switching costs play significant roles in QWERTY's continued dominance. The book unfolds by first exploring the history of typewriters and the QWERTY layout, then compares QWERTY and Dvorak in detail, considering ergonomic factors and relevant research. Finally, it analyzes the broader implications of path dependency for technology standards and innovation. This approach offers a unique perspective on the barriers to adopting potentially superior technologies.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788235217462"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8235217465"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 166,
+      "printType": "BOOK",
+      "categories": [
+       "Technology & Engineering"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=g3NLEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=g3NLEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=g3NLEQAAQBAJ&pg=PT36&dq=Zxqwerty&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=g3NLEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=g3NLEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 3.48,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 3.48,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=g3NLEQAAQBAJ&rdid=book-g3NLEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 3480000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 3480000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/QWERTY_vs_Dvorak-sample-epub.acsm?id=g3NLEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/QWERTY_vs_Dvorak-sample-pdf.acsm?id=g3NLEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=g3NLEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "... <b>QWERTY</b>. The more people who learn and use the <b>QWERTY</b> layout, the more valuable it becomes to everyone else. Consider these aspects of the <b>QWERTY</b> network: Existing Skills: Millions of people already know how to type on a <b>QWERTY</b> keyboard&nbsp;..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "9i62cKFkN-UC",
+     "etag": "DIVyjSWFPtk",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/9i62cKFkN-UC",
+     "volumeInfo": {
+      "title": "Warum arbeiten wir immer noch am Fließband? Zum QWERTY-Effekt in Produktionssystemen",
+      "authors": [
+       "Holm-Detlev Köhler"
+      ],
+      "publisher": "GRIN Verlag",
+      "publishedDate": "2010-08-26",
+      "description": "Wissenschaftlicher Aufsatz aus dem Jahr 2007 im Fachbereich Arbeitswissenschaft / Ergonomie, , Sprache: Deutsch, Abstract: Warum arbeiten wir immer noch am Fließband? Zum QWERTY-Effekt in Produktionssystemen Einführung „Der Fordismus ist nicht nur noch mächtige Gegenwart, sondern hat beachtliche Zukunft.“ Der QWERTY-Effekt kann als Schulbeispiel für die durchaus häufig anzutreffenden Fälle gelten, in denen sich zufällig und ohne jegliches rationale Kalkül eingeführte Techniken in extrem dauerhafte Produktionstechnologien verwandeln, die über Jahrzehnte hinweg dominante Produktionssysteme determinieren. Das in den 1860er Jahren eingeführte QWERTY-keyboard hat seither alle Angriffe wesentlich produktiverer Tastenkombinationen souverän abgewehrt und sich auch im Digitalzeitalter eine unangefochtene Dominanz bewahrt.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9783640688951"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "3640688953"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 11,
+      "printType": "BOOK",
+      "categories": [
+       "Business & Economics"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "3.6.2.0.preview.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=9i62cKFkN-UC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=9i62cKFkN-UC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "de",
+      "previewLink": "http://books.google.es/books?id=9i62cKFkN-UC&pg=PA59&dq=Zxqwerty&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=9i62cKFkN-UC&dq=Zxqwerty&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Warum_arbeiten_wir_immer_noch_am_Flie%C3%9Fb.html?hl=&id=9i62cKFkN-UC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Warum_arbeiten_wir_immer_noch_am_Flie%C3%9Fb-sample-pdf.acsm?id=9i62cKFkN-UC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=9i62cKFkN-UC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "... <b>QWERTY</b> - keyboard hat seither alle Angriffe wesentlich pro- duktiverer Tastenkombinationen sou- verän abgewehrt und sich auch im Digitalzeitalter eine unangefochtene Dominanz bewahrt . Der vorliegende Beitrag untersucht den <b>Qwerty</b>&nbsp;..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "owdtuwEACAAJ",
+     "etag": "g4jivCSzIfg",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/owdtuwEACAAJ",
+     "volumeInfo": {
+      "title": "Constante Qwerty",
+      "authors": [
+       "Óliver Álvarez Riera"
+      ],
+      "publishedDate": "2017",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "OCLC:1050276630"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 53,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=owdtuwEACAAJ&dq=Zxqwerty&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=owdtuwEACAAJ&dq=Zxqwerty&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Constante_Qwerty.html?hl=&id=owdtuwEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=owdtuwEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "4zkdAAAACAAJ",
+     "etag": "E6UZiMpSIJE",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/4zkdAAAACAAJ",
+     "volumeInfo": {
+      "title": "Qwerty. 1",
+      "authors": [
+       "Willem Kars",
+       "Eduard Bos"
+      ],
+      "publishedDate": "1989",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "9050530265"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9789050530262"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 37,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "language": "nl",
+      "previewLink": "http://books.google.es/books?id=4zkdAAAACAAJ&dq=Zxqwerty&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=4zkdAAAACAAJ&dq=Zxqwerty&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Qwerty_1.html?hl=&id=4zkdAAAACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=4zkdAAAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "ipYJAQAAMAAJ",
+     "etag": "Pla2WvI9e3U",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/ipYJAQAAMAAJ",
+     "volumeInfo": {
+      "title": "Music & Computers",
+      "publishedDate": "1995",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "UOM:39015039175065"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 270,
+      "printType": "BOOK",
+      "categories": [
+       "Music"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.5.5.0.preview.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=ipYJAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=ipYJAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=ipYJAQAAMAAJ&q=Zxqwerty&dq=Zxqwerty&hl=&as_pt=BOOKS&cd=7&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=ipYJAQAAMAAJ&dq=Zxqwerty&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Music_Computers.html?hl=&id=ipYJAQAAMAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=ipYJAQAAMAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "... <b>QWERTY</b> m , <b>QWERTY</b> 32 COMPOSIT SOFTWARE no yes m , <b>QWERTY</b> 99 99 The Composer&#39;s Pen ( Music Pad ) DR . T&#39;S MUSIC SOFTWARE Copyist DTP w / QuickScore yes , sbt yes m , <b>QWERTY</b> no limit no limit ( 2 for playback ) DR . T&#39;S MUSIC SOFTWARE sbt&nbsp;..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "MbN6wgEACAAJ",
+     "etag": "5Ypx0uOf0M0",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/MbN6wgEACAAJ",
+     "volumeInfo": {
+      "title": "QWERTY N° 9",
+      "authors": [
+       "Louise Ho",
+       "Lisa Hopkins",
+       "Romuald-Ian Lakowski",
+       "Richard Madelaine",
+       "Collectif,"
+      ],
+      "publishedDate": "1999",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "2908930552"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9782908930559"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "fr",
+      "previewLink": "http://books.google.es/books?id=MbN6wgEACAAJ&dq=Zxqwerty&hl=&as_pt=BOOKS&cd=8&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=MbN6wgEACAAJ&dq=Zxqwerty&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/QWERTY_N_9.html?hl=&id=MbN6wgEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=MbN6wgEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "JkJVAAAAMAAJ",
+     "etag": "MKmlOC/syH0",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/JkJVAAAAMAAJ",
+     "volumeInfo": {
+      "title": "PC",
+      "subtitle": "The Independent Guide to IBM Personal Computers",
+      "publishedDate": "1986",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "UOM:39015013028082"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 1276,
+      "printType": "BOOK",
+      "categories": [
+       "IBM microcomputers"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.13.14.0.preview.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=JkJVAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=JkJVAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=JkJVAAAAMAAJ&q=Zxqwerty&dq=Zxqwerty&hl=&as_pt=BOOKS&cd=9&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=JkJVAAAAMAAJ&dq=Zxqwerty&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/PC.html?hl=&id=JkJVAAAAMAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=JkJVAAAAMAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "... <b>QWERTY</b> is more difficult to learn than Professional <b>QWERTY</b> , but only because of the tutorial , which is practically nonexistent . The Per- sonal <b>QWERTY</b> tutorial is being rewritten , and the new tutorial should be available by the time&nbsp;..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "TnkZAQAAIAAJ",
+     "etag": "dxw643TsfRA",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/TnkZAQAAIAAJ",
+     "volumeInfo": {
+      "title": "Data Structures and Algorithm Analysis in Java",
+      "authors": [
+       "Mark Allen Weiss"
+      ],
+      "publisher": "Addison Wesley Publishing Company",
+      "publishedDate": "2007",
+      "description": "As the speed and power of computers increases, so does the need for effective programming and algorithm analysis. By approaching these skills in tandem, Mark Allen Weiss teaches readers to develop well-constructed, maximally efficient programs in Java.A full language update to Java 5.0 throughout the text--particularly its use of generics--adds immeasurable value to this advanced study of data structures and algorithms. This Second Edition features integrated coverage of the Java Collections Library as well as a complete revision of lists, stacks, queues, and trees.Weiss clearly explains topics from binary heaps to sorting to NP-completeness, and dedicates a full chapter to amortized analysis and advanced data structures and their implementation. Figures and examples illustrating successive stages of algorithms contribute to Weiss' careful, rigorous and in-depth analysis of each type of algorithm. A logical organization of topics and full access to source code compliment the text's coverage.",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "STANFORD:36105114517480"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 1482,
+      "printType": "BOOK",
+      "categories": [
+       "Computers"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.8.2.0.preview.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=TnkZAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=TnkZAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=TnkZAQAAIAAJ&q=Zxqwerty&dq=Zxqwerty&hl=&as_pt=BOOKS&cd=10&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=TnkZAQAAIAAJ&dq=Zxqwerty&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Data_Structures_and_Algorithm_Analysis_i.html?hl=&id=TnkZAQAAIAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=TnkZAQAAIAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "... <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b> . <b>qwerty</b>&nbsp;..."
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1041 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": "isbns",
+    "perPage": 5,
+    "query": "9788419822178",
+    "sort": null,
+    "typos": "0",
+    "weights": "1"
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 1,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 1250,
+         "alternative_titles": [
+          "Το θεώρημα της αγάπης",
+          "The Love Hypothesis",
+          "De liefdeshypothese",
+          "ההיפותזה של האהבה",
+          "Hipoteza e dashurisë",
+          "The love hypothesis. Il teorema dell'amore",
+          "Kjærlighetshypotesen",
+          "A Hipótese do Amor",
+          "Ljubavna hipoteza",
+          "真爱假说",
+          "La hipòtesi de l'amor",
+          "A szerelem képlete",
+          "Rakkaushypoteesi",
+          "Armastuse hüpotees",
+          "L'Hypothèse amoureuse",
+          "Mīlestības hipotēze",
+          "The Love Hypothesis - Hipotesis Cinta",
+          "The Love Hypothesis - Die theoretische Unwahrscheinlichkeit von Liebe",
+          "Ipoteza iubirii",
+          "A hipótese do amor",
+          "Ljubezenska hipoteza",
+          "La Hipótesis Del Amor",
+          "La hipótesis del amor",
+          "Aşk Hipotezi",
+          "La hipótesis del amor. Edición Especial",
+          "Гіпотеза кохання",
+          "Hypotéza lásky",
+          "Гипотеза любви",
+          "Хипотеза за любов",
+          "The Love Hypothesis: Il teorema dell'amore",
+          "Die theoretische Unwahrscheinlichkeit von Liebe",
+          "Ciência do Amor",
+          "De Liefdeshypothese: Roman",
+          "Hypotesen om kærlighed",
+          "Kärlekshypotesen",
+          "Meilės hipotezė",
+          "L’Hypothèse amoureuse",
+          "De Liefdeshypothese",
+          "Љубовна хипотеза"
+         ],
+         "author_names": [
+          "Ali Hazelwood"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "sexual harassment",
+          "Sexual content",
+          "Cancer",
+          "Death of parent",
+          "Sexual assault",
+          "sexism",
+          "Grief",
+          "misogyny",
+          "Toxic friendship",
+          "Medical content"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234021,
+            "image": {
+             "color": "#532208",
+             "color_name": "Brown",
+             "height": 301,
+             "id": 3377845,
+             "url": "https://assets.hardcover.app/author/234021/781489997128571.jpg",
+             "width": 301
+            },
+            "name": "Ali Hazelwood",
+            "slug": "ali-hazelwood"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "As a third-year Ph.D. candidate, Olive Smith doesn’t believe in lasting romantic relationships—but her best friend does, and that’s what got her into this situation. Convincing Anh that Olive is dating and well on her way to a happily ever after was always going to take more than hand-wavy Jedi mind tricks: Scientists require proof. So, like any self-respecting biologist, Olive panics and kisses the first man she sees.\n\nThat man is none other than Adam Carlsen, a young hotshot professor—and well-known ass. Which is why Olive is positively floored when Stanford’s reigning lab tyrant agrees to keep her charade a secret and be her fake boyfriend. But when a big science conference goes haywire, putting Olive’s career on the Bunsen burner, Adam surprises her again with his unyielding support and even more unyielding…six-pack abs.\n\nSuddenly their little experiment feels dangerously close to combustion. And Olive discovers that the only thing more complicated than a hypothesis on love is putting her own heart under the microscope.",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 906805,
+          "position": 1.0,
+          "series": {
+           "books_count": 2,
+           "id": 309189,
+           "name": "The Love Hypothesis",
+           "primary_books_count": 1,
+           "slug": "the-love-hypothesis-ali-hazelwood"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Romance",
+          "Contemporary",
+          "Young Adult",
+          "Family & Relationships"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "428778",
+         "image": {
+          "color": "#033f5d",
+          "color_name": "Purple",
+          "height": 1534,
+          "id": 7774443,
+          "url": "https://assets.hardcover.app/edition/1269356/e9701092-269f-4ff9-abbe-4b41b77eea11.jpg",
+          "width": 1000
+         },
+         "isbns": [
+          "960653877X",
+          "9789606538773",
+          "0593336836",
+          "9780593336830",
+          "9044364863",
+          "9789044364866",
+          "9657029724",
+          "9789657029725",
+          "9791035413330",
+          "9798217195633",
+          "238122260X",
+          "9782381222608",
+          "992835538X",
+          "9789928355386",
+          "8820074052",
+          "9788820074050",
+          "8202782422",
+          "9788202782429",
+          "9895778651",
+          "9789895778652",
+          "9538400097",
+          "9789538400094",
+          "7512515251",
+          "9787512515253",
+          "8419150614",
+          "9788419150615",
+          "9041715061",
+          "9789041715067",
+          "9632618432",
+          "9789632618432",
+          "9510504335",
+          "9789510504338",
+          "9510513547",
+          "9789510513545",
+          "9916162956",
+          "9789916162958",
+          "2381223169",
+          "9782381223162",
+          "2381229868",
+          "9782381229867",
+          "993429141X",
+          "9789934291418",
+          "6020675866",
+          "9786020675862",
+          "3746641519",
+          "9783746641515",
+          "1191602354",
+          "9791191602357",
+          "9899096431",
+          "9789899096431",
+          "6063383549",
+          "9786063383540",
+          "6555653310",
+          "9786555653311",
+          "9610051936",
+          "9789610051930",
+          "8419822175",
+          "9788419822178",
+          "6075744843",
+          "9786075744841",
+          "8660359992",
+          "9788660359997",
+          "6063397353",
+          "9786063397356",
+          "6258400744",
+          "9786258400748",
+          "6075509593",
+          "9786075509594",
+          "6075744851",
+          "9786075744858",
+          "6171700843",
+          "9786171700840",
+          "8056633979",
+          "9788056633977",
+          "8024950022",
+          "9788024950020",
+          "0593457579",
+          "9780593457573",
+          "1638082154",
+          "9781638082156",
+          "5001953332",
+          "9785001953333",
+          "9542727372",
+          "9789542727378",
+          "0593336828",
+          "9780593336823",
+          "9899096423",
+          "9789899096424",
+          "3841229395",
+          "9783841229397",
+          "8892743007",
+          "9788892743007",
+          "163910027X",
+          "9781639100279",
+          "6075509534",
+          "9786075509532",
+          "8056629769",
+          "9788056629765",
+          "3352009716",
+          "9783352009716",
+          "874340474X",
+          "9788743404743",
+          "6257359791",
+          "9786257359795",
+          "8418945184",
+          "9788418945182",
+          "0593457587",
+          "9780593457580",
+          "8328723468",
+          "9788328723467",
+          "9798217196128",
+          "1408725754",
+          "9781408725757",
+          "1408726041",
+          "9781408726044",
+          "9180637515",
+          "9789180637510",
+          "6094798783",
+          "9786094798788",
+          "9044364855",
+          "9789044364859",
+          "9782381225",
+          "9789782381224",
+          "6555656867",
+          "9786555656862",
+          "8328723530",
+          "9788328723535",
+          "617170010X",
+          "9786171700109",
+          "2381224076",
+          "9782381224077",
+          "9044365916",
+          "9789044365917",
+          "2381222731",
+          "9782381222738",
+          "9180637523",
+          "9789180637527",
+          "8418945508",
+          "9788418945502",
+          "6082308328",
+          "9786082308326",
+          "1408734257",
+          "9781408734254",
+          "6555653302",
+          "9786555653304",
+          "9899096482",
+          "9789899096486",
+          "1408738473",
+          "9781408738474",
+          "238122548X",
+          "9782381225487",
+          "8328741202",
+          "9788328741201",
+          "0593953819",
+          "9780593953815",
+          "8418945192",
+          "9788418945199",
+          "1408725762",
+          "9781408725764"
+         ],
+         "lists_count": 1309,
+         "moods": [
+          "lighthearted",
+          "funny",
+          "emotional",
+          "relaxing",
+          "hopeful",
+          "inspiring",
+          "reflective",
+          "informative",
+          "tense",
+          "Adventurous"
+         ],
+         "pages": 356,
+         "prompts_count": 2,
+         "rating": 3.949680046538685,
+         "ratings_count": 1719,
+         "release_date": "2021-09-14",
+         "release_year": 2021,
+         "reviews_count": 295,
+         "series_ids": [
+          309189
+         ],
+         "series_names": [
+          "The Love Hypothesis"
+         ],
+         "slug": "the-love-hypothesis",
+         "tags": [
+          "Loveable Characters",
+          "Strong Character Development",
+          "Diverse Characters",
+          "Character driven",
+          "A mix driven",
+          "Weak Character Development",
+          "Not Diverse Characters",
+          "Unloveable Characters",
+          "Plot driven",
+          "fake relationship"
+         ],
+         "title": "The Love Hypothesis",
+         "users_count": 3138,
+         "users_read_count": 2192
+        },
+        "highlight": {
+         "isbns": [
+          {
+           "matched_tokens": [],
+           "snippet": "960653877X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789606538773"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0593336836"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780593336830"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9044364863"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789044364866"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9657029724"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789657029725"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9791035413330"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9798217195633"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "238122260X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9782381222608"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "992835538X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789928355386"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8820074052"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788820074050"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8202782422"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788202782429"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9895778651"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789895778652"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9538400097"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789538400094"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "7512515251"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9787512515253"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8419150614"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788419150615"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9041715061"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789041715067"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9632618432"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789632618432"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9510504335"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789510504338"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9510513547"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789510513545"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9916162956"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789916162958"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "2381223169"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9782381223162"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "2381229868"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9782381229867"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "993429141X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789934291418"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6020675866"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786020675862"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "3746641519"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9783746641515"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1191602354"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9791191602357"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9899096431"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789899096431"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6063383549"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786063383540"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6555653310"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786555653311"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9610051936"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789610051930"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8419822175"
+          },
+          {
+           "matched_tokens": [
+            "9788419822178"
+           ],
+           "snippet": "<mark>9788419822178</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6075744843"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786075744841"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8660359992"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788660359997"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6063397353"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786063397356"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6258400744"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786258400748"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6075509593"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786075509594"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6075744851"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786075744858"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6171700843"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786171700840"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8056633979"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788056633977"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8024950022"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788024950020"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0593457579"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780593457573"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1638082154"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781638082156"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "5001953332"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9785001953333"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9542727372"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789542727378"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0593336828"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780593336823"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9899096423"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789899096424"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "3841229395"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9783841229397"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8892743007"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788892743007"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "163910027X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781639100279"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6075509534"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786075509532"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8056629769"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788056629765"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "3352009716"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9783352009716"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "874340474X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788743404743"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6257359791"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786257359795"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8418945184"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788418945182"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0593457587"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780593457580"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8328723468"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788328723467"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9798217196128"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1408725754"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781408725757"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1408726041"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781408726044"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9180637515"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789180637510"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6094798783"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786094798788"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9044364855"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789044364859"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9782381225"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789782381224"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6555656867"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786555656862"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8328723530"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788328723535"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "617170010X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786171700109"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "2381224076"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9782381224077"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9044365916"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789044365917"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "2381222731"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9782381222738"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9180637523"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789180637527"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8418945508"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788418945502"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6082308328"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786082308326"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1408734257"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781408734254"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "6555653302"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9786555653304"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9899096482"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9789899096486"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1408738473"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781408738474"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "238122548X"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9782381225487"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8328741202"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788328741201"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0593953819"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780593953815"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8418945192"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788418945199"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "1408725762"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9781408725764"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "isbns",
+          "indices": [
+           57
+          ],
+          "matched_tokens": [
+           [
+            "9788419822178"
+           ]
+          ],
+          "snippets": [
+           "<mark>9788419822178</mark>"
+          ]
+         }
+        ],
+        "text_match": 578730123365711881,
+        "text_match_info": {
+         "best_field_score": "1108091339008",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "578730123365711881",
+         "tokens_matched": 1,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690497,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "9788419822178",
+       "per_page": 5,
+       "q": "9788419822178"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 1
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

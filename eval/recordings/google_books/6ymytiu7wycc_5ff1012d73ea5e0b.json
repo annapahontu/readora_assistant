@@ -1,0 +1,118 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/6YmYTIu7wycC"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "6YmYTIu7wycC",
+   "etag": "T1MzW9YSTrk",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/6YmYTIu7wycC",
+   "volumeInfo": {
+    "title": "Family Wisdom From The Monk Who Sold His Ferrari",
+    "subtitle": "Nurturing The Leader Within Your Child",
+    "authors": [
+     "Robin Sharma"
+    ],
+    "publisher": "HarperCollins Canada",
+    "publishedDate": "2011-05-17",
+    "description": "<p>Richard Carlson, author of the worldwide bestseller Don't Sweat the Small Stuff says that Family Wisdom is \"a wonderful book that will help you become a better parent as well as a happier person.\" This is Robin's most profound book yet, rich with truly life-changing ideas on balancing work and family, transforming your family culture and creating a life that fills your heart with joy, fulfillment and peace. This book will show you exactly how to unlock your child's highest abilities, deepen your relationships and leave a lasting legacy.</p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "1443409030"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9781443409032"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": false
+    },
+    "pageCount": 224,
+    "printedPageCount": 173,
+    "printType": "BOOK",
+    "categories": [
+     "Self-Help / Personal Growth / General",
+     "Self-Help / Motivational & Inspirational"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": true,
+    "contentVersion": "2.5.3.0.preview.2",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=6YmYTIu7wycC&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE71QZKxiOhbaTOfvp71Aa0hfXVFObHUyTZDukciop63OMT0ZCD85jdwMAnwbhPPOEn4fwHf8KHqEzzxKr3EwU4PU0Nz7E1N_439kPtC8d4mPB3XjMhecs2dxVrDvVmB585cTYx4Q&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=6YmYTIu7wycC&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE73cSwGp4fz-ZMibZnsyg5CVzVL9W9Hn-i0WgwPLUXko1iwS6f6NEbCBFsVako4L4GDxHG42OA48CEUiOGbzlyT2K3eXOwo7Er1Qc1AZ40lZ4EaOD-VnCS8aVX6wSe79x89IVeiS&source=gbs_api",
+     "small": "http://books.google.com/books/content?id=6YmYTIu7wycC&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE70aL6Ohr9LxwXcWLRSnUs3ENS5I4UmJ9EMgbbJ4WobD2faF6QM70QDqudLHcnVrmoufLVjVmi9uaoY1DY_ufGhvJNMmeaomZle_8-uEub7au0fJ124p9MEI_QPUHUNXEDX_GovJ&source=gbs_api",
+     "medium": "http://books.google.com/books/content?id=6YmYTIu7wycC&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE71tZF1V4UWzfpDCKLCCEHrVHjnU3cGdFHRTUdExyiz7h4eOAL5HUkUA3fEztyTPh-fY-Th50qKc39qay5JB3gZM1R9ucjgPALSe7ew6sBpxSwX6hG7tXhCAGOARVe0rsziQlCRQ&source=gbs_api",
+     "large": "http://books.google.com/books/content?id=6YmYTIu7wycC&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE71LCH-OeIVfYbDiY8TpBlFhxrBXvizKKklm8eJQJkbw8aF-B-U7iSZgT0Otj2qJ4CaLlMN5qGpiidaA9PXfC4XqlVviSrZ1MzhXBMknb6oUQn-wGa_Xxv0uqiDQHIbafe9Zicaj&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/content?id=6YmYTIu7wycC&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE71C2jXrqfEjoHGU0_zu926hQQm7CxZBzdzATfpmdRG_sC-eKwzoZpwtccdKhghBnFt88HhFTeryh1cNiXLSQTgCBcp8Zk0Tg2j_3eoPqSKdL-Ep38Qht-97G7yTE14S295mv_7C&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=6YmYTIu7wycC&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=6YmYTIu7wycC&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=6YmYTIu7wycC"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "8"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "FOR_SALE",
+    "isEbook": true,
+    "listPrice": {
+     "amount": 9.99,
+     "currencyCode": "EUR"
+    },
+    "retailPrice": {
+     "amount": 9.49,
+     "currencyCode": "EUR"
+    },
+    "buyLink": "https://play.google.com/store/books/details?id=6YmYTIu7wycC&rdid=book-6YmYTIu7wycC&rdot=1&source=gbs_api",
+    "offers": [
+     {
+      "finskyOfferType": 1,
+      "listPrice": {
+       "amountInMicros": 9990000,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amountInMicros": 9490000,
+       "currencyCode": "EUR"
+      },
+      "giftable": true
+     }
+    ]
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/Family_Wisdom_From_The_Monk_Who_Sold_His-sample-epub.acsm?id=6YmYTIu7wycC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=6YmYTIu7wycC&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

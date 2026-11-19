@@ -1,0 +1,119 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/AjXwDwAAQBAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "AjXwDwAAQBAJ",
+   "etag": "wSLYzmlWU3c",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/AjXwDwAAQBAJ",
+   "volumeInfo": {
+    "title": "The Mystery of the Pantomime Cat",
+    "subtitle": "Book 7",
+    "authors": [
+     "Enid Blyton"
+    ],
+    "publisher": "Hachette UK",
+    "publishedDate": "2021-03-11",
+    "description": "<p><b>A brilliant mystery series from bestselling author Enid Blyton, perfect for fans of <i>The Secret Seven</i>. </b><br><br> Mr Goon is on holiday and there's a new policeman in town. While the Find-Outers are up to their usual games, he stumbles upon a puzzling mystery: the theatre safe has been robbed! The top suspect is Boysie, the pantomime cat, but Fatty, Larry, Daisy, Pip and Bets aren't convinced. Who could the real thief be? <br><br> First published in 1949, this edition contains the original text and is unillustrated.</p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "1444960482"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9781444960488"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": false
+    },
+    "pageCount": 276,
+    "printedPageCount": 174,
+    "printType": "BOOK",
+    "categories": [
+     "Juvenile Fiction / Action & Adventure / General",
+     "Juvenile Fiction / Classics",
+     "Juvenile Fiction / Mysteries & Detective Stories"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": true,
+    "contentVersion": "1.2.2.0.preview.2",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/publisher/content?id=AjXwDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE70zZMxoLN_lTdEJHpgpORHd6S6aaE5W3QvuFsF5BkmVf4D3dMhT8AYU9Bv6R2oi9O2Q3o8lWG1UMrGCnfxCrqUO0kYQpwUHA56OTbf0JKeYOLJ1qi-AKUcoC_YpK48wPzl5bVOg&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/publisher/content?id=AjXwDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE70GZpqLFp8duhFXAbLNhCjkTsxlr2EXgWh16gS0sVGWEy0eYd1m6JsKXcZRxtELjKBMPRGE2S1kGHIqgkqKQbDldBjeQjOr6RG8lNQ5xioG8969nsmTIr-mzuJUrssGbtdkwcCC&source=gbs_api",
+     "small": "http://books.google.com/books/publisher/content?id=AjXwDwAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE71AhyjckQ5YwiU2O8hDVuiWJtREm5Ut1LaqnEiP7TkFwc-MWsHo0Faq5Fd7t3LpH5qKBL2tyxnjpYrqiHyzC8e3Z1wiTRy77DyGIos33TtliLQEuHja8GguMcyOPBktbw0vdizx&source=gbs_api",
+     "medium": "http://books.google.com/books/publisher/content?id=AjXwDwAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE73sqMpEe5UA6FGaBCpw1CZfX1XMYC8vUdydRwi-FtEn3KW7KTDxzWMm0Nd90hcwbMisZ_oDOAEFG-i_84Ex0VHzDEYgIScs6O4Yv3lND-XYNZ2LOGA-1D-w1lslRR2L0ZHgvyuX&source=gbs_api",
+     "large": "http://books.google.com/books/publisher/content?id=AjXwDwAAQBAJ&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE73DRurRZkkT5DphTIZHgXv3wH1hLxbGlicPIQ09fMB5A6KRvDCoMfIvWvvm9HDm-SqPmyHgDK5zx-9i82qLZhFzPCEanS_C3nIFbE9QFrRGjZ7JxhM7HMQinpa8kFsFXfuDxvPC&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/publisher/content?id=AjXwDwAAQBAJ&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE72RVqKSi-IJ5sRiK4_jBmDatogDjUs6mbdILD-33Xc_5SQT6f_rSjBDVFomcHKb_LkOgPstR15TgQ972N79nNR3IGMjFY5NE_X9nolUNPtq4AaXst-h_KIByuX_QyMdP4YvmwJ7&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=AjXwDwAAQBAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=AjXwDwAAQBAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=AjXwDwAAQBAJ"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "2"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "FOR_SALE",
+    "isEbook": true,
+    "listPrice": {
+     "amount": 2.99,
+     "currencyCode": "EUR"
+    },
+    "retailPrice": {
+     "amount": 2.99,
+     "currencyCode": "EUR"
+    },
+    "buyLink": "https://play.google.com/store/books/details?id=AjXwDwAAQBAJ&rdid=book-AjXwDwAAQBAJ&rdot=1&source=gbs_api",
+    "offers": [
+     {
+      "finskyOfferType": 1,
+      "listPrice": {
+       "amountInMicros": 2990000,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amountInMicros": 2990000,
+       "currencyCode": "EUR"
+      },
+      "giftable": true
+     }
+    ]
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/The_Mystery_of_the_Pantomime_Cat-sample-epub.acsm?id=AjXwDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=AjXwDwAAQBAJ&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

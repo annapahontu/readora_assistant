@@ -1,0 +1,592 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "The Extraordinary Mr. Qwerty Karla Strambini",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 4,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "The Extraordinary Mr. Poe"
+         ],
+         "author_names": [
+          "Wolf Mankowitz"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 421087,
+            "image": {},
+            "name": "Wolf Mankowitz",
+            "slug": "wolf-mankowitz"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "White",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1050793",
+         "image": {
+          "color": "#fefefe",
+          "color_name": "White",
+          "height": 80,
+          "id": 1566778,
+          "url": "https://assets.hardcover.app/external_data/60221621/730200292ac67331deed1175b0b2bd4eb38a2d18.jpeg",
+          "width": 61
+         },
+         "isbns": [],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 256,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "1978-01-01",
+         "release_year": 1978,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-extraordinary-mr-poe",
+         "tags": [],
+         "title": "The Extraordinary Mr. Poe",
+         "users_count": 0,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "The",
+            "Extraordinary",
+            "Mr"
+           ],
+           "snippet": "<mark>The</mark> <mark>Extraordinary</mark> <mark>Mr</mark>. Poe"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "The",
+           "Extraordinary",
+           "Mr"
+          ],
+          "snippet": "<mark>The</mark> <mark>Extraordinary</mark> <mark>Mr</mark>. Poe"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "The",
+           "Extraordinary",
+           "Mr"
+          ],
+          "snippet": "<mark>The</mark> <mark>Extraordinary</mark> <mark>Mr</mark>. Poe"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "The",
+            "Extraordinary",
+            "Mr"
+           ]
+          ],
+          "snippets": [
+           "<mark>The</mark> <mark>Extraordinary</mark> <mark>Mr</mark>. Poe"
+          ]
+         }
+        ],
+        "text_match": 1736172819517014058,
+        "text_match_info": {
+         "best_field_score": "3315704397824",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 3,
+         "score": "1736172819517014058",
+         "tokens_matched": 3,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "My Darling Mr Asquith: The Extraordinary Life and Times of Venetia Stanley"
+         ],
+         "author_names": [
+          "Stefan Buczacki"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 89189,
+            "image": {},
+            "name": "Stefan Buczacki",
+            "slug": "stefan-buczacki"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Silver",
+         "description": "This is the true story of one woman's life set against the backcloth of the great events of the first half of the twentieth century. Its subject, the Hon Venetia Stanley was remarkable for what she was, what she did and the people she knew. So it is a tale that embraces politics, sex, scandal, love and betrayal, the English aristocracy, the Asquiths and the Churchills, but also touches on strange (and some very strange) goings on in the social world of society in the 1920s and 1930s.",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1915622",
+         "image": {
+          "color": "#d1caae",
+          "color_name": "Silver",
+          "height": 500,
+          "id": 5123561,
+          "url": "https://assets.hardcover.app/edition/32064666/a812205e44659b021aaec8768a6ac0d9546a25bb.jpeg",
+          "width": 299
+         },
+         "isbns": [
+          "0993418600",
+          "9780993418600"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 464,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2016-02-01",
+         "release_year": 2016,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "my-darling-mr-asquith",
+         "subtitle": "The Extraordinary Life and Times of Venetia Stanley",
+         "tags": [],
+         "title": "My Darling Mr Asquith: The Extraordinary Life and Times of Venetia Stanley",
+         "users_count": 1,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Mr",
+            "The",
+            "Extraordinary"
+           ],
+           "snippet": "My Darling <mark>Mr</mark> Asquith: <mark>The</mark> <mark>Extraordinary</mark> Life and Times of Venetia Stanley"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Mr",
+           "The",
+           "Extraordinary"
+          ],
+          "snippet": "My Darling <mark>Mr</mark> Asquith: <mark>The</mark> <mark>Extraordinary</mark> Life and Times of Venetia Stanley"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Mr",
+           "The",
+           "Extraordinary"
+          ],
+          "snippet": "My Darling <mark>Mr</mark> Asquith: <mark>The</mark> <mark>Extraordinary</mark> Life and Times of Venetia Stanley"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Mr",
+            "The",
+            "Extraordinary"
+           ]
+          ],
+          "snippets": [
+           "My Darling <mark>Mr</mark> Asquith: <mark>The</mark> <mark>Extraordinary</mark> Life and Times of Venetia Stanley"
+          ]
+         }
+        ],
+        "text_match": 1736172819382796330,
+        "text_match_info": {
+         "best_field_score": "3315704332288",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 3,
+         "score": "1736172819382796330",
+         "tokens_matched": 3,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "The Extraordinary Adventures of Mr. Benn"
+         ],
+         "author_names": [
+          "David McKee"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 106208,
+            "image": {},
+            "name": "David McKee",
+            "slug": "david-mckee"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "Mr Benn lives at 52 Festive Road. He is an ordinary man who visits an unusual fancy dress shop where he tries on an outfit and, as if by magic, enters a world full of surprises and adventure. From the golden age of children's television, this cult classic is back in this gift collection of four of the Mr Benn books.",
+         "featured_series": {
+          "collection": false,
+          "featured": true,
+          "id": 499452,
+          "series": {
+           "books_count": 1,
+           "id": 169758,
+           "name": "The Extraordinary Adventures of Mr. Benn",
+           "primary_books_count": 1,
+           "slug": "the-extraordinary-adventures-of-mr-benn"
+          },
+          "unreleased": false
+         },
+         "genres": [
+          "Adventure and adventurers",
+          "Adventure"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1826386",
+         "image": {
+          "color": "#d30204",
+          "color_name": "Purple",
+          "height": 495,
+          "id": 4783913,
+          "url": "https://assets.hardcover.app/edition/31952372/9142e117e70d00c96c03cea4a77bc185b27648b9.jpeg",
+          "width": 500
+         },
+         "isbns": [
+          "034099715X",
+          "9780340997154"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 1,
+         "release_date": "1993-01-01",
+         "release_year": 1993,
+         "reviews_count": 0,
+         "series_ids": [
+          169758
+         ],
+         "series_names": [
+          "The Extraordinary Adventures of Mr. Benn"
+         ],
+         "slug": "the-extraordinary-adventures-of-mr-benn",
+         "tags": [],
+         "title": "The Extraordinary Adventures of Mr. Benn",
+         "users_count": 1,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "The",
+            "Extraordinary",
+            "Mr"
+           ],
+           "snippet": "<mark>The</mark> <mark>Extraordinary</mark> Adventures of <mark>Mr</mark>. Benn"
+          }
+         ],
+         "series_names": [
+          {
+           "matched_tokens": [
+            "The",
+            "Extraordinary",
+            "Mr"
+           ],
+           "snippet": "<mark>The</mark> <mark>Extraordinary</mark> Adventures of <mark>Mr</mark>. Benn"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "The",
+           "Extraordinary",
+           "Mr"
+          ],
+          "snippet": "<mark>The</mark> <mark>Extraordinary</mark> Adventures of <mark>Mr</mark>. Benn"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "The",
+           "Extraordinary",
+           "Mr"
+          ],
+          "snippet": "<mark>The</mark> <mark>Extraordinary</mark> Adventures of <mark>Mr</mark>. Benn"
+         },
+         {
+          "field": "series_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "The",
+            "Extraordinary",
+            "Mr"
+           ]
+          ],
+          "snippets": [
+           "<mark>The</mark> <mark>Extraordinary</mark> Adventures of <mark>Mr</mark>. Benn"
+          ]
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "The",
+            "Extraordinary",
+            "Mr"
+           ]
+          ],
+          "snippets": [
+           "<mark>The</mark> <mark>Extraordinary</mark> Adventures of <mark>Mr</mark>. Benn"
+          ]
+         }
+        ],
+        "text_match": 1736172819248578603,
+        "text_match_info": {
+         "best_field_score": "3315704266752",
+         "best_field_weight": 5,
+         "fields_matched": 3,
+         "num_tokens_dropped": 3,
+         "score": "1736172819248578603",
+         "tokens_matched": 3,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Mr. Trump's Wild Ride: The Thrills, Chills, Screams, and Occasional Blackouts of an Extraordinary Presidency"
+         ],
+         "author_names": [
+          "Major Garrett"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 103236,
+            "image": {},
+            "name": "Major Garrett",
+            "slug": "major-garrett"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "White",
+         "description": "A chronicle of the Trump administration from the inside perspective of a White House press correspondent.\n\n\"A seasoned White House correspondent surveys an unusual presidency and answers the most important question: Does Trump matter? Major Garrett has been reporting on the White House for nearly two decades, covering four different presidencies for three news outlets. But if he thought that his distinguished journalistic career had prepared him for the unique challenges of covering Donald Trump, he was in for a surprise. Like many others in Washington, Garrett found himself having to unlearn many of his own settled notions about the nature and function of the presidency. He also had to separate the carnival-like noise of the Trump presidency from its underlying substance. For even in its first half, Trump's tenure has been highly consequential. In Mr. Trump's Wild Ride, Major Garrett provides what journalists are often said to do, but usually don't: write the true first draft of history. His goal was to sift through the mountains of distracting tweets and shrieking headlines in order to focus on the most significant moments of Trump's young presidency, the ones that Garrett believes will have a lasting impact. The result is an authoritative, mature, and consistently entertaining account of one of the strangest eras in American political history. A consummate professional with unimpeachable integrity, remarkable storytelling skills, and a deep knowledge of his subject earned through decades of experience, Garrett brings to life the twists and turns of covering this White House and its unconventional occupant with wit, sagacity, and style. Mr. Trump's Wild Ride should place him securely in the first rank of Washington journalists. \"--Dust jacket.",
+         "featured_series": {},
+         "genres": [
+          "History",
+          "Politics"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1695462",
+         "image": {
+          "color": "#f6f5f5",
+          "color_name": "White",
+          "height": 500,
+          "id": 4378701,
+          "url": "https://assets.hardcover.app/edition/31789331/04c26b53fb73fe465a508654a17775cf37092d6a.jpeg",
+          "width": 329
+         },
+         "isbns": [
+          "1250185912",
+          "9781250185914"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 338,
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 1,
+         "release_date": "2018-01-01",
+         "release_year": 2018,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "mr-trumps-wild-ride",
+         "subtitle": "The Thrills, Chills, Screams, and Occasional Blackouts of an Extraordinary Presidency",
+         "tags": [],
+         "title": "Mr. Trump's Wild Ride: The Thrills, Chills, Screams, and Occasional Blackouts of an Extraordinary Presidency",
+         "users_count": 3,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Mr",
+            "The",
+            "Extraordinary"
+           ],
+           "snippet": "<mark>Mr</mark>. Trump's Wild Ride: <mark>The</mark> Thrills, Chills, Screams, and Occasional Blackouts of an <mark>Extraordinary</mark> Presidency"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Mr",
+           "The",
+           "Extraordinary"
+          ],
+          "snippet": "<mark>Mr</mark>. Trump's Wild Ride: <mark>The</mark> Thrills, Chills, Screams, and Occasional Blackouts of an <mark>Extraordinary</mark> Presidency"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Mr",
+           "The",
+           "Extraordinary"
+          ],
+          "snippet": "<mark>Mr</mark>. Trump's Wild Ride: <mark>The</mark> Thrills, Chills, Screams, and Occasional Blackouts of an <mark>Extraordinary</mark> Presidency"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Mr",
+            "The",
+            "Extraordinary"
+           ]
+          ],
+          "snippets": [
+           "<mark>Mr</mark>. Trump's Wild Ride: <mark>The</mark> Thrills, Chills, Screams, and Occasional Blackouts of an <mark>Extraordinary</mark> Presidency"
+          ]
+         }
+        ],
+        "text_match": 1733921019434893354,
+        "text_match_info": {
+         "best_field_score": "2216192638976",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 3,
+         "score": "1733921019434893354",
+         "tokens_matched": 3,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690493,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "The Extraordinary Mr. Qwerty Karla Strambini",
+       "per_page": 5,
+       "q": "The Extraordinary Mr. Qwerty Karla Strambini"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 229
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

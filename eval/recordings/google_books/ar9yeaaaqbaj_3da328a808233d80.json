@@ -1,0 +1,117 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/AR9yEAAAQBAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "AR9yEAAAQBAJ",
+   "etag": "FruVH8b0ruY",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/AR9yEAAAQBAJ",
+   "volumeInfo": {
+    "title": "Manual de la asistenta domestica",
+    "authors": [
+     "Cristiana Vaduva"
+    ],
+    "publisher": "Letras",
+    "description": "<p>La asistenta se convierte en una persona importante e imprescindible para la familia, porque resulta dificil compaginar el tiempo entre la carrera, la vida social, el cuidado de los ninos y los adultos mayores y las tareas domesticas de la casa. Este libro se dirige a todas las asistentas domesticas o a las personas que quieran desarrollar actividades de limpieza y cuidado del hogar (tareas domesticas) en una casa/villa con jardin, en un apartamento, asi como a las familias que quieran beneficiarse de dichos servicios. Para una buena relacion y armonia entre los miembros de la familia y la asistenta, se deben fijar las condiciones y los terminos de la colaboracion, como hay o no hay que hacer ciertas actividades y cuales son los derechos, obligaciones y riesgos.â</p><p><br></p><p>Este libro le muestra a la asistenta domestica que implican las tareas hogarenas y le da la posibilidad de adquirir nuevos conocimientos, de desarrollarse, de ser innovadora y creativa en un ambiente donde recibe valoracion y respeto.</p><p><br></p><p>El libro ayudara a la familia a evitar los eventuales inconvenientes y malentendidos si las reglas y los deseos no han sido presentados desde el inicio de la relacion con la asistenta.</p><p><br></p><p>Este libro presenta las reglas generales, las tareas de cada dia y de cada clase de actividad, reglas para la limpieza, el mantenimiento y el cuidado de objetos, plantas, aves, animales domesticos, asi como la preparacion de alimentos, recetas, los riesgos y el modo de accion para evitar los accidentes en el hogar.</p><p><br></p><p>Una asistenta respetada, diligente, instruida, feliz, optimista definitivamente hara a la familia feliz!</p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "6060714536"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9786060714538"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": true
+    },
+    "pageCount": 144,
+    "printedPageCount": 179,
+    "printType": "BOOK",
+    "categories": [
+     "Reference / Personal & Practical Guides",
+     "Self-Help / Self-Management / General"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "0.2.2.0.preview.3",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/publisher/content?id=AR9yEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE70X46vhb8AHUbFmfdn7u2tr4QlwjIc1sgUauWi4fW22IRXOSx3Q7LlGXaCSLlf2d_iw5ArH-_hLJQQMJB0Cat4iBZSpsSnKDtSFUdAmYv0zKjHBI3bn19uj1L13kEM98Imvtfwe&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/publisher/content?id=AR9yEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE73t8SomWs6_peDnsPzjUMw_MQfAXK9-mMYRD6ukRuZvPkMZXhVgQQ90vG7OYqocu_nQFmRvVtfAYNEqIr8XiB8ys0A8k1lOVsTLQcKsmdrmk2W3xdlIug2IvAU_Y1i0zy4sBiFQ&source=gbs_api",
+     "small": "http://books.google.com/books/publisher/content?id=AR9yEAAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE71w9XaZdSIIkslPQNGFlVlYOckwJc-8PotNi1ViB2NmzzEYKBtSEJX11dfRDnp4X4DH6gnrO-Hlf8ltezZJcKJNtRx4FXILYRT0fkU3YCKifb6-ZHFDOIggDo6eR7ns9P_Ib7-a&source=gbs_api",
+     "medium": "http://books.google.com/books/publisher/content?id=AR9yEAAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE73YAKBXhA6wE1KD0DgGXJ6Xsf0JasoTr2yqhTjibmSNaKsduHkscVsAekaCNmP2iBq4t1TbSrnVKNpyPcU_0Zeo0xcvvt0j2O2cTbScr5Y5hgcEEDVLty9K0ROF02H_iq_mrhW7&source=gbs_api",
+     "large": "http://books.google.com/books/publisher/content?id=AR9yEAAAQBAJ&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE70jVeoZ_Jiyg3ambYC-B5mrazJVfKoIE2lrUUsYJr-J7gnvqDgVQrO2BQLGHigj7-usc_YXxxNS0ZEtnKw2IXVDM1KF6Caprq_of0bdxHczuYGOn8KrIi4q9pYVauSieZuZyfmz&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/publisher/content?id=AR9yEAAAQBAJ&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE71DvWXzhenarvamFOX2vI-9behPiuO2UZa_EUNplQWtEn_FYNKiJIueWnT0KYT379maUlUQahBwC6kiQLovGJW1KxyNTX91i7y2csyzHNytyc6jPUb7uTfXZke8CGf3ekAj_3bI&source=gbs_api"
+    },
+    "language": "es",
+    "previewLink": "http://books.google.es/books?id=AR9yEAAAQBAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=AR9yEAAAQBAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=AR9yEAAAQBAJ"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "2"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "FOR_SALE",
+    "isEbook": true,
+    "listPrice": {
+     "amount": 4.99,
+     "currencyCode": "EUR"
+    },
+    "retailPrice": {
+     "amount": 4.99,
+     "currencyCode": "EUR"
+    },
+    "buyLink": "https://play.google.com/store/books/details?id=AR9yEAAAQBAJ&rdid=book-AR9yEAAAQBAJ&rdot=1&source=gbs_api",
+    "offers": [
+     {
+      "finskyOfferType": 1,
+      "listPrice": {
+       "amountInMicros": 4990000,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amountInMicros": 4990000,
+       "currencyCode": "EUR"
+      },
+      "giftable": true
+     }
+    ]
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/Manual_de_la_asistenta_domestica-sample-epub.acsm?id=AR9yEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/Manual_de_la_asistenta_domestica-sample-pdf.acsm?id=AR9yEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=AR9yEAAAQBAJ&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/HnyPEQAAQBAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "HnyPEQAAQBAJ",
+   "etag": "lZFNWdxmyZA",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/HnyPEQAAQBAJ",
+   "volumeInfo": {
+    "title": "La boda de la empleada doméstica (La empleada doméstica)",
+    "authors": [
+     "Freida McFadden"
+    ],
+    "publisher": "SUMA",
+    "publishedDate": "2025-10-15",
+    "description": "<p> <b>Un trepidante relato que completa la serie best seller La Asistenta. </b> </p> <p> <b>Para los lectores que se quedaron con ganas de saber más sobre la historia de Millie y Enzo, llega una emocionante sorpresa...</b> </p> <p>Hoy debería ser el <b>día más feliz de mi vida.</b> </p> <p>Estoy prometida con el hombre de mis sueños y, en unas pocas horas, vamos a vernos delante de un juez que <b>nos declarará marido y mujer hasta que la muerte nos separe.</b> Pese a que <b>el camino no ha sido fácil,</b> este día es todo lo que siempre he deseado.</p> <p>Solo hay <b>un problema.</b> </p> <p>Ahí fuera hay alguien que <b>no quiere que viva lo suficiente</b> para dar el <b>«sí, quiero».</b> </p> <p>Y, si no tengo cuidado, <b>podría salirse con la suya.</b> </p> <p> <b>***Nota del editor: </b> <i> <b>La boda de la asistenta</b> </i> <b> es una historia corta que puede leerse entre la segunda parte (</b> <i> <b>El secreto de la asistenta</b> </i> <b>) y la tercera (</b> <i> <b>La asistenta te vigila</b> </i> <b>) o al acabar la serie.***</b> </p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_13",
+      "identifier": "9791387845278"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": true
+    },
+    "pageCount": 112,
+    "printedPageCount": 73,
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Thrillers / General",
+     "Fiction / Thrillers / Psychological"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": true,
+    "contentVersion": "preview-1.0.0",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/publisher/content?id=HnyPEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE71QWW3eSQXOWZPd1O6veQH86o6wyUBX9Sn8bpa6hkoL7OjIK5zUTSSp48gvEi3xE3EVBhxl8tFImvtmYXqTsjEbvFW9jd-mkV6DJxTGUcJRPi3on9C2SS-HuJoxmumeINqjPnV5&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/publisher/content?id=HnyPEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE72birfakM5tqscjffHJY7GMbO6r3AduAun-9zZIlQmSZRU17hlz8f7J4M5ccbK7ahgWNDZeGaPBqyEjboNVf6A7FVoktCL8t2TtLpcMthc7g8ksQ5TjSdpcZCeNs_9yhGlz3xNS&source=gbs_api",
+     "small": "http://books.google.com/books/publisher/content?id=HnyPEQAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE719fd7MN8euC4lgs4CzyZicMqYeileE8wBASf_zgfd7kH6sLIie98T3COB-c6Q6V2Q6RQl6jKuE5IDICMZsy07o2-EMN_6ngjtNouyEaRR0O0oTt-DbhLyqKGGlk8voYI-cYois&source=gbs_api",
+     "medium": "http://books.google.com/books/publisher/content?id=HnyPEQAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE70n63RF995kdPKUkLmo392M5vQpItI0Pms5XmStHI6GpBtSklXecZAeeYD3ZVTtMINF01jrcLK4LD3w5FhScOA6rgu_O72InMXQZMLKgnVuLlQsGU1pWbx3iIDgaQMtNnVeITop&source=gbs_api",
+     "large": "http://books.google.com/books/publisher/content?id=HnyPEQAAQBAJ&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE71DhmfNTPMTxINWryMf0DvPlwYx-E4GVD5T58lYWSzC55_yZRUIK5Hyxl1neQZ3mqo4101U2hqhifvGhjWnsE4ZtnIQuzp1V0E-p_mgICGAPq7wXKcsBrG-tUpyddK8IoFbS5Cl&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/publisher/content?id=HnyPEQAAQBAJ&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE73sHy8sJNMykg6y6H4871dAREbbRcnGXktbXKbmSavBcuxGBQPa_pgZ0FA9_MDyRY65PYC4wGDa-jzAFVk-xFmoEuJ2z_VHrvWdYt32fOtEHNmkuxiPPRxVl4CG7tPolDFFTY_i&source=gbs_api"
+    },
+    "language": "es",
+    "previewLink": "http://books.google.es/books?id=HnyPEQAAQBAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=HnyPEQAAQBAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=HnyPEQAAQBAJ"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "2"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/La_boda_de_la_empleada_dom%C3%A9stica_La_emp-sample-epub.acsm?id=HnyPEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/La_boda_de_la_empleada_dom%C3%A9stica_La_emp-sample-pdf.acsm?id=HnyPEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=HnyPEQAAQBAJ&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

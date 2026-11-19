@@ -1,0 +1,180 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "QWERTY vs Dvorak Lucas Lee",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 1,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Hoover vs. Roosevelt"
+         ],
+         "author_names": [
+          "Hal Elliott Wert"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 610666,
+            "image": {},
+            "name": "Hal Elliott Wert",
+            "slug": "hal-elliott-wert"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "Herbert Hoover, out of office since his defeat in 1932 by Franklin Roosevelt, maintained a strong international reputation due to his achievements as an engineer and his success during World War I and beyond in organizing aid for the starving millions of Europe. And yet, in nearly all accounts of the ferocious debate over American aid to Europe before the United States entered World War II, Hoover’s role has been overlooked. Hoover vs. Roosevelt tells the story of American efforts to stay out of war following the German invasion of Poland. Historian Arthur Schlesinger, Jr., called it “the most savage political debate of my lifetime.” Both men fiercely disagreed on how to respond but the heart of their disagreement was over aid for the huge numbers of Polish refugees flooding into neighboring countries and those that were left behind. Hoover found Roosevelt’s policy of limited emergency aid unacceptable, countering by rapidly assembling teams comprised of talented people who had served in prior Hoover relief organizations. Here for the first time are the courageous stories of those that achieved that success in Romania, Hungary, and Lithuania. When the Soviets invaded Finland on November 30, Hoover assisted the Finns by conducting a Hollywood, star-studded campaign spearheading nation-wide support for this small country. But Hoover’s relief efforts were complicated by his burning ambition to obtain the Republican presidential nomination, a second opportunity to defeat Roosevelt. For Roosevelt, Hoover’s relief successes threatened to derail his limited aid policy which aimed to conserve resources to assist Britain and France and could also cost the president votes. Politics aside, Hoover wars in the first year of the war succeeded in forcing Roosevelt to provide far more aid then intended. Hoover’s victory, the only one achieved in his battles with Roosevelt, accomplished relief for hundreds of thousands in need. Widely and deeply researched in an array of rarely used secondary and primary sources, both domestic and international. Hoover vs. Roosevelt reveals the story of the two contenders’ battles over feeding Europe and going to war.",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1027504",
+         "image": {
+          "color": "#5b5c60",
+          "color_name": "Purple",
+          "height": 192,
+          "id": 1520524,
+          "url": "https://assets.hardcover.app/external_data/60194258/29f1db065922ab63693a6bf71a9762c8e1eaeb33.jpeg",
+          "width": 128
+         },
+         "isbns": [
+          "0811769704",
+          "9780811769709"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 537,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2023-01-01",
+         "release_year": 2023,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "hoover-vs-roosevelt",
+         "tags": [],
+         "title": "Hoover vs. Roosevelt",
+         "users_count": 0,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "vs"
+           ],
+           "snippet": "Hoover <mark>vs</mark>. Roosevelt"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Wert"
+           ],
+           "snippet": "Hal Elliott <mark>Wert</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "vs"
+          ],
+          "snippet": "Hoover <mark>vs</mark>. Roosevelt"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "vs"
+          ],
+          "snippet": "Hoover <mark>vs</mark>. Roosevelt"
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Wert"
+           ]
+          ],
+          "snippets": [
+           "Hal Elliott <mark>Wert</mark>"
+          ]
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "vs"
+           ]
+          ],
+          "snippets": [
+           "Hoover <mark>vs</mark>. Roosevelt"
+          ]
+         }
+        ],
+        "text_match": 1155190738229657643,
+        "text_match_info": {
+         "best_field_score": "1108024229888",
+         "best_field_weight": 5,
+         "fields_matched": 3,
+         "num_tokens_dropped": 3,
+         "score": "1155190738229657643",
+         "tokens_matched": 2,
+         "typo_prefix_score": 4
+        }
+       }
+      ],
+      "out_of": 2690493,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "QWERTY vs Dvorak Lucas Lee",
+       "per_page": 5,
+       "q": "QWERTY vs Dvorak Lucas Lee"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 78
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

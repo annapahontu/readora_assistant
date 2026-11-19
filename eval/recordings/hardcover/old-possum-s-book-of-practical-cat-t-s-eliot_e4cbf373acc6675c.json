@@ -1,0 +1,507 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "OLD POSSUM'S BOOK OF PRACTICAL CAT T. S. Eliot",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 2,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Old Possum's Book of Practical Cats by T.S. Eliot"
+         ],
+         "author_names": [],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [],
+         "contributions": [],
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2290255",
+         "image": {},
+         "isbns": [],
+         "lists_count": 0,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "old-possums-book-of-practical-cats-by-ts-eliot",
+         "tags": [],
+         "title": "Old Possum's Book of Practical Cats by T.S. Eliot",
+         "users_count": 1,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Old",
+            "Possum's",
+            "Book",
+            "of",
+            "Practical",
+            "Eliot"
+           ],
+           "snippet": "<mark>Old</mark> <mark>Possum's</mark> <mark>Book</mark> <mark>of</mark> <mark>Practical</mark> Cats by T.S. <mark>Eliot</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Old",
+           "Possum's",
+           "Book",
+           "of",
+           "Practical",
+           "Eliot"
+          ],
+          "snippet": "<mark>Old</mark> <mark>Possum's</mark> <mark>Book</mark> <mark>of</mark> <mark>Practical</mark> Cats by T.S. <mark>Eliot</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Old",
+           "Possum's",
+           "Book",
+           "of",
+           "Practical",
+           "Eliot"
+          ],
+          "snippet": "<mark>Old</mark> <mark>Possum's</mark> <mark>Book</mark> <mark>of</mark> <mark>Practical</mark> Cats by T.S. <mark>Eliot</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Old",
+            "Possum's",
+            "Book",
+            "of",
+            "Practical",
+            "Eliot"
+           ]
+          ],
+          "snippets": [
+           "<mark>Old</mark> <mark>Possum's</mark> <mark>Book</mark> <mark>of</mark> <mark>Practical</mark> Cats by T.S. <mark>Eliot</mark>"
+          ]
+         }
+        ],
+        "text_match": 3472336863342100522,
+        "text_match_info": {
+         "best_field_score": "6627123789824",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 3,
+         "score": "3472336863342100522",
+         "tokens_matched": 6,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 23,
+         "alternative_titles": [
+          "Old Possum's Book of Practical Cats",
+          "Old Possums Katzenbuch",
+          "Old Possum's book of practical cats",
+          "Growltiger's Last Stand with The Pekes & the Pollicles & The Song of the Jellicles",
+          "Old Possum's book of practical cats.",
+          "Chats !",
+          "Old Possum's Book of practical cats",
+          "Growltiger's Last Stand, With, The Pekes And The Pollicles, And, The Song Of The Jellicles",
+          "Old Possum's Book of Practical Cats: with illustrations by Rebecca Ashdown",
+          "Kobus Kruls parmantige katteboek"
+         ],
+         "author_names": [
+          "T.S. Eliot",
+          "Edward Gorey"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author",
+          "Illustrator"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 237402,
+            "image": {
+             "color": "#393326",
+             "color_name": "Black",
+             "height": 500,
+             "id": 33284,
+             "url": "https://assets.hardcover.app/authors/135282/6452501-L.jpg",
+             "width": 478
+            },
+            "name": "T.S. Eliot",
+            "slug": "t-s-eliot"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 153818,
+            "image": {
+             "color": "#ced0c5",
+             "color_name": "Beige",
+             "height": 387,
+             "id": 33754,
+             "url": "https://assets.hardcover.app/authors/153818/8265250-L.jpg",
+             "width": 500
+            },
+            "name": "Edward Gorey",
+            "slug": "edward-gorey"
+           },
+           "contribution": "Illustrator",
+           "contributor_role_blurb": "Creates illustrations that accompany or interpret written content.",
+           "contributor_role_id": 70,
+           "contributor_role_name": "Illustrator",
+           "primary": false
+          }
+         ],
+         "cover_color": "Brown",
+         "description": "T. S. Eliot’s playful cat poems have delighted readers and cat lovers around the world ever since they were first published in 1939. They were originally composed for his godchildren, with Eliot posing as Old Possum himself, and later inspired the legendary musical Cats. Now with vibrant illustrations by the award-winning Axel Scheffler, this captivating edition makes a wonderful new home for Mr. Mistoffelees, Growltiger, the Rum Tum Tugger, Macavity the mystery cat, and many other memorable strays. It’s the perfect complement to the beloved previous edition, which remains available. - Publisher.",
+         "featured_series": {},
+         "genres": [
+          "Poetry",
+          "Fantasy",
+          "Young Adult",
+          "Cats",
+          "Art",
+          "Adventure and adventurers",
+          "Children's poetry",
+          "Classics",
+          "Poetry & Drama",
+          "American poetry"
+         ],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "219527",
+         "image": {
+          "color": "#cd2b01",
+          "color_name": "Brown",
+          "height": 500,
+          "id": 5869772,
+          "url": "https://assets.hardcover.app/edition/11090457/92643c3b75140ac927435717489762da087cf320.jpeg",
+          "width": 332
+         },
+         "isbns": [
+          "0571119719",
+          "9780571119714",
+          "3518010107",
+          "9783518010105",
+          "0571311865",
+          "9780571311866",
+          "0848822579",
+          "9780848822576",
+          "0899668976",
+          "9780899668970",
+          "0571207464",
+          "9780571207466",
+          "054724827X",
+          "9780547248271",
+          "0151686564",
+          "9780151686568",
+          "0571346138",
+          "9780571346134",
+          "0156685701",
+          "9780156685702",
+          "0358380154",
+          "9780358380153",
+          "0571202551",
+          "9780571202553",
+          "0547532369",
+          "9780547532363",
+          "015668568X",
+          "9780156685689",
+          "0374328099",
+          "9780374328092",
+          "0571105580",
+          "9780571105588",
+          "0571138829",
+          "9780571138821",
+          "0571045782",
+          "9780571045785",
+          "9035100085",
+          "9789035100084",
+          "0151686572",
+          "9780151686575"
+         ],
+         "lists_count": 83,
+         "moods": [
+          "lighthearted",
+          "relaxing"
+         ],
+         "pages": 68,
+         "prompts_count": 0,
+         "rating": 3.962264150943396,
+         "ratings_count": 53,
+         "release_date": "1939-01-01",
+         "release_year": 1939,
+         "reviews_count": 12,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "old-possums-book-of-practical-cats",
+         "subtitle": "Old Possum's Book of Practical Cats",
+         "tags": [
+          "poetry",
+          "picture book",
+          "Character driven",
+          "Loveable Characters",
+          "animals",
+          "Diverse Characters",
+          "Poetry; Published 1939; 1930s; 20th century",
+          "mediabox-old-format"
+         ],
+         "title": "Old Possum's Book of Practical Cats",
+         "users_count": 138,
+         "users_read_count": 81
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Old",
+            "Possum's",
+            "Book",
+            "of",
+            "Practical"
+           ],
+           "snippet": "<mark>Old</mark> <mark>Possum's</mark> <mark>Book</mark> <mark>of</mark> <mark>Practical</mark> Cats"
+          },
+          {
+           "matched_tokens": [
+            "Old",
+            "Possums"
+           ],
+           "snippet": "<mark>Old</mark> <mark>Possums</mark> Katzenbuch"
+          },
+          {
+           "matched_tokens": [
+            "Old",
+            "Possum's",
+            "book",
+            "of",
+            "practical"
+           ],
+           "snippet": "<mark>Old</mark> <mark>Possum's</mark> <mark>book</mark> <mark>of</mark> <mark>practical</mark> cats"
+          },
+          {
+           "matched_tokens": [
+            "of"
+           ],
+           "snippet": "Growltiger's Last Stand with The Pekes & the Pollicles & The Song <mark>of</mark> the Jellicles"
+          },
+          {
+           "matched_tokens": [
+            "Old",
+            "Possum's",
+            "book",
+            "of",
+            "practical"
+           ],
+           "snippet": "<mark>Old</mark> <mark>Possum's</mark> <mark>book</mark> <mark>of</mark> <mark>practical</mark> cats."
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Chats !"
+          },
+          {
+           "matched_tokens": [
+            "Old",
+            "Possum's",
+            "Book",
+            "of",
+            "practical"
+           ],
+           "snippet": "<mark>Old</mark> <mark>Possum's</mark> <mark>Book</mark> <mark>of</mark> <mark>practical</mark> cats"
+          },
+          {
+           "matched_tokens": [
+            "Of"
+           ],
+           "snippet": "Growltiger's Last Stand, With, The Pekes And The Pollicles, And, The Song <mark>Of</mark> The Jellicles"
+          },
+          {
+           "matched_tokens": [
+            "Old",
+            "Possum's",
+            "Book",
+            "of",
+            "Practical"
+           ],
+           "snippet": "<mark>Old</mark> <mark>Possum's</mark> <mark>Book</mark> <mark>of</mark> <mark>Practical</mark> Cats: with illustrations by Rebecca Ashdown"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Kobus Kruls parmantige katteboek"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Eliot"
+           ],
+           "snippet": "T.S. <mark>Eliot</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Edward Gorey"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Old",
+           "Possum's",
+           "Book",
+           "of",
+           "Practical"
+          ],
+          "snippet": "<mark>Old</mark> <mark>Possum's</mark> <mark>Book</mark> <mark>of</mark> <mark>Practical</mark> Cats"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Old",
+           "Possum's",
+           "Book",
+           "of",
+           "Practical"
+          ],
+          "snippet": "<mark>Old</mark> <mark>Possum's</mark> <mark>Book</mark> <mark>of</mark> <mark>Practical</mark> Cats"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0,
+           2,
+           4,
+           6,
+           8
+          ],
+          "matched_tokens": [
+           [
+            "Old",
+            "Possum's",
+            "Book",
+            "of",
+            "Practical"
+           ],
+           [
+            "Old",
+            "Possum's",
+            "book",
+            "of",
+            "practical"
+           ],
+           [
+            "Old",
+            "Possum's",
+            "book",
+            "of",
+            "practical"
+           ],
+           [
+            "Old",
+            "Possum's",
+            "Book",
+            "of",
+            "practical"
+           ],
+           [
+            "Old",
+            "Possum's",
+            "Book",
+            "of",
+            "Practical"
+           ]
+          ],
+          "snippets": [
+           "<mark>Old</mark> <mark>Possum's</mark> <mark>Book</mark> <mark>of</mark> <mark>Practical</mark> Cats",
+           "<mark>Old</mark> <mark>Possum's</mark> <mark>book</mark> <mark>of</mark> <mark>practical</mark> cats",
+           "<mark>Old</mark> <mark>Possum's</mark> <mark>book</mark> <mark>of</mark> <mark>practical</mark> cats.",
+           "<mark>Old</mark> <mark>Possum's</mark> <mark>Book</mark> <mark>of</mark> <mark>practical</mark> cats",
+           "<mark>Old</mark> <mark>Possum's</mark> <mark>Book</mark> <mark>of</mark> <mark>Practical</mark> Cats: with illustrations by Rebecca Ashdown"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Eliot"
+           ]
+          ],
+          "snippets": [
+           "T.S. <mark>Eliot</mark>"
+          ]
+         }
+        ],
+        "text_match": 3470076267972263979,
+        "text_match_info": {
+         "best_field_score": "5523317456896",
+         "best_field_weight": 5,
+         "fields_matched": 3,
+         "num_tokens_dropped": 3,
+         "score": "3470076267972263979",
+         "tokens_matched": 6,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690497,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "OLD POSSUM'S BOOK OF PRACTICAL CAT T. S. Eliot",
+       "per_page": 5,
+       "q": "OLD POSSUM'S BOOK OF PRACTICAL CAT T. S. Eliot"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 295
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

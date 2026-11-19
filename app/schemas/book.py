@@ -6,6 +6,7 @@ class BookSummary(BaseModel):
     title: str | None = None
     subtitle: str | None = None
     authors: list[str] = []
+    description: str | None = None
     published_date: str | None = None
     language: str | None = None
     thumbnail: str | None = None
@@ -31,15 +32,18 @@ class HardcoverInfo(BaseModel):
     tags: list[str] = []
     content_warnings: list[str] = []
     series: HardcoverSeries | None = None
+    pages: int | None = None
+    authors: list[str] = []
+    description: str | None = None
 
 class BookDetails(BaseModel):
     id: str | None = None
     title: str | None = None
     subtitle: str | None = None
     authors: list[str] = []
+    description: str | None = None
     publisher: str | None = None
     published_date: str | None = None
-    description: str | None = None
     isbn_10: str | None = None
     isbn_13: str | None = None
     pages: int | None = None
@@ -73,3 +77,12 @@ class BookReviews(BaseModel):
     total_reviews: int = 0
     positive: list[Review] = []
     critical: list[Review] = []
+
+
+class AuthorBook(BaseModel):
+    title: str
+    year: int | None = None
+    series: str | None = None
+    series_position: float | None = None
+    rating: float | None = None
+    users_count: int = 0

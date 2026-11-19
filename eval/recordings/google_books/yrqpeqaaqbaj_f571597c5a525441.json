@@ -1,0 +1,118 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/YRqPEQAAQBAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "YRqPEQAAQBAJ",
+   "etag": "fc+X7XCo9Ac",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/YRqPEQAAQBAJ",
+   "volumeInfo": {
+    "title": "The Eating Woods - tome 1 : Anathema",
+    "subtitle": "La romantasy gothique évènement de l'année",
+    "authors": [
+     "Keri Lake"
+    ],
+    "publisher": "Hachette Lab",
+    "publishedDate": "2025-11-27",
+    "description": "Seuls les bannis savent ce qui se cache au-delà des bois...<br><br>Personne ne revient de Witch Knell. Les pécheurs y sont envoyés pour mourir, les légendes parlent de créatures affamées et d’un seigneur maudit qui règne sur les ombres. Maevyth Bronwick le sait. Mais quand le destin la condamne à rejoindre ce bois maudit, elle n’a d’autre choix que de franchir l’arche des os menant à la forêt.<br>Elle y découvre un monde oublié, aussi cruel que magnifique. Et un homme. Zevander Rydainn, assassin redouté, surnommé le Scorpion. Froid, calculateur, et lié à elle par une prophétie ancienne. Il devrait la protéger. Il pourrait la sacrifier. Mais ce qu’il ne peut contrôler, c’est l’obsession brûlante qui le consume peu à peu.<br>Maevyth est la clé de sa liberté. C’est son sang qui pourrait briser sa malédiction. Mais elle est aussi la tentation qu’il n’avait pas prévue. Dans ce royaume de magie noire, de secrets enfouis et de créatures voraces, leur attirance devient une arme à double tranchant.<br><br>Anathema est une épopée gothique envoûtante, parfaite pour les lecteurs de dark romantasy, d’univers riches et de passions qui prennent feu inexorablement.",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "2017208175"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9782017208174"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": true
+    },
+    "pageCount": 300,
+    "printedPageCount": 871,
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Fantasy / Urban"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": true,
+    "contentVersion": "1.2.2.0.preview.3",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/publisher/content?id=YRqPEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE705P2zEsfVizAXEGQ0tNpJpjejc8xZTyISQBejB0AngaL76BPl9O-ihmLVGpmU-BgA-jxtItDvuSVOSJz4WxzBnnHoij7Bp6zwmVLVSgxuadafRs3aAuaq3ElL2trtPB14oiYLH&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/publisher/content?id=YRqPEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE712w7-jnk7cARHEiufbuZix2u3PIytTg5XiF_DvJLHDAj6Edmr0Q6r-dOLZOUPIhSGTtZwnJtlZcZF13Mt4tfHmB2o5NbjklV4LQpWkuts3GIjShofjvhL2KNwAJ8RdC1GBFFxM&source=gbs_api",
+     "small": "http://books.google.com/books/publisher/content?id=YRqPEQAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE73xISi2p_r8dz_oIb6QtlWuZff9tk3z09OPC4qMpIKukKGcM6et8YWhEh5ZsNDyh5DVxx0VMX_qOMmH6HwPY3mVB5LAWZzo8UWuQ-sSjyosQrp9Xusg0r47PEwm2tNwMGjhuKyF&source=gbs_api",
+     "medium": "http://books.google.com/books/publisher/content?id=YRqPEQAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE71mZFs9JbQTuWD3pWYVln57MBNKD3bfwISToc7iaioGQFSQn8RgSeIsYvtIty_DEDDp03t8c2llw7AjIA7P6vhFLZV15hjW-Y2eWez85guaH7hJjVQPsSms2yVqXfGC-O0F4dOl&source=gbs_api",
+     "large": "http://books.google.com/books/publisher/content?id=YRqPEQAAQBAJ&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE72zBtFoEaJnALKSWD1xyqgM3t37A1gf6QlSScAurGz25V11pipykEXT8CSqmieVuuRXCNJvWc0PU1wR-fO44_Ux5ep8tNSvfjOSwTAsIoXfCVvSEEPa8rLgjU8wNFp6-JRS6q9r&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/publisher/content?id=YRqPEQAAQBAJ&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE728bbqa3kdV0ubPaPoqoPfcYa9VTUdqmtkLixT2NMsqc7rHyibocUwRM99G0YkT38PF59LWnHRyrSjSZqgj0NuQ8VhiaUD1C-RiVkdmA5oTONqQyuhW4xlTY7Lo4WspElN8dqaY&source=gbs_api"
+    },
+    "language": "fr",
+    "previewLink": "http://books.google.es/books?id=YRqPEQAAQBAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=YRqPEQAAQBAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=YRqPEQAAQBAJ"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "2"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "FOR_SALE",
+    "isEbook": true,
+    "listPrice": {
+     "amount": 9.99,
+     "currencyCode": "EUR"
+    },
+    "retailPrice": {
+     "amount": 9.99,
+     "currencyCode": "EUR"
+    },
+    "buyLink": "https://play.google.com/store/books/details?id=YRqPEQAAQBAJ&rdid=book-YRqPEQAAQBAJ&rdot=1&source=gbs_api",
+    "offers": [
+     {
+      "finskyOfferType": 1,
+      "listPrice": {
+       "amountInMicros": 9990000,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amountInMicros": 9990000,
+       "currencyCode": "EUR"
+      },
+      "giftable": true
+     }
+    ]
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/The_Eating_Woods_tome_1_Anathema-sample-epub.acsm?id=YRqPEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/The_Eating_Woods_tome_1_Anathema-sample-pdf.acsm?id=YRqPEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=YRqPEQAAQBAJ&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

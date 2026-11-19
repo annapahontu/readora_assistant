@@ -1,0 +1,102 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/M8IrWV2mzmEC"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "M8IrWV2mzmEC",
+   "etag": "Xxi/oQHjPjs",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/M8IrWV2mzmEC",
+   "volumeInfo": {
+    "title": "Freya North 3-Book Collection: Cat, Fen, Pip",
+    "authors": [
+     "Freya North"
+    ],
+    "publisher": "HarperCollins UK",
+    "publishedDate": "2012-08-30",
+    "description": "<p>Available for the first time as an ebook bundle, three sassy novels following the fun and fortunes of the McCabe sisters.</p><p>A great value ebook containing the three interlinked McCabe sister stories – Cat, Fen and Pip.</p><p>Cat is in for the ride of her life. Fleeing from a messy break-up, she lands a job reporting on the Tour de France and quickly realises it’s not all about bikes. With sex, drugs, large bulges and larger egos, as the spectacle unfolds, Cat’s life mirrors the peaks and perils of the race.</p><p>Fen has waited ages for a man – and then two have turned up at once! Torn between a handsome publisher and a rugged landscape architect, Fen finds herself falling for both of them in a haze of sex, art and severe indecision.</p><p>Pip makes a living clowning for children’s parties and hospital wards, so when she meets a sophisticated high-flying exec, it seems like they have nothing in common. But it seems that opposites often attract...</p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "0007502206"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9780007502202"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": false
+    },
+    "pageCount": 1296,
+    "printedPageCount": 1104,
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Anthologies (multiple authors)",
+     "Fiction / Medical",
+     "Fiction / Action & Adventure",
+     "Fiction / Sagas",
+     "Fiction / Family Life / Siblings",
+     "Fiction / General",
+     "Fiction / Classics",
+     "Fiction / Romance / General",
+     "Fiction / Thrillers / Suspense",
+     "Fiction / Romance / Contemporary"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": true,
+    "contentVersion": "1.7.7.0.preview.2",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=M8IrWV2mzmEC&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE73HybsjdjidbfGuBpEjOCynBYW1nlSwxb35i7_mfmjT2hYEEXWbQzbLk63xVZH3hHhR51b_ydvOYafP54wvOX8BwMkEnhoaaHB-p1sJl25oUbPHX-XduxVMufx5Jj6amvYOCLFH&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=M8IrWV2mzmEC&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE736y2akNl-aV6EwMfPGuHhAbCuCPhG94GlW5L5WhoExDX-s8eQrIhJVsg9pPndqfpn-M_rgYwRrzSH7-plYhLW_x_Uj-y66QjzkEEjwfNDMYMi3KucER0_YghLYc2CrM85Mgpd0&source=gbs_api",
+     "small": "http://books.google.com/books/content?id=M8IrWV2mzmEC&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE72mAIg56-4WvrOOlqI4cVkMM7ewExCmDNra9YIpqvsHSohB4RngFsscd6WCuPq9kE54p5Tx4SJNliS923ft2gQ4oafgtJHSfw6e0ZnR016E7TP-LuUjfB_tAQYgVQ5zGSrbnlTu&source=gbs_api",
+     "medium": "http://books.google.com/books/content?id=M8IrWV2mzmEC&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE72rtN1Jy_BaRh6gb79t7BwLO7YjCLmlSvS7ktFrGsFsgde2v1nv4gS3DtKV89LlAB0v-4224XMcILz9ZJ3dOqMXuFGCBxKubg3glnfKEOAwIWLm-9Wk5B4HdJMTwL1rhBrb01yT&source=gbs_api",
+     "large": "http://books.google.com/books/content?id=M8IrWV2mzmEC&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE73GiqOCvHKGOwMxOw3g3YmbxKD0MiPfAyuI1l-WsuC6aVM6ibOHjwsndN3qjvmrzWTWZXf-McvZ69ZMOfRV-pEZwNE_z4stO-4HVbumu3Pp781UaUgJBSlyIp2dP9ovIpCdVAhs&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/content?id=M8IrWV2mzmEC&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE70s4epzEqG2myD6ARZyLTsPYvKXYvsowZH8RR-x4w6wnVfKBsuj3j4JmQjM37pVSiEiF63Cu1gkLCpkM0RGg6q5XPT8uzRZ6vvxwtBqu33aMsYs4dUSdfpRvwXhs_qHCAeCGPA_&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=M8IrWV2mzmEC&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=M8IrWV2mzmEC&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=M8IrWV2mzmEC"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "14"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/Freya_North_3_Book_Collection_Cat_Fen_Pi-sample-epub.acsm?id=M8IrWV2mzmEC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=M8IrWV2mzmEC&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

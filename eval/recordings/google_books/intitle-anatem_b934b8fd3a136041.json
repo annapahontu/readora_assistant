@@ -1,0 +1,365 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "intitle:Anatem"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 6,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "maRJAQAAIAAJ",
+     "etag": "8HsFX/+kbqk",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/maRJAQAAIAAJ",
+     "volumeInfo": {
+      "title": "Anatem B., czyli historia naturalna Rzeczywistości",
+      "authors": [
+       "Bogdan Baran"
+      ],
+      "publishedDate": "1983",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "UCAL:B5153488"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 116,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.5.1.0.preview.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=maRJAQAAIAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=maRJAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "pl",
+      "previewLink": "http://books.google.es/books?id=maRJAQAAIAAJ&dq=intitle:Anatem&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=maRJAQAAIAAJ&dq=intitle:Anatem&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anatem_B_czyli_historia_naturalna_Rzeczy.html?hl=&id=maRJAQAAIAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=maRJAQAAIAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "d0ELDQEACAAJ",
+     "etag": "qlJarZ86J1k",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/d0ELDQEACAAJ",
+     "volumeInfo": {
+      "title": "Dynamic aggregation of voltage regulators: anatem models 19, 20 and 21",
+      "publishedDate": "2003",
+      "description": "A agregação dinâmica de reguladores de tensão de unidades geradorascoerentes, visando o cálculo de equivalentes dinâmicos para estudos deestabilidade transitória de sistemas de energia elétrica, é o objeto destadissertação. A metodologia empregada para o cálculo de equivalentes dinâmicosapresenta três etapas: a identificação de geradores coerentes, a redução estática darede e a agregação dinâmica dos modelos das unidades geradoras coerentes. Aagregação dinâmica de um grupo de geradores coerentes consiste em representareste grupo através de uma ou mais unidades geradoras equivalentes. As unidadesgeradoras coerentes podem ser representadas por diferentes modelos de máquinasíncrona, regulador de tensão, estabilizador, turbina e regulador de velocidade. Haverá, então, um modelo equivalente para cada componente da unidadegeradora. Os parâmetros lineares de cada modelo equivalente são ajustadosnumericamente através do método de Levenberg-Marquardt para resolver oproblema de otimização multivariável. O objetivo principal é a determinação domelhor modelo equivalente para uma dada composição de modelos de reguladoresde tensão num grupo de unidades geradoras coerentes. O sistema teste NewEngland é utilizado para avaliar a metodologia empregada, observando-se osdesempenhos dinâmicos dos equivalentes propostos. Serão considerados modelosdo banco de dados de estabilidade do sistema elétrico brasileiro.",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "OCLC:181065887"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "pt-BR",
+      "previewLink": "http://books.google.es/books?id=d0ELDQEACAAJ&dq=intitle:Anatem&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=d0ELDQEACAAJ&dq=intitle:Anatem&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Dynamic_aggregation_of_voltage_regulator.html?hl=&id=d0ELDQEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=d0ELDQEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "O sistema teste NewEngland é utilizado para avaliar a metodologia empregada, observando-se osdesempenhos dinâmicos dos equivalentes propostos. Serão considerados modelosdo banco de dados de estabilidade do sistema elétrico brasileiro."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "9r47twAACAAJ",
+     "etag": "KksX0MJNVbU",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/9r47twAACAAJ",
+     "volumeInfo": {
+      "title": "Anatem",
+      "subtitle": "récits scéniques",
+      "authors": [
+       "Jean-Paul Borel"
+      ],
+      "publishedDate": "1996",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "OCLC:81235826"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 153,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "language": "fr",
+      "previewLink": "http://books.google.es/books?id=9r47twAACAAJ&dq=intitle:Anatem&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=9r47twAACAAJ&dq=intitle:Anatem&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anatem.html?hl=&id=9r47twAACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=9r47twAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "Ca6jrsPHT2YC",
+     "etag": "5AZpFuiIh9o",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/Ca6jrsPHT2YC",
+     "volumeInfo": {
+      "title": "Anatem",
+      "authors": [
+       "Leonid Andreev"
+      ],
+      "publishedDate": "2013-01",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9785424121821"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "5424121829"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 68,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=Ca6jrsPHT2YC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=Ca6jrsPHT2YC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=Ca6jrsPHT2YC&dq=intitle:Anatem&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=Ca6jrsPHT2YC&dq=intitle:Anatem&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anatem.html?hl=&id=Ca6jrsPHT2YC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=Ca6jrsPHT2YC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "C9DbjwEACAAJ",
+     "etag": "4FcZWQO91Lk",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/C9DbjwEACAAJ",
+     "volumeInfo": {
+      "title": "Dynamic aggregation of turbines and speed governors: anatem models 02, 03 and 05",
+      "publishedDate": "2004",
+      "description": "Esta dissertação trata do problema de agregação dinâmica de modelos de turbinas e reguladores de velocidade de unidades geradoras coerentes, visando o cálculo de equivalentes dinâmicos precisos para estudos de estabilidade transitóriade sistemas de energia elétrica. Os modelos de turbina e regulador de velocidade considerados neste trabalho são do banco de dados de estabilidade do sistema elétrico brasileiro (modelos do Anatem). A metodologia empregada para o cálculo de equivalentes dinâmicos apresenta três etapas básicas: a identificação de geradores coerentes, a redução estática da rede e a agregação dinâmica dosmodelos das unidades geradoras coerentes. A agregação dinâmica de um grupo de unidades geradoras coerentes consiste em representar esse grupo através de umaou mais unidades geradoras equivalentes. As unidades geradoras coerentes podem ser representadas por diferentes modelos de máquina síncrona, sistema de excitação, estabilizador, turbina e regulador de velocidade. Os parâmetros lineares dos modelos equivalentes são ajustados numericamente através do método de Levenberg-Marquardt para resolver o problema de otimização multivariável. As respostas em freqüência são apresentadas em diagramas de Bode (módulo e fase). O bem conhecido sistema New England é considerado para a avaliação do desempenho dinâmico dos equivalentes. As curvas de oscilação angular e de potência elétrica dos geradores do sistema interno, assim como curvas de tensão em barras, obtidas com o sistema equivalente são comparadas com aquelas obtidas com a simulação do sistema completo.",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "OCLC:181065398"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "pt-BR",
+      "previewLink": "http://books.google.es/books?id=C9DbjwEACAAJ&dq=intitle:Anatem&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=C9DbjwEACAAJ&dq=intitle:Anatem&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Dynamic_aggregation_of_turbines_and_spee.html?hl=&id=C9DbjwEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=C9DbjwEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "The turbine and speed governor models considered in this work are in the Brazilian electrical system stability database (Anatem models)."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "oFbuXwAACAAJ",
+     "etag": "UF8tkyd3sco",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/oFbuXwAACAAJ",
+     "volumeInfo": {
+      "title": "Anatem",
+      "subtitle": "théâtre de Pedro Extraviado, II : récits scéniques",
+      "authors": [
+       "Jean-Paul Borel"
+      ],
+      "publishedDate": "1996",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "OCLC:715843325"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 153,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "language": "fr",
+      "previewLink": "http://books.google.es/books?id=oFbuXwAACAAJ&dq=intitle:Anatem&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=oFbuXwAACAAJ&dq=intitle:Anatem&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anatem.html?hl=&id=oFbuXwAACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=oFbuXwAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    }
+   ]
+  }
+ }
+}

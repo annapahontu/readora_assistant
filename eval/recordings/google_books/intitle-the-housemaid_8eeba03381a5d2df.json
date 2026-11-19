@@ -1,0 +1,754 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "intitle:The Housemaid"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 363,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "oUPvzwEACAAJ",
+     "etag": "foFzyB0HY5M",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/oUPvzwEACAAJ",
+     "volumeInfo": {
+      "title": "The Housemaid (La Empleada)",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "Suma",
+      "publishedDate": "2023-09-05",
+      "description": "No te pierdas este bestseller del New York Times y USA Today, una novela psicológica adictiva con un giro asombroso que tiene a Instagram y a TikTok de cabeza: La empleada, de Freida McFadden. Es perfecta para lectores de Ruth Ware, Lisa Jewell y Verity. Todos los días limpio la hermosa casa de los Winchester de arriba abajo, recojo a su hija de la escuela y preparo una deliciosa cena para toda la familia antes de irme a comer sola a mi pequeña habitación en el último piso. Intento ignorar cómo Nina ensucia solo para verme limpiar, cómo cuenta mentiras de su propia hija a los extraños y cómo su esposo, Andrew, parece más roto cada día. Pero al mirar en los hermosos ojos cafés de Andrew, tan llenos de dolor, es duro no imaginar cómo sería tener la vida de Nina. El vestidor, el auto lujoso, el marido perfecto. Solo una vez me pruebo uno de los vestidos blancos inmaculados de Nina. Solo para ver qué se siente. Pero pronto se da cuenta... y para cuando yo comprendo que mi cuarto en el ático se cierra por fuera, ya es demasiado tarde. Pero me tranquilizo a mí misma: los Winchester no saben quién soy en realidad. No saben de lo que soy capaz... ENGLISH DESCRIPTION Don't miss the New York Times and USA Today bestseller and addictive psychological thriller with a jaw-dropping twist that's burning up Instagram and TikTok--Freida McFadden's The Housemaid is perfect for fans of Ruth Ware, Lisa Jewell, and Verity. Every day I clean the Winchesters' beautiful house top to bottom. I collect their daughter from school. And I cook a delicious meal for the whole family before heading up to eat alone in my tiny room on the top floor. I try to ignore how Nina makes a mess just to watch me clean it up. How she tells strange lies about her own daughter. And how her husband Andrew seems more broken every day. But as I look into Andrew's handsome brown eyes, so full of pain, it's hard not to imagine what it would be like to live Nina's life. The walk-in closet, the fancy car, the perfect husband. I only try on one of Nina's pristine white dresses once. Just to see what it's like. But she soon finds out... and by the time I realize my attic bedroom door only locks from the outside, it's far too late. But I reassure myself: the Winchesters don't know who I really am. They don't know what I'm capable of...",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "1644739070"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9781644739075"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=oUPvzwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=oUPvzwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=oUPvzwEACAAJ&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=oUPvzwEACAAJ&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Housemaid_La_Empleada.html?hl=&id=oUPvzwEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=oUPvzwEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Todos los días friego la preciosa casa de los Winchester de arriba abajo."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "c2kjzwEACAAJ",
+     "etag": "pT7H9j+/Pmw",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/c2kjzwEACAAJ",
+     "volumeInfo": {
+      "title": "The Housemaid: An Absolutely Addictive Psychological Thriller with a Jaw-dropping Twist",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "Bookouture",
+      "publishedDate": "2022-04-26",
+      "description": "\"Welcome to the family,\" Nina Winchester says as I shake her elegant, manicured hand. I smile politely, gazing around the marble hallway. Working here is my last chance to start fresh. I can pretend to be whoever I like. But I'll soon learn that the Winchesters' secrets are far more dangerous than my own... Every day I clean the Winchesters' beautiful house top to bottom. I collect their daughter from school. And I cook a delicious meal for the whole family before heading up to eat alone in my tiny room on the top floor. I try to ignore how Nina makes a mess just to watch me clean it up. How she tells strange lies about her own daughter. And how her husband Andrew seems more broken every day. But as I look into Andrew's handsome brown eyes, so full of pain, it's hard not to imagine what it would be like to live Nina's life. The walk-in closet, the fancy car, the perfect husband. I only try on one of Nina's pristine white dresses once. Just to see what it's like. But she soon finds out... and by the time I realize my attic bedroom door only locks from the outside, it's far too late. But I reassure myself: the Winchesters don't know who I really am. They don't know what I'm capable of... An unbelievably twisty read that will have you glued to the pages late into the night. Anyone who loves The Woman in the Window, The Wife Between Us and The Girl on the Train won't be able to put this down! Read what everyone's saying about The Housemaid: \"I could NOT put it down!... An incredible roller-coaster ride... This book left me hungry for more and I could not believe the ending!!\" Goodreads reviewer, ⭐⭐⭐⭐⭐ \"One wild ride!... So many twists and turns... I was hooked right away - I even read my Kindle while waiting in my kid's school pick-up line so I wouldn't have to put this book down!... addictive... pure perfection!\" Goodreads reviewer, ⭐⭐⭐⭐⭐ \"Terrific! Finished The Housemaid in one night, totally compulsively readable... the ending packs a wallop!\" NetGalley reviewer, ⭐⭐⭐⭐⭐ \"Wow what an amazing book! I couldn't put this down until the very last page... a perfect five stars. This one is by far my favorite book by this author yet.\" Bookishfirst, ⭐⭐⭐⭐⭐ \"I've yet to read a book by Freida McFadden that didn't blow me away! I finished this in one sitting, couldn't tear my eyes away... I did not see the plot twist coming at all! The ending was so satisfying but left me wanting even more.\" @bookscoffeemorebooks, ⭐⭐⭐⭐⭐",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "1803144386"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9781803144382"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 334,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=c2kjzwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=c2kjzwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=c2kjzwEACAAJ&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=c2kjzwEACAAJ&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Housemaid_An_Absolutely_Addictive_Ps.html?hl=&id=c2kjzwEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=c2kjzwEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Every day I clean the Winchesters&#39; beautiful house top to bottom."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "iz8CAAAAQAAJ",
+     "etag": "4X///pM4DIo",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/iz8CAAAAQAAJ",
+     "volumeInfo": {
+      "title": "The housemaid's complete guide, and adviser",
+      "authors": [
+       "Anne Maria Sargeant"
+      ],
+      "publishedDate": "1851",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "OXFORD:600070612"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 80,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.7.8.0.full.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=iz8CAAAAQAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=iz8CAAAAQAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=iz8CAAAAQAAJ&printsec=frontcover&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=iz8CAAAAQAAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=iz8CAAAAQAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FREE",
+      "isEbook": true,
+      "buyLink": "https://play.google.com/store/books/details?id=iz8CAAAAQAAJ&rdid=book-iz8CAAAAQAAJ&rdot=1&source=gbs_api"
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "ALL_PAGES",
+      "embeddable": true,
+      "publicDomain": true,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false,
+       "downloadLink": "http://books.google.es/books/download/The_housemaid_s_complete_guide_and_advis.epub?id=iz8CAAAAQAAJ&hl=&output=epub&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "downloadLink": "http://books.google.es/books/download/The_housemaid_s_complete_guide_and_advis.pdf?id=iz8CAAAAQAAJ&hl=&output=pdf&sig=ACfU3U3PcotOorPAmxEc6ui4GGulF5TR2w&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=iz8CAAAAQAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "9h2QzQEACAAJ",
+     "etag": "cxWbkxu0C5U",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/9h2QzQEACAAJ",
+     "volumeInfo": {
+      "title": "The Housemaid's Complete Guide, and Adviser",
+      "publishedDate": "2020-03-09",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "0461585235"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9780461585230"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 86,
+      "printType": "BOOK",
+      "categories": [
+       "History"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=9h2QzQEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=9h2QzQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=9h2QzQEACAAJ&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=9h2QzQEACAAJ&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Housemaid_s_Complete_Guide_and_Advis.html?hl=&id=9h2QzQEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=9h2QzQEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "This is a reproduction of the original artefact. Generally these books are created from careful scans of the original. This allows us to preserve the book accurately and present it in the way the author intended."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "TbDv0AEACAAJ",
+     "etag": "xULhIKn7G0Q",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/TbDv0AEACAAJ",
+     "volumeInfo": {
+      "title": "The Housemaid",
+      "subtitle": "From Novel to Blockbuster: The Film Starring Sydney Sweeney and Amanda Seyfried",
+      "authors": [
+       "Kira Hams"
+      ],
+      "publisher": "Independently Published",
+      "publishedDate": "2024-10-09",
+      "description": "What happens when the secrets hidden behind closed doors are more dangerous than you could ever imagine? The Housemaid is the psychological thriller everyone's talking about-a gripping journey from Freida McFadden's bestselling novel to the silver screen. This compelling story, featuring Sydney Sweeney and Amanda Seyfried, is set to become the must-watch thriller of 2025, but first, here's your chance to dive deeper into what makes this story so captivating. Have you ever questioned the perfect life someone projects to the world? What happens when the facade crumbles? The Housemaid tells the haunting story of Millie, a young woman desperate for a fresh start who takes on a job as a housemaid for a wealthy family. It seems like a dream until she begins to uncover the dark and twisted secrets lurking behind the walls of their pristine home. As tension builds, every chapter leads you closer to a truth more shocking than you could have imagined. Why is this book a must-have? - Inside look at the casting: Discover why Sydney Sweeney and Amanda Seyfried were perfect choices for the roles of Millie and Nina. - Behind the scenes insights: Learn about Paul Feig's directorial vision and how he's bringing psychological suspense to life. - Comparison of the book and film: What will stay the same, and what changes are coming to the screen? - Exclusive secrets revealed: Tease the most shocking moments of the movie adaptation-without giving away everything. This book goes beyond the surface, providing you with an insider's view of how The Housemaid became a global sensation, both as a book and a movie. If you've been captivated by the psychological twists of thrillers like Gone Girl or The Girl on the Train, this book will give you a behind-the-scenes perspective you won't find anywhere else. Worried it won't live up to the hype? Rest assured, this isn't just a behind-the-scenes glance. The book delves deep into how this story took the world by storm, what makes it so special, and why audiences can't get enough. Whether you're a fan of Freida McFadden's original novel or just love a good psychological thriller, this book will not disappoint. Don't miss out-get your copy now and be part of the global excitement surrounding The Housemaid.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9798342428118"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Art"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=TbDv0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=TbDv0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=TbDv0AEACAAJ&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=TbDv0AEACAAJ&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Housemaid.html?hl=&id=TbDv0AEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=TbDv0AEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "This book goes beyond the surface, providing you with an insider&#39;s view of how The Housemaid became a global sensation, both as a book and a movie."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "4wC50QEACAAJ",
+     "etag": "OPEtlIgRIVQ",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/4wC50QEACAAJ",
+     "volumeInfo": {
+      "title": "The Housemaid's Complete Guide, and Adviser, Or, The Best and Most Easy Methods of Arranging and Performing All the Business of the Housemaid, in Respectable Families",
+      "subtitle": "Describing the Duties of Her Situation, the Work which is Required to be Done, and Directing the Proper Way, as Well as the Proper Time, for Doing it",
+      "authors": [
+       "Anne Maria Sargeant"
+      ],
+      "publishedDate": "1854",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "OCLC:1555039356"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Home economics"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=4wC50QEACAAJ&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=4wC50QEACAAJ&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Housemaid_s_Complete_Guide_and_Advis.html?hl=&id=4wC50QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=4wC50QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "Arhj0QEACAAJ",
+     "etag": "nP0dO2lnWNs",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/Arhj0QEACAAJ",
+     "volumeInfo": {
+      "title": "The Housemaid",
+      "subtitle": "An Absolutely Addictive Psychological Thriller with a Jaw-Dropping Twist",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publishedDate": "2025-11-06",
+      "description": "THE SUNDAY TIMES AND NEW YORK TIMES BESTSELLER \"Welcome to the family,\" Nina Winchester says as I shake her elegant, manicured hand. I smile politely, gazing around the marble hallway. Working here is my last chance to start fresh. I can pretend to be whoever I like. But I''ll soon learn that the Winchesters'' secrets are far more dangerous than my own... Every day I clean the Winchesters'' beautiful house top to bottom. I collect their daughter from school. And I cook a delicious meal for the whole family before heading up to eat alone in my tiny room on the top floor. I try to ignore how Nina makes a mess just to watch me clean it up. How she tells strange lies about her own daughter. And how her husband Andrew seems more broken every day. But as I look into Andrew''s handsome brown eyes, so full of pain, it''s hard not to imagine what it would be like to live Nina''s life. The walk-in closet, the fancy car, the perfect husband. I only try on one of Nina''s pristine white dresses once. Just to see what it''s like. But she soon finds out... and by the time I realize my attic bedroom door only locks from the outside, it''s far too late. But I reassure myself: the Winchesters don''t know who I really am. They don''t know what I''m capable of... Soon to be a major motion picture starring Sydney Sweeney and Amanda Seyfried * A No.1 New York Times bestseller * A Sunday Times bestseller * A USA Today and Wall Street Journal bestseller * 5 million copies sold * 20-million-copy bestselling author This unbelievably twisty read will have you glued to the pages late into the night. Anyone who loves The Girl on the Train won''t be able to put down The Housemaid! Read what everyone''s saying about The Housemaid: \"I got severe whiplash from the twistiest turns... Every time I thought I had it figured out... WRONG!!!... I am still reeling... outstanding... If you love a top notch psychological thriller that will have you questioning your own sanity, then this 5 star read is for you.\" NetGalley reviewer, ⭐ ⭐ ⭐ ⭐ ⭐ \"What a wild ride!!! Freida definitely delivered the best twisty ending... Gripping from start to finish... honestly, I just could not put it down... An absolutely mind-blowing shocker that kept me guessing and on the edge of my seat literally until the very end.\" Goodreads reviewer, ⭐ ⭐ ⭐ ⭐ ⭐ \"One wild ride!... So many twists and turns... I was hooked right away - I even read my Kindle while waiting in my kid''s school pick-up line so I wouldn''t have to put this book down!... addictive... pure perfection!\" Goodreads reviewer, ⭐ ⭐ ⭐ ⭐ ⭐ \"Wow!!!... Blimey! What a roller-coaster ride this was! It had me sitting on the edge of my seat!... Superb book!... Fantastic ending!!!!... I highly recommend... fantastic... Big fat 5 stars from me.\" Goodreads reviewer, ⭐ ⭐ ⭐ ⭐ ⭐ \"SO GOOD... I didn''t want to put it down! I read 70% in one sitting... I was on the edge of my seat... you will not see the ending coming! Drop what you are doing and pick up this book!\" @Thriller_book_sisters, ⭐ ⭐ ⭐ ⭐ ⭐ \"You will NOT believe the direction this book takes... A jaw-dropping twist... A truly stunning thriller that I could not read quickly enough.\" @carriereadsthem_all, ⭐ ⭐ ⭐ ⭐ ⭐ \"I was obsessed with this story... couldn''t get through the story fast enough... I was continuously gasping or saying \"noooooo\" out loud.\" Sarah in Readerland \"I could NOT put it down!... An incredible roller-coaster ride... This book left me hungry for more and I could not believe the ending!!\" Goodreads reviewer, ⭐ ⭐ ⭐ ⭐ ⭐ \"Terrific! Finished The Housemaid in one night, totally compulsively readable... the ending packs a wallop!\" NetGalley reviewer, ⭐ ⭐ ⭐ ⭐ ⭐",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "0349132887"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9780349132884"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=Arhj0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=Arhj0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=Arhj0QEACAAJ&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&cd=7&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=Arhj0QEACAAJ&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Housemaid.html?hl=&id=Arhj0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=Arhj0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "This book left me hungry for more and I could not believe the ending!!&quot; Goodreads reviewer, ⭐ ⭐ ⭐ ⭐ ⭐ &quot;Terrific! Finished The Housemaid in one night, totally compulsively readable... the ending packs a wallop!"
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "c8neEQAAQBAJ",
+     "etag": "82476ACJp6E",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/c8neEQAAQBAJ",
+     "volumeInfo": {
+      "title": "The Housemaid",
+      "authors": [
+       "Amma Darko"
+      ],
+      "publisher": "Bloomsbury Publishing",
+      "publishedDate": "2026-10-08",
+      "description": "In this powerful and unflinching novel, Amma Darko lays bare the hidden struggles of Ghanaian women in the 1980s, revealing the complex choices they face in pursuit of dignity and independence. When young Efia is sent from her rural village to work as a housemaid in Accra, she dreams of a better life. But her hopes are dashed as she becomes entangled in a web of exploitation and betrayal. At the centre of this web is Tika, a wealthy, self-made businesswoman whose rise from poverty came at a steep personal cost. Haunted by her past and driven by guilt, Tika takes Efia into her home, hoping to redeem herself by offering the girl a future. But in a society riddled with class divides and gendered expectations, both women must navigate a world where survival often demands sacrifice. Discover more from the APOLLO AFRICA series: the new home for 100 timeless works from the legendary Heinemann African Writers Series.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9781035930470"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "1035930471"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 94,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "1.1.1.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=c8neEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=c8neEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=c8neEQAAQBAJ&printsec=frontcover&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&cd=8&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=c8neEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=c8neEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 12.77,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 12.77,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=c8neEQAAQBAJ&rdid=book-c8neEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 12770000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 12770000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true
+      },
+      "pdf": {
+       "isAvailable": true
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=c8neEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "In this powerful and unflinching novel, Amma Darko lays bare the hidden struggles of Ghanaian women in the 1980s, revealing the complex choices they face in pursuit of dignity and independence."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "bnK5EAAAQBAJ",
+     "etag": "JXabw3NVQNY",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/bnK5EAAAQBAJ",
+     "volumeInfo": {
+      "title": "The Housemaid",
+      "authors": [
+       "Sarah A. Denzil"
+      ],
+      "publisher": "Sarah A. Denzil",
+      "description": "The Howards don't know who I really am, but I'm learning all their secrets. It seems like the perfect job. The wages are great, and accommodation is provided within the walls of an actual mansion. Not many little girls dream of becoming a maid, but this is an opportunity for me to get back on my feet. And to revisit my past... But the strict housekeeper, Mrs Huxley, watches my every move, emerging from the shadows when I least expect her. And Lord Howard's son, Alex, takes an interest in me. I'm drawn to him because I know he's bad for me. There's a general atmosphere of unease at Highwood Hall, from the narrow tunnels laced throughout the sprawling house, to the abandoned north wing, rumoured to be haunted. No one outside the hall knows where I work and yet a gift box arrives. One tug of the pretty ribbon unveils a miniature doll version of me trapped inside a dollhouse. In this scene I'm dead, lying in a pool of red paint at the bottom of the perfectly recreated staircase. Someone sent this threatening package to me, but who? And what do they want? All I know is that nothing is what it seems here. And now I know what the Howards are hiding, I could be in grave danger… Rebecca meets Gone Girl in this atmospheric thriller by Sarah A. Denzil, the million-copy bestselling author of Silent Child. Read what everyone's saying about The Housemaid: \"A poignant, deliciously dark novel which kept me gripped.\" Vikki Patis, author of Girl, Lost, ★★★★★ \"As the story unfolds and secrets unfurl, it leaves you gasping for breath!\" Netgalley reviewer, ★★★★★ \"An excellent mind-bending story tricking your thoughts in all directions!\" Netgalley reviewer, ★★★★★ \"One of the creepiest, craziest books I have read this year.\" Goodreads reviewer, ★★★★★ \"Twists & turns aplenty with a killer of an ending!\" - Goodreads reviewer, ★★★★★ \"Amazing book. Truly a Denzil thriller, you never guess what's coming!\" - Goodreads reviewer, ★★★★★ \"This took so many turns my head is still spinning! The characters are so well developed I feel like I know each of them. Such a great read!\" - Netgalley reviewer, ★★★★★",
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 328,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.2.2.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=bnK5EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=bnK5EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=bnK5EAAAQBAJ&printsec=frontcover&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&cd=9&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=bnK5EAAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=bnK5EAAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 4.15,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 4.15,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=bnK5EAAAQBAJ&rdid=book-bnK5EAAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 4150000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 4150000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/The_Housemaid-sample-epub.acsm?id=bnK5EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/The_Housemaid-sample-pdf.acsm?id=bnK5EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=bnK5EAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "And now I know what the Howards are hiding, I could be in grave danger… Rebecca meets Gone Girl in this atmospheric thriller by Sarah A. Denzil, the million-copy bestselling author of Silent Child."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "L3gm0AEACAAJ",
+     "etag": "dnNjGJq9/iw",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/L3gm0AEACAAJ",
+     "volumeInfo": {
+      "title": "The Housemaid's Complete Guide, And Adviser",
+      "authors": [
+       "Anne Maria Sargeant"
+      ],
+      "publishedDate": "2023-07-18",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "1021869414"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9781021869418"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "History"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=L3gm0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=L3gm0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=L3gm0AEACAAJ&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&cd=10&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=L3gm0AEACAAJ&dq=intitle:The+Housemaid&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Housemaid_s_Complete_Guide_And_Advis.html?hl=&id=L3gm0AEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=L3gm0AEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    }
+   ]
+  }
+ }
+}

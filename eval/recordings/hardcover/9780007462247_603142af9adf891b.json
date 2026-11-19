@@ -1,0 +1,161 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": "isbns",
+    "perPage": 5,
+    "query": "9780007462247",
+    "sort": null,
+    "typos": "0",
+    "weights": "1"
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 1,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Cat"
+         ],
+         "author_names": [
+          "Freya North"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 224384,
+            "image": {},
+            "name": "Freya North",
+            "slug": "freya-north-0105b4de-d73d-46a7-a9f9-d6f0e6b11006"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "Cat McCabe is a budding sports journalist who's just been offered the chance of a lifetime - to cover the Tour de France for the Guardian. But recently dumped by her boyfriend, she's feeling a little on the fragile side and lacking confidence. How will she survive the testosterone-fuelled cycling race? Will she succumb to the muscular thighs of the cyclists - and they to her English gorgeousness? Will her ex show up?",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "61854",
+         "image": {
+          "color": "#1e3d59",
+          "color_name": "Purple",
+          "height": 500,
+          "id": 93118,
+          "url": "https://assets.hardcover.app/books/61854/10195100-L.jpg",
+          "width": 319
+         },
+         "isbns": [
+          "0007462247",
+          "9780007462247",
+          "0099446774",
+          "9780099446774"
+         ],
+         "lists_count": 2,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 2,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "cat",
+         "tags": [],
+         "title": "Cat",
+         "users_count": 5,
+         "users_read_count": 3
+        },
+        "highlight": {
+         "isbns": [
+          {
+           "matched_tokens": [],
+           "snippet": "0007462247"
+          },
+          {
+           "matched_tokens": [
+            "9780007462247"
+           ],
+           "snippet": "<mark>9780007462247</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "0099446774"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9780099446774"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "isbns",
+          "indices": [
+           1
+          ],
+          "matched_tokens": [
+           [
+            "9780007462247"
+           ]
+          ],
+          "snippets": [
+           "<mark>9780007462247</mark>"
+          ]
+         }
+        ],
+        "text_match": 578730123365711881,
+        "text_match_info": {
+         "best_field_score": "1108091339008",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "578730123365711881",
+         "tokens_matched": 1,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690497,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "9780007462247",
+       "per_page": 5,
+       "q": "9780007462247"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 0
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

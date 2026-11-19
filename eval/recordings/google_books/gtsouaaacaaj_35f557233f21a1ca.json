@@ -1,0 +1,76 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/gtSouAAACAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "gtSouAAACAAJ",
+   "etag": "KuO9Wt8L5rA",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/gtSouAAACAAJ",
+   "volumeInfo": {
+    "title": "El monje que vendió su Ferrari",
+    "authors": [
+     "Robin S. Sharma"
+    ],
+    "publisher": "GRIJALBO",
+    "publishedDate": "2012-03",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "842534851X"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9788425348518"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 216,
+    "printedPageCount": 216,
+    "dimensions": {
+     "height": "22.00 cm",
+     "width": "14.10 cm",
+     "thickness": "1.60 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Social Science / General"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "language": "es",
+    "previewLink": "http://books.google.es/books?id=gtSouAAACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=gtSouAAACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=gtSouAAACAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=gtSouAAACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}
