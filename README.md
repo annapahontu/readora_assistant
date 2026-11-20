@@ -13,8 +13,8 @@ La documentación técnica (arquitectura, agente, tools, pruebas y decisiones) e
 | Reviews de lectores de Hardcover | Implementada |
 | Chat con el agente (`POST /chat`) | Implementado |
 | Evaluación del agente con DeepEval | Implementada |
-| Interfaz gráfica con NiceGUI | Pendiente |
-| Despliegue en Azure App Service | Implementado (https://readora-e7e9a7a5etbchvgw.swedencentral-01.azurewebsites.net/docs) |
+| Interfaz de chat con NiceGUI (`/chat-ui/`) | Implementada |
+| Despliegue en Azure App Service | Implementado, con la API y la interfaz de chat: [/docs](https://readora-e7e9a7a5etbchvgw.swedencentral-01.azurewebsites.net/docs) y [/chat-ui/](https://readora-e7e9a7a5etbchvgw.swedencentral-01.azurewebsites.net/chat-ui/) |
 | Identificación de libros por foto de portada | Ampliación |
 | Recomendaciones con RAG (Azure AI Search) | Ampliación |
 
@@ -56,6 +56,7 @@ LOG_LEVEL=INFO
 - `FOUNDRY_ENDPOINT` es el endpoint v1 de Azure OpenAI (`…openai.azure.com/openai/v1`).
 - `FOUNDRY_JUDGE_DEPLOYMENT` es el modelo que juzga la evaluación. Solo lo usa `eval/`.
 - `FOUNDRY_JUDGE_ENDPOINT` y `FOUNDRY_JUDGE_KEY` son opcionales. Si no se indican, el juez usa los mismos de Foundry.
+- `STORAGE_SECRET` firma la cookie que recuerda el modo claro u oscuro de la interfaz. Es opcional: si falta, se genera uno al arrancar y la preferencia se olvida al reiniciar el servidor.
 
 ### Arrancar el servidor
 
@@ -64,6 +65,12 @@ python -m uvicorn app.main:app --reload --port 8000
 ```
 
 La documentación interactiva está en <http://localhost:8000/docs>.
+
+La interfaz del chat está en <http://localhost:8000/chat-ui/> (con la barra final). Usa el mismo servidor que la API y llama directamente al servicio del chat. El código está en `app/frontend/`:
+
+- `theme.py`: paleta, tipografía y textura de papel.
+- `chat_panel.py`: la conversación de cada pestaña (mensajes, reintentos, nueva conversación).
+- `chat_page.py`: la página y el montaje de NiceGUI (`mount_frontend`, llamado desde `app/main.py`).
 
 ## Endpoints
 
