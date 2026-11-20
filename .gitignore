@@ -11,3 +11,4 @@ htmlcov/
 eval/results/*
 !eval/results/.gitkeep
 deploy.zip
+.nicegui/
