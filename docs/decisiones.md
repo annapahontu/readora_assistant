@@ -95,3 +95,10 @@ Registro de las decisiones técnicas de Readora, en formato ADR: contexto, decis
 - **Decisión:** el juez es un despliegue aparte de Foundry, indicado en `FOUNDRY_JUDGE_DEPLOYMENT`. Por defecto usa el mismo recurso que el agente, y no hace falta una clave de OpenAI. Las métricas sin juez llevan un modelo que falla si se le llama.
 - **Alternativas descartadas:** el juez por defecto de DeepEval, que exige otra cuenta de OpenAI, y el mismo `gpt-4.1-mini` que responde.
 - **Consecuencias:** un juez de razonamiento como `gpt-5-mini` gasta muchos tokens de salida. Los pasos de cada métrica del juez están en `eval/deepeval_metrics.py`, y cambiarlos cambia lo que se mide.
+
+## 15. Interfaz con NiceGUI dentro de la misma FastAPI
+
+- **Contexto:** el chat solo se podía probar con la terminal o con `POST /chat`. Hacía falta una interfaz que se desplegara en el mismo App Service F1, sin otro servicio ni otro lenguaje.
+- **Decisión:** una página de NiceGUI montada con `ui.run_with(app, mount_path="/chat-ui")`, que llama a `chat_service.ask` en el mismo proceso.
+- **Alternativas descartadas:** un frontend aparte en JavaScript (otro despliegue y otro stack) y llamar a `POST /chat` por HTTP desde la propia app (una vuelta de red sin ventaja).
+- **Consecuencias:** hay una dependencia más (`nicegui`) y las sesiones siguen en memoria. La preferencia de tema usa una cookie firmada con `STORAGE_SECRET`, que conviene fijar en Azure.

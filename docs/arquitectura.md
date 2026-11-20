@@ -1,17 +1,20 @@
 # Arquitectura
 
-Readora es una aplicación FastAPI escrita en Python 3.12. Tiene dos entradas:
+Readora es una aplicación FastAPI escrita en Python 3.12. Tiene tres entradas:
 
 - **Endpoints REST de libros** (`/books/...`): búsqueda, ficha completa y reviews.
 - **Chat**: `POST /chat`, que usa un agente de Microsoft Agent Framework con el modelo `gpt-4.1-mini` de Azure AI Foundry y consulta los datos de libros mediante tools.
+- **Interfaz de chat** (`/chat-ui/`): una página de NiceGUI montada en la misma app. Llama a `chat_service.ask` en el mismo proceso. Ver [interfaz](frontend.md).
 
 ## Diagrama
 
 ```mermaid
 flowchart LR
     U[Usuario] --> API[FastAPI]
+    U -- "/chat-ui/" --> UI[frontend<br/>NiceGUI]
     API --> R1[routes] --> C[controllers] --> S[services]
     API -- "POST /chat" --> CC[chat_controller] --> CS[chat_service.ask]
+    UI --> CS
     CS --> AG[Agente<br/>Microsoft Agent Framework]
     AG <--> LLM[Azure AI Foundry<br/>gpt-4.1-mini]
     AG --> T[tools<br/>book_tools.py]
@@ -34,6 +37,7 @@ flowchart LR
 | tools | `app/tools/` | Funciones que el agente puede llamar. Solo llaman a services. Ver [tools](tools.md). |
 | agents | `app/agents/` | Construcción del agente: cliente del modelo, instrucciones, tools y opciones. Ver [agente](agente.md). |
 | prompts | `app/prompts/` | Instrucciones del agente en Markdown. |
+| frontend | `app/frontend/` | Interfaz NiceGUI del chat. Solo llama a `chat_service.ask`. Ver [interfaz](frontend.md). |
 
 Los endpoints REST siguen siempre el orden **routes → controllers → services → repositories**. Ninguna route ni controller llama directamente a una API externa.
 
@@ -47,7 +51,7 @@ El agente se conecta al modelo de Foundry desde `app/agents/readora_agent.py`, n
 await chat_service.ask(message, session_id)
 ```
 
-Nadie fuera de `chat_service` importa Microsoft Agent Framework ni el agente. Si cambia el framework o el modelo, solo cambian `app/agents/` y `chat_service`.
+Nadie fuera de `chat_service` importa Microsoft Agent Framework ni el agente. Si cambia el framework o el modelo, solo cambian `app/agents/` y `chat_service`. Los endpoints, la interfaz, los scripts y la evaluación llaman solo a `ask`.
 
 `ask` devuelve un diccionario con `session_id`, `answer`, `tools`, `tool_results`, `books`, `tokens` y `content_filtered`. Si el filtro de contenido de Azure bloquea el mensaje, `answer` es una respuesta fija y no se llama al modelo. Si Foundry no responde o falta su configuración, lanza `ChatUnavailableError`, y `POST /chat` responde 503.
 
