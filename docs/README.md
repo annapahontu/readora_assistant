@@ -8,4 +8,5 @@ El [README principal](../README.md) describe el proyecto y cómo ponerlo en marc
 - [Agente](agente.md): opciones del modelo, endpoint `POST /chat` y reglas de las instrucciones.
 - [Interfaz de chat](frontend.md): la página de NiceGUI en `/chat-ui/`, cómo habla con el agente, tema y limitaciones.
 - [Pruebas](pruebas.md): organización de las pruebas, cómo se simulan las APIs y Foundry, y cobertura.
+- [Despliegue en Azure](despliegue.md): Terraform en `infra/` y `scripts/deploy.ps1`, paso a paso.
 - [Evaluación del agente](../eval/README.md): dataset, métricas de DeepEval y cómo ejecutar la evaluación.

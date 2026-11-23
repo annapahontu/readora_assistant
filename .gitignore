@@ -12,3 +12,9 @@ eval/results/*
 !eval/results/.gitkeep
 deploy.zip
 .nicegui/
+
+# Terraform
+infra/.terraform/
+infra/*.tfstate*
+infra/*.tfvars
+!infra/*.tfvars.example

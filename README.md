@@ -72,6 +72,10 @@ La interfaz del chat está en <http://localhost:8000/chat-ui/> (con la barra fin
 - `chat_panel.py`: la conversación de cada pestaña (mensajes, reintentos, nueva conversación).
 - `chat_page.py`: la página y el montaje de NiceGUI (`mount_frontend`, llamado desde `app/main.py`).
 
+### Desplegar en Azure
+
+`infra/` (Terraform) crea el grupo de recursos, Foundry con `gpt-4.1-mini` y la web app en App Service F1, y `scripts/deploy.ps1` sube el código. Los pasos están en [docs/despliegue.md](docs/despliegue.md). Las claves van en `infra/terraform.tfvars`, que git ignora.
+
 ## Endpoints
 
 | Método | Ruta | Descripción |
