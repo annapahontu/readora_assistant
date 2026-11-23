@@ -1,0 +1,89 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/wcQKngEACAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "wcQKngEACAAJ",
+   "etag": "ctTRPXt6WdM",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/wcQKngEACAAJ",
+   "volumeInfo": {
+    "title": "The Extraordinary Mr. Qwerty",
+    "authors": [
+     "Karla Strambini"
+    ],
+    "publisher": "Candlewick Press",
+    "publishedDate": "2014",
+    "description": "<b>Mr. Qwerty worries that his ideas might seem strange, so he keeps them under his hat. But extraordinary ideas refuse to stay hidden for long.</b><br> <br> Norman Qwerty is a man of <i>many</i> ideas, and none of them are the least bit ordinary. He’s quite certain that no one else thinks the way he does, and this makes him keep to himself. But when his ideas get too big to hold in, he builds the most extraordinary thing! Soon the beloved Mr. Qwerty is never alone (unless he wants to be), and the world will never be the same. In a simple story whose intricate, quirky illustrations are teeming with fanciful inventions, Karla Strambini encourages creative kids to let their ideas out from under their hats and show the world what amazing things they have to share.",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "0763673242"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9780763673246"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 32,
+    "printedPageCount": 32,
+    "dimensions": {
+     "height": "27.00 cm",
+     "width": "26.00 cm",
+     "thickness": "1.00 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Juvenile Fiction / Art",
+     "Juvenile Fiction / Technology / Inventions",
+     "Juvenile Fiction / Social Themes / Friendship",
+     "Juvenile Fiction / Social Themes / Self-Esteem & Self-Reliance",
+     "Juvenile Fiction / Imagination & Play"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=wcQKngEACAAJ&printsec=frontcover&img=1&zoom=5&imgtk=AFLRE73aGjVfGXwq1FRZ4gEmIeiwVk7_w49cqL3rpaBrUrtzejgMFEOVfc-uyxAXBWii9ZAuGXPn2Fktuquv87xIHLzfgD8dvx9GoULOBmfUUEj-LWk9qGR3tu4bYbL5vWaOAVDKHiLI&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=wcQKngEACAAJ&printsec=frontcover&img=1&zoom=1&imgtk=AFLRE73DA_DB-J_hGGZbVUMBGtsffXAhBdZNfrJRd9ep-j8Bji1b_TQfOEvBCuBG50KJu8oUc2DjQ2ptcVZw1D8PCrA_zRGT4PBBGbbHKvpqhM5UTaN5gyRql5pL6HCcLjoLDpL02upj&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=wcQKngEACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=wcQKngEACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=wcQKngEACAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=wcQKngEACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

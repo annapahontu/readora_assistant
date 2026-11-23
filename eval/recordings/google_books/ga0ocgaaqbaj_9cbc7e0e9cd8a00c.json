@@ -1,0 +1,101 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/GA0oCgAAQBAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "GA0oCgAAQBAJ",
+   "etag": "r4fKyKwNXJk",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/GA0oCgAAQBAJ",
+   "volumeInfo": {
+    "title": "The McCabe Girls Complete Collection: Cat, Fen, Pip, Home Truths",
+    "authors": [
+     "Freya North"
+    ],
+    "publisher": "HarperCollins UK",
+    "publishedDate": "2015-09-17",
+    "description": "<p>Available for the first time as an ebook bundle, four novels following the fun and fortunes of the McCabe sisters – and of course the incomparable Uncle Django.</p><p>Includes an extract from The Way Back Home</p><p>CAT is in for the ride of her life. Fleeing from a messy break-up, she lands a job reporting on the Tour de France and quickly realises it’s not all about bikes. With sex, drugs, large bulges and larger egos, as the spectacle unfolds, Cat’s life mirrors the peaks and perils of the race.</p><p>FEN has waited ages for a man – and then two have turned up at once! Torn between a handsome publisher and a rugged landscape architect, Fen finds herself falling for both of them in a haze of sex, art and severe indecision.</p><p>PIP makes a living clowning for children’s parties and hospital wards, so when she meets a sophisticated high-flying exec, it seems like they have nothing in common. But it seems that opposites often attract...</p><p>In HOME TRUTHS, Freya North reunites her popular McCabe girls... because family matters. Doesn’t it?</p><p>Raised by their loving and eccentric uncle Django, the McCabe sisters assume their mid-thirties would be a time of stability and happiness. But at Django's 75th birthday party secrets are revealed that throw the amily into chaos. Can heart and home ever be reconciled for the McCabes? After all, what does it mean if suddenly your sisters aren’t quite your sisters?</p><p>Also includes an extract from THE WAY BACK HOME, which centres on Cat’s friend Oriana Taylor and her search for love and redemption.</p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "0008160090"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9780008160098"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": false
+    },
+    "pageCount": 1696,
+    "printedPageCount": 1487,
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Women",
+     "Fiction / Anthologies (multiple authors)",
+     "Fiction / Medical",
+     "Fiction / Action & Adventure",
+     "Fiction / Sagas",
+     "Fiction / General",
+     "Fiction / Classics",
+     "Fiction / Romance / General",
+     "Fiction / Thrillers / Suspense"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": true,
+    "contentVersion": "1.6.7.0.preview.2",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/publisher/content?id=GA0oCgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE72548ZBQiv5j18ut4aZWKb8WVovq9m9W-G7a-GzuBUh2MlWcjoudiwQErs8CrqQlvMMMVN54kUaA4JzjAtGMnq-7LFUH7WODxLljGuo7OdHmr8Y7HFsZgNrXvonKl2VrEkIYP6e&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/publisher/content?id=GA0oCgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE73607Tzma3FgtJdpd-2YKlPe6JZqrjl-eiZRhVctwW-lWnYEvQkDVXqMqh30AZbujb6FoE0mMgb5cVjCefERM2rH4MM9RrNxiLwK4ygRlg4L6S5zBdaNfZD7oZ3BE_PoBshIPJK&source=gbs_api",
+     "small": "http://books.google.com/books/publisher/content?id=GA0oCgAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE71RJwSLFQgUEVWSrdNdUueddX5neBUjvuFCgjuynIwUqvM_i62hAJGupRiQT-UyQxKRF_33FP0ixceWioxsPEG0t1vIkfCHX6VbfZKzZT9yY7AWxHiSqLExyZuxEK2cZNZfA3io&source=gbs_api",
+     "medium": "http://books.google.com/books/publisher/content?id=GA0oCgAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE72NMPpcAJPGM0AlydeP_gf9FXfIUMC_iqUN6QJdJlRXgu2P12-UI-E93bQLugRSL60z5toJZ7PJW7HRw9-bXfWkkKuWLny6w4itUdZf2yPeMdjCSR3qBN_pGG58OIzyoODirKPf&source=gbs_api",
+     "large": "http://books.google.com/books/publisher/content?id=GA0oCgAAQBAJ&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE73Om_-qn9GJFQiU7biggo7mwQhV_nb--wG9G4tfTyb4wCAJoEe5oXqneAorlF1YxEXwus3NxqWyX_ytbEbSTpi1CNd2JzshiGx6njxxFgxKr-1RsLESxJjtBQ_G94xLRgCUpHwi&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/publisher/content?id=GA0oCgAAQBAJ&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE73OEdEcB3CNrzvz0XXL9sCvOnNmU1hZKGONlY5p_Ax6Rs9uw8XXa47L1WnKCYpecCiW-ja-ZA5nLSFbpetcdK9h-pEAN_q04FayuiinEENUWs8-OxUjAsQBP5PQNKo_-hem-Rab&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=GA0oCgAAQBAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=GA0oCgAAQBAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=GA0oCgAAQBAJ"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "8"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/The_McCabe_Girls_Complete_Collection_Cat-sample-epub.acsm?id=GA0oCgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=GA0oCgAAQBAJ&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

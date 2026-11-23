@@ -1,0 +1,828 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "intitle:The Love Hypothesis inauthor:Ali Hazelwood"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 34,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "UnL-EQAAQBAJ",
+     "etag": "kqdutzc+Yzs",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/UnL-EQAAQBAJ",
+     "volumeInfo": {
+      "title": "The Love Hypothesis (Prime Tie-In)",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Penguin Group",
+      "publishedDate": "2026-09-08",
+      "description": "Ali Hazelwood’s swoony instant New York Times bestselling novel—now in a beautiful movie tie-in edition featuring: • An all-new foreword from Lili Reinhart • A cover with exclusive movie art • Adorable art printed inside the front and back covers • Both bonus chapters from Adam’s perspective A fake relationship between scientists meets the irresistible force of attraction. As a third-year Ph.D. candidate, Olive Smith doesn't believe in lasting romantic relationships—but her best friend does, and that's what got her into this situation. Convincing Anh that Olive is dating and well on her way to a happily ever after was always going to take more than hand-wavy Jedi mind tricks: Scientists require proof. So, like any self-respecting biologist, Olive panics and kisses the first man she sees. That man is none other than Adam Carlsen, a young hotshot professor—and well-known ass. Which is why Olive is positively floored when Stanford's reigning lab tyrant agrees to keep her charade a secret and be her fake boyfriend. But when a big science conference goes haywire, putting Olive's career on the Bunsen burner, Adam surprises her again with his unyielding support and even more unyielding...six-pack abs. Suddenly their little experiment feels dangerously close to combustion. And Olive discovers that the only thing more complicated than a hypothesis on love is putting her own heart under the microscope.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9798217195633"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 417,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "1.1.1.0.preview.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=UnL-EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=UnL-EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=UnL-EQAAQBAJ&printsec=frontcover&dq=intitle:The+Love+Hypothesis+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=UnL-EQAAQBAJ&dq=intitle:The+Love+Hypothesis+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Love_Hypothesis_Prime_Tie_In.html?hl=&id=UnL-EQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/The_Love_Hypothesis_Prime_Tie_In-sample-pdf.acsm?id=UnL-EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=UnL-EQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Ali Hazelwood’s swoony instant New York Times bestselling novel—now in a beautiful movie tie-in edition featuring: • An all-new foreword from Lili Reinhart • A cover with exclusive movie art • Adorable art printed inside the front ..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "bnMQ0QEACAAJ",
+     "etag": "nMEgJqqKJAA",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/bnMQ0QEACAAJ",
+     "volumeInfo": {
+      "title": "The Love Hypothesis Series 3 Books Set - the Love Hypothesis; Love on the Brain; Love, Theoretically by Ali Hazelwood",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publishedDate": "2023-06-13",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9798897221820"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=bnMQ0QEACAAJ&dq=intitle:The+Love+Hypothesis+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=bnMQ0QEACAAJ&dq=intitle:The+Love+Hypothesis+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Love_Hypothesis_Series_3_Books_Set_t.html?hl=&id=bnMQ0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=bnMQ0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "-c0zEQAAQBAJ",
+     "etag": "GsF6lszLjFo",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/-c0zEQAAQBAJ",
+     "volumeInfo": {
+      "title": "The Love Hypothesis",
+      "subtitle": "Collector's Edition",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Penguin Group",
+      "publishedDate": "2025-06-10",
+      "description": "A stunning hardcover collector’s edition of Ali Hazelwood’s instant New York Times bestseller and TikTok sensation featuring: • A shimmering, revamped cover • Endpapers with all new art from Lilith Saur featuring Olive and Adam • STEM stenciled spredges • A sunny, foil stamped case • Fun additional chapter heading doodles throughout, and... • A brand new bonus chapter featuring THAT KISS from Adam’s point of view When a fake relationship between scientists meets the irresistible force of attraction, it throws one woman's carefully calculated theories on love into chaos. As a third-year Ph.D. candidate, Olive Smith doesn't believe in lasting romantic relationships—but her best friend does, and that's what got her into this situation. Convincing Anh that Olive is dating and well on her way to a happily ever after was always going to take more than hand-wavy Jedi mind tricks: Scientists require proof. So, like any self-respecting biologist, Olive panics and kisses the first man she sees. That man is none other than Adam Carlsen, a young hotshot professor—and well-known ass. Which is why Olive is positively floored when Stanford's reigning lab tyrant agrees to keep her charade a secret and be her fake boyfriend. But when a big science conference goes haywire, putting Olive's career on the Bunsen burner, Adam surprises her again with his unyielding support and even more unyielding...six-pack abs. Suddenly their little experiment feels dangerously close to combustion. And Olive discovers that the only thing more complicated than a hypothesis on love is putting her own heart under the microscope.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9780593953815"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "0593953819"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 417,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "1.1.1.0.preview.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=-c0zEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=-c0zEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=-c0zEQAAQBAJ&printsec=frontcover&dq=intitle:The+Love+Hypothesis+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=-c0zEQAAQBAJ&dq=intitle:The+Love+Hypothesis+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Love_Hypothesis.html?hl=&id=-c0zEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/The_Love_Hypothesis-sample-pdf.acsm?id=-c0zEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=-c0zEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Suddenly their little experiment feels dangerously close to combustion. And Olive discovers that the only thing more complicated than a hypothesis on love is putting her own heart under the microscope."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "c9V6EAAAQBAJ",
+     "etag": "Katn/vN+SZs",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/c9V6EAAAQBAJ",
+     "volumeInfo": {
+      "title": "Loathe To Love You",
+      "subtitle": "From the bestselling author of The Love Hypothesis",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Hachette UK",
+      "publishedDate": "2023-01-03",
+      "description": "Three irresistible short stories by the global phenomenon Ali Hazelwood, now available together in paperback for the first time, with an exclusive bonus chapter. Mara, Sadie, and Hannah are friends first, scientists always. Though their fields of study might take them to different corners of the world, they can all agree on this universal truth: when it comes to love and science, opposites attract, and rivals make you burn.... Under One Roof An environmental engineer discovers that scientists should never cohabitate when she finds herself stuck with the roommate from hell - a detestable big-oil lawyer who won't leave the thermostat alone. Stuck with You A civil engineer and her nemesis take their rivalry - and love - to the next level when they get stuck in a New York elevator. Below Zero A NASA aerospace engineer's frozen heart melts as she lies injured and stranded at a remote Arctic research station and the only person willing to undertake the dangerous rescue mission is her longtime rival. Ali Hazelwood's latest novel, Love on the Brain is out now.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9781408728635"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "140872863X"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 344,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.7.7.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=c9V6EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=c9V6EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=c9V6EAAAQBAJ&printsec=frontcover&dq=intitle:The+Love+Hypothesis+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=c9V6EAAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=c9V6EAAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 3.49,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 3.49,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=c9V6EAAAQBAJ&rdid=book-c9V6EAAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 3490000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 3490000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Loathe_To_Love_You-sample-epub.acsm?id=c9V6EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=c9V6EAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Ali Hazelwood&#39;s latest novel, Love on the Brain is out now."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "5PVYEAAAQBAJ",
+     "etag": "WFG78X4UQJQ",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/5PVYEAAAQBAJ",
+     "volumeInfo": {
+      "title": "Stuck With You",
+      "subtitle": "From the bestselling author of The Love Hypothesis",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Hachette UK",
+      "publishedDate": "2022-06-07",
+      "description": "From the New York Times and Sunday Times bestselling author of The Love Hypothesis comes a new steamy, STEMinist novella... Nothing like a little rivalry between scientists to take love to the next level. Mara, Sadie, and Hannah are friends first, scientists always. Though their fields of study might take them to different corners of the world, they can all agree on this universal truth: when it comes to love and science, opposites attract and rivals make you burn... Logically, Sadie knows that civil engineers are supposed to build bridges. However, as a woman of STEM she also understands that variables can change, and when you are stuck for hours in a tiny New York elevator with the man who broke your heart, you earn the right to burn that brawny, blond bridge to the ground. Erik can apologize all he wants, but to quote her rebel leader - she'd just as soon kiss a Wookiee. Not even the most sophisticated of Sadie's superstitious rituals could have predicted such a disastrous reunion. But while she refuses to acknowledge the siren call of Erik's steely forearms or the way his voice softens when he offers her his sweater, Sadie can't help but wonder if there might be more layers to her cold-hearted nemesis than meet the eye. Maybe, possibly, even burned bridges can still be crossed... To read Mara and Hannah's stories look for the novellas Under One Roof and Below Zero. Ali Hazelwood's latest novel, Love on the Brain is out now.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9781408726761"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "1408726769"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 138,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.5.5.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=5PVYEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=5PVYEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=5PVYEAAAQBAJ&printsec=frontcover&dq=intitle:The+Love+Hypothesis+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=5PVYEAAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=5PVYEAAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 2.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 2.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=5PVYEAAAQBAJ&rdid=book-5PVYEAAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 2990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 2990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Stuck_With_You-sample-epub.acsm?id=5PVYEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=5PVYEAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Maybe, possibly, even burned bridges can still be crossed... To read Mara and Hannah&#39;s stories look for the novellas Under One Roof and Below Zero. Ali Hazelwood&#39;s latest novel, Love on the Brain is out now."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "fkS-0AEACAAJ",
+     "etag": "tWSodQfCTRo",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/fkS-0AEACAAJ",
+     "volumeInfo": {
+      "title": "Deep End",
+      "subtitle": "From the Bestselling Author of The Love Hypothesis",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Sphere",
+      "publishedDate": "2025-02-04",
+      "description": "The brand new romance from TikTok sensation Ali Hazelwood, the Sunday Times bestselling author of The Love Hypothesis and Bride[Bokinfo].",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "1408728885"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9781408728888"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=fkS-0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=fkS-0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=fkS-0AEACAAJ&dq=intitle:The+Love+Hypothesis+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=fkS-0AEACAAJ&dq=intitle:The+Love+Hypothesis+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Deep_End.html?hl=&id=fkS-0AEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=fkS-0AEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "I am gagged because Ali blew me away with this book! The emotional depth, the angst, and the pining...I could not stop reading and stayed up way past my bed time devouring this book."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "296yzgEACAAJ",
+     "etag": "Qoryzu9vpKU",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/296yzgEACAAJ",
+     "volumeInfo": {
+      "title": "Love Theoretically",
+      "subtitle": "From the Bestselling Author of the Love Hypothesis",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Sphere",
+      "publishedDate": "2023-06-13",
+      "description": "PRE-ORDER THE NEW ALI HAZELWOOD NOVEL NOW! From the author of tiktok sensations and global bestsellers The Love Hypothesis and Love on the Brain Rival physicists collide in a vortex of academic feuds and fake dating shenanigans in this delightfully STEMinist romcom. The many lives of theoretical physicist Elsie Hannaway have finally caught up with her. By day, she's an adjunct professor, toiling away at grading labs and teaching thermodynamics in the hopes of landing tenure. By other day, Elsie makes up for her non-existent paycheck by offering her services as a fake girlfriend, tapping into her expertly honed people-pleasing skills to embody whichever version of herself the client needs. Honestly, it's a pretty sweet gig - until her carefully constructed Elsie-verse comes crashing down. Because Jack Smith, the annoyingly attractive and arrogant older brother of her favourite client, turns out to be the cold-hearted experimental physicist who ruined her mentor's career and undermined the reputation of theorists everywhere. And he's the same Jack Smith who rules over the physics department at MIT, standing right between Elsie and her dream job. Elsie is prepared for an all-out war of scholarly sabotage but... those long, penetrating looks? Not having to be anything other than her true self when she's with him? Will falling into an experimentalist's orbit finally tempt her to put her most guarded theories on love into practice? Praise for Ali Hazelwood and her novels: 'Ali Hazelwood proves that science is sexy as hell, and that love can 'STEM' from the most unlikely places. She's my newest must-buy author.' Jodi Picoult 'I cannot get enough of her brand of brainy romance! Writing with an emotionally brilliant and witty pen, Hazelwood is an absolute romance powerhouse.' Christina Lauren, author of The Unhoneymooners 'Gloriously nerdy and sexy, with on-point commentary about women in STEM.' Helen Hoang, author of The Heart Principle 'Proves that STEM can be sexy!' Red Readers love The Love Hypothesis: 'Did I read this in 24 hours? Yes.' 'Funny. Snarky. Intelligent. Real.' 'If you're even slightly thinking about getting this book to read, just go a head and do it' 'Ali Hazelwood has made herself an auto-buy author' 'It was just... perfect.' 'A heroine you will instantly fall in love with' The Love Hypothesis was on the Sunday Times and New York Times bestseller lists in January 2022, Love on the Brain was also on the Sunday Times and New York Times bestseller list in August 2022.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "1408725797"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9781408725795"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=296yzgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=296yzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=296yzgEACAAJ&dq=intitle:The+Love+Hypothesis+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=7&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=296yzgEACAAJ&dq=intitle:The+Love+Hypothesis+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Love_Theoretically.html?hl=&id=296yzgEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=296yzgEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Yes.&#39; &#39;Funny. Snarky. Intelligent. Real.&#39; &#39;If you&#39;re even slightly thinking about getting this book to read, just go a head and do it&#39; &#39;Ali Hazelwood has made herself an auto-buy author&#39; &#39;It was just... perfect."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "kahXEAAAQBAJ",
+     "etag": "B+ghKTRjJMU",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/kahXEAAAQBAJ",
+     "volumeInfo": {
+      "title": "Love on the Brain",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Penguin",
+      "publishedDate": "2022-08-23",
+      "description": "An Instant New York Times Bestseller A #1 LibraryReads and Indie Next Pick! From the New York Times bestselling author of The Love Hypothesis comes a new STEMinist rom-com in which a scientist is forced to work on a project with her nemesis—with explosive results. Like an avenging, purple-haired Jedi bringing balance to the mansplained universe, Bee Königswasser lives by a simple code: What would Marie Curie do? If NASA offered her the lead on a neuroengineering project—a literal dream come true after years scraping by on the crumbs of academia—Marie would accept without hesitation. Duh. But the mother of modern physics never had to co-lead with Levi Ward. Sure, Levi is attractive in a tall, dark, and piercing-eyes kind of way. And sure, he caught her in his powerfully corded arms like a romance novel hero when she accidentally damseled in distress on her first day in the lab. But Levi made his feelings toward Bee very clear in grad school—archenemies work best employed in their own galaxies far, far away. Now, her equipment is missing, the staff is ignoring her, and Bee finds her floundering career in somewhat of a pickle. Perhaps it’s her occipital cortex playing tricks on her, but Bee could swear she can see Levi softening into an ally, backing her plays, seconding her ideas…devouring her with those eyes. And the possibilities have all her neurons firing. But when it comes time to actually make a move and put her heart on the line, there’s only one question that matters: What will Bee Königswasser do?",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9780593336854"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "0593336852"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 369,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "averageRating": 5,
+      "ratingsCount": 1,
+      "maturityRating": "MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "2.6.5.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=kahXEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=kahXEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=kahXEAAAQBAJ&printsec=frontcover&dq=intitle:The+Love+Hypothesis+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=8&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=kahXEAAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=kahXEAAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 6.53,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 6.53,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=kahXEAAAQBAJ&rdid=book-kahXEAAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 6530000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 6530000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Love_on_the_Brain-sample-epub.acsm?id=kahXEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=kahXEAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "An Instant New York Times Bestseller A #1 LibraryReads and Indie Next Pick!"
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "BqkL0AEACAAJ",
+     "etag": "Aw81gYDGx/0",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/BqkL0AEACAAJ",
+     "volumeInfo": {
+      "title": "The Love Hypothesis",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publishedDate": "2023-05-03",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "2381224076"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9782381224077"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "fr",
+      "previewLink": "http://books.google.es/books?id=BqkL0AEACAAJ&dq=intitle:The+Love+Hypothesis+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=9&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=BqkL0AEACAAJ&dq=intitle:The+Love+Hypothesis+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Love_Hypothesis.html?hl=&id=BqkL0AEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=BqkL0AEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "imHGEAAAQBAJ",
+     "etag": "6tTPpES/wPQ",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/imHGEAAAQBAJ",
+     "volumeInfo": {
+      "title": "Bride",
+      "subtitle": "From the bestselling author of The Love Hypothesis",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Hachette UK",
+      "publishedDate": "2024-02-06",
+      "description": "A dangerous alliance between a Vampyre bride and an Alpha werewolf becomes a love deep enough to sink your teeth into in this new paranormal romance from the New York Times bestselling author of The Love Hypothesis. Misery Lark, the only daughter of the most powerful Vampyre councilman of the Southwest, is an outcast - again. Her days of living in anonymity among the Humans are over: she has been called upon to uphold an historic peacekeeping alliance between the Vampyres and their mortal enemies, the Weres, and sees little choice but to surrender herself in the exchange - again . . . Weres are ruthless and unpredictable, and their Alpha, Lowe Moreland, is no exception. He rules his pack with absolute authority, but not without justice. And, unlike the Vampyre Council, not without feeling. It's clear from the way he tracks Misery's every movement that he doesn't trust her. If only he knew how right he was . . . Because Misery has her own reasons to agree to this marriage of convenience, reasons that have nothing to do with politics or alliances, and everything to do with the only thing she's ever cared about. And she is willing to do whatever it takes to get back what's hers, even if it means a life alone in Were territory . . . alone with the wolf. Praise for The Love Hypothesis 'Contemporary romance's unicorn: the elusive marriage of deeply brainy and delightfully escapist.' Christina Lauren, New York Times bestselling author of The Unhoneymooners 'Funny, sexy and smart.' Mariana Zapata, New York Times bestselling author 'I couldn't put it down. Highly recommended!' Jessica Clare, New York Times bestselling author 'Pure slow-burning gold with lots of chemistry.' Popsugar 'A beautifully written romantic comedy with a heroine you will instantly fall in love with.' Elizabeth Everett, author of A Lady's Formula for Love *Ali Hazelwood's Bride was a Sunday Times bestseller w/e 10 February 2024.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9781408728871"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "1408728877"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 385,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.3.3.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=imHGEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=imHGEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=imHGEAAAQBAJ&printsec=frontcover&dq=intitle:The+Love+Hypothesis+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=10&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=imHGEAAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=imHGEAAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 5.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 5.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=imHGEAAAQBAJ&rdid=book-imHGEAAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 5990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 5990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Bride-sample-epub.acsm?id=imHGEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=imHGEAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "&#39; Popsugar &#39;A beautifully written romantic comedy with a heroine you will instantly fall in love with.&#39; Elizabeth Everett, author of A Lady&#39;s Formula for Love *Ali Hazelwood&#39;s Bride was a Sunday Times bestseller w/e 10 February 2024."
+     }
+    }
+   ]
+  }
+ }
+}

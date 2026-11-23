@@ -1,0 +1,121 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/iBUBhR_pOJ4C"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "iBUBhR_pOJ4C",
+   "etag": "4PTpncGCcPw",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/iBUBhR_pOJ4C",
+   "volumeInfo": {
+    "title": "El monje que vendió su Ferrari",
+    "subtitle": "Una fábula espiritual",
+    "authors": [
+     "Robin Sharma"
+    ],
+    "publisher": "GRIJALBO",
+    "publishedDate": "2010-09-17",
+    "description": "<p> <b> <i>El monje que vendió su Ferrari</i> es una fábula espiritual que, desde hace más de quince años, ha marcado la vida de millones de personas en todo el mundo.</b> </p> <p>A través de sus páginas, conocemos la extraordinaria historia de Julian Mantle, un abogado de éxito que, tras sufrir un ataque al corazón, debe afrontar el gran vacío de su existencia. Inmerso en esta crisis existencial, Julian toma la radical decisión de vender todas sus pertenencias y viajar a la India. Es en un monasterio del Himalaya donde aprende las sabias y profundas lecciones de los monjes sobre la felicidad, el coraje, el equilibrio y la paz interior.</p> <p>Con esta historia tan especial e inolvidable, Robin Sharma nos enseña, paso a paso, una nueva manera de enfocar la vida personal, profesional y familiar. Nos muestra lo importante que es emprender un recorrido vital con una dirección clara, con pasión y armonía interior.</p> <p> <b>***</b> Más de 5 millones de libros vendidos.</p> <p> <b>Reseña:</b> <br> «Los libros de Robin Sharma ayudan a personas de todo el mundo a vivir una vida extraordinaria.» <br> Paulo Coelho, autor de <i>El alquimista</i> </p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "8425345383"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9788425345388"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": true
+    },
+    "pageCount": 216,
+    "printedPageCount": 166,
+    "printType": "BOOK",
+    "categories": [
+     "Self-Help / Spiritual",
+     "Body, Mind & Spirit / Mindfulness & Meditation"
+    ],
+    "averageRating": 3.5,
+    "ratingsCount": 43,
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": true,
+    "contentVersion": "1.33.32.0.preview.3",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=iBUBhR_pOJ4C&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE72pFQVAS4YaUdoMAGq2NPskwPEvM-F3gfrYOH7WOCGFVcmXbQYPyXhQFjy7KT00sYvJDF3YwIouxxXYrSGOv8IY87QXBtmqdXHkv7WWMaafu3JeVtcHmnxRi_mjWSoQceVLsiQy&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=iBUBhR_pOJ4C&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE71QCYqEFoKHeKQ138v7cXk_Q4vANfWk8Gjpejpl3wrUtvOm6Ip-HeH0PQ7rygW3uwZiWHxa1VfSGnlIu-x1JfBiaHM7d5UW5HwCU-Yx_Kga3wbas-SCbRM5FSnngk6ZaJBhKwGC&source=gbs_api",
+     "small": "http://books.google.com/books/content?id=iBUBhR_pOJ4C&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE71EykplOrr7zodv9mnLuOxUky_rCYFhSIE9cabmAU7m5rLFXS1seUHUSvoRTajc-RfW-0KdvVlvAS9-3x9TBiVeiU8z2iz1Q5gcynl9bcpvCbTDUFs17Iaho6cdnSmdD9EzI42X&source=gbs_api",
+     "medium": "http://books.google.com/books/content?id=iBUBhR_pOJ4C&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE71sWq2uO-syT6OVb5eALM2CvwL7k2MUIGjDvooK0GuqWIkw2Cgn3FyiJr6pOwAJeyJxqZ6qN6LgCw4KtOJFJNs5E2gfZSQsX47SwBZ8PkD_7_vkSqpJuf0_4Gxvs05TrfkV2CS1&source=gbs_api",
+     "large": "http://books.google.com/books/content?id=iBUBhR_pOJ4C&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE70XaUV_m8v4-2UHNttARJCkegGFsOZMDjs4BkphQLHPh69yln2dqlLxPwcWk9chTZUM1Taj-h22ArP4lKd2-eWaodK5tMHlN7YAvECD4O8HjYFYDePd_0mWGts2o12fERtYZ1vm&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/content?id=iBUBhR_pOJ4C&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE73avxRaH1AlUOxl5ohYfjBiiwBMFMEs_NgMTnP3okvRIV-Y_qpuF4cKksA0XkBzTIdK8p7U4VI8CKCmO_-VsnEy3hq85rRgfeja7qne7KMMYjhtCGarrLa2eMvacKzfk2S_abg3&source=gbs_api"
+    },
+    "language": "es",
+    "previewLink": "http://books.google.es/books?id=iBUBhR_pOJ4C&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=iBUBhR_pOJ4C&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=iBUBhR_pOJ4C"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "37"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "FOR_SALE",
+    "isEbook": true,
+    "listPrice": {
+     "amount": 8.99,
+     "currencyCode": "EUR"
+    },
+    "retailPrice": {
+     "amount": 8.54,
+     "currencyCode": "EUR"
+    },
+    "buyLink": "https://play.google.com/store/books/details?id=iBUBhR_pOJ4C&rdid=book-iBUBhR_pOJ4C&rdot=1&source=gbs_api",
+    "offers": [
+     {
+      "finskyOfferType": 1,
+      "listPrice": {
+       "amountInMicros": 8990000,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amountInMicros": 8540000,
+       "currencyCode": "EUR"
+      },
+      "giftable": true
+     }
+    ]
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/El_monje_que_vendi%C3%B3_su_Ferrari-sample-epub.acsm?id=iBUBhR_pOJ4C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/El_monje_que_vendi%C3%B3_su_Ferrari-sample-pdf.acsm?id=iBUBhR_pOJ4C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=iBUBhR_pOJ4C&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

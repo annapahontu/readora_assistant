@@ -1,0 +1,121 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/pUEwEAAAQBAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "pUEwEAAAQBAJ",
+   "etag": "Q9j9+xTaXH4",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/pUEwEAAAQBAJ",
+   "volumeInfo": {
+    "title": "Anathema",
+    "authors": [
+     "Leonid Andreyev"
+    ],
+    "publisher": "Lindhardt og Ringhof",
+    "publishedDate": "2021-06-08",
+    "description": "\"Anathema\" is a tragedy by Leonid Andreyev in seven scenes, often labelled as his most atheist one. It follows the dispute between the devil (called Anathema) and God about the limitations of reason and the secrets of the universe. At the same time, the Jewish protagonist David Leizer is suffering his ascent from rags to riches. For Andreyev, the human mind cannot comprehend a lot of things, such as the meaning of life, immortality, or love. The play explores the arrogance and restlessness of the characters, locked in often futile existential battles with their own selves. Definitely recommendable to fans of Andreyev – and not only. Leonid Andreyev (1871-1919) has a special place in Russian literature. Labeled by many as the father of Russian expressionism, Andreyev’s style is rich and diverse, blending literary traits from the schools of Symbolism, Naturalism, and Realism. The writer’s fame is mostly felt in his translations of H. P. Lovecraft and Robert E. Howard, and through his stories, written in the vein of Edgar Allan Poe. His works, often haunting, dark, and controversial, reaching for the fantastic and the grotesque, include two novels, five novellas, and a number of short stories. The most well-known of them include the story \"The Seven Who Were Hanged\", the play \"Tsar Hunger\", and his novel \"Sashka Zhegulev\".",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "8726607794"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9788726607796"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": false
+    },
+    "pageCount": 95,
+    "printedPageCount": 144,
+    "dimensions": {
+     "height": "4.00 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Drama / General",
+     "Fiction / Classics",
+     "Fiction / Religious"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "0.3.2.0.preview.2",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/publisher/content?id=pUEwEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE72Z4LLY7q_WaE_h8PP-8GVf6xquenBjg1F6zRhYVz1XBdTc1jooG4qXH7bmcaIAyhPnM6S73kHqAs2WlYHM9ac7rErTD4T9fqJTOoEgNYIozAr98Ng0jHEfPGJEsUGeV0q4JF5n&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/publisher/content?id=pUEwEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE70U3L_ImOXa5kPJcs4clt3RtW8N9c9AnUmqO-JWuyhwIW8A-0lrqZwTd8AO39FYUKjVKjUpJjjgLJaIea-D7LP5GBVh7Von0Fu9Ms-JMm3QKCoOG0QwLhXnFJ1Fa-YnRFENKhv6&source=gbs_api",
+     "small": "http://books.google.com/books/publisher/content?id=pUEwEAAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE72GtAJMXafg4zaZYix3aNktoE6dNXMS9EFrekGWHF6imF67uqL0-E86obIPw1guLrfN2xgj9WC178d-Mq63MtXDDpVucOvwxcu_re65zgLhTQiw9V4VjSeSq4HcuphruNMJtPc_&source=gbs_api",
+     "medium": "http://books.google.com/books/publisher/content?id=pUEwEAAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE73dnjQq3R0atxItUXhE6L6YHfmJY7P-fQKyG7kBKk1MnTS66iKZKkB6omOric_fVdA6kLlOivaBV5dTnHx6n0G-nvU8fAmmA2s1eHtDK9T7ucPumufFjlFrMZgXa88ouZ_PHAHc&source=gbs_api",
+     "large": "http://books.google.com/books/publisher/content?id=pUEwEAAAQBAJ&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE72MDsp0aiBVC37lhE5Lfu1bCIVPdRJxqVwjKD5lj1a6UnsB-ElXHEIjPIshklfQTc8kFseSFcPbeViJTB6go5Mff9q4IihjNorxH_ceyIu2fVht4MUKvwdEpJFg-aMGL9OfYdkX&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/publisher/content?id=pUEwEAAAQBAJ&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE73i_JA1jMb6VSewlLNYvZAyKgoEHbFMhqlFkjBZ8pvwfCFFF6AstjEGYiEwLLnaJ5na5Fpg7YPKQPjKK70AE6A1ETprsd6jtHSccYCr5NpmEWN29MgXdcNr5w3VHswJ6Iwyi4v5&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=pUEwEAAAQBAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=pUEwEAAAQBAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=pUEwEAAAQBAJ"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "4"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "FOR_SALE",
+    "isEbook": true,
+    "listPrice": {
+     "amount": 9.46,
+     "currencyCode": "EUR"
+    },
+    "retailPrice": {
+     "amount": 8.99,
+     "currencyCode": "EUR"
+    },
+    "buyLink": "https://play.google.com/store/books/details?id=pUEwEAAAQBAJ&rdid=book-pUEwEAAAQBAJ&rdot=1&source=gbs_api",
+    "offers": [
+     {
+      "finskyOfferType": 1,
+      "listPrice": {
+       "amountInMicros": 9460000,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amountInMicros": 8990000,
+       "currencyCode": "EUR"
+      },
+      "giftable": true
+     }
+    ]
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/Anathema-sample-epub.acsm?id=pUEwEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=pUEwEAAAQBAJ&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/Ca6jrsPHT2YC"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "Ca6jrsPHT2YC",
+   "etag": "vPNnjpk/6iU",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/Ca6jrsPHT2YC",
+   "volumeInfo": {
+    "title": "Anatem",
+    "authors": [
+     "Leonid Andreev"
+    ],
+    "publisher": "Tbilisi State University",
+    "publishedDate": "2013-01",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "5424121829"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9785424121821"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 68,
+    "printedPageCount": 48,
+    "dimensions": {
+     "height": "21.00 cm",
+     "width": "14.80 cm",
+     "thickness": "0.40 cm"
+    },
+    "printType": "BOOK",
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=Ca6jrsPHT2YC&printsec=frontcover&img=1&zoom=5&imgtk=AFLRE72IZ_UUHORUcxd8TNGpw9OTOc-jm-ad_5pdNvHdas2jTt_jjMGZkJpEyS50eo9Fa3zbmOj1gWuv2OmvE3ENoafzKiGfBIpjtC78IvgIKecoxH6p5AH7sLmsyhSB0WF9IXngVyTu&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=Ca6jrsPHT2YC&printsec=frontcover&img=1&zoom=1&imgtk=AFLRE71FEFaUl4Ga29wDdEJgVORek2uHCZexIDa88tVsvzIxO5KEn6FGXKd3ZQPFtKAixQpVPsM0cDIu0T4_jnbcYUaZmsRkkcOpdFzeMCq2X8FRATmAKPWm0DW09AvBpI-b_WXJ0jjt&source=gbs_api"
+    },
+    "language": "ru",
+    "previewLink": "http://books.google.es/books?id=Ca6jrsPHT2YC&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=Ca6jrsPHT2YC&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Ca6jrsPHT2YC"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=Ca6jrsPHT2YC&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/Dj7U0AEACAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "Dj7U0AEACAAJ",
+   "etag": "PJ2gwK6+bcU",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/Dj7U0AEACAAJ",
+   "volumeInfo": {
+    "title": "La Hipótesis Del Amor (bolsillo). (the Love Hypothesis)",
+    "authors": [
+     "Ali Hazelwood"
+    ],
+    "publisher": "Contraluz Editorial",
+    "publishedDate": "2024-05-16",
+    "description": "Una relación falsa entre dos científicos se topa con la irresistible fuerza de la atracción. Olive Smith es una doctoranda de tercer año que no cree en las relaciones amorosas duraderas, pero su mejor amiga, Ahn, sí, y por eso Olive se ha metido en un lío monumental. A Ahn le gusta el exnovio de Olive, pero jamás daría el primer paso porque es una buena amiga. A Olive no le va a resultar nada fácil convencerla de que ha pasado página, puesto que los científicos necesitan pruebas. Por eso, como cualquier mujer con un mínimo de amor propio, se deja llevar por el pánico y besa al primer hombre con el que se encuentra para que Ahn la vea. Ese hombre es nada más y nada menos que Adam Carlsen, un joven profesor tan reputado por la calidad de su trabajo como por su imbecilidad. Así que Olive se queda de piedra cuando Carlsen accede a mantener su farsa en secreto y ser su novio falso. Sin embargo, después de que un importante congreso científico se convierta en un desastre y Adam vuelva a sorprenderla con su apoyo inquebrantable (y sus inquebrantables abdominales), su pequeño experimento se acerca peligrosamente al punto de combustión. Olive no tarda en descubrir que la única cosa más complicada que una hipótesis sobre el amor es analizar su propio corazón bajo el microscopio.",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "8419822175"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9788419822178"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 448,
+    "printedPageCount": 448,
+    "dimensions": {
+     "height": "19.90 cm",
+     "width": "13.10 cm",
+     "thickness": "2.90 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Romance / Polyamory"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=Dj7U0AEACAAJ&printsec=frontcover&img=1&zoom=5&imgtk=AFLRE70T3Sidafi0mE25CpTyJh3qSG_ZeTw2DZ_Yl8OVxu9B-LLhQ7vIGaLLpLhud-KTFax5HA_pfU3auJInF7rhm80j8Pf4xC4K5aXIWCpajjc8cIv5cgXi0pyHGhHrU-bGeTO57EYB&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=Dj7U0AEACAAJ&printsec=frontcover&img=1&zoom=1&imgtk=AFLRE73T8ygQfMcFBjKxCgSZ2RnqwHszOtgh0ZtFjdoctdjprCPzqfm8PHOH1_kBfLl84gxnz0-xVBfn-KxO7d3wysiwj9VSy7_OCZb3UWWUkdHyM_PD7yRTZK0BtQt1g-aPpotKk_cM&source=gbs_api"
+    },
+    "language": "es",
+    "previewLink": "http://books.google.es/books?id=Dj7U0AEACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=Dj7U0AEACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Dj7U0AEACAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=Dj7U0AEACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

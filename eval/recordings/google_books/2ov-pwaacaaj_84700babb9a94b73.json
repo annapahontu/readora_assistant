@@ -1,0 +1,76 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/2Ov-pwAACAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "2Ov-pwAACAAJ",
+   "etag": "4DBfQ1xriis",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/2Ov-pwAACAAJ",
+   "volumeInfo": {
+    "title": "Anathem",
+    "subtitle": "Roman",
+    "authors": [
+     "Neal Stephenson"
+    ],
+    "publisher": "Goldmann",
+    "publishedDate": "2012",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "3442477948"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9783442477944"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 1022,
+    "printedPageCount": 1022,
+    "dimensions": {
+     "height": "21.00 cm"
+    },
+    "printType": "BOOK",
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=2Ov-pwAACAAJ&printsec=frontcover&img=1&zoom=5&imgtk=AFLRE72z58u50v1a_vg1BfywapPStpribet3MrX3h-J8bjYuQ7uvSi1MiFab2gD9ONd5ItsUBQ_bOklH_zuKQki4AjmEf8IBOCeeqFEq6vxu01yc6vnrs55dOCZkllbXatX1ThH7_6y-&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=2Ov-pwAACAAJ&printsec=frontcover&img=1&zoom=1&imgtk=AFLRE735D81Zf3-2Bf0tsJFHx_Lda9c1yrIqkP-fGuaqVA1l7YOk5vgz6TBZRssjyAkJ5TZeRlDGEW20KFg0oTziIpdQ0QZTIZI8ZiROwkQ-uei_vfzVdO9jLVX7Okt_NSAnW9Csjy9I&source=gbs_api"
+    },
+    "language": "de",
+    "previewLink": "http://books.google.es/books?id=2Ov-pwAACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=2Ov-pwAACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=2Ov-pwAACAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=2Ov-pwAACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

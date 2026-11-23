@@ -1,0 +1,119 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/g3NLEQAAQBAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "g3NLEQAAQBAJ",
+   "etag": "IiJukGVo2Cc",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/g3NLEQAAQBAJ",
+   "volumeInfo": {
+    "title": "QWERTY vs Dvorak",
+    "authors": [
+     "Lucas Lee",
+     "AI"
+    ],
+    "publisher": "Publifye AS",
+    "publishedDate": "2025-02-25",
+    "description": "<p>QWERTY vs Dvorak explores the curious case of the QWERTY keyboard, a layout designed to prevent typewriter jams that has stubbornly persisted despite the emergence of more efficient alternatives like the Dvorak Simplified Keyboard. This book examines why QWERTY remains the standard, even though studies suggest Dvorak allows for faster typing speeds and reduced error rates. It delves into the history and technical aspects of both layouts, considering factors like ergonomics and human-computer interaction. The central argument highlights path dependency, illustrating how an initial advantage can lock in a technology, regardless of later innovations. Network effects and switching costs play significant roles in QWERTY's continued dominance. The book unfolds by first exploring the history of typewriters and the QWERTY layout, then compares QWERTY and Dvorak in detail, considering ergonomic factors and relevant research. Finally, it analyzes the broader implications of path dependency for technology standards and innovation. This approach offers a unique perspective on the barriers to adopting potentially superior technologies.</p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "8235217465"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9788235217462"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": true
+    },
+    "pageCount": 76,
+    "printedPageCount": 166,
+    "printType": "BOOK",
+    "categories": [
+     "Technology & Engineering / General",
+     "Computers / General"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/publisher/content?id=g3NLEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE70comYHxrHBzUMVOEZ7OX7efCnRJksfvjyUzVgneqFlfXv_zY4i8Rb_YlW1vTeoLxY7r3C2ZUty866NMeYyQufD50AqaVjZGbZ7O1SJYuxZZIRKkQ33uy-0kikJqWRoH5MtstSH&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/publisher/content?id=g3NLEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE73511R-0UshewHzCuJ4y7uvED_Xv1LM464d4gp9Vpm0o6mKGGVSo8JDu36pYugHJ7PaBLv7N5UStX-uKda--HueS6tAlDjAHiAqpUkzgkIS3nDaFDJjqGfochesKq1GfKkN9oRP&source=gbs_api",
+     "small": "http://books.google.com/books/publisher/content?id=g3NLEQAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE71VA3WRCylaMSaiksRpwAMzHbRPrZlpg6PKBA01Pez03sGZ02zP1oEvqjXUsTrfZbH8TuJ5ievXff4br6eABEuHSZ5d2XSiuvo-lgd68Ufdc0GhhAlZ-Moya6oCy022L3N8cQth&source=gbs_api",
+     "medium": "http://books.google.com/books/publisher/content?id=g3NLEQAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE727ZrTCG1bu_5i16ymIiNLQMURv-_JZLxtyLvIu0BmgCoq-qLZRrzCu2rL3XmUi-DmDPCQc1bCdgk3d6mWcnzkvsFsIb_TB-y8fVMIGHhCfFZWGomBDEhhwn4cKaRuRA4kbDfE5&source=gbs_api",
+     "large": "http://books.google.com/books/publisher/content?id=g3NLEQAAQBAJ&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE70Zqzjs1CJDtiji1PASrtojbHdw2R3HLwq6TbRVnYuX62rNuZgPAxw8ZAsKm9gNUB3wqhPliTAKfGWOpzGFxtl2y6sTYtDpxgmIKD-9fcztA5J2ECG4xwGhfvyznpBbvAIvMMLS&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/publisher/content?id=g3NLEQAAQBAJ&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE73M-iXv_BignTwkI5FWOuBoQf5eHAqe6CK5ICm-41Hc-Nt_Gbi3ka98hCTA4wwJWVDWXmNiYTtulCkGybyAni8lM0DwojLD7J_kkzYA_WrMiVjpiOr0C3uVwADxUI5mrIkdeBYv&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=g3NLEQAAQBAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=g3NLEQAAQBAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=g3NLEQAAQBAJ"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "2"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "FOR_SALE",
+    "isEbook": true,
+    "listPrice": {
+     "amount": 3.48,
+     "currencyCode": "EUR"
+    },
+    "retailPrice": {
+     "amount": 3.48,
+     "currencyCode": "EUR"
+    },
+    "buyLink": "https://play.google.com/store/books/details?id=g3NLEQAAQBAJ&rdid=book-g3NLEQAAQBAJ&rdot=1&source=gbs_api",
+    "offers": [
+     {
+      "finskyOfferType": 1,
+      "listPrice": {
+       "amountInMicros": 3480000,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amountInMicros": 3480000,
+       "currencyCode": "EUR"
+      },
+      "giftable": true
+     }
+    ]
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/QWERTY_vs_Dvorak-sample-epub.acsm?id=g3NLEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/QWERTY_vs_Dvorak-sample-pdf.acsm?id=g3NLEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=g3NLEQAAQBAJ&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

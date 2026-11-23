@@ -1,0 +1,96 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/On7xEAAAQBAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "On7xEAAAQBAJ",
+   "etag": "hIVpLf+cvX8",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/On7xEAAAQBAJ",
+   "volumeInfo": {
+    "title": "La empleada",
+    "subtitle": "El adictivo thriller viral que está arrasando internacionalmente",
+    "authors": [
+     "Freida McFadden"
+    ],
+    "publisher": "SUMA",
+    "publishedDate": "2024-02-01",
+    "description": "<p> <b>EL LIBRO DEL QUE TODO EL MUNDO HABLA</b> </p> <p> <p> <b>El thriller psicológico más adictivo y viral de Freida McFadden.</b> </p> <p> <p> <b>Novela ganadora del Premio Valencia Negra en la categoría Best Novel.</b> </p> <p>Todos los días friego la preciosa casa de los Winchester de arriba abajo. Recojo a su hija del colegio y preparo deliciosas comidas para toda la familia antes de subir a cenar sola en mi minúscula habitación del piso superior. <br> Intento no prestar atención a Nina cuando lo ensucia todo simplemente para ver cómo lo limpio. A las extrañas mentiras que cuenta sobre su propia hija. A su marido, que cada día parece más abatido. Pero cuando miro a Andrew a los ojos, castaños, encantadores y llenos de dolor, no me resulta difícil imaginar cómo sería vivir en la piel de Nina. El gran vestidor, el coche de lujo, el esposo perfecto.</p> <p>Hasta que un día no me resisto a probarme uno de sus maravillosos vestidos blancos. Solo quiero saber qué se siente. Pero ella pronto lo descubre, y cuando me doy cuenta de que la puerta de mi habitación solo se cierra por fuera ya es demasiado tarde.</p> <p>Algo me reconforta: <b> los Winchester no saben quién soy en realidad.</b> </p> <p> <b>No saben de lo que soy capaz...</b> </p> <p> <b>«McFadden es la mega bestseller mundial actual».</b> </p> <p> <b> <i>El Confidencial</i> </b> </p> <p> <b>***Y tampoco te puedes perder </b> <i> <b>El secreto de la asistenta</b> </i> <b> (Premio Goodreads 2023 al mejor thriller del año), </b> <i> <b>La asistenta te vigila</b> </i> <b> y la historia breve </b> <i> <b>La boda de la asistenta</b> </i> <b>.***</b> </p> <p> <b>Los lectores comentan:</b> <br> «¡No podía dejarlo!... ¡Una montaña rusa increíble!».</p> <p>«Adictivo... Pura perfección».</p> <p>«¡Fantástico!... Me lo leí en una sola noche de lectura compulsiva... El final te deja noqueado».</p> <p>«¡Increíble!... ¡Alucinante!... Una absoluta delicia con una oscura guarnición de exquisiteces. ¡Es todo y más!».</p> <p>«No te vas a poder creer la dirección que toma este libro... Sus giros te dejan con la boca abierta... ¡Un thriller deslumbrante!».</p> <p>«¡Un cinco estrellas perfecto!».</p> <p>«¡Todavía no he leído una novela de Freida McFadden que no me vuele la cabeza! Esta me la acabé en una sentada. El final fue absolutamente perfecto y me dejó con ganas de más».</p> <p>«Oscuro y retorcido, no podrás dejar de pasar páginas hasta su escalofriantemente delicioso final. ¡Cinco estrellas supermerecidas!».</p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "849129872X"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9788491298724"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": true
+    },
+    "pageCount": 344,
+    "printedPageCount": 386,
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Thrillers / General",
+     "Fiction / Thrillers / Psychological"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": true,
+    "contentVersion": "0.6.5.0.preview.3",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/publisher/content?id=On7xEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE73qzl-oSJc-5ocDmhyblbt30brM84I5aIrfLWm0OsqjZ1tRDIxYGH2NSIZB5a8fy_YEPlxxXkBPmBMoKUCUm0XLN-t9g27_8jWSvoeY6z-eRSJelcEyd_aPeDXirhCjrZuAmGG5&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/publisher/content?id=On7xEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE71F1RNYYG345yKiUP-bxnYz9lsFm1Nx81_jncMXssR7HmPF_YP2Fklc_Ghdgct7yrABgLB2Zg-3Z-aBRlMLwARvu4_Np8dKB1tfR_Khj40bkQMK28UW2QaoSTlF5IOQGuNBVT_B&source=gbs_api",
+     "small": "http://books.google.com/books/publisher/content?id=On7xEAAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE73W3eEzWsX5q0JNwDJ2bEnmcimgByp07KtIHw76gdYkl8l4fAiKF6OHiHXvt8QdHERhyquWO_HfKyeTpfybxMRxYj20GiCwYfPZbW-MwGPjS3p3f4j5-nz38MEHY-bpJ2jQT1ZR&source=gbs_api",
+     "medium": "http://books.google.com/books/publisher/content?id=On7xEAAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE73MS5SgH9GkwO7mVxgpeBw19rGt-jI8_cvwoJmOKw2QENx7x3tI8mvk2euxTFYbvxpcrNbYCtjfC2FBBnJdAJl1Cm8f3--r3tOf9HAJrjadzHdx_ypy_fmECt6bEAEzskOTqyw7&source=gbs_api",
+     "large": "http://books.google.com/books/publisher/content?id=On7xEAAAQBAJ&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE70XAD51BVJKdpsakAWeLcp5e4i38eRbIU5MBcu0DNFkHx25F62tz36p8RLBCmZTivP6aPkIBgAhLO-n0NIoe3mCUUZgDSyhWGOgPWrx5jP0miqdIvIFx5i3fq0pr8ZdJGk8p5CF&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/publisher/content?id=On7xEAAAQBAJ&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE738Ar1v4aoBMFFQIcRCSIVi5rMaHk-qoJzlPpHg2c_vlQZIiqFDqoK2TdSLcApY1lPpQBg0ZckCBIDt4xywchryAgGFiRe1KzLAXJrj5w91eqgLv2LNUJXoS4IM8kCExxIegGq3&source=gbs_api"
+    },
+    "language": "es",
+    "previewLink": "http://books.google.es/books?id=On7xEAAAQBAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=On7xEAAAQBAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=On7xEAAAQBAJ"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "7"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/La_empleada-sample-epub.acsm?id=On7xEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/La_empleada-sample-pdf.acsm?id=On7xEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=On7xEAAAQBAJ&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

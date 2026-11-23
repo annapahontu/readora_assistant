@@ -1,0 +1,886 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "intitle:El monje que vendió su Ferrari inauthor:Robin Sharma"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 78,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "iBUBhR_pOJ4C",
+     "etag": "c3hawHozPcc",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/iBUBhR_pOJ4C",
+     "volumeInfo": {
+      "title": "El monje que vendió su Ferrari",
+      "subtitle": "Una fábula espiritual",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publisher": "GRIJALBO",
+      "publishedDate": "2010-09-17",
+      "description": "El monje que vendió su Ferrari es una fábula espiritual que, desde hace más de quince años, ha marcado la vida de millones de personas en todo el mundo. A través de sus páginas, conocemos la extraordinaria historia de Julian Mantle, un abogado de éxito que, tras sufrir un ataque al corazón, debe afrontar el gran vacío de su existencia. Inmerso en esta crisis existencial, Julian toma la radical decisión de vender todas sus pertenencias y viajar a la India. Es en un monasterio del Himalaya donde aprende las sabias y profundas lecciones de los monjes sobre la felicidad, el coraje, el equilibrio y la paz interior. Con esta historia tan especial e inolvidable, Robin Sharma nos enseña, paso a paso, una nueva manera de enfocar la vida personal, profesional y familiar. Nos muestra lo importante que es emprender un recorrido vital con una dirección clara, con pasión y armonía interior. *** Más de 5 millones de libros vendidos. Reseña: «Los libros de Robin Sharma ayudan a personas de todo el mundo a vivir una vida extraordinaria.» Paulo Coelho, autor de El alquimista",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788425345388"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8425345383"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 166,
+      "printType": "BOOK",
+      "categories": [
+       "Self-Help"
+      ],
+      "averageRating": 3.5,
+      "ratingsCount": 43,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.33.32.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=iBUBhR_pOJ4C&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=iBUBhR_pOJ4C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=iBUBhR_pOJ4C&printsec=frontcover&dq=intitle:El+monje+que+vendi%C3%B3+su+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=iBUBhR_pOJ4C&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=iBUBhR_pOJ4C"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 8.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 8.54,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=iBUBhR_pOJ4C&rdid=book-iBUBhR_pOJ4C&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 8990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 8540000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/El_monje_que_vendi%C3%B3_su_Ferrari-sample-epub.acsm?id=iBUBhR_pOJ4C&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/El_monje_que_vendi%C3%B3_su_Ferrari-sample-pdf.acsm?id=iBUBhR_pOJ4C&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=iBUBhR_pOJ4C&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "El monje que vendió su Ferrari es una fábula espiritual que, desde hace más de quince años, ha marcado la vida de millones de personas en todo el mundo."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "ZM6QM1CmiMgC",
+     "etag": "n8YRwVqXs3E",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/ZM6QM1CmiMgC",
+     "volumeInfo": {
+      "title": "Una inspiración para cada día de El monje que vendió su Ferrari",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publisher": "GRIJALBO",
+      "publishedDate": "2010-10-08",
+      "description": "Una inspiración para cada día se convertirá en un compañero vitalicio en tu camino hacia la excelencia. Robin Sharma ofrece un pensamiento para cada día del año: un pequeño párrafo que debe servir de inspiración diaria para vivir de forma más satisfactoria. Todos necesitamos inspirarnos a diario. Tanto para ser brillantes en nuestro trabajo como para tener éxito en nuestra vida. La inspiración resulta imprescindible para alcanzar nuestros sueños y para convertirnos en aquel que siempre hemos querido ser. En definitiva, necesitamos iluminación para sobrellevar los momentos más duros de nuestra existencia, y también para saborear los mejores instantes y atesorarlos en nuestra memoria. En Una inspiración para cada día, Robin Sharma destila los conceptos más reveladores y significativos de su bestseller El monje que vendió su Ferrari y de los títulos que siguieron a este éxito internacional, y los reúne en un calendario perpetuo de fácil lectura, diseñado para convertir en extraordinario cada uno de los días de nuestra vida. Reseña: «Los libros de Robin Sharma están ayudando a gente de todo el mundo a vivir mejor.» Paulo Coelho",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788425346231"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8425346231"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 382,
+      "printType": "BOOK",
+      "categories": [
+       "Self-Help"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.25.21.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=ZM6QM1CmiMgC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=ZM6QM1CmiMgC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=ZM6QM1CmiMgC&printsec=frontcover&dq=intitle:El+monje+que+vendi%C3%B3+su+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=ZM6QM1CmiMgC&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ZM6QM1CmiMgC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 6.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 6.64,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=ZM6QM1CmiMgC&rdid=book-ZM6QM1CmiMgC&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 6990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 6640000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Una_inspiraci%C3%B3n_para_cada_d%C3%ADa_de_El_mo-sample-epub.acsm?id=ZM6QM1CmiMgC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Una_inspiraci%C3%B3n_para_cada_d%C3%ADa_de_El_mo-sample-pdf.acsm?id=ZM6QM1CmiMgC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=ZM6QM1CmiMgC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Reseña: «Los libros de Robin Sharma están ayudando a gente de todo el mundo a vivir mejor.» Paulo Coelho"
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "gtSouAAACAAJ",
+     "etag": "w1ab/E3h2DI",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/gtSouAAACAAJ",
+     "volumeInfo": {
+      "title": "El monje que vendió su Ferrari",
+      "authors": [
+       "Robin S. Sharma"
+      ],
+      "publisher": "GRIJALBO",
+      "publishedDate": "2012-03",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "842534851X"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788425348518"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 216,
+      "printType": "BOOK",
+      "categories": [
+       "Social Science"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=gtSouAAACAAJ&dq=intitle:El+monje+que+vendi%C3%B3+su+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=gtSouAAACAAJ&dq=intitle:El+monje+que+vendi%C3%B3+su+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/El_monje_que_vendi%C3%B3_su_Ferrari.html?hl=&id=gtSouAAACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=gtSouAAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "El monje que vendió su Ferrari es una fábula espiritual que, desde hace más de quince años, ha marcado la vida de millones de personas de todo el mundo."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "WhSg0AEACAAJ",
+     "etag": "6+K6gjng3vA",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/WhSg0AEACAAJ",
+     "volumeInfo": {
+      "title": "El Monje Que Vendió Su Ferrari (Edición Limitada) / The Monk Who Sold His Ferrar I",
+      "authors": [
+       "ROBIN. SHARMA"
+      ],
+      "publisher": "Debolsillo",
+      "publishedDate": "2024-08-20",
+      "description": "El monje que vendió su Ferrari es una fábula espiritual que, desde hace más de quince años, ha marcado la vida de millones de personas en todo el mundo. A través de sus páginas, conocemos la extraordinaria historia de Julian Mantle, un abogado de éxito que, tras sufrir un ataque al corazón, debe afrontar el gran vacío de su existencia. Inmerso en esta crisis existencial, Julian toma la radical decisión de vender todas sus pertenencias y viajar a la India. Es en un monasterio del Himalaya donde aprende las sabias y profundas lecciones de los monjes sobre la felicidad, el coraje, el equilibrio y la paz interior. Con esta historia tan especial e inolvidable, Robin Sharma nos enseña, paso a paso, una nueva manera de enfocar la vida personal, profesional y familiar. Nos muestra lo importante que es emprender un recorrido vital con una dirección clara, con pasión y armonía interior. *** Más de 5 millones de libros vendidos. ENGLISH DESCRIPTION With more than four million copies sold in fifty-one languages, The Monk Who Sold His Ferrari launched a bestselling series and continues to help people from every walk of life live with far greater success, happiness and meaning in these times of dramatic uncertainty. The Monk Who Sold His Ferrari celebrates the story of Julian Mantle, a successful but misguided lawyer whose physical and emotional collapse propels him to confront his life. The result is an engaging odyssey on how to release your potential and live with passion, purpose, and peace. A brilliant blend of timeless wisdom and cutting-edge success principles, The Monk Who Sold His Ferrari is now, more than ever, a guide for the times, as countless Canadians dedicate themselves to living a life where family, work and personal fulfillment are achieved in harmonious balance.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8466376194"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788466376198"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Religion"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=WhSg0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=WhSg0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=WhSg0AEACAAJ&dq=intitle:El+monje+que+vendi%C3%B3+su+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=WhSg0AEACAAJ&dq=intitle:El+monje+que+vendi%C3%B3+su+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/El_Monje_Que_Vendi%C3%B3_Su_Ferrari_Edici%C3%B3n.html?hl=&id=WhSg0AEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=WhSg0AEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "&quot;A travâes de sus pâaginas, conocemos la extraordinaria historia de Julian Mantle, un abogado de âexito que, tras sufrir un ataque alcorazâon, debe afrontar el gran vacâio de su existencia."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "veYJ4id8CZwC",
+     "etag": "Rv2o0hSahHE",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/veYJ4id8CZwC",
+     "volumeInfo": {
+      "title": "Descubre tu destino con el monje que vendió su Ferrari",
+      "subtitle": "Una fábula espiritual",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publisher": "GRIJALBO",
+      "publishedDate": "2012-03-22",
+      "description": "¡Aprende cómo conseguir la vida que siempre has soñado tener y transforma definitivamente todas las dimensiones de tu mundo! Éste es el último libro de la serie que protagoniza el famoso monje que vendió su Ferrari, una obra que puede conseguir que mires el mundo con otros ojos. Te enseñará a despertar tu yo más íntimo y te ayudará a lograr una vida más plena y más feliz, así como prosperidad y paz interior. Lo único que tienes que hacer es mirar dentro de ti. Escrito como una fábula, Descubre tu destino con el monje que vendió su Ferrari ofrece nuevos aspectos de la sabiduría de Julian Mantle, el superabogado que cambió su vida de lujo por la paz interior y la felicidad. Una ficción inolvidable y paradójicamente realista, que desvela el verdadero propósito de la vida y muestra cómo liberar todo el potencial del ser, el secreto de la felicidad y la importancia de desbordar los límites para así encontrar el camino de la libertad personal. Una combinación de profundidad y lecciones prácticas que abrirá las puertas de las infinitas posibilidades que la vida depara a todas las personas y que transformarán definitivamente todas las dimensiones de tu mundo. Que te enseñará cómo conseguir la vida que siempre has soñado tener.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788425345326"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8425345324"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 187,
+      "printType": "BOOK",
+      "categories": [
+       "Self-Help"
+      ],
+      "averageRating": 3,
+      "ratingsCount": 2,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.24.23.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=veYJ4id8CZwC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=veYJ4id8CZwC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=veYJ4id8CZwC&printsec=frontcover&dq=intitle:El+monje+que+vendi%C3%B3+su+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=veYJ4id8CZwC&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=veYJ4id8CZwC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 5.49,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 5.22,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=veYJ4id8CZwC&rdid=book-veYJ4id8CZwC&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 5490000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 5220000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Descubre_tu_destino_con_el_monje_que_ven-sample-epub.acsm?id=veYJ4id8CZwC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Descubre_tu_destino_con_el_monje_que_ven-sample-pdf.acsm?id=veYJ4id8CZwC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=veYJ4id8CZwC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Escrito como una fábula, Descubre tu destino con el monje que vendió su Ferrari ofrece nuevos aspectos de la sabiduría de Julian Mantle, el superabogado que cambió su vida de lujo por la paz interior y la felicidad."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "uHGj0QEACAAJ",
+     "etag": "CAwzm4jbBTY",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/uHGj0QEACAAJ",
+     "volumeInfo": {
+      "title": "El Monje Que Vendió Su Ferrari (edición Ilustrada) / the Monk Who Sold His Ferrari (Illustrated Edition)",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publisher": "Grijalbo",
+      "publishedDate": "2026-03-24",
+      "description": "Por primera vez la fábula de El monje que vendió su Ferrari bellamente ilustrada. . La fábula que ha cautivado a millones de corazones llega en una edición ilustrada. . Un precioso libro ideal para regalar y para compartir. . Descubre las 7 virtudes que harán de tu vida una vida más plena, más libre y feliz. \"No importa lo que te ocurra en la vida, porque tienes la capacidad de elegir tu reacción. Cuando consigas arraigar el hábito de buscar lo positivo en cada circunstancia, tu vida pasará a sus dimensiones superiores. Es una de las más importantes leyes naturales\". ENGLISH DESCRIPTION For the first time, the fable of The Monk Who Sold His Ferrari beautifully illustrated. - The fable that has captivated millions of hearts arrives in an illustrated edition. - A beautiful book ideal for gifting and sharing. - Discover the 7 virtues that will make your life fuller, freer, and happier. \"No matter what happens to you in life, because you have the ability to choose your reaction. When you manage to root the habit of looking for the positive in every circumstance, your life will move to its higher dimensions. It is one of the most important natural laws.\"",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8425360579"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788425360572"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Self-Help"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=uHGj0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=uHGj0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=uHGj0QEACAAJ&dq=intitle:El+monje+que+vendi%C3%B3+su+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=uHGj0QEACAAJ&dq=intitle:El+monje+que+vendi%C3%B3+su+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/El_Monje_Que_Vendi%C3%B3_Su_Ferrari_edici%C3%B3n.html?hl=&id=uHGj0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=uHGj0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Por primera vez la fábula de El monje que vendió su Ferrari bellamente ilustrada."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "-kWHmGx19LIC",
+     "etag": "feuvjoD29RU",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/-kWHmGx19LIC",
+     "volumeInfo": {
+      "title": "Lecciones sobre la vida del monje que vendió su Ferrari",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publisher": "GRIJALBO",
+      "publishedDate": "2010-09-17",
+      "description": "101 sencillas soluciones a los problemas más complejos de la vida al tiempo que se crea un legado perdurable. «Cuando naciste, llorabas mientras el mundo se regocijaba. Vive la vida de manera que cuando mueras el mundo llore mientras tú te regocijas.» Antiguo proverbio sánscrito ¿Ha removido algo en tu interior esta perla de sabiduría? ¿Sientes que la vida se te escapa tan deprisa que nunca tendrás la oportunidad de vivir con la intensidad, la felicidad y la alegría que sabes que mereces? ¿Crees que has dilapidado tu vida corriendo en pos del éxito en vez de llenarla de significados profundos? Si es así, esta especialísima obra del gurú del liderazgo Robin Sharma, cuya serie de El monje que vendió su Ferrari ha transformado la vida de miles de personas, será la luz que te abrirá la visión hacia una nueva manera de vivir. En este manual, ameno y lleno de sabiduría, Robin Sharma ofrece sencillas soluciones a los problemas más complejos de la vida, desde un poco conocido método para combatir el estrés y la preocupación hasta un modo eficacísimo de disfrutar de la vida, al tiempo que se crea un legado perdurable. «Honra tu pasado», «Empieza bien el día», «Ve tus problemas como bendiciones» y «Descubre tu vocación» son otros ejemplos de cómo Sharma aborda la necesidad del cambio.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788425345395"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8425345391"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 180,
+      "printType": "BOOK",
+      "categories": [
+       "Self-Help"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.23.21.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=-kWHmGx19LIC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=-kWHmGx19LIC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=-kWHmGx19LIC&printsec=frontcover&dq=intitle:El+monje+que+vendi%C3%B3+su+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=7&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=-kWHmGx19LIC&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=-kWHmGx19LIC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 1.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 1.89,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=-kWHmGx19LIC&rdid=book--kWHmGx19LIC&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 1990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 1890000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Lecciones_sobre_la_vida_del_monje_que_ve-sample-epub.acsm?id=-kWHmGx19LIC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Lecciones_sobre_la_vida_del_monje_que_ve-sample-pdf.acsm?id=-kWHmGx19LIC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=-kWHmGx19LIC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "En este manual, ameno y lleno de sabiduría, Robin Sharma ofrece sencillas soluciones a los problemas más complejos de la vida, desde un poco conocido método para combatir el estrés y la preocupación hasta un modo eficacísimo de ..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "HZPFDAAAQBAJ",
+     "etag": "wcezISMB7Kw",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/HZPFDAAAQBAJ",
+     "volumeInfo": {
+      "title": "Pack: El monje que vendió su Ferrari",
+      "subtitle": "Incluye El monje que vendió su Ferrari y Descubre tu destino con el monje que vendió su Ferrari",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publisher": "GRIJALBO",
+      "publishedDate": "2010-09-17",
+      "description": "Este pack contiene los e-books El monje que vendió su Ferrari y Descubre tu destino con el monje que vendió su Ferrari. Una recopilación esencial de la filosofía del maestro Robin Sharma en un único volumen digital. El monje que vendió su Ferrari es una fábula espiritual que, desde hace más de quince años, ha marcado la vida de millones de personas en todo el mundo. A través de sus páginas, conocemos la extraordinaria historia de Julian Mantle, un abogado de éxito que, tras sufrir un ataque al corazón, debe afrontar el gran vacío de su existencia. Inmerso en esta crisis existencial, Julian toma la radical decisión de vender todas sus pertenencias y viajar a la India. Es en un monasterio del Himalaya donde aprende las sabias y profundas lecciones de los monjes sobre la felicidad, el coraje, el equilibrio y la paz interior. Con esta historia tan especial e inolvidable, Robin Sharma nos enseña, paso a paso, una nueva manera de enfocar la vida personal, profesional y familiar. Nos muestra lo importante que es emprender un recorrido vital con una dirección clara, con pasión y armonía interior. Descubre tu destino con el monje que vendió su Ferrari es el último libro de la serie que protagoniza el famoso Julian Mantle, una obra que puede conseguir que mires el mundo con otros ojos. Te enseñará a despertar tu yo más íntimo y te ayudará a lograr una vida más plena y más feliz, así como prosperidad y paz interior. Lo único que tienes que hacer es mirar dentro de ti. Escrito como una fábula, este libro ofrece nuevos aspectos de la sabiduría del superabogado que cambió su vida de lujo por la paz interior y la felicidad. Una ficción inolvidable y paradójicamente realista, que desvela el verdadero propósito de la vida y muestra cómo liberar todo el potencial del ser, el secreto de la felicidad y la importancia de desbordar los límites para así encontrar el camino de la libertad personal. Una combinación de profundidad y lecciones prácticas que abrirá las puertas de las infinitas posibilidades que la vida depara a todas las personas, y que transformarán definitivamente todas las dimensiones de tu mundo. Que te enseñará cómo conseguir la vida que siempre has soñado tener. «Los libros de Robin Sharma ayudan a personas de todo el mundo a vivir una vida extraordinaria.» Paulo Coelho, autor de El alquimista",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788425355073"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8425355079"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 503,
+      "printType": "BOOK",
+      "categories": [
+       "Self-Help"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.21.13.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=HZPFDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=HZPFDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=HZPFDAAAQBAJ&printsec=frontcover&dq=intitle:El+monje+que+vendi%C3%B3+su+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=8&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=HZPFDAAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=HZPFDAAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 8.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 8.54,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=HZPFDAAAQBAJ&rdid=book-HZPFDAAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 8990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 8540000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Pack_El_monje_que_vendi%C3%B3_su_Ferrari-sample-epub.acsm?id=HZPFDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Pack_El_monje_que_vendi%C3%B3_su_Ferrari-sample-pdf.acsm?id=HZPFDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=HZPFDAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Este pack contiene los e-books El monje que vendió su Ferrari y Descubre tu destino con el monje que vendió su Ferrari. Una recopilación esencial de la filosofía del maestro Robin Sharma en un único volumen digital."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "kdvS0AEACAAJ",
+     "etag": "o4MJGAqUC4Y",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/kdvS0AEACAAJ",
+     "volumeInfo": {
+      "title": "Inspírate con El monje que vendió su Ferrari",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8466378723"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788466378727"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=kdvS0AEACAAJ&dq=intitle:El+monje+que+vendi%C3%B3+su+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=9&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=kdvS0AEACAAJ&dq=intitle:El+monje+que+vendi%C3%B3+su+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Insp%C3%ADrate_con_El_monje_que_vendi%C3%B3_su_F.html?hl=&id=kdvS0AEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=kdvS0AEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "TWkIzFblXqMC",
+     "etag": "PdUu8EsNxUc",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/TWkIzFblXqMC",
+     "volumeInfo": {
+      "title": "Sabiduría cotidiana del monje que vendió su Ferrari",
+      "subtitle": "Una fábula espiritual",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publisher": "GRIJALBO",
+      "publishedDate": "2010-09-17",
+      "description": "¡Aprende las cinco lecciones básicas para equilibrar y combinar los aspectos profesionales y personales de nuestra vida! Julian era el monje que decidió vender su Ferrari: abogado de éxito, un buen día abandonó todo y se trasladó al Himalaya. Allí inició un proceso de aprendizaje con los sabios de Sivana, que le abrieron las puertas a nuevas formas de abordar la vida y los negocios. En este tercer libro Julian Mantle va a ayudar a su hermana Catherine, que se recupera de un gravísimo accidente de avión en el que ha perdido a sus dos socios. Ella está pasando por una crisis: no sabe equilibrar las exigencias de su vida profesional como empresaria y su vida familiar, y pide a Julian que le enseñe todo lo que sabe para descubrir su felicidad personal y familiar. Con su estilo ameno y divertido de siempre, Sabiduría cotidiana del monje que vendió su Ferrari nos enseña las cinco lecciones básicas para equilibrar y combinar los aspectos profesionales y personales de nuestra vida, a educar correctamente a nuestros hijos y a tener una familia unida y feliz. Reseña: «El monje que vendió su Ferrari es una historia fascinante que nos enseña y entretiene a la vez.» Paulo Coelho",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788425345401"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8425345405"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 169,
+      "printType": "BOOK",
+      "categories": [
+       "Self-Help"
+      ],
+      "averageRating": 4.5,
+      "ratingsCount": 2,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.23.21.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=TWkIzFblXqMC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=TWkIzFblXqMC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=TWkIzFblXqMC&printsec=frontcover&dq=intitle:El+monje+que+vendi%C3%B3+su+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=10&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=TWkIzFblXqMC&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=TWkIzFblXqMC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 4.49,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 4.27,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=TWkIzFblXqMC&rdid=book-TWkIzFblXqMC&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 4490000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 4270000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Sabidur%C3%ADa_cotidiana_del_monje_que_vendi-sample-epub.acsm?id=TWkIzFblXqMC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Sabidur%C3%ADa_cotidiana_del_monje_que_vendi-sample-pdf.acsm?id=TWkIzFblXqMC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=TWkIzFblXqMC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Con su estilo ameno y divertido de siempre, Sabiduría cotidiana del monje que vendió su Ferrari nos enseña las cinco lecciones básicas para equilibrar y combinar los aspectos profesionales y personales de nuestra vida, a educar ..."
+     }
+    }
+   ]
+  }
+ }
+}

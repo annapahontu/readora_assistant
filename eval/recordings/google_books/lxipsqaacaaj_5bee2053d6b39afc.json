@@ -1,0 +1,86 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/lxipSQAACAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "lxipSQAACAAJ",
+   "etag": "vY3DuXv5uk4",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/lxipSQAACAAJ",
+   "volumeInfo": {
+    "title": "El Monje Que Vendio Su Ferrari",
+    "authors": [
+     "Robin S. Sharma"
+    ],
+    "publisher": "Plaza & Janes Editories, S.A.",
+    "publishedDate": "2002-02",
+    "description": "La sugerente y emotiva historia de Julian Mantle, un superabogado cuya vida estresante, desequilibrada y obsesionada con el dinero acaba provocándole un infarto. Ese desastre provoca en Julian una crisis espiritual que le lleva a enfrentarse a las grandes cuestiones de la vida. Esperando descubrir los secretos de la felicidad y el esclarecimiento, emprende un extraordinario viaje por el Himalaya para conocer una antiquísima cultura de hombres sabios. Y allí descubre un modo de vida más gozoso, así como un método que le permite liberar todo su potencial y vivir con pasión, determinación y paz. Escrito a modo de fábula, este libro contiene una serie de sencillas y eficaces lecciones para mejorar nuestra manera de vivir.--Desde la descripción de la editorial.",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "140000182X"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9781400001828"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 216,
+    "printedPageCount": 216,
+    "dimensions": {
+     "height": "22.00 cm",
+     "width": "15.10 cm",
+     "thickness": "1.50 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / General",
+     "Psychology / General"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=lxipSQAACAAJ&printsec=frontcover&img=1&zoom=5&imgtk=AFLRE70tOXh4veLh949DxZqkb4JgCIl3gJ0O5kLqqgcKVF7djbLPp2O9hGMversE2uv_l86-r9Ey9yv8gSx70KOY0iN4NsPwYYP_yoXtfMQU7qc-zy2Z8Safq2WnJKIxbPwjL1iRXgrS&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=lxipSQAACAAJ&printsec=frontcover&img=1&zoom=1&imgtk=AFLRE71SNTx7k5rIahiNf6x19VwJpSbHc8-xzQ4jdysF3Lpo2kJ2eooyZd-Li4FNZgMHW2GVTduflHOqlw2sMHZdRzwm7NK6qOOsCdSw248HMt5JBTPeYFIzfEeivoiUX8vJNZbEFEtx&source=gbs_api"
+    },
+    "language": "es",
+    "previewLink": "http://books.google.es/books?id=lxipSQAACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=lxipSQAACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=lxipSQAACAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=lxipSQAACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

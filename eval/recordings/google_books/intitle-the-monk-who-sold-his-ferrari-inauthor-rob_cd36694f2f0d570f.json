@@ -1,0 +1,853 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "intitle:The Monk Who Sold His Ferrari inauthor:Robin Sharma"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 65,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "jjRLPwAACAAJ",
+     "etag": "p7dbScIfBF4",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/jjRLPwAACAAJ",
+     "volumeInfo": {
+      "title": "The Monk Who Sold His Ferrari (Oriya)",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publishedDate": "2007-01-01",
+      "description": "Now In OriyaSanyasi Jemane Potani Sampati Vechi NakhiWisdom to Create a Life of Passion, Purpose, and PeaceThis inspiring tale provides a step-by-step approach to living with greater courage, balance, abundance, and joy. A wonderfully crafted fable, The Monk Who Sold His Ferrari tells the extraordinary story of Julian Mantle, a lawyer forced to confront the spiritual crisis of his out-of-balance life. On a life-changing odyssey to an ancient culture, he discovers powerful, wise, and practical lessons that teach us to: Develop joyful thoughts Follow our life s mission and calling Cultivate self-discipline and act courageously Value time as our most important commodity Nourish our relationships, and live fully, one day at a timeA Fable About Fulfilling Your Dreams And Reaching Your Destiny",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8179927822"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788179927823"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 200,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=jjRLPwAACAAJ&dq=intitle:The+Monk+Who+Sold+His+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=jjRLPwAACAAJ&dq=intitle:The+Monk+Who+Sold+His+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Monk_Who_Sold_His_Ferrari_Oriya.html?hl=&id=jjRLPwAACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=jjRLPwAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "A wonderfully crafted fable, The Monk Who Sold His Ferrari tells the extraordinary story of Julian Mantle, a lawyer forced to confront the spiritual crisis of his out-of-balance life."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "6YmYTIu7wycC",
+     "etag": "EdppsF87mRk",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/6YmYTIu7wycC",
+     "volumeInfo": {
+      "title": "Family Wisdom From The Monk Who Sold His Ferrari",
+      "subtitle": "Nurturing The Leader Within Your Child",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publisher": "HarperCollins Canada",
+      "publishedDate": "2011-05-17",
+      "description": "Richard Carlson, author of the worldwide bestseller Don't Sweat the Small Stuff says that Family Wisdom is \"a wonderful book that will help you become a better parent as well as a happier person.\" This is Robin's most profound book yet, rich with truly life-changing ideas on balancing work and family, transforming your family culture and creating a life that fills your heart with joy, fulfillment and peace. This book will show you exactly how to unlock your child's highest abilities, deepen your relationships and leave a lasting legacy.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9781443409032"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "1443409030"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 173,
+      "printType": "BOOK",
+      "categories": [
+       "Self-Help"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "2.5.3.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=6YmYTIu7wycC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=6YmYTIu7wycC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=6YmYTIu7wycC&printsec=frontcover&dq=intitle:The+Monk+Who+Sold+His+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=6YmYTIu7wycC&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=6YmYTIu7wycC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 9.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 9.49,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=6YmYTIu7wycC&rdid=book-6YmYTIu7wycC&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 9990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 9490000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Family_Wisdom_From_The_Monk_Who_Sold_His-sample-epub.acsm?id=6YmYTIu7wycC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=6YmYTIu7wycC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "This book will show you exactly how to unlock your child&#39;s highest abilities, deepen your relationships and leave a lasting legacy."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "3num0QEACAAJ",
+     "etag": "1X81T2BuncI",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/3num0QEACAAJ",
+     "volumeInfo": {
+      "title": "Estuche el Monje Que Vendió Su Ferrari / the Monk Who Sold His Ferrari Box Set",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publisher": "Debolsillo",
+      "publishedDate": "2026-03-24",
+      "description": "Transforma tu vida con las 7 obras esenciales de Robin Sharma para encontrar propósito, liderazgo, paz interior y éxito auténtico. Este estuche reúne siete joyas de Robin Sharma: siete libros que van más allá de la autoayuda para convertirse en guías espirituales, prácticas de liderazgo y herramientas de sabiduría cotidiana que inspiran cambios profundos. Cada obra se sumerge en el viaje interior de Julian Mantle (y quienes le rodean), desde el éxito material hacia la realización personal, la paz interior y la vida con propósito. En El monje que vendió su Ferrari conocerás a Julian, un abogado exitoso que tras un infarto decide abandonar su vida frenética, vender todas sus pertenencias y viajar al Himalaya, donde aprende lecciones profundas sobre el coraje, la felicidad, el equilibrio y la armonía interior. Descubre tu destino con el monje que vendió su Ferrari propone siete lecciones para descubrir tu verdadero potencial, transformar el miedo en oportunidad, hallar el amor que anhelas y liberarte de lo que te impide avanzar hacia la versión más auténtica de ti mismo. Las cartas secretas del monje que vendió su Ferrari narra la misión de Jonathan Landry, agobiado por su vida personal y profesional, quien recibe cartas y talismanes con los secretos que Julian descubrió como monje. Un viaje lleno de símbolos, aventuras y aprendizajes universales. Las otras obras del conjunto ( Sabiduría cotidiana , Las 8 claves del liderazgo , Lecciones sobre la vida y Una inspiración para cada día ) extienden ese universo: ofrecen reflexiones diarias, herramientas prácticas de liderazgo, enseñanzas morales y ejercicios espirituales que complementan la fábula central. Cada libro actúa como un espejo para nuestras decisiones, hábitos y sueños; cada página invita a elegir conscientemente cómo queremos vivir. Este estuche es mucho más que una recopilación, es una brújula para quienes desean... ... equilibrar el éxito profesional con el bienestar interior , ... liderar con autenticidad y servicio, ... cultivar sabiduría en lo cotidiano , ... despertar al propósito que da sentido a cada día. Descubre un camino claro hacia la transformación personal, liderazgo consciente y plenitud vital.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8466373780"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788466373784"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Business & Economics"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=3num0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=3num0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=3num0QEACAAJ&dq=intitle:The+Monk+Who+Sold+His+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=3num0QEACAAJ&dq=intitle:The+Monk+Who+Sold+His+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Estuche_el_Monje_Que_Vendi%C3%B3_Su_Ferrari.html?hl=&id=3num0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=3num0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "ENGLISH DESCRIPTION Transform your life with the 7 essential works of Robin Sharma to find purpose, leadership, inner peace and authentic success."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "BzGDJODTiNcC",
+     "etag": "4DWnYEiHP7E",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/BzGDJODTiNcC",
+     "volumeInfo": {
+      "title": "Life Lessons from the Monk Who Sold His Ferrari",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publisher": "HarperCollins UK",
+      "publishedDate": "2013-02-14",
+      "description": "101 inspirational lessons on how to achieve true happiness, find fulfilment and live peacefully and meaningfully every day, from Robin Sharma, leading life coach and author of the multi-million-copy bestseller The Monk Who Sold His Ferrari.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9780007497355"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "0007497350"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 172,
+      "printType": "BOOK",
+      "categories": [
+       "Self-Help"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.6.7.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=BzGDJODTiNcC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=BzGDJODTiNcC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=BzGDJODTiNcC&printsec=frontcover&dq=intitle:The+Monk+Who+Sold+His+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=BzGDJODTiNcC&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=BzGDJODTiNcC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 9.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 9.49,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=BzGDJODTiNcC&rdid=book-BzGDJODTiNcC&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 9990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 9490000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Life_Lessons_from_the_Monk_Who_Sold_His-sample-epub.acsm?id=BzGDJODTiNcC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=BzGDJODTiNcC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "101 inspirational lessons on how to achieve true happiness, find fulfilment and live peacefully and meaningfully every day, from Robin Sharma, leading life coach and author of the multi-million-copy bestseller The Monk Who Sold His Ferrari."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "8De2F94UhWUC",
+     "etag": "GfXT+/iIq9I",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/8De2F94UhWUC",
+     "volumeInfo": {
+      "title": "The Secret Letters of the Monk Who Sold His Ferrari",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publisher": "Jaico Publishing House",
+      "publishedDate": "2012-01-01",
+      "description": "From one of the most widely read authors in the world comes a story of breathtaking power and dazzling suspense about what it means to be fully alive. Jonathan Landry is a man in trouble. After a bizarre encounter with his lost cousin Julian Mantle—a former high-powered courtroom lawyer who suddenly vanished into the Himalayas—Jonathan is compelled to travel across the planet to collect the life-saving letters that carry the extraordinary secrets that Julian discovered. On a remarkable journey that includes visits to the sensual tango halls of Buenos Aires, the haunting catacombs of Paris, the gleaming towers of Shanghai and the breathtakingly beautiful Taj Mahal in India, The Secret Letters of The Monk Who Sold His Ferrari reveals astounding insights on reclaiming your personal power, being true to yourself and fearlessly living your dreams.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788184952926"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8184952929"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 201,
+      "printType": "BOOK",
+      "categories": [
+       "Self-Help"
+      ],
+      "averageRating": 5,
+      "ratingsCount": 1,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.8.8.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=8De2F94UhWUC&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=8De2F94UhWUC&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=8De2F94UhWUC&dq=intitle:The+Monk+Who+Sold+His+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=8De2F94UhWUC&dq=intitle:The+Monk+Who+Sold+His+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Secret_Letters_of_the_Monk_Who_Sold.html?hl=&id=8De2F94UhWUC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true
+      },
+      "pdf": {
+       "isAvailable": true
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=8De2F94UhWUC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "On a remarkable journey that includes visits to the sensual tango halls of Buenos Aires, the haunting catacombs of Paris, the gleaming towers of Shanghai and the breathtakingly beautiful Taj Mahal in India, The Secret Letters of The Monk ..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "uHGj0QEACAAJ",
+     "etag": "eCbAP5D+WT8",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/uHGj0QEACAAJ",
+     "volumeInfo": {
+      "title": "El Monje Que Vendió Su Ferrari (edición Ilustrada) / the Monk Who Sold His Ferrari (Illustrated Edition)",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publisher": "Grijalbo",
+      "publishedDate": "2026-03-24",
+      "description": "Por primera vez la fábula de El monje que vendió su Ferrari bellamente ilustrada. . La fábula que ha cautivado a millones de corazones llega en una edición ilustrada. . Un precioso libro ideal para regalar y para compartir. . Descubre las 7 virtudes que harán de tu vida una vida más plena, más libre y feliz. \"No importa lo que te ocurra en la vida, porque tienes la capacidad de elegir tu reacción. Cuando consigas arraigar el hábito de buscar lo positivo en cada circunstancia, tu vida pasará a sus dimensiones superiores. Es una de las más importantes leyes naturales\". ENGLISH DESCRIPTION For the first time, the fable of The Monk Who Sold His Ferrari beautifully illustrated. - The fable that has captivated millions of hearts arrives in an illustrated edition. - A beautiful book ideal for gifting and sharing. - Discover the 7 virtues that will make your life fuller, freer, and happier. \"No matter what happens to you in life, because you have the ability to choose your reaction. When you manage to root the habit of looking for the positive in every circumstance, your life will move to its higher dimensions. It is one of the most important natural laws.\"",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8425360579"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788425360572"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Self-Help"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=uHGj0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=uHGj0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=uHGj0QEACAAJ&dq=intitle:The+Monk+Who+Sold+His+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=uHGj0QEACAAJ&dq=intitle:The+Monk+Who+Sold+His+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/El_Monje_Que_Vendi%C3%B3_Su_Ferrari_edici%C3%B3n.html?hl=&id=uHGj0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=uHGj0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Por primera vez la fábula de El monje que vendió su Ferrari bellamente ilustrada."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "r4kmYAAACAAJ",
+     "etag": "h9l+Isx+3bk",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/r4kmYAAACAAJ",
+     "volumeInfo": {
+      "title": "The Monk Who Sold His Ferrari",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publishedDate": "2011-12-13",
+      "description": "With more than four million copies sold in fifty-one languages, The Monk Who Sold His Ferrari launched a bestselling series and continues to help people from every walk of life live with far greater success, happiness and meaning in these times of dramatic uncertainty. Now available in a beautiful gift edition for a limited time, The Monk Who Sold His Ferrari celebrates the story of Julian Mantle, a successful but misguided lawyer whose physical and emotional collapse propels him to confront his life. The result is an engaging odyssey on how to release your potential and live with passion, purpose and peace. A brilliant blend of timeless wisdom and cutting-edge success principles, The Monk Who Sold His Ferrari is now, more than ever, a guide for the times, as countless Canadians dedicate themselves to living a life where family, work and personal fulfillment are achieved in harmonious balance.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "1443410675"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9781443410670"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 240,
+      "printType": "BOOK",
+      "categories": [
+       "Conduct of life"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=r4kmYAAACAAJ&dq=intitle:The+Monk+Who+Sold+His+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=7&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=r4kmYAAACAAJ&dq=intitle:The+Monk+Who+Sold+His+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Monk_Who_Sold_His_Ferrari.html?hl=&id=r4kmYAAACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=r4kmYAAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Now available in a beautiful gift edition for a limited time, The Monk Who Sold His Ferrari celebrates the story of Julian Mantle, a successful but misguided lawyer whose physical and emotional collapse propels him to confront his life."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "gtXcNy6xOhgC",
+     "etag": "OFyCt3OO5ic",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/gtXcNy6xOhgC",
+     "volumeInfo": {
+      "title": "Daily Inspiration From The Monk Who Sold His Ferrari",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publisher": "HarperCollins Canada",
+      "publishedDate": "2011-02-01",
+      "description": "Based on the massively successful books of The Monk Who Sold His Ferrari collection, this new addition to the beloved series will become a must-have gift for over a million Robin Sharma fans. Each page of this thoughtful daily calendar book -- which is never out of date -- contains an unforgettable quotation from one of the series’ bestsellers: The Monk Who Sold His Ferrari; Leadership Wisdom from the Monk Who Sold His Ferrari; Family Wisdom from the Monk Who Sold His Ferrari; Who Will Cry When You Die?; and Discover Your Destiny with the Monk Who Sold His Ferrari. It’s a daily prescription of uplifting, practical wisdom for personal and professional success. Perfect for work, home and family life, Daily Inspiration from the Monk Who Sold His Ferrari is a beautiful and timeless gift of wisdom, for a loved one or for yourself.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9781554686025"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "1554686024"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 402,
+      "printType": "BOOK",
+      "categories": [
+       "Self-Help"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "2.5.6.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=gtXcNy6xOhgC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=gtXcNy6xOhgC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=gtXcNy6xOhgC&printsec=frontcover&dq=intitle:The+Monk+Who+Sold+His+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=8&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=gtXcNy6xOhgC&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=gtXcNy6xOhgC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 8.69,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 8.26,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=gtXcNy6xOhgC&rdid=book-gtXcNy6xOhgC&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 8690000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 8260000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Daily_Inspiration_From_The_Monk_Who_Sold-sample-epub.acsm?id=gtXcNy6xOhgC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=gtXcNy6xOhgC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Based on the massively successful books of The Monk Who Sold His Ferrari collection, this new addition to the beloved series will become a must-have gift for over a million Robin Sharma fans."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "3UYBz1WPT1QC",
+     "etag": "Gq60OtyWM9E",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/3UYBz1WPT1QC",
+     "volumeInfo": {
+      "title": "Discover Your Destiny With The Monk Who Sold His Ferrari",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publisher": "HarperCollins Canada",
+      "publishedDate": "2010-07-01",
+      "description": "Like his megaselling The Monk Who Sold His Ferrari—the book that started it all—Discover Your Destiny with The Monk Who Sold His Ferrari delivers another life-changing fable to help readers see the world through a completely new set of eyes. This latest guide offers more of the inspiring but highly practical wisdom of the now famous Julian Mantle, the superstar lawyer who traded his jet-set lifestyle and prized Ferrari for enlightenment and fulfillment. Readers will learn the true purpose of their lives, how to unlock their highest potential, the secret of boundless joy and a direct route to personal freedom. A must-read for all Monk fans.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9781443402873"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "1443402877"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 150,
+      "printType": "BOOK",
+      "categories": [
+       "Self-Help"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.6.5.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=3UYBz1WPT1QC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=3UYBz1WPT1QC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=3UYBz1WPT1QC&printsec=frontcover&dq=intitle:The+Monk+Who+Sold+His+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=9&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=3UYBz1WPT1QC&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=3UYBz1WPT1QC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 9.69,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 9.21,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=3UYBz1WPT1QC&rdid=book-3UYBz1WPT1QC&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 9690000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 9210000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Discover_Your_Destiny_With_The_Monk_Who-sample-epub.acsm?id=3UYBz1WPT1QC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=3UYBz1WPT1QC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "This latest guide offers more of the inspiring but highly practical wisdom of the now famous Julian Mantle, the superstar lawyer who traded his jet-set lifestyle and prized Ferrari for enlightenment and fulfillment."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "aLn5jQj2hyYC",
+     "etag": "4FKH147WNeQ",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/aLn5jQj2hyYC",
+     "volumeInfo": {
+      "title": "The Monk Who Sold His Ferrari, Special 15th Anniversary Edition",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publisher": "HarperCollins Canada",
+      "publishedDate": "2011-10-03",
+      "description": "Includes a bonus excerpt of Robin Sharma's upcoming The Secret Letters of the Monk Who Sold His Ferrari. With more than four million copies sold in fifty-one languages, The Monk Who Sold His Ferrari launched a bestselling series and continues to help people from every walk of life live with far greater success, happiness and meaning in these times of dramatic uncertainty. The Monk Who Sold His Ferrari celebrates the story of Julian Mantle, a successful but misguided lawyer whose physical and emotional collapse propels him to confront his life. The result is an engaging odyssey on how to release your potential and live with passion, purpose and peace. A brilliant blend of timeless wisdom and cutting-edge success principles, The Monk Who Sold His Ferrari is now, more than ever, a guide for the times, as countless Canadians dedicate themselves to living a life where family, work and personal fulfillment are achieved in harmonious balance.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9781443411417"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "1443411418"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 211,
+      "printType": "BOOK",
+      "categories": [
+       "Self-Help"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.4.3.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=aLn5jQj2hyYC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=aLn5jQj2hyYC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=aLn5jQj2hyYC&printsec=frontcover&dq=intitle:The+Monk+Who+Sold+His+Ferrari+inauthor:Robin+Sharma&hl=&as_pt=BOOKS&cd=10&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=aLn5jQj2hyYC&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=aLn5jQj2hyYC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 8.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 8.54,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=aLn5jQj2hyYC&rdid=book-aLn5jQj2hyYC&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 8990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 8540000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/The_Monk_Who_Sold_His_Ferrari_Special_15-sample-epub.acsm?id=aLn5jQj2hyYC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=aLn5jQj2hyYC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "The Monk Who Sold His Ferrari celebrates the story of Julian Mantle, a successful but misguided lawyer whose physical and emotional collapse propels him to confront his life."
+     }
+    }
+   ]
+  }
+ }
+}

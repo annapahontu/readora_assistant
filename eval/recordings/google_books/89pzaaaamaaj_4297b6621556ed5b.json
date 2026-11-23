@@ -1,0 +1,90 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/89PZAAAAMAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "89PZAAAAMAAJ",
+   "etag": "RcTd3KpW7J8",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/89PZAAAAMAAJ",
+   "volumeInfo": {
+    "title": "Cat on a Hot Tin Roof",
+    "authors": [
+     "Tennessee Williams"
+    ],
+    "publisher": "New Directions",
+    "publishedDate": "1955",
+    "description": "For use in schools and libraries only. Maggie the Cat fights for the lives of her damaged and drinking husband Brick, herself, and their unborn children in the revised version of the dramatization of Big Daddy's birthday and deathday party and family gathering.",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "0451125878"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9780451125873"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 197,
+    "printedPageCount": 172,
+    "dimensions": {
+     "height": "22.00 cm",
+     "width": "2.50 cm",
+     "thickness": "2.50 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Drama / General",
+     "Drama / American / General",
+     "Fiction / Literary"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "1.5.4.0.preview.0",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=89PZAAAAMAAJ&printsec=frontcover&img=1&zoom=5&imgtk=AFLRE702sdDzSu4G5v4zp-zzMPajSkblvmiVPDZbkC8kqkd6hHc1HKwcHbqBseVH-oUF5sTgnSd-jZtiKgayYMFuu31XIro7j9lTW-Z5SuOI7EFtNLsBvPx753exlntKt5ef4Sgi7z1L&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=89PZAAAAMAAJ&printsec=frontcover&img=1&zoom=1&imgtk=AFLRE70HiX5K2-mHymLnc5llcIhDiwP7h-BYgyvJySXHG45OeVfpqVSDn5VqQRl6uUEHms8msubOIx2cvSA5bsAhUuZkWYR2dAxKw5XhQpR_STAQItgE3r3u_004c_zhemy_Gn4v22N6&source=gbs_api",
+     "small": "http://books.google.com/books/content?id=89PZAAAAMAAJ&printsec=frontcover&img=1&zoom=2&imgtk=AFLRE71-TgFSv94d9eUoaliOiqsegpOV1LtijpYZcPdL8dxuN3f3je9zjpCJnUKiuWvneuEvAO80ccwQI6aNxmLoMVsCQ3rV1B43ZQR4m17WSrufoPAxlwHyQi-WxRyD8oyJ8HXpuzl_&source=gbs_api",
+     "medium": "http://books.google.com/books/content?id=89PZAAAAMAAJ&printsec=frontcover&img=1&zoom=3&imgtk=AFLRE72NolxjCTeRrsuqQXZdILoNdLb6vabueDw91uHdI1j3zoTw-EwQfVx-LhjCM7lxFXxtbQG-iXRCFuMqWazTsfrvirPxwp0ZSIajDvceL-_0Pvqg65ZnTZGa0g6OqPDvspVHJIyu&source=gbs_api",
+     "large": "http://books.google.com/books/content?id=89PZAAAAMAAJ&printsec=frontcover&img=1&zoom=4&imgtk=AFLRE72UNrNel0YqT2_BwOnNXFe6nDVa5d8FAqC73ZzZiVs7WCCZPIu-zL6x6lk4Xj2c8SNapehVCpVlkOhpv1dL2Dcx5IkrPON9lEVI-b7bnEStdaH3VvvwJNjkZYTDWFoPyJhMVZT5&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=89PZAAAAMAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=89PZAAAAMAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=89PZAAAAMAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=89PZAAAAMAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

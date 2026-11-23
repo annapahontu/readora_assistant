@@ -1,0 +1,699 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "Manual de la asistenta domestica Cristiana Vaduva",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 97,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 2,
+         "alternative_titles": [
+          "Manual de la bruja novata / The Rookie Witch's Handbook"
+         ],
+         "author_names": [
+          "AIGUADVALENCIA"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 879676,
+            "image": {},
+            "name": "AIGUADVALENCIA",
+            "slug": "aiguadvalencia-b48cb196-7c8d-450c-a14c-80962e3f2b47"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "Sí, es bruja. No, no va a maldecir a tu vecina. Un grimorio lleno de hechizos y encantamientos para quienes quieran iniciarse en la práctica de la brujería, dejar de perseguir al destino y comenzar a atraerlo. La magia siempre ha asustado y atraído a las personas a partes iguales: es misteriosa, rebelde, poderosa y traicionera. Las brujas, durante siglos, han sido perseguidas por emplear la magia para transformar la realidad. En este libro encontrarás, de mano de Aiguadvalencia, todas las claves para usar la magia que te rodea en tu día a día. La magia no es solo algo que haces, la magia es algo que eres. ENGLISH DESCRIPTION Yes, she’s a witch. No, she’s not going to put a curse on your neighbor. A grimoire full of spells and invocations for those who want to start practicing witchcraft, stop chasing destiny, and instead, start attracting it. Magic has always scared some people and attracted others: it is mysterious, rebellious, powerful, and treacherous. For centuries, witches have been persecuted for using magic to transform reality. In this book you will find all the keys to learn to use the magic that surrounds you in your everyday life. Magic is not just something you do; magic is something you are.",
+         "featured_series": {},
+         "genres": [
+          "Fantasy"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1464992",
+         "image": {
+          "color": "#8c868b",
+          "color_name": "Purple",
+          "height": 500,
+          "id": 3492913,
+          "url": "https://assets.hardcover.app/edition/31509623/7bf193440a31bb9967e0c6153453bdc06eee2db1.jpeg",
+          "width": 320
+         },
+         "isbns": [
+          "8419191280",
+          "9788419191281"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2023-01-01",
+         "release_year": 2023,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "manual-de-la-bruja-novata-the-rookie-witchs-handbook",
+         "tags": [],
+         "title": "Manual de la bruja novata / The Rookie Witch's Handbook",
+         "users_count": 3,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Manual",
+            "de",
+            "la"
+           ],
+           "snippet": "<mark>Manual</mark> <mark>de</mark> <mark>la</mark> bruja novata / The Rookie Witch's Handbook"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Manual",
+           "de",
+           "la"
+          ],
+          "snippet": "<mark>Manual</mark> <mark>de</mark> <mark>la</mark> bruja novata / The Rookie Witch's Handbook"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Manual",
+           "de",
+           "la"
+          ],
+          "snippet": "<mark>Manual</mark> <mark>de</mark> <mark>la</mark> bruja novata / The Rookie Witch's Handbook"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Manual",
+            "de",
+            "la"
+           ]
+          ],
+          "snippets": [
+           "<mark>Manual</mark> <mark>de</mark> <mark>la</mark> bruja novata / The Rookie Witch's Handbook"
+          ]
+         }
+        ],
+        "text_match": 1736172819517014058,
+        "text_match_info": {
+         "best_field_score": "3315704397824",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 4,
+         "score": "1736172819517014058",
+         "tokens_matched": 3,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Manual de la Perfecta Cabrona"
+         ],
+         "author_names": [
+          "Elizabeth Hilts"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 190430,
+            "image": {},
+            "name": "Elizabeth Hilts",
+            "slug": "elizabeth-hilts"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Gold",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1194743",
+         "image": {
+          "color": "#f1c900",
+          "color_name": "Gold",
+          "height": 500,
+          "id": 5551264,
+          "url": "https://assets.hardcover.app/edition/31219549/e87d4857d15c4707da60c4cfc6f9494e6078e77d.jpeg",
+          "width": 334
+         },
+         "isbns": [
+          "8466316825",
+          "9788466316828"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 142,
+         "prompts_count": 0,
+         "rating": 1.5,
+         "ratings_count": 2,
+         "release_date": "1994-05-01",
+         "release_year": 1994,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "manual-de-la-perfecta-cabrona",
+         "tags": [],
+         "title": "Manual de la Perfecta Cabrona",
+         "users_count": 2,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Manual",
+            "de",
+            "la"
+           ],
+           "snippet": "<mark>Manual</mark> <mark>de</mark> <mark>la</mark> Perfecta Cabrona"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Manual",
+           "de",
+           "la"
+          ],
+          "snippet": "<mark>Manual</mark> <mark>de</mark> <mark>la</mark> Perfecta Cabrona"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Manual",
+           "de",
+           "la"
+          ],
+          "snippet": "<mark>Manual</mark> <mark>de</mark> <mark>la</mark> Perfecta Cabrona"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Manual",
+            "de",
+            "la"
+           ]
+          ],
+          "snippets": [
+           "<mark>Manual</mark> <mark>de</mark> <mark>la</mark> Perfecta Cabrona"
+          ]
+         }
+        ],
+        "text_match": 1736172819517014058,
+        "text_match_info": {
+         "best_field_score": "3315704397824",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 4,
+         "score": "1736172819517014058",
+         "tokens_matched": 3,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Manual de la perfecta cabrona"
+         ],
+         "author_names": [
+          "Elizabeth; García Lozano, Berenice, (trad.) Hilts"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 1545133,
+            "image": {},
+            "name": "Elizabeth; García Lozano, Berenice, (trad.) Hilts",
+            "slug": "elizabeth-garcia-lozano-berenice-trad-hilts"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Yellow",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2880766",
+         "image": {
+          "color": "#f2ec18",
+          "color_name": "Yellow",
+          "height": 500,
+          "id": 7838263,
+          "url": "https://assets.hardcover.app/external_data/4165240/b8d75478de399a6933a6b4dece1aa252086d5b7e.jpeg",
+          "width": 301
+         },
+         "isbns": [
+          "8403095716",
+          "9788403095717"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 134,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2004-01-01",
+         "release_year": 2004,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "manual-de-la-perfecta-cabrona-2004",
+         "tags": [],
+         "title": "Manual de la perfecta cabrona",
+         "users_count": 1,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Manual",
+            "de",
+            "la"
+           ],
+           "snippet": "<mark>Manual</mark> <mark>de</mark> <mark>la</mark> perfecta cabrona"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Manual",
+           "de",
+           "la"
+          ],
+          "snippet": "<mark>Manual</mark> <mark>de</mark> <mark>la</mark> perfecta cabrona"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Manual",
+           "de",
+           "la"
+          ],
+          "snippet": "<mark>Manual</mark> <mark>de</mark> <mark>la</mark> perfecta cabrona"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Manual",
+            "de",
+            "la"
+           ]
+          ],
+          "snippets": [
+           "<mark>Manual</mark> <mark>de</mark> <mark>la</mark> perfecta cabrona"
+          ]
+         }
+        ],
+        "text_match": 1736172819517014058,
+        "text_match_info": {
+         "best_field_score": "3315704397824",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 4,
+         "score": "1736172819517014058",
+         "tokens_matched": 3,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Manual de la vida salvaje"
+         ],
+         "author_names": [
+          "Jean-Philippe Baril Guérard",
+          "Luisa Lucuix Venegas"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author",
+          "Translator"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 158415,
+            "image": {},
+            "name": "Jean-Philippe Baril Guérard",
+            "slug": "jean-philippe-baril-guerard"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 356652,
+            "image": {},
+            "name": "Luisa Lucuix Venegas",
+            "slug": "luisa-lucuix-venegas"
+           },
+           "contribution": "Translator",
+           "contributor_role_blurb": "Renders written content from one language into another.",
+           "contributor_role_id": 64,
+           "contributor_role_name": "Translator",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2872930",
+         "image": {
+          "color": "#b6cac5",
+          "color_name": "Beige",
+          "height": 595,
+          "id": 7826291,
+          "url": "https://assets.hardcover.app/external_data/4152672/b8fbefa8af82545f7bf37f642a9b5acfc29f62a7.jpeg",
+          "width": 397
+         },
+         "isbns": [
+          "8412236580",
+          "9788412236583"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 296,
+         "prompts_count": 0,
+         "rating": 5.0,
+         "ratings_count": 1,
+         "release_date": "2018-10-10",
+         "release_year": 2018,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "manual-de-la-vida-salvaje",
+         "tags": [],
+         "title": "Manual de la vida salvaje",
+         "users_count": 1,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Manual",
+            "de",
+            "la"
+           ],
+           "snippet": "<mark>Manual</mark> <mark>de</mark> <mark>la</mark> vida salvaje"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Manual",
+           "de",
+           "la"
+          ],
+          "snippet": "<mark>Manual</mark> <mark>de</mark> <mark>la</mark> vida salvaje"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Manual",
+           "de",
+           "la"
+          ],
+          "snippet": "<mark>Manual</mark> <mark>de</mark> <mark>la</mark> vida salvaje"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Manual",
+            "de",
+            "la"
+           ]
+          ],
+          "snippets": [
+           "<mark>Manual</mark> <mark>de</mark> <mark>la</mark> vida salvaje"
+          ]
+         }
+        ],
+        "text_match": 1736172819517014058,
+        "text_match_info": {
+         "best_field_score": "3315704397824",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 4,
+         "score": "1736172819517014058",
+         "tokens_matched": 3,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Constitución de la Nación Argentina, 1994: Manual de la Reforma"
+         ],
+         "author_names": [
+          "Emilio F. Mignone"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 1468146,
+            "image": {},
+            "name": "Emilio F. Mignone",
+            "slug": "emilio-f-mignone"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Red",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2670478",
+         "image": {
+          "color": "#eb1310",
+          "color_name": "Red",
+          "height": 143,
+          "id": 7162294,
+          "url": "https://assets.hardcover.app/external_data/3102346/7acfe9277762c8def6f86efb40344afeae3bb346.jpeg",
+          "width": 98
+         },
+         "isbns": [
+          "9509023817",
+          "9789509023819"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "pages": 224,
+         "prompts_count": 0,
+         "rating": 4.0,
+         "ratings_count": 1,
+         "release_date": "1994-01-01",
+         "release_year": 1994,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "constitucion-de-la-nacion-argentina-1994",
+         "subtitle": "Manual de la Reforma",
+         "tags": [],
+         "title": "Constitución de la Nación Argentina, 1994: Manual de la Reforma",
+         "users_count": 1,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "de",
+            "la",
+            "Manual",
+            "de",
+            "la"
+           ],
+           "snippet": "Constitución <mark>de</mark> <mark>la</mark> Nación Argentina, 1994: <mark>Manual</mark> <mark>de</mark> <mark>la</mark> Reforma"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "de",
+           "la",
+           "Manual",
+           "de",
+           "la"
+          ],
+          "snippet": "Constitución <mark>de</mark> <mark>la</mark> Nación Argentina, 1994: <mark>Manual</mark> <mark>de</mark> <mark>la</mark> Reforma"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "de",
+           "la",
+           "Manual",
+           "de",
+           "la"
+          ],
+          "snippet": "Constitución <mark>de</mark> <mark>la</mark> Nación Argentina, 1994: <mark>Manual</mark> <mark>de</mark> <mark>la</mark> Reforma"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "de",
+            "la",
+            "Manual",
+            "de",
+            "la"
+           ]
+          ],
+          "snippets": [
+           "Constitución <mark>de</mark> <mark>la</mark> Nación Argentina, 1994: <mark>Manual</mark> <mark>de</mark> <mark>la</mark> Reforma"
+          ]
+         }
+        ],
+        "text_match": 1736172819517014058,
+        "text_match_info": {
+         "best_field_score": "3315704397824",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 4,
+         "score": "1736172819517014058",
+         "tokens_matched": 3,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690497,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "Manual de la asistenta domestica Cristiana Vaduva",
+       "per_page": 5,
+       "q": "Manual de la asistenta domestica Cristiana Vaduva"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 173
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

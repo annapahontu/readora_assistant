@@ -1,0 +1,42 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": "isbns",
+    "perPage": 5,
+    "query": "9781444960488",
+    "sort": null,
+    "typos": "0",
+    "weights": "1"
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 0,
+      "hits": [],
+      "out_of": 2690497,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "9781444960488",
+       "per_page": 5,
+       "q": "9781444960488"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 0
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

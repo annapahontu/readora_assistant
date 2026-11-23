@@ -1,0 +1,117 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/1TigEQAAQBAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "1TigEQAAQBAJ",
+   "etag": "Q8+Dgijljt8",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/1TigEQAAQBAJ",
+   "volumeInfo": {
+    "title": "La hipótesis del amor",
+    "authors": [
+     "Ali Hazelwood"
+    ],
+    "publisher": "Contraluz Editorial",
+    "publishedDate": "2022-03-17",
+    "description": "<p> <b>YA A LA VENTA 6a EDICIÓN</b> </p> <p> <b>LA COMEDIA ROMÁNTICA MÁS ESPERADA DEL AÑO QUE HA CAUSADO SENSACIÓN EN TIKTOK.</b> </p> <p> <b>Una relación falsa entre dos científicos se topa con la irresistible fuerza de la atracción.</b> </p> <p>Olive Smith es una doctoranda de tercer año que no cree en las relaciones amorosas duraderas, pero su mejor amiga, Ahn, sí, y por eso Olive se ha metido en un lío monumental. A Ahn le gusta el exnovio de Olive, pero jamás daría el primer paso porque es una buena amiga. A Olive no le va a resultar nada fácil convencerla de que ha pasado página, puesto que los científicos necesitan pruebas. Por eso, como cualquier mujer con un mínimo de amor propio, se deja llevar por el pánico y besa al primer hombre con el que se encuentra para que Ahn la vea.</p> <p>Ese hombre es nada más y nada menos que Adam Carlsen, un joven profesor tan reputado por la calidad de su trabajo como por su imbecilidad. Así que Olive se queda de piedra cuando Carlsen accede a mantener su farsa en secreto y ser su novio falso. Sin embargo, después de que un importante congreso científico se convierta en un desastre y Adam vuelva a sorprenderla con su apoyo inquebrantable (y sus inquebrantables abdominales), su pequeño experimento se acerca peligrosamente al punto de combustión. Olive no tarda en descubrir que la única cosa más complicada que una hipótesis sobre el amor es analizar su propio corazón bajo el microscopio.</p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "8418945192"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9788418945199"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": true
+    },
+    "pageCount": 488,
+    "printedPageCount": 397,
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Romance / General"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": true,
+    "contentVersion": "1.3.3.0.preview.3",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/publisher/content?id=1TigEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE70-leBmG7P52UUrzO0KnGbAo03OvbnJEwE6g8HnrP7llAQgaBi4GqUcxvfPbE6j-7jT9zQb34DS53RNPAzkq2AYED_GRq9p9m2VbzcD-E1L0wBX7hg79oIikxdXoOJzF7Q-KlAw&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/publisher/content?id=1TigEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE70Q8DKfiMpYg5yNDYt_BpQZoeka0aps-QBI09ofZIIjgyIOVBGwshESrTlijnBXtQs4mdaFEWodbPwjNyFwX5kL5cautp0h7-5Dm75-BKvoc2ynk6AL2BVYvwlZS6jQlT_T3bp-&source=gbs_api",
+     "small": "http://books.google.com/books/publisher/content?id=1TigEQAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE72epbpTe9mthc1gObMmVzoY64xeCUeNenVGOxgG9w0ZNN_z_wHUArVmof6RDxNTeefz7_QSUS6BTiSyGIgrtqcnD9526hWzgldR2H7kFLOIYT1Tg60HOP2KFpFcfIP8Zy0VX2U1&source=gbs_api",
+     "medium": "http://books.google.com/books/publisher/content?id=1TigEQAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE720nvGQQIFEO_5YsRZn_xTYGYNWgM0YznT8Fjh3lUDkAc4o8Uss5jUsMxFNkH_aNNFIP2MDho-Koq0k0P3OSbDxMA2MYVX7FuVFPjo6KndEAiDsFhckmVl_wPJv7pCwtSkszU-t&source=gbs_api",
+     "large": "http://books.google.com/books/publisher/content?id=1TigEQAAQBAJ&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE72Qr54i745tRrVtFlK0vDI4dSaA740hOJEk-P-tKf08LRStG--6PCdvnxnn1i5pMPgzAK9vO4NP1hmqg_XuqKsdhcPSkuFMCp_VunCouSPdMpxBS3yXBS5piKofbkcEaoFGXFYw&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/publisher/content?id=1TigEQAAQBAJ&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE700LY2ZU3_8sKxKin9FK1WdhleblrhN57HTtrhApq1EFPXGl1Hc-KUcPQw5jQLAwsiiUGUeZvpfRzjCtF3b7Frjy6D3cjHxEHiVtAPscsKykVYm3o7IdyheQouoQql9LqfVHKDE&source=gbs_api"
+    },
+    "language": "es",
+    "previewLink": "http://books.google.es/books?id=1TigEQAAQBAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=1TigEQAAQBAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=1TigEQAAQBAJ"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "5"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "FOR_SALE",
+    "isEbook": true,
+    "listPrice": {
+     "amount": 6.99,
+     "currencyCode": "EUR"
+    },
+    "retailPrice": {
+     "amount": 6.99,
+     "currencyCode": "EUR"
+    },
+    "buyLink": "https://play.google.com/store/books/details?id=1TigEQAAQBAJ&rdid=book-1TigEQAAQBAJ&rdot=1&source=gbs_api",
+    "offers": [
+     {
+      "finskyOfferType": 1,
+      "listPrice": {
+       "amountInMicros": 6990000,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amountInMicros": 6990000,
+       "currencyCode": "EUR"
+      },
+      "giftable": true
+     }
+    ]
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/La_hip%C3%B3tesis_del_amor-sample-epub.acsm?id=1TigEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/La_hip%C3%B3tesis_del_amor-sample-pdf.acsm?id=1TigEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=1TigEQAAQBAJ&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

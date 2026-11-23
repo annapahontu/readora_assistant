@@ -1,0 +1,669 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "intitle:Anathema"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 200,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "SKwpkn7VTeAC",
+     "etag": "pWBVZAVV1go",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/SKwpkn7VTeAC",
+     "volumeInfo": {
+      "title": "Die Päpstlich[e] Bull, Proceß, Bann und Anathema so vnnser ... Pabst Julius wider daß groß Commun der Venediger hat lassen außgen",
+      "authors": [
+       "Julius (Papst, II.)",
+       "Papst Julius II."
+      ],
+      "publishedDate": "1509",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "BSB:BSB00010115"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 21,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "2.2.4.0.full.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=SKwpkn7VTeAC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=SKwpkn7VTeAC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "de",
+      "previewLink": "http://books.google.es/books?id=SKwpkn7VTeAC&printsec=frontcover&dq=intitle:Anathema&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=SKwpkn7VTeAC&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=SKwpkn7VTeAC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FREE",
+      "isEbook": true,
+      "buyLink": "https://play.google.com/store/books/details?id=SKwpkn7VTeAC&rdid=book-SKwpkn7VTeAC&rdot=1&source=gbs_api"
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "ALL_PAGES",
+      "embeddable": true,
+      "publicDomain": true,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false,
+       "downloadLink": "http://books.google.es/books/download/Die_P%C3%A4pstlich_e_Bull_Proce%C3%9F_Bann_und_A.epub?id=SKwpkn7VTeAC&hl=&output=epub&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=SKwpkn7VTeAC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "0lZEAQAAMAAJ",
+     "etag": "yVCRgrYDB6g",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/0lZEAQAAMAAJ",
+     "volumeInfo": {
+      "title": "Anathema",
+      "subtitle": "romance",
+      "authors": [
+       "Camilo Castelo Branco"
+      ],
+      "publishedDate": "1918",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "UIUC:30112064171355"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 392,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.6.6.0.preview.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=0lZEAQAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=0lZEAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "pt-BR",
+      "previewLink": "http://books.google.es/books?id=0lZEAQAAMAAJ&dq=intitle:Anathema&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=0lZEAQAAMAAJ&dq=intitle:Anathema&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anathema.html?hl=&id=0lZEAQAAMAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=0lZEAQAAMAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "pUEwEAAAQBAJ",
+     "etag": "ohFPGWeYaP4",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/pUEwEAAAQBAJ",
+     "volumeInfo": {
+      "title": "Anathema",
+      "authors": [
+       "Leonid Andreyev"
+      ],
+      "publisher": "Lindhardt og Ringhof",
+      "publishedDate": "2021-06-08",
+      "description": "\"Anathema\" is a tragedy by Leonid Andreyev in seven scenes, often labelled as his most atheist one. It follows the dispute between the devil (called Anathema) and God about the limitations of reason and the secrets of the universe. At the same time, the Jewish protagonist David Leizer is suffering his ascent from rags to riches. For Andreyev, the human mind cannot comprehend a lot of things, such as the meaning of life, immortality, or love. The play explores the arrogance and restlessness of the characters, locked in often futile existential battles with their own selves. Definitely recommendable to fans of Andreyev – and not only. Leonid Andreyev (1871-1919) has a special place in Russian literature. Labeled by many as the father of Russian expressionism, Andreyev’s style is rich and diverse, blending literary traits from the schools of Symbolism, Naturalism, and Realism. The writer’s fame is mostly felt in his translations of H. P. Lovecraft and Robert E. Howard, and through his stories, written in the vein of Edgar Allan Poe. His works, often haunting, dark, and controversial, reaching for the fantastic and the grotesque, include two novels, five novellas, and a number of short stories. The most well-known of them include the story \"The Seven Who Were Hanged\", the play \"Tsar Hunger\", and his novel \"Sashka Zhegulev\".",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788726607796"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8726607794"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 144,
+      "printType": "BOOK",
+      "categories": [
+       "Drama"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.3.2.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=pUEwEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=pUEwEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=pUEwEAAAQBAJ&printsec=frontcover&dq=intitle:Anathema&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=pUEwEAAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=pUEwEAAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 9.46,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 8.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=pUEwEAAAQBAJ&rdid=book-pUEwEAAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 9460000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 8990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Anathema-sample-epub.acsm?id=pUEwEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=pUEwEAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "The most well-known of them include the story &quot;The Seven Who Were Hanged&quot;, the play &quot;Tsar Hunger&quot;, and his novel &quot;Sashka Zhegulev&quot;."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "IZULBsqKsosC",
+     "etag": "thYAyw9aY1A",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/IZULBsqKsosC",
+     "volumeInfo": {
+      "title": "ANATHEMA GRATIARUM ACTIONIS PERPETUAE DEO TER OPTIMO MAXIMO CREATORI ORBIS, ... SEU: PSALMI VESPERTINI: PRO OMNIBUS TOTIUS ANNI FESTIVITATIBUS Quibus annexum TE DEUM LAUDAMUS. à IV. Vocibus. Violinis II. Lituis II. Con Organo. PRAGAE, à Musaeo Monasterij S. Nicolai. Anno, quo cum purpurato Psalte ingeminabant Czechij. CastIgans CastIgaVIt nos DoMInVs. ...",
+      "authors": [
+       "Gunther Jakob"
+      ],
+      "publishedDate": "1714",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "BSB:BSB11179419"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 460,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.9.6.0.full.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=IZULBsqKsosC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=IZULBsqKsosC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "la",
+      "previewLink": "http://books.google.es/books?id=IZULBsqKsosC&printsec=frontcover&dq=intitle:Anathema&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=IZULBsqKsosC&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=IZULBsqKsosC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FREE",
+      "isEbook": true,
+      "buyLink": "https://play.google.com/store/books/details?id=IZULBsqKsosC&rdid=book-IZULBsqKsosC&rdot=1&source=gbs_api"
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "ALL_PAGES",
+      "embeddable": true,
+      "publicDomain": true,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false,
+       "downloadLink": "http://books.google.es/books/download/ANATHEMA_GRATIARUM_ACTIONIS_PERPETUAE_DE.epub?id=IZULBsqKsosC&hl=&output=epub&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=IZULBsqKsosC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "B5Xd0QEACAAJ",
+     "etag": "PT/7vTPNflA",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/B5Xd0QEACAAJ",
+     "volumeInfo": {
+      "title": "Anathema",
+      "authors": [
+       "Keri Lake"
+      ],
+      "publisher": "Yra",
+      "publishedDate": "2026-01-07",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "201729375X"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9782017293750"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "fr",
+      "previewLink": "http://books.google.es/books?id=B5Xd0QEACAAJ&dq=intitle:Anathema&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=B5Xd0QEACAAJ&dq=intitle:Anathema&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anathema.html?hl=&id=B5Xd0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=B5Xd0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "yhbSzAEACAAJ",
+     "etag": "AStGB2sgZBQ",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/yhbSzAEACAAJ",
+     "volumeInfo": {
+      "title": "Anathema",
+      "authors": [
+       "Leonid Nikolaevič Andreev"
+      ],
+      "publishedDate": "1911",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "OCLC:250773578"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=yhbSzAEACAAJ&dq=intitle:Anathema&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=yhbSzAEACAAJ&dq=intitle:Anathema&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anathema.html?hl=&id=yhbSzAEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=yhbSzAEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "szIzBwcxEQkC",
+     "etag": "mGezWditqEo",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/szIzBwcxEQkC",
+     "volumeInfo": {
+      "title": "Anathema",
+      "subtitle": "Romance original",
+      "authors": [
+       "Castelo Branco"
+      ],
+      "publishedDate": "1896",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "UBBS:UBBS-00009810"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 482,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.3.4.0.full.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=szIzBwcxEQkC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=szIzBwcxEQkC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "pt-BR",
+      "previewLink": "http://books.google.es/books?id=szIzBwcxEQkC&printsec=frontcover&dq=intitle:Anathema&hl=&as_pt=BOOKS&cd=7&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=szIzBwcxEQkC&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=szIzBwcxEQkC"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FREE",
+      "isEbook": true,
+      "buyLink": "https://play.google.com/store/books/details?id=szIzBwcxEQkC&rdid=book-szIzBwcxEQkC&rdot=1&source=gbs_api"
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "ALL_PAGES",
+      "embeddable": true,
+      "publicDomain": true,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false,
+       "downloadLink": "http://books.google.es/books/download/Anathema.epub?id=szIzBwcxEQkC&hl=&output=epub&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=szIzBwcxEQkC&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "X5YBAAAAMAAJ",
+     "etag": "pBPv9WoAZJQ",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/X5YBAAAAMAAJ",
+     "volumeInfo": {
+      "title": "Anathema",
+      "subtitle": "romance original",
+      "authors": [
+       "Camilo Castelo Branco"
+      ],
+      "publishedDate": "1858",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "UOM:39015063010261"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 362,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "4.11.12.0.full.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=X5YBAAAAMAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=X5YBAAAAMAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "pt-BR",
+      "previewLink": "http://books.google.es/books?id=X5YBAAAAMAAJ&printsec=frontcover&dq=intitle:Anathema&hl=&as_pt=BOOKS&cd=8&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=X5YBAAAAMAAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=X5YBAAAAMAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FREE",
+      "isEbook": true,
+      "buyLink": "https://play.google.com/store/books/details?id=X5YBAAAAMAAJ&rdid=book-X5YBAAAAMAAJ&rdot=1&source=gbs_api"
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "ALL_PAGES",
+      "embeddable": true,
+      "publicDomain": true,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false,
+       "downloadLink": "http://books.google.es/books/download/Anathema.epub?id=X5YBAAAAMAAJ&hl=&output=epub&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "downloadLink": "http://books.google.es/books/download/Anathema.pdf?id=X5YBAAAAMAAJ&hl=&output=pdf&sig=ACfU3U2ECHCo-zUdf5vf1-LcyrdpEjYKmQ&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=X5YBAAAAMAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "b0RLAAAAcAAJ",
+     "etag": "8AmdRtyBpMQ",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/b0RLAAAAcAAJ",
+     "volumeInfo": {
+      "title": "Anathema Immortalis Gratitudinis Celsissimo ac Reverendissimo Domino, Domino Sigismundo Christophoro Archi-Episcopo Salisburgensi, S.R.I. Principi, S. Sedis Apostolicæ Legato Nato Germaniæ Primati &c. &c. Ex Illustrissima Et Antiquissima Prosapia S.R.I. Comitum De Schrattenbach, Domino, Domino Clementissimo Sacratum Ab Humillima Theologia Salemitana",
+      "publishedDate": "1756",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "BSB:BSB10632414"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 134,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.8.11.0.full.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=b0RLAAAAcAAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=b0RLAAAAcAAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "la",
+      "previewLink": "http://books.google.es/books?id=b0RLAAAAcAAJ&printsec=frontcover&dq=intitle:Anathema&hl=&as_pt=BOOKS&cd=9&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=b0RLAAAAcAAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=b0RLAAAAcAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FREE",
+      "isEbook": true,
+      "buyLink": "https://play.google.com/store/books/details?id=b0RLAAAAcAAJ&rdid=book-b0RLAAAAcAAJ&rdot=1&source=gbs_api"
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "ALL_PAGES",
+      "embeddable": true,
+      "publicDomain": true,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false,
+       "downloadLink": "http://books.google.es/books/download/Anathema_Immortalis_Gratitudinis_Celsiss.epub?id=b0RLAAAAcAAJ&hl=&output=epub&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "downloadLink": "http://books.google.es/books/download/Anathema_Immortalis_Gratitudinis_Celsiss.pdf?id=b0RLAAAAcAAJ&hl=&output=pdf&sig=ACfU3U33VIqm1OUaUgCdb4PB-hKkRcRdSg&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=b0RLAAAAcAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "FULL_PUBLIC_DOMAIN",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "mFXgQgAACAAJ",
+     "etag": "+fNHiSWa/Ho",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/mFXgQgAACAAJ",
+     "volumeInfo": {
+      "title": "Anathema's",
+      "subtitle": "De waanzin aan de macht",
+      "authors": [
+       "Rudy Kousbroek"
+      ],
+      "publishedDate": "1979",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "OCLC:33466064"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 199,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "language": "nl",
+      "previewLink": "http://books.google.es/books?id=mFXgQgAACAAJ&dq=intitle:Anathema&hl=&as_pt=BOOKS&cd=10&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=mFXgQgAACAAJ&dq=intitle:Anathema&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Anathema_s.html?hl=&id=mFXgQgAACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=mFXgQgAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    }
+   ]
+  }
+ }
+}

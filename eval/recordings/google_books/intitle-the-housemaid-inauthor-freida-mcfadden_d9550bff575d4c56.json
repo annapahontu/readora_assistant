@@ -1,0 +1,715 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "intitle:The Housemaid inauthor:Freida McFadden"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 46,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "c2kjzwEACAAJ",
+     "etag": "l+RJRMP9Reg",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/c2kjzwEACAAJ",
+     "volumeInfo": {
+      "title": "The Housemaid: An Absolutely Addictive Psychological Thriller with a Jaw-dropping Twist",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "Bookouture",
+      "publishedDate": "2022-04-26",
+      "description": "\"Welcome to the family,\" Nina Winchester says as I shake her elegant, manicured hand. I smile politely, gazing around the marble hallway. Working here is my last chance to start fresh. I can pretend to be whoever I like. But I'll soon learn that the Winchesters' secrets are far more dangerous than my own... Every day I clean the Winchesters' beautiful house top to bottom. I collect their daughter from school. And I cook a delicious meal for the whole family before heading up to eat alone in my tiny room on the top floor. I try to ignore how Nina makes a mess just to watch me clean it up. How she tells strange lies about her own daughter. And how her husband Andrew seems more broken every day. But as I look into Andrew's handsome brown eyes, so full of pain, it's hard not to imagine what it would be like to live Nina's life. The walk-in closet, the fancy car, the perfect husband. I only try on one of Nina's pristine white dresses once. Just to see what it's like. But she soon finds out... and by the time I realize my attic bedroom door only locks from the outside, it's far too late. But I reassure myself: the Winchesters don't know who I really am. They don't know what I'm capable of... An unbelievably twisty read that will have you glued to the pages late into the night. Anyone who loves The Woman in the Window, The Wife Between Us and The Girl on the Train won't be able to put this down! Read what everyone's saying about The Housemaid: \"I could NOT put it down!... An incredible roller-coaster ride... This book left me hungry for more and I could not believe the ending!!\" Goodreads reviewer, ⭐⭐⭐⭐⭐ \"One wild ride!... So many twists and turns... I was hooked right away - I even read my Kindle while waiting in my kid's school pick-up line so I wouldn't have to put this book down!... addictive... pure perfection!\" Goodreads reviewer, ⭐⭐⭐⭐⭐ \"Terrific! Finished The Housemaid in one night, totally compulsively readable... the ending packs a wallop!\" NetGalley reviewer, ⭐⭐⭐⭐⭐ \"Wow what an amazing book! I couldn't put this down until the very last page... a perfect five stars. This one is by far my favorite book by this author yet.\" Bookishfirst, ⭐⭐⭐⭐⭐ \"I've yet to read a book by Freida McFadden that didn't blow me away! I finished this in one sitting, couldn't tear my eyes away... I did not see the plot twist coming at all! The ending was so satisfying but left me wanting even more.\" @bookscoffeemorebooks, ⭐⭐⭐⭐⭐",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "1803144386"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9781803144382"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 334,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=c2kjzwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=c2kjzwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=c2kjzwEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=c2kjzwEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Housemaid_An_Absolutely_Addictive_Ps.html?hl=&id=c2kjzwEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=c2kjzwEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Every day I clean the Winchesters&#39; beautiful house top to bottom."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "Arhj0QEACAAJ",
+     "etag": "xFvLj6H4gBY",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/Arhj0QEACAAJ",
+     "volumeInfo": {
+      "title": "The Housemaid",
+      "subtitle": "An Absolutely Addictive Psychological Thriller with a Jaw-Dropping Twist",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publishedDate": "2025-11-06",
+      "description": "THE SUNDAY TIMES AND NEW YORK TIMES BESTSELLER \"Welcome to the family,\" Nina Winchester says as I shake her elegant, manicured hand. I smile politely, gazing around the marble hallway. Working here is my last chance to start fresh. I can pretend to be whoever I like. But I''ll soon learn that the Winchesters'' secrets are far more dangerous than my own... Every day I clean the Winchesters'' beautiful house top to bottom. I collect their daughter from school. And I cook a delicious meal for the whole family before heading up to eat alone in my tiny room on the top floor. I try to ignore how Nina makes a mess just to watch me clean it up. How she tells strange lies about her own daughter. And how her husband Andrew seems more broken every day. But as I look into Andrew''s handsome brown eyes, so full of pain, it''s hard not to imagine what it would be like to live Nina''s life. The walk-in closet, the fancy car, the perfect husband. I only try on one of Nina''s pristine white dresses once. Just to see what it''s like. But she soon finds out... and by the time I realize my attic bedroom door only locks from the outside, it''s far too late. But I reassure myself: the Winchesters don''t know who I really am. They don''t know what I''m capable of... Soon to be a major motion picture starring Sydney Sweeney and Amanda Seyfried * A No.1 New York Times bestseller * A Sunday Times bestseller * A USA Today and Wall Street Journal bestseller * 5 million copies sold * 20-million-copy bestselling author This unbelievably twisty read will have you glued to the pages late into the night. Anyone who loves The Girl on the Train won''t be able to put down The Housemaid! Read what everyone''s saying about The Housemaid: \"I got severe whiplash from the twistiest turns... Every time I thought I had it figured out... WRONG!!!... I am still reeling... outstanding... If you love a top notch psychological thriller that will have you questioning your own sanity, then this 5 star read is for you.\" NetGalley reviewer, ⭐ ⭐ ⭐ ⭐ ⭐ \"What a wild ride!!! Freida definitely delivered the best twisty ending... Gripping from start to finish... honestly, I just could not put it down... An absolutely mind-blowing shocker that kept me guessing and on the edge of my seat literally until the very end.\" Goodreads reviewer, ⭐ ⭐ ⭐ ⭐ ⭐ \"One wild ride!... So many twists and turns... I was hooked right away - I even read my Kindle while waiting in my kid''s school pick-up line so I wouldn''t have to put this book down!... addictive... pure perfection!\" Goodreads reviewer, ⭐ ⭐ ⭐ ⭐ ⭐ \"Wow!!!... Blimey! What a roller-coaster ride this was! It had me sitting on the edge of my seat!... Superb book!... Fantastic ending!!!!... I highly recommend... fantastic... Big fat 5 stars from me.\" Goodreads reviewer, ⭐ ⭐ ⭐ ⭐ ⭐ \"SO GOOD... I didn''t want to put it down! I read 70% in one sitting... I was on the edge of my seat... you will not see the ending coming! Drop what you are doing and pick up this book!\" @Thriller_book_sisters, ⭐ ⭐ ⭐ ⭐ ⭐ \"You will NOT believe the direction this book takes... A jaw-dropping twist... A truly stunning thriller that I could not read quickly enough.\" @carriereadsthem_all, ⭐ ⭐ ⭐ ⭐ ⭐ \"I was obsessed with this story... couldn''t get through the story fast enough... I was continuously gasping or saying \"noooooo\" out loud.\" Sarah in Readerland \"I could NOT put it down!... An incredible roller-coaster ride... This book left me hungry for more and I could not believe the ending!!\" Goodreads reviewer, ⭐ ⭐ ⭐ ⭐ ⭐ \"Terrific! Finished The Housemaid in one night, totally compulsively readable... the ending packs a wallop!\" NetGalley reviewer, ⭐ ⭐ ⭐ ⭐ ⭐",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "0349132887"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9780349132884"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=Arhj0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=Arhj0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=Arhj0QEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=Arhj0QEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Housemaid.html?hl=&id=Arhj0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=Arhj0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "This book left me hungry for more and I could not believe the ending!!&quot; Goodreads reviewer, ⭐ ⭐ ⭐ ⭐ ⭐ &quot;Terrific! Finished The Housemaid in one night, totally compulsively readable... the ending packs a wallop!"
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "oUPvzwEACAAJ",
+     "etag": "V0xJyUgfXnU",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/oUPvzwEACAAJ",
+     "volumeInfo": {
+      "title": "The Housemaid (La Empleada)",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "Suma",
+      "publishedDate": "2023-09-05",
+      "description": "No te pierdas este bestseller del New York Times y USA Today, una novela psicológica adictiva con un giro asombroso que tiene a Instagram y a TikTok de cabeza: La empleada, de Freida McFadden. Es perfecta para lectores de Ruth Ware, Lisa Jewell y Verity. Todos los días limpio la hermosa casa de los Winchester de arriba abajo, recojo a su hija de la escuela y preparo una deliciosa cena para toda la familia antes de irme a comer sola a mi pequeña habitación en el último piso. Intento ignorar cómo Nina ensucia solo para verme limpiar, cómo cuenta mentiras de su propia hija a los extraños y cómo su esposo, Andrew, parece más roto cada día. Pero al mirar en los hermosos ojos cafés de Andrew, tan llenos de dolor, es duro no imaginar cómo sería tener la vida de Nina. El vestidor, el auto lujoso, el marido perfecto. Solo una vez me pruebo uno de los vestidos blancos inmaculados de Nina. Solo para ver qué se siente. Pero pronto se da cuenta... y para cuando yo comprendo que mi cuarto en el ático se cierra por fuera, ya es demasiado tarde. Pero me tranquilizo a mí misma: los Winchester no saben quién soy en realidad. No saben de lo que soy capaz... ENGLISH DESCRIPTION Don't miss the New York Times and USA Today bestseller and addictive psychological thriller with a jaw-dropping twist that's burning up Instagram and TikTok--Freida McFadden's The Housemaid is perfect for fans of Ruth Ware, Lisa Jewell, and Verity. Every day I clean the Winchesters' beautiful house top to bottom. I collect their daughter from school. And I cook a delicious meal for the whole family before heading up to eat alone in my tiny room on the top floor. I try to ignore how Nina makes a mess just to watch me clean it up. How she tells strange lies about her own daughter. And how her husband Andrew seems more broken every day. But as I look into Andrew's handsome brown eyes, so full of pain, it's hard not to imagine what it would be like to live Nina's life. The walk-in closet, the fancy car, the perfect husband. I only try on one of Nina's pristine white dresses once. Just to see what it's like. But she soon finds out... and by the time I realize my attic bedroom door only locks from the outside, it's far too late. But I reassure myself: the Winchesters don't know who I really am. They don't know what I'm capable of...",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "1644739070"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9781644739075"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=oUPvzwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=oUPvzwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=oUPvzwEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=oUPvzwEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Housemaid_La_Empleada.html?hl=&id=oUPvzwEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=oUPvzwEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Todos los días friego la preciosa casa de los Winchester de arriba abajo."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "fCaP0QEACAAJ",
+     "etag": "Mur2wxDDm8U",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/fCaP0QEACAAJ",
+     "volumeInfo": {
+      "title": "The Housemaid Series by Freida Mcfadden 4 Books Set Includes the Housemaid, the Housemaid's Secret, the Housemaid Is Watching and the Housemaid's Wedding",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publishedDate": "2025-08",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "1969257032"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9781969257032"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=fCaP0QEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=fCaP0QEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Housemaid_Series_by_Freida_Mcfadden.html?hl=&id=fCaP0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=fCaP0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "YdKK0QEACAAJ",
+     "etag": "gDfkp04fcEg",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/YdKK0QEACAAJ",
+     "volumeInfo": {
+      "title": "The Housemaid by Freida Mcfadden, 4-Book Bundle Set | the Housemaid | the Housemaid's Secret | the Housemaid Is Watching | the Housemaid's Wedding",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publishedDate": "2025-07-05",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "1964960568"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9781964960562"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=YdKK0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=YdKK0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=YdKK0QEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=YdKK0QEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Housemaid_by_Freida_Mcfadden_4_Book.html?hl=&id=YdKK0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=YdKK0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "B0i30QEACAAJ",
+     "etag": "Nudal2Wjnwk",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/B0i30QEACAAJ",
+     "volumeInfo": {
+      "title": "Freida Mcfadden Thriller Series 10 Books Collection Set (the Housemaid, the Housemaid's Secret, Housemaid Is Watching, Never Lie, Coworker, Locked Door, Teacher, Inmate, the Crash and Boyfriend)",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publishedDate": "2023-08-29",
+      "description": "Freida McFadden Thriller Series 10 Books Collection Set (The Housemaid, The Housemaid's Secret, Housemaid is Watching, Never Lie, Coworker, Locked Door, Teacher, Inmate, The Crash and Boyfriend)",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9798994048245"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=B0i30QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=B0i30QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=B0i30QEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=B0i30QEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Freida_Mcfadden_Thriller_Series_10_Books.html?hl=&id=B0i30QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=B0i30QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Freida McFadden Thriller Series 10 Books Collection Set (The Housemaid, The Housemaid&#39;s Secret, Housemaid is Watching, Never Lie, Coworker, Locked Door, Teacher, Inmate, The Crash and Boyfriend)"
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "ABbb0QEACAAJ",
+     "etag": "f/D9tFIwMKY",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/ABbb0QEACAAJ",
+     "volumeInfo": {
+      "title": "The Housemaid Series 3 Books BOX Collection by Freida Mcfadden",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publishedDate": "2023-03-16",
+      "description": "The Housemaid Series 3 Books Collection is a gripping psychological thriller series that keeps readers on the edge of their seats. The collection follows the dark, suspenseful, and twisted world of secrets, lies, and hidden dangers surrounding a housemaid. Full of suspense, mystery, and shocking revelations, this series is perfect for fans of psychological thrillers and edge-of-your-seat drama.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9798994730591"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=ABbb0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=ABbb0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=ABbb0QEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=7&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=ABbb0QEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Housemaid_Series_3_Books_BOX_Collect.html?hl=&id=ABbb0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=ABbb0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Full of suspense, mystery, and shocking revelations, this series is perfect for fans of psychological thrillers and edge-of-your-seat drama."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "r8QQ0QEACAAJ",
+     "etag": "novUkm3QnI8",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/r8QQ0QEACAAJ",
+     "volumeInfo": {
+      "title": "The Housemaid 2 Book Set the Housemaid & the Housemaid's Secret Paperback - JUNE 14 2023 by Freida Mcfadden",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publishedDate": "2023-07-11",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9798897225972"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=r8QQ0QEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=8&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=r8QQ0QEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Housemaid_2_Book_Set_the_Housemaid_t.html?hl=&id=r8QQ0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=r8QQ0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "lRPe0QEACAAJ",
+     "etag": "OP6KOb310Xk",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/lRPe0QEACAAJ",
+     "volumeInfo": {
+      "title": "The Housemaid's Wedding",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "Poisoned Pen Press",
+      "publishedDate": "2026-06-23",
+      "description": "Wedding bells chime in this thrilling addition to The Housemaid series - a short story from #1 Sunday Times bestselling author Freida McFadden... This edition features exclusive content from Freida McFadden's upcoming, not yet announced hardcover release! Today is supposed to be the happiest day of my life. I'm engaged to the man of my dreams, and in a few short hours, I'm going to stand before a judge, who will declare us husband and wife, till death does us part. Despite some bumps in the road, this day is everything I dreamed it would be. There's only one problem: Someone out there doesn't want me to live long enough to say my vows. And if I'm not careful, they may very well get their wish....",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "1628861894"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9781628861891"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=lRPe0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=lRPe0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=lRPe0QEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=9&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=lRPe0QEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Housemaid_s_Wedding.html?hl=&id=lRPe0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=lRPe0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "This new edition features exclusive content from Freida McFadden&#39;s upcoming, not-yet-announced book release! *** Today is supposed to be the happiest day of my life."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "5jrU0QEACAAJ",
+     "etag": "lM7zQDURnqc",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/5jrU0QEACAAJ",
+     "volumeInfo": {
+      "title": "Freida McFadden Housemaid Box Set",
+      "subtitle": "The Housemaid, the Housemaid's Secret, the Housemaid's Wedding, the Housemaid Is Watching",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "Poisoned Pen Press",
+      "publishedDate": "2026-04-21",
+      "description": "Enter the twisted world of The Housemaid! From #1 New York Times bestselling author Freida McFadden comes the complete, unforgettable collection--including an exciting short story that bridges books two and three--where secrets fester behind perfect facades and no one is what they seem. This stunning boxed set includes all books in series with brilliantly designed edges and printed inside covers.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "146429383X"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9781464293832"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=5jrU0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=5jrU0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=5jrU0QEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&cd=10&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=5jrU0QEACAAJ&dq=intitle:The+Housemaid+inauthor:Freida+McFadden&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Freida_McFadden_Housemaid_Box_Set.html?hl=&id=5jrU0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=5jrU0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "From #1 New York Times bestselling author Freida McFadden comes the complete, unforgettable collection--including an exciting short story that bridges books two and three--where secrets fester behind perfect facades and no one is what they ..."
+     }
+    }
+   ]
+  }
+ }
+}

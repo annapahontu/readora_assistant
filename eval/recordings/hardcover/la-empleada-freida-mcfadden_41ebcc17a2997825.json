@@ -1,0 +1,971 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "La empleada Freida McFadden",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 2,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 2128,
+         "alternative_titles": [
+          "Menajera",
+          "The Housemaid",
+          "Hembiträdet",
+          "Hizmetçi",
+          "Hushjælpen",
+          "The Housemaid - Di Balik Pintu Loteng",
+          "Wenn sie wüsste",
+          "La asistenta",
+          "Kotiapulainen",
+          "De hulp",
+          "家弒服務",
+          "A Criada",
+          "De Hul",
+          "Koduabiline",
+          "Una di famiglia",
+          "The Housemaid...",
+          "La empleada",
+          "La femme de ménage",
+          "Прислужницата",
+          "Kućna pomoćnica",
+          "housemaid thai edition",
+          "La Femme de mÃ©nage",
+          "Η αγγελία",
+          "A téboly otthona",
+          "A empregada",
+          "A Empregada: Bem-vinda à família",
+          "הסוד של עוזרת הבית",
+          "Pomoc domowa",
+          "L'assistenta",
+          "La Asistenta",
+          "A Empregada",
+          "الخادمة",
+          "Cô hầu gái",
+          "La femme de ménage: La femme de ménage - Tome 1",
+          "Hushjelpen",
+          "Pomocnice",
+          "The Housemaid: An absolutely addictive psychological thriller with a jaw-dropping twist",
+          "家弒服務【電影書封限時版】",
+          "The Housemaid and the Parlourmaid: what They Have to Do. ... New Edition, Enlarged, by an Experienced Housekeeper",
+          "เฮาส์เมด",
+          "The Housemaid Book 1",
+          "La Femme de ménage"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Domestic abuse",
+          "Torture",
+          "gaslighting",
+          "Murder",
+          "Toxic relationship",
+          "Infidelity",
+          "Death",
+          "Sexual assault",
+          "confinement",
+          "Fatphobia2"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "Every day I clean the Winchesters’ beautiful house top to bottom. I collect their daughter from school. And I cook a delicious meal for the whole family before heading up to eat alone in my tiny room on the top floor.\n\nI try to ignore how Nina makes a mess just to watch me clean it up. How she tells strange lies about her own daughter. And how her husband Andrew seems more broken every day. But as I look into Andrew’s handsome brown eyes, so full of pain, it’s hard not to imagine what it would be like to live Nina’s life. The walk-in closet, the fancy car, the perfect husband.\n\nI only try on one of Nina’s pristine white dresses once. Just to see what it’s like. But she soon finds out… and by the time I realize my attic bedroom door only locks from the outside, it’s far too late.\n\nBut I reassure myself: the Winchesters don’t know who I really am.\n\nThey don’t know what I’m capable of…",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 268108,
+          "position": 1.0,
+          "series": {
+           "books_count": 6,
+           "id": 29232,
+           "name": "The Housemaid",
+           "primary_books_count": 3,
+           "slug": "the-housemaid"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Thriller",
+          "Mystery",
+          "Suspense",
+          "Thriller & Suspense",
+          "Romance",
+          "Women",
+          "Thrillers",
+          "Audiobook",
+          "Book Club",
+          "Crime"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "511526",
+         "image": {
+          "color": "#98867e",
+          "color_name": "Gray",
+          "height": 500,
+          "id": 3638427,
+          "url": "https://assets.hardcover.app/edition/30793259/4ce04b693c8025f739ba67460aaff16f1e417b8a.jpeg",
+          "width": 324
+         },
+         "isbns": [
+          "6303050476",
+          "9786303050478",
+          "1538777932",
+          "9781538777930",
+          "9180940838",
+          "9789180940832",
+          "8742606683",
+          "9788742606681",
+          "6020685144",
+          "9786020685144",
+          "1803144394",
+          "9781803144399",
+          "3641305268",
+          "9783641305260",
+          "6171701424",
+          "9789511462712",
+          "9032520334",
+          "9789032520335",
+          "6269673380",
+          "9786269673384",
+          "6289582135",
+          "9786289582130",
+          "9895701128",
+          "9789895701124",
+          "9032520261",
+          "9789032520267",
+          "9916703213",
+          "9789916703212",
+          "8822772342",
+          "9788822772343",
+          "1408728516",
+          "9781408728512",
+          "1538742578",
+          "9781538742570",
+          "9032520288",
+          "9789032520281",
+          "1538767465",
+          "9781538767467",
+          "8491294287",
+          "9788491294283",
+          "0349132852",
+          "9780349132853",
+          "1644739070",
+          "9781644739075",
+          "9531325707",
+          "9789531325707",
+          "9181330782",
+          "9789181330786",
+          "8742606675",
+          "9788742606674",
+          "6161868210",
+          "9786161868215",
+          "2290391174",
+          "9782290391174",
+          "6182201126",
+          "9786182201121",
+          "9635704968",
+          "9789635704965",
+          "6555655062",
+          "9786555655063",
+          "1538766833",
+          "9781538766835",
+          "6555655070",
+          "9786555655070",
+          "918094602X",
+          "9789180946025",
+          "918094082X",
+          "9789180940825",
+          "8368263298",
+          "9788368263299",
+          "9916703221",
+          "9789916703229",
+          "2824637161",
+          "9782824637167",
+          "956619028X",
+          "9789566190288",
+          "1803144378",
+          "9781803144375",
+          "3453471903",
+          "9783453471900",
+          "6140135389",
+          "9786140135383",
+          "1538768542",
+          "9781538768549",
+          "6043949814",
+          "9786043949810",
+          "9791036631573",
+          "014346115X",
+          "9780143461159",
+          "8202782597",
+          "9788202782597",
+          "9788491294287",
+          "8742606667",
+          "9788742606667",
+          "8024288729",
+          "9788024288727",
+          "1803144386",
+          "9781803144382",
+          "6269673399",
+          "9786269673391",
+          "8367815882",
+          "9788367815888",
+          "8491298355",
+          "9788491298359",
+          "6161868520",
+          "9786161868529",
+          "8202803241",
+          "9788202803247",
+          "9798868702501",
+          "8491298657",
+          "9788491298656",
+          "2824626968",
+          "9782824626963"
+         ],
+         "lists_count": 880,
+         "moods": [
+          "tense",
+          "mysterious",
+          "dark",
+          "emotional",
+          "Adventurous",
+          "challenging",
+          "sad",
+          "reflective",
+          "hopeful",
+          "funny"
+         ],
+         "pages": 334,
+         "prompts_count": 3,
+         "rating": 3.885488647581441,
+         "ratings_count": 2026,
+         "release_date": "2022-04-26",
+         "release_year": 2022,
+         "reviews_count": 305,
+         "series_ids": [
+          29232
+         ],
+         "series_names": [
+          "The Housemaid"
+         ],
+         "slug": "the-housemaid",
+         "subtitle": "An Absolutely Addictive Psychological Thriller with a Jaw-dropping Twist",
+         "tags": [
+          "Unloveable Characters",
+          "Not Diverse Characters",
+          "Weak Character Development",
+          "A mix driven",
+          "Strong Character Development",
+          "Plot driven",
+          "Character driven",
+          "Diverse Characters",
+          "Loveable Characters",
+          "audiobook"
+         ],
+         "title": "The Housemaid",
+         "users_count": 3910,
+         "users_read_count": 2641
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [],
+           "snippet": "Menajera"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "The Housemaid"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Hembiträdet"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Hizmetçi"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Hushjælpen"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "The Housemaid - Di Balik Pintu Loteng"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Wenn sie wüsste"
+          },
+          {
+           "matched_tokens": [
+            "La"
+           ],
+           "snippet": "<mark>La</mark> asistenta"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Kotiapulainen"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "De hulp"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "家弒服務"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "A Criada"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "De Hul"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Koduabiline"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Una di famiglia"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "The Housemaid..."
+          },
+          {
+           "matched_tokens": [
+            "La",
+            "empleada"
+           ],
+           "snippet": "<mark>La</mark> <mark>empleada</mark>"
+          },
+          {
+           "matched_tokens": [
+            "La"
+           ],
+           "snippet": "<mark>La</mark> femme de ménage"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Прислужницата"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Kućna pomoćnica"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "housemaid thai edition"
+          },
+          {
+           "matched_tokens": [
+            "La"
+           ],
+           "snippet": "<mark>La</mark> Femme de mÃ©nage"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Η αγγελία"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "A téboly otthona"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "A empregada"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "A Empregada: Bem-vinda à família"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "הסוד של עוזרת הבית"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Pomoc domowa"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "L'assistenta"
+          },
+          {
+           "matched_tokens": [
+            "La"
+           ],
+           "snippet": "<mark>La</mark> Asistenta"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "A Empregada"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "الخادمة"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Cô hầu gái"
+          },
+          {
+           "matched_tokens": [
+            "La",
+            "La"
+           ],
+           "snippet": "<mark>La</mark> femme de ménage: <mark>La</mark> femme de ménage - Tome 1"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Hushjelpen"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Pomocnice"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "The Housemaid: An absolutely addictive psychological thriller with a jaw-dropping twist"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "家弒服務【電影書封限時版】"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "The Housemaid and the Parlourmaid: what They Have to Do. ... New Edition, Enlarged, by an Experienced Housekeeper"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "เฮาส์เมด"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "The Housemaid Book 1"
+          },
+          {
+           "matched_tokens": [
+            "La"
+           ],
+           "snippet": "<mark>La</mark> Femme de ménage"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           16,
+           7,
+           17,
+           21,
+           29
+          ],
+          "matched_tokens": [
+           [
+            "La",
+            "empleada"
+           ],
+           [
+            "La"
+           ],
+           [
+            "La"
+           ],
+           [
+            "La"
+           ],
+           [
+            "La"
+           ]
+          ],
+          "snippets": [
+           "<mark>La</mark> <mark>empleada</mark>",
+           "<mark>La</mark> asistenta",
+           "<mark>La</mark> femme de ménage",
+           "<mark>La</mark> Femme de mÃ©nage",
+           "<mark>La</mark> Asistenta"
+          ]
+         }
+        ],
+        "text_match": 2310372976048472074,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 2,
+         "num_tokens_dropped": 0,
+         "score": "2310372976048472074",
+         "tokens_matched": 4,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 618,
+         "alternative_titles": [
+          "The Housemaid Is Watching",
+          "L'Assistenta et vigila",
+          "La femme de ménage T3 : La femme de ménage voit tout",
+          "De hulp ziet alles",
+          "La asistenta te vigila",
+          "Служниця спостерігає",
+          "La empleada doméstica te vigila",
+          "The Housemaid Book 3",
+          "Sie wird dich finden",
+          "Hushjælpens skygge",
+          "A empregada está de olho",
+          "Pomoc domowa. Z ukrycia",
+          "A titkok otthona",
+          "La femme de ménage voit tout",
+          "Menajera e cu ochii pe tine",
+          "La femme de ménage voit tout: La femme de ménage - Tome 3",
+          "L'assistenta et vigila",
+          "Прислужницата вижда всичко",
+          "The Housemaid Is Watching: An absolutely gripping psychological thriller packed with twists",
+          "A Criada Está a Ver",
+          "La donna della porta accanto"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "child death",
+          "Gore",
+          "Murder",
+          "Trafficking"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Silver",
+         "description": "“You must be our new neighbors!” Mrs. Lowell gushes and waves across the picket fence. I clutch my daughter’s hand and smile back: but the second Mrs. Lowell sees my husband a strange expression crosses her face. In that moment I make a promise. We finally have a family home. My past is far, far behind us. And I’ll do anything to keep it that way…\n\nI used to clean other people’s houses—now, I can’t believe this home is actually mine. The charming kitchen, the quiet cul-de-sac, the huge yard where my kids can play. My husband and I saved for years to give our children the life they deserve.\n\nEven though I’m wary of our new neighbor Mrs. Lowell, when she invites us over for dinner it’s our chance to make friends. Her maid opens the door wearing a white apron, her hair in a tight bun. I know exactly what it’s like to be in her shoes. But her cold stare gives me chills…\n\nThe Lowells’ maid isn’t the only strange thing on our street. I’m sure I see a shadowy figure watching us. My husband leaves the house late at night. And when I meet a woman who lives across the way, her words chill me to the bone: Be careful of your neighbors.\n\nDid I make a terrible mistake moving my family here?\n\nI thought I’d left my darkest secrets behind. But could this quiet suburban street be the most dangerous place of all?\n\nFrom New York Times, USA Today and Wall Street Journal bestselling author Freida McFadden comes the next installment of the unbelievably twisty, tension-packed and globally bestselling Housemaid series. This book can be enjoyed as a standalone read: and once you start, it will have you up all night racing through the pages until the final explosive twist.",
+         "featured_series": {
+          "collection": false,
+          "details": "3",
+          "featured": true,
+          "id": 327992,
+          "position": 3.0,
+          "series": {
+           "books_count": 6,
+           "id": 29232,
+           "name": "The Housemaid",
+           "primary_books_count": 3,
+           "slug": "the-housemaid"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 3.0,
+         "genres": [
+          "Thriller",
+          "Mystery",
+          "Suspense",
+          "Crime",
+          "Thriller & Suspense",
+          "Romance",
+          "Family secrets",
+          "Thrillers",
+          "Mystery/Thriller",
+          "Myster"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "994242",
+         "image": {
+          "color": "#d4d3d2",
+          "color_name": "Silver",
+          "height": 500,
+          "id": 3049710,
+          "url": "https://assets.hardcover.app/edition/31018997/290c6d3d25a34654c191e3251e40afdb71e41a90.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "1464223815",
+          "9781464223815",
+          "9791387653002",
+          "9032520946",
+          "9789032520946",
+          "841025719X",
+          "9788410257191",
+          "6171708305",
+          "9786171708303",
+          "3641323185",
+          "9783641323189",
+          "3453442164",
+          "9783453442160",
+          "8410257181",
+          "9788410257184",
+          "183525229X",
+          "9781835252291",
+          "874260723X",
+          "9788742607237",
+          "6555656751",
+          "9786555656756",
+          "8368370051",
+          "9788368370058",
+          "9635709439",
+          "9789635709434",
+          "655565676X",
+          "9786555656763",
+          "3453442768",
+          "9783453442764",
+          "2824627948",
+          "9782824627946",
+          "6303052738",
+          "9786303052731",
+          "9791036639067",
+          "6190302882",
+          "9786190302889",
+          "1464221138",
+          "9781464223310",
+          "1835252311",
+          "9781835252314",
+          "1464235171",
+          "9781464235177",
+          "9032521594",
+          "9789032521592",
+          "9895702760",
+          "9789895702763",
+          "8822791568",
+          "9788822791566",
+          "9895702752",
+          "9789895702756",
+          "1464230838",
+          "9781464230837",
+          "9635709420",
+          "9789635709427"
+         ],
+         "lists_count": 222,
+         "moods": [
+          "mysterious",
+          "tense",
+          "dark",
+          "Adventurous",
+          "emotional",
+          "sad",
+          "challenging",
+          "hopeful",
+          "reflective",
+          "inspiring"
+         ],
+         "pages": 402,
+         "prompts_count": 0,
+         "rating": 3.611479028697572,
+         "ratings_count": 453,
+         "release_date": "2024-01-01",
+         "release_year": 2024,
+         "reviews_count": 52,
+         "series_ids": [
+          29232
+         ],
+         "series_names": [
+          "The Housemaid"
+         ],
+         "slug": "the-housemaid-is-watching",
+         "tags": [
+          "Not Diverse Characters",
+          "Loveable Characters",
+          "Weak Character Development",
+          "Strong Character Development",
+          "Plot driven",
+          "Unloveable Characters",
+          "A mix driven",
+          "Diverse Characters",
+          "Character driven",
+          "dark"
+         ],
+         "title": "The Housemaid Is Watching",
+         "users_count": 1024,
+         "users_read_count": 637
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [],
+           "snippet": "The Housemaid Is Watching"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "L'Assistenta et vigila"
+          },
+          {
+           "matched_tokens": [
+            "La",
+            "La"
+           ],
+           "snippet": "<mark>La</mark> femme de ménage T3 : <mark>La</mark> femme de ménage voit tout"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "De hulp ziet alles"
+          },
+          {
+           "matched_tokens": [
+            "La"
+           ],
+           "snippet": "<mark>La</mark> asistenta te vigila"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Служниця спостерігає"
+          },
+          {
+           "matched_tokens": [
+            "La",
+            "empleada"
+           ],
+           "snippet": "<mark>La</mark> <mark>empleada</mark> doméstica te vigila"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "The Housemaid Book 3"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Sie wird dich finden"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Hushjælpens skygge"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "A empregada está de olho"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Pomoc domowa. Z ukrycia"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "A titkok otthona"
+          },
+          {
+           "matched_tokens": [
+            "La"
+           ],
+           "snippet": "<mark>La</mark> femme de ménage voit tout"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Menajera e cu ochii pe tine"
+          },
+          {
+           "matched_tokens": [
+            "La",
+            "La"
+           ],
+           "snippet": "<mark>La</mark> femme de ménage voit tout: <mark>La</mark> femme de ménage - Tome 3"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "L'assistenta et vigila"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Прислужницата вижда всичко"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "The Housemaid Is Watching: An absolutely gripping psychological thriller packed with twists"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "A Criada Está a Ver"
+          },
+          {
+           "matched_tokens": [
+            "La"
+           ],
+           "snippet": "<mark>La</mark> donna della porta accanto"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           6,
+           2,
+           4,
+           13,
+           15
+          ],
+          "matched_tokens": [
+           [
+            "La",
+            "empleada"
+           ],
+           [
+            "La",
+            "La"
+           ],
+           [
+            "La"
+           ],
+           [
+            "La"
+           ],
+           [
+            "La",
+            "La"
+           ]
+          ],
+          "snippets": [
+           "<mark>La</mark> <mark>empleada</mark> doméstica te vigila",
+           "<mark>La</mark> femme de ménage T3 : <mark>La</mark> femme de ménage voit tout",
+           "<mark>La</mark> asistenta te vigila",
+           "<mark>La</mark> femme de ménage voit tout",
+           "<mark>La</mark> femme de ménage voit tout: <mark>La</mark> femme de ménage - Tome 3"
+          ]
+         }
+        ],
+        "text_match": 2310372976048472074,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 2,
+         "num_tokens_dropped": 0,
+         "score": "2310372976048472074",
+         "tokens_matched": 4,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690497,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "La empleada Freida McFadden",
+       "per_page": 5,
+       "q": "La empleada Freida McFadden"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 2
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

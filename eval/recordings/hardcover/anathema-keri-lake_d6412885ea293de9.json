@@ -1,0 +1,783 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "Anathema Keri Lake",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 4,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 228,
+         "alternative_titles": [
+          "The Eating Woods, Tome 1 : Anathema",
+          "Anathema",
+          "Anatema",
+          "Anatema / Anathema"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "spider",
+          "Animal-Consumption",
+          "Crimes-Flaying",
+          "Phobias-Spiders",
+          "Crimes-Choking",
+          "Crimes-Torture",
+          "Animal-Death",
+          "Abuse-Child",
+          "sexual trauma",
+          "Rape"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "\"There are whispers about what lurks in Witch Knell—the forest where sinners go to die. The villagers call it The Eating Woods because what's taken is never given back. Only those who've lost their senses would dare to go near it.\n\nOr the banished.\n\nMaevyth Bronwick knows better than to breach the misty labyrinth of trees, but a tragic turn of events compels her beyond the archway of bones to a boundary no mortal has crossed before. One that cloaks a dark and fantastical world that's as dangerous as it is alluring.\n\nIt's there that he dwells, the cursed lord of Eidolon. The one tasked to keep her hidden from the magehood that seeks to crucify her in the name of an arcane prophecy. Zevander Rydainn, known to his prey as The Scorpion, is the coldest, most calculated assassin in all of Aethyria, and he'd sooner toss his feisty ward to a pack of vicious fyredrakes than keep her safe.\n\nIf only he could.\n\nMaevyth's blood is the key to breaking his despised curse and vanquishing the slumbering evil in Witch Knell. Unfortunately for Lord Rydainn, fate has other plans for the irresistible little enchantress. And his growing obsession with her threatens to destroy everything.\n\nIncluding himself.\"-- Provided by Amazon",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 919105,
+          "position": 1.0,
+          "series": {
+           "books_count": 3,
+           "id": 205672,
+           "name": "The Eating Woods",
+           "primary_books_count": 3,
+           "slug": "the-eating-woods"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Fantasy",
+          "Romance"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "1348343",
+         "image": {
+          "color": "#696f71",
+          "color_name": "Purple",
+          "height": 1500,
+          "id": 3740596,
+          "url": "https://assets.hardcover.app/editions/31373319/413384724645225.jpg",
+          "width": 985
+         },
+         "isbns": [
+          "201729375X",
+          "9782017293750",
+          "1464261172",
+          "9781464261176",
+          "9798890985729",
+          "9798338704387",
+          "8401038286",
+          "9788401038280",
+          "1464261164",
+          "9781464261169"
+         ],
+         "lists_count": 141,
+         "moods": [
+          "dark",
+          "mysterious",
+          "Adventurous",
+          "tense",
+          "emotional",
+          "hopeful",
+          "funny"
+         ],
+         "pages": 599,
+         "prompts_count": 1,
+         "rating": 4.025925925925926,
+         "ratings_count": 135,
+         "release_date": "2024-09-08",
+         "release_year": 2024,
+         "reviews_count": 27,
+         "series_ids": [
+          205672
+         ],
+         "series_names": [
+          "The Eating Woods"
+         ],
+         "slug": "anathema-2024",
+         "tags": [
+          "Strong Character Development",
+          "Not Diverse Characters",
+          "A mix driven",
+          "Loveable Characters",
+          "Unloveable Characters",
+          "Plot driven",
+          "Diverse Characters",
+          "Phobias-Spiders",
+          "Crimes-Torture",
+          "Crimes-Flaying"
+         ],
+         "title": "Anathema",
+         "users_count": 628,
+         "users_read_count": 190
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Anathema"
+           ],
+           "snippet": "The Eating Woods, Tome 1 : <mark>Anathema</mark>"
+          },
+          {
+           "matched_tokens": [
+            "Anathema"
+           ],
+           "snippet": "<mark>Anathema</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Anatema"
+          },
+          {
+           "matched_tokens": [
+            "Anathema"
+           ],
+           "snippet": "Anatema / <mark>Anathema</mark>"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Anathema"
+          ],
+          "snippet": "<mark>Anathema</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         },
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Anathema"
+          ],
+          "snippet": "<mark>Anathema</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           1,
+           0,
+           3
+          ],
+          "matched_tokens": [
+           [
+            "Anathema"
+           ],
+           [
+            "Anathema"
+           ],
+           [
+            "Anathema"
+           ]
+          ],
+          "snippets": [
+           "<mark>Anathema</mark>",
+           "The Eating Woods, Tome 1 : <mark>Anathema</mark>",
+           "Anatema / <mark>Anathema</mark>"
+          ]
+         }
+        ],
+        "text_match": 1733912223745048587,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 3,
+         "num_tokens_dropped": 0,
+         "score": "1733912223745048587",
+         "tokens_matched": 3,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Anathema",
+          "Анатема"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 894520,
+          "position": 1.0,
+          "series": {
+           "books_count": 2,
+           "id": 108867,
+           "name": "The Eating Woods Duology",
+           "primary_books_count": 2,
+           "slug": "the-eating-woods-duology"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2972650",
+         "image": {
+          "color": "#17303e",
+          "color_name": "Purple",
+          "height": 1500,
+          "id": 7956883,
+          "url": "https://assets.hardcover.app/external_data/4284828/c894f07b35b7cbfcc6aa786eedf4f7641c610066.jpeg",
+          "width": 971
+         },
+         "isbns": [
+          "1911746286",
+          "9781911746287",
+          "9542852975",
+          "9789542852971"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "pages": 624,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2024-09-08",
+         "release_year": 2024,
+         "reviews_count": 0,
+         "series_ids": [
+          108867
+         ],
+         "series_names": [
+          "The Eating Woods Duology"
+         ],
+         "slug": "anathema-d6906ddf-dd33-4934-8205-9d41c081054f",
+         "tags": [],
+         "title": "Anathema",
+         "users_count": 1,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Anathema"
+           ],
+           "snippet": "<mark>Anathema</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Анатема"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Anathema"
+          ],
+          "snippet": "<mark>Anathema</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         },
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Anathema"
+          ],
+          "snippet": "<mark>Anathema</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Anathema"
+           ]
+          ],
+          "snippets": [
+           "<mark>Anathema</mark>"
+          ]
+         }
+        ],
+        "text_match": 1733912223745048587,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 3,
+         "num_tokens_dropped": 0,
+         "score": "1733912223745048587",
+         "tokens_matched": 3,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Anathema"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2977462",
+         "image": {},
+         "isbns": [],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 688,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2024-01-01",
+         "release_year": 2024,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "anathema-ba83f2e8-4f94-4cfe-9e9e-d4616c98456c",
+         "tags": [],
+         "title": "Anathema",
+         "users_count": 0,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Anathema"
+           ],
+           "snippet": "<mark>Anathema</mark>"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Anathema"
+          ],
+          "snippet": "<mark>Anathema</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         },
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Anathema"
+          ],
+          "snippet": "<mark>Anathema</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Anathema"
+           ]
+          ],
+          "snippets": [
+           "<mark>Anathema</mark>"
+          ]
+         }
+        ],
+        "text_match": 1733912223745048587,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 3,
+         "num_tokens_dropped": 0,
+         "score": "1733912223745048587",
+         "tokens_matched": 3,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 91,
+         "alternative_titles": [
+          "Eldritch",
+          "The Eating Woods - tome 2 : Eldritch: La suite du best-seller Anathema"
+         ],
+         "author_names": [
+          "Keri Lake"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Phobias-Spiders",
+          "Crimes-Physical_Assault",
+          "Crimes-Rape",
+          "Crimes-Sexual_Assault"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 234035,
+            "image": {
+             "color": "#601e0b",
+             "color_name": "Brown",
+             "height": 640,
+             "id": 4957543,
+             "url": "https://assets.hardcover.app/author/234035/c07114d0-2d2d-4425-af23-f72763f06183.jpg",
+             "width": 478
+            },
+            "name": "Keri Lake",
+            "slug": "keri-lake"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "An eldritch magic has awakened, turning the mortal world darker. Colder. Famished. With flesh-eating monsters and a sinister curse spreading like a plague, the last glimmer of humanity in Foxglove Parish has long-since faded. For Maevyth and Zevander, the only chance of escape is through The Eating Woods. But fate has woven a new web, tangling the threads of destiny, and crossing the mystical boundary to Aethyria might not be so simple. As the bones of Maevyth's past are unearthed, and truths unravel with unsettling clarity, the possibility of never leaving Mortasia is becoming more of a reality. Unfortunately for Zevander, time is running out. The longer he stays in the mortal lands, deprived of essential vivicantem, the more he succumbs to the encroaching specter of madness. Or maybe those chasing shadows are someone hunting him. A wretched evil closing in, threatening to pull him into the darkest corners of his mind. Only this time, Maevyth may not have the power to save him.",
+         "featured_series": {
+          "collection": false,
+          "details": "2",
+          "featured": true,
+          "id": 919104,
+          "position": 2.0,
+          "series": {
+           "books_count": 3,
+           "id": 205672,
+           "name": "The Eating Woods",
+           "primary_books_count": 3,
+           "slug": "the-eating-woods"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 2.0,
+         "genres": [
+          "Fantasy",
+          "Assassins",
+          "Gothic",
+          "Romantasy",
+          "Horror",
+          "Romance",
+          "Paranormal",
+          "Dark"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "1511432",
+         "image": {
+          "color": "#7a6a69",
+          "color_name": "Gray",
+          "height": 500,
+          "id": 6320964,
+          "url": "https://assets.hardcover.app/edition/31565332/1432897abafa5693019fad392715802e538d2c47.jpeg",
+          "width": 328
+         },
+         "isbns": [
+          "1464261180",
+          "9781464261183",
+          "2017293997",
+          "9782017293996",
+          "9798264462764"
+         ],
+         "lists_count": 29,
+         "moods": [
+          "dark"
+         ],
+         "pages": 676,
+         "prompts_count": 0,
+         "rating": 4.081081081081081,
+         "ratings_count": 37,
+         "release_date": "2025-09-09",
+         "release_year": 2025,
+         "reviews_count": 1,
+         "series_ids": [
+          205672
+         ],
+         "series_names": [
+          "The Eating Woods"
+         ],
+         "slug": "eldritch",
+         "subtitle": "Eldritch: La suite du best-seller Anathema",
+         "tags": [
+          "Kindle unlimited",
+          "2025 Release; 2020s; Modern Discovery; Goodreads 2020-2025 Collection; Fantasy",
+          "Weak Character Development",
+          "A mix driven",
+          "Unloveable Characters",
+          "Not Diverse Characters",
+          "Phobias-Spiders",
+          "Paranormal",
+          "Crimes-Rape",
+          "Crimes-Sexual_Assault"
+         ],
+         "title": "Eldritch",
+         "users_count": 167,
+         "users_read_count": 67
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [],
+           "snippet": "Eldritch"
+          },
+          {
+           "matched_tokens": [
+            "Anathema"
+           ],
+           "snippet": "The Eating Woods - tome 2 : Eldritch: La suite du best-seller <mark>Anathema</mark>"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Keri",
+            "Lake"
+           ],
+           "snippet": "<mark>Keri</mark> <mark>Lake</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Keri",
+            "Lake"
+           ]
+          ],
+          "snippets": [
+           "<mark>Keri</mark> <mark>Lake</mark>"
+          ]
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           1
+          ],
+          "matched_tokens": [
+           [
+            "Anathema"
+           ]
+          ],
+          "snippets": [
+           "The Eating Woods - tome 2 : Eldritch: La suite du best-seller <mark>Anathema</mark>"
+          ]
+         }
+        ],
+        "text_match": 1733912223745048586,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 2,
+         "num_tokens_dropped": 0,
+         "score": "1733912223745048586",
+         "tokens_matched": 3,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690498,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "Anathema Keri Lake",
+       "per_page": 5,
+       "q": "Anathema Keri Lake"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 3
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

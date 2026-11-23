@@ -1,0 +1,4594 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": "author_names",
+    "perPage": 25,
+    "query": "Freida McFadden",
+    "sort": "users_count:desc",
+    "typos": "0",
+    "weights": "1"
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 89,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 2128,
+         "alternative_titles": [
+          "Menajera",
+          "The Housemaid",
+          "Hembiträdet",
+          "Hizmetçi",
+          "Hushjælpen",
+          "The Housemaid - Di Balik Pintu Loteng",
+          "Wenn sie wüsste",
+          "La asistenta",
+          "Kotiapulainen",
+          "De hulp",
+          "家弒服務",
+          "A Criada",
+          "De Hul",
+          "Koduabiline",
+          "Una di famiglia",
+          "The Housemaid...",
+          "La empleada",
+          "La femme de ménage",
+          "Прислужницата",
+          "Kućna pomoćnica",
+          "housemaid thai edition",
+          "La Femme de mÃ©nage",
+          "Η αγγελία",
+          "A téboly otthona",
+          "A empregada",
+          "A Empregada: Bem-vinda à família",
+          "הסוד של עוזרת הבית",
+          "Pomoc domowa",
+          "L'assistenta",
+          "La Asistenta",
+          "A Empregada",
+          "الخادمة",
+          "Cô hầu gái",
+          "La femme de ménage: La femme de ménage - Tome 1",
+          "Hushjelpen",
+          "Pomocnice",
+          "The Housemaid: An absolutely addictive psychological thriller with a jaw-dropping twist",
+          "家弒服務【電影書封限時版】",
+          "The Housemaid and the Parlourmaid: what They Have to Do. ... New Edition, Enlarged, by an Experienced Housekeeper",
+          "เฮาส์เมด",
+          "The Housemaid Book 1",
+          "La Femme de ménage"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Domestic abuse",
+          "Torture",
+          "gaslighting",
+          "Murder",
+          "Toxic relationship",
+          "Infidelity",
+          "Death",
+          "Sexual assault",
+          "confinement",
+          "Fatphobia2"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "Every day I clean the Winchesters’ beautiful house top to bottom. I collect their daughter from school. And I cook a delicious meal for the whole family before heading up to eat alone in my tiny room on the top floor.\n\nI try to ignore how Nina makes a mess just to watch me clean it up. How she tells strange lies about her own daughter. And how her husband Andrew seems more broken every day. But as I look into Andrew’s handsome brown eyes, so full of pain, it’s hard not to imagine what it would be like to live Nina’s life. The walk-in closet, the fancy car, the perfect husband.\n\nI only try on one of Nina’s pristine white dresses once. Just to see what it’s like. But she soon finds out… and by the time I realize my attic bedroom door only locks from the outside, it’s far too late.\n\nBut I reassure myself: the Winchesters don’t know who I really am.\n\nThey don’t know what I’m capable of…",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 268108,
+          "position": 1.0,
+          "series": {
+           "books_count": 6,
+           "id": 29232,
+           "name": "The Housemaid",
+           "primary_books_count": 3,
+           "slug": "the-housemaid"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Thriller",
+          "Mystery",
+          "Suspense",
+          "Thriller & Suspense",
+          "Romance",
+          "Women",
+          "Thrillers",
+          "Audiobook",
+          "Book Club",
+          "Crime"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "511526",
+         "image": {
+          "color": "#98867e",
+          "color_name": "Gray",
+          "height": 500,
+          "id": 3638427,
+          "url": "https://assets.hardcover.app/edition/30793259/4ce04b693c8025f739ba67460aaff16f1e417b8a.jpeg",
+          "width": 324
+         },
+         "isbns": [
+          "6303050476",
+          "9786303050478",
+          "1538777932",
+          "9781538777930",
+          "9180940838",
+          "9789180940832",
+          "8742606683",
+          "9788742606681",
+          "6020685144",
+          "9786020685144",
+          "1803144394",
+          "9781803144399",
+          "3641305268",
+          "9783641305260",
+          "6171701424",
+          "9789511462712",
+          "9032520334",
+          "9789032520335",
+          "6269673380",
+          "9786269673384",
+          "6289582135",
+          "9786289582130",
+          "9895701128",
+          "9789895701124",
+          "9032520261",
+          "9789032520267",
+          "9916703213",
+          "9789916703212",
+          "8822772342",
+          "9788822772343",
+          "1408728516",
+          "9781408728512",
+          "1538742578",
+          "9781538742570",
+          "9032520288",
+          "9789032520281",
+          "1538767465",
+          "9781538767467",
+          "8491294287",
+          "9788491294283",
+          "0349132852",
+          "9780349132853",
+          "1644739070",
+          "9781644739075",
+          "9531325707",
+          "9789531325707",
+          "9181330782",
+          "9789181330786",
+          "8742606675",
+          "9788742606674",
+          "6161868210",
+          "9786161868215",
+          "2290391174",
+          "9782290391174",
+          "6182201126",
+          "9786182201121",
+          "9635704968",
+          "9789635704965",
+          "6555655062",
+          "9786555655063",
+          "1538766833",
+          "9781538766835",
+          "6555655070",
+          "9786555655070",
+          "918094602X",
+          "9789180946025",
+          "918094082X",
+          "9789180940825",
+          "8368263298",
+          "9788368263299",
+          "9916703221",
+          "9789916703229",
+          "2824637161",
+          "9782824637167",
+          "956619028X",
+          "9789566190288",
+          "1803144378",
+          "9781803144375",
+          "3453471903",
+          "9783453471900",
+          "6140135389",
+          "9786140135383",
+          "1538768542",
+          "9781538768549",
+          "6043949814",
+          "9786043949810",
+          "9791036631573",
+          "014346115X",
+          "9780143461159",
+          "8202782597",
+          "9788202782597",
+          "9788491294287",
+          "8742606667",
+          "9788742606667",
+          "8024288729",
+          "9788024288727",
+          "1803144386",
+          "9781803144382",
+          "6269673399",
+          "9786269673391",
+          "8367815882",
+          "9788367815888",
+          "8491298355",
+          "9788491298359",
+          "6161868520",
+          "9786161868529",
+          "8202803241",
+          "9788202803247",
+          "9798868702501",
+          "8491298657",
+          "9788491298656",
+          "2824626968",
+          "9782824626963"
+         ],
+         "lists_count": 880,
+         "moods": [
+          "tense",
+          "mysterious",
+          "dark",
+          "emotional",
+          "Adventurous",
+          "challenging",
+          "sad",
+          "reflective",
+          "hopeful",
+          "funny"
+         ],
+         "pages": 334,
+         "prompts_count": 3,
+         "rating": 3.885488647581441,
+         "ratings_count": 2026,
+         "release_date": "2022-04-26",
+         "release_year": 2022,
+         "reviews_count": 305,
+         "series_ids": [
+          29232
+         ],
+         "series_names": [
+          "The Housemaid"
+         ],
+         "slug": "the-housemaid",
+         "subtitle": "An Absolutely Addictive Psychological Thriller with a Jaw-dropping Twist",
+         "tags": [
+          "Unloveable Characters",
+          "Not Diverse Characters",
+          "Weak Character Development",
+          "A mix driven",
+          "Strong Character Development",
+          "Plot driven",
+          "Character driven",
+          "Diverse Characters",
+          "Loveable Characters",
+          "audiobook"
+         ],
+         "title": "The Housemaid",
+         "users_count": 3910,
+         "users_read_count": 2641
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 852,
+         "alternative_titles": [
+          "Wat de hulp weet",
+          "Pomoc domowa. Sekret",
+          "El secret de l’assistenta",
+          "Les secrets de la femme de ménage",
+          "Hizmetçinin Sırrı",
+          "家弒絕招",
+          "Hushjelpens hemmelighet",
+          "The Housemaid's Secret",
+          "Секрет служниці",
+          "The Housemaid Book 2",
+          "El secreto de la asistenta",
+          "Το μυστικό της καμαριέρας",
+          "Hushjælpens hemmelighed",
+          "O segredo da empregada",
+          "O Segredo da Criada",
+          "Hembiträdets hemlighet",
+          "Sie kann dich hören",
+          "Nella casa dei segreti",
+          "Les Secrets de la femme de ménage: La femme de ménage - Tome 2",
+          "Les Secrets de la femme de ménage",
+          "Тайната на прислужницата",
+          "O segredo da criada",
+          "Secretul menajerei",
+          "A bosszú otthona",
+          "A ​bosszú otthona",
+          "Kotiapulaisen salaisuus"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Domestic abuse",
+          "Blood",
+          "Murder",
+          "Violence",
+          "Body shaming",
+          "Fatphobia",
+          "Vomit"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Gold",
+         "description": "“Don’t go in the guest bedroom.” A shadow falls on Douglas Garrick’s face as he touches the door with his fingertips. “My wife… she’s very ill.” As he continues showing me their incredible penthouse apartment, I have a terrible feeling about the woman behind closed doors. But I can’t risk losing this job—not if I want to keep my darkest secret safe…\n\nIt’s hard to find an employer who doesn’t ask too many questions about my past. So I thank my lucky stars that the Garricks miraculously give me a job, cleaning their stunning penthouse with views across the city and preparing fancy meals in their shiny kitchen. I can work here for a while, stay quiet until I get what I want.\n\nIt’s almost perfect. But I still haven’t met Mrs Garrick, or seen inside the guest bedroom. I’m sure I hear her crying. I notice spots of blood around the neck of her white nightgowns when I’m doing laundry. And one day I can’t help but knock on the door. When it gently swings open, what I see inside changes everything…\n\nThat’s when I make a promise. After all, I’ve done this before. I can protect Mrs Garrick while keeping my own secrets locked up safe.\n\nDouglas Garrick has done wrong. He is going to pay. It’s simply a question of how far I’m willing to go…\n\nThis absolutely explosive and shockingly twisty sequel to international phenomenon and New York Times, USA Today and Wall Street Journal bestseller The Housemaid will keep you racing through the pages late into the night. Anyone who loves The Perfect Marriage by Jeneva Rose, The Woman in the Window and Gone Girl will be totally hooked!\n\nThis book can also be enjoyed as a standalone.\n",
+         "featured_series": {
+          "collection": false,
+          "details": "2",
+          "featured": true,
+          "id": 62118,
+          "position": 2.0,
+          "series": {
+           "books_count": 6,
+           "id": 29232,
+           "name": "The Housemaid",
+           "primary_books_count": 3,
+           "slug": "the-housemaid"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 2.0,
+         "genres": [
+          "Thriller",
+          "Mystery",
+          "Suspense",
+          "Thriller & Suspense",
+          "Families",
+          "Mystery/Thriller",
+          "Literature & Fiction",
+          "Adventure",
+          "Crime",
+          "Suspense fiction"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "585562",
+         "image": {
+          "color": "#d0a902",
+          "color_name": "Gold",
+          "height": 2339,
+          "id": 6604591,
+          "url": "https://assets.hardcover.app/edition/30551488/dd9608ed-25d8-4b88-ac66-f0d5aba4d894.jpg",
+          "width": 1524
+         },
+         "isbns": [
+          "9032520482",
+          "9789032520489",
+          "8367974638",
+          "9788367974639",
+          "6256411625",
+          "9786256411623",
+          "6269817773",
+          "9786269817771",
+          "8202823145",
+          "9788202823146",
+          "1837901325",
+          "9781837901326",
+          "6171705586",
+          "9786171705586",
+          "0349132607",
+          "9780349132600",
+          "0349132615",
+          "9780349132617",
+          "8419835730",
+          "9788419835734",
+          "6182207000",
+          "9786182207000",
+          "8742606829",
+          "9788742606827",
+          "8368263697",
+          "9788368263695",
+          "6555655941",
+          "9786555655940",
+          "989570156X",
+          "9789895701568",
+          "9181080638",
+          "9789181080636",
+          "3641313171",
+          "9783641313173",
+          "2824638419",
+          "9782824638416",
+          "1538742586",
+          "9781538742587",
+          "3453274660",
+          "9783453274662",
+          "8822777247",
+          "9788822777249",
+          "1837901317",
+          "9781837901319",
+          "9791036635885",
+          "2290391190",
+          "9782290391198",
+          "6190302688",
+          "9786190302681",
+          "0143462490",
+          "9780143462491",
+          "0349132879",
+          "9780349132877",
+          "9895701551",
+          "9789895701551",
+          "6303051308",
+          "9786303051307",
+          "9635706979",
+          "9789635706976",
+          "655565595X",
+          "9786555655957",
+          "9032521586",
+          "9789032521585",
+          "9635706960",
+          "9789635706969",
+          "9511478338",
+          "9789511478331",
+          "2824622741",
+          "9782824622743",
+          "9032520474",
+          "9789032520472"
+         ],
+         "lists_count": 380,
+         "moods": [
+          "mysterious",
+          "tense",
+          "dark",
+          "Adventurous",
+          "emotional",
+          "challenging",
+          "sad",
+          "reflective",
+          "funny",
+          "inspiring"
+         ],
+         "pages": 227,
+         "prompts_count": 0,
+         "rating": 3.881609195402299,
+         "ratings_count": 870,
+         "release_date": "2023-01-01",
+         "release_year": 2023,
+         "reviews_count": 111,
+         "series_ids": [
+          29232
+         ],
+         "series_names": [
+          "The Housemaid"
+         ],
+         "slug": "the-housemaids-secret",
+         "subtitle": "Freida McFadden",
+         "tags": [
+          "Not Diverse Characters",
+          "Unloveable Characters",
+          "Weak Character Development",
+          "Plot driven",
+          "A mix driven",
+          "Strong Character Development",
+          "Loveable Characters",
+          "Character driven",
+          "Diverse Characters",
+          "fast-paced"
+         ],
+         "title": "The Housemaid's Secret",
+         "users_count": 1743,
+         "users_read_count": 1153
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 673,
+         "alternative_titles": [
+          "Never Lie",
+          "La Psy",
+          "Nunca mientas",
+          "Să nu mă minți",
+          "Sakın Yalan Söyleme",
+          "Ніколи не бреши",
+          "Lieg nooit",
+          "Никога не ме лъжи",
+          "Nunca minta",
+          "Nie kłam",
+          "Anatómia lží",
+          "Non mentire",
+          "لا تكذب أبدا",
+          "Ποτέ μη λες ψέματα!",
+          "Never lie - Sose hazudj",
+          "Nunca Mintas"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Murder",
+          "Mental illness",
+          "Stalking",
+          "Toxic relationship",
+          "Death",
+          "pregnancy",
+          "Death of parent",
+          "Panic attacks/disorders",
+          "Blood",
+          "confinement"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "\"Newlyweds Tricia and Ethan are searching for the house of their dreams. They think they've found it when they visit the remote manor that once belonged to Dr. Adrienne Hale, a renowned psychiatrist who vanished without a trace years ago. But when a violent winter storm traps them at the estate, the house begins to lose its appeal.\n\nStuck inside and growing restless, Tricia stumbles on a collection of audio transcripts from Dr. Hale's sessions with patients. As Tricia listens to the cassette tapes, she learns about the terrifying chain of events leading up to the doctor's mysterious disappearance.\n\nWith each tape, another shocking piece of the puzzle falls into place, and a web of lies slowly unravels. But by the time Tricia reaches the final cassette, the one that reveals the entire horrifying story, it will be too late…\"-- Provided by Amazon",
+         "featured_series": {},
+         "genres": [
+          "Thriller",
+          "Mystery",
+          "Suspense",
+          "literature and fiction",
+          "Genre Fiction",
+          "mystery-thriller",
+          "Audiobooks",
+          "Psychological",
+          "Medical",
+          "Domestic Thrillers"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "572355",
+         "image": {
+          "color": "#d2cec5",
+          "color_name": "Beige",
+          "height": 500,
+          "id": 3190368,
+          "url": "https://assets.hardcover.app/edition/30535208/bb17640b813e7650629ad1f033011743d905f1f9.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "1088057969",
+          "9781088057964",
+          "2290415626",
+          "9782290415627",
+          "8410257815",
+          "9788410257818",
+          "6303052347",
+          "9786303052342",
+          "6256411951",
+          "9786256411951",
+          "617170685X",
+          "9786171706859",
+          "8410257823",
+          "9788410257825",
+          "9032521322",
+          "9789032521325",
+          "954284591X",
+          "9789542845911",
+          "8501923400",
+          "9788501923400",
+          "8368370892",
+          "9788368370898",
+          "8081643486",
+          "9788081643484",
+          "8501923281",
+          "9788501923288",
+          "1666626066",
+          "9781666626063",
+          "0143464523",
+          "9780143464525",
+          "8822780493",
+          "9788822780492",
+          "9779603018",
+          "9789779603018",
+          "2824638877",
+          "9782824638874",
+          "6181001255",
+          "9786181001258",
+          "903252092X",
+          "9789032520922",
+          "2824639512",
+          "9782824639512",
+          "1728296161",
+          "9781728296166",
+          "1464221367",
+          "9781464221361",
+          "9635805586",
+          "9789635805587",
+          "9895702507",
+          "9789895702503"
+         ],
+         "lists_count": 346,
+         "moods": [
+          "mysterious",
+          "dark",
+          "tense",
+          "emotional",
+          "challenging",
+          "Adventurous",
+          "sad",
+          "funny",
+          "reflective",
+          "informative"
+         ],
+         "pages": 286,
+         "prompts_count": 3,
+         "rating": 3.744627054361568,
+         "ratings_count": 791,
+         "release_date": "2022-01-01",
+         "release_year": 2022,
+         "reviews_count": 115,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "never-lie",
+         "tags": [
+          "Unloveable Characters",
+          "Not Diverse Characters",
+          "Weak Character Development",
+          "A mix driven",
+          "Plot driven",
+          "Character driven",
+          "Strong Character Development",
+          "Diverse Characters",
+          "Loveable Characters",
+          "fast-paced"
+         ],
+         "title": "Never Lie",
+         "users_count": 1538,
+         "users_read_count": 1029
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 618,
+         "alternative_titles": [
+          "The Housemaid Is Watching",
+          "L'Assistenta et vigila",
+          "La femme de ménage T3 : La femme de ménage voit tout",
+          "De hulp ziet alles",
+          "La asistenta te vigila",
+          "Служниця спостерігає",
+          "La empleada doméstica te vigila",
+          "The Housemaid Book 3",
+          "Sie wird dich finden",
+          "Hushjælpens skygge",
+          "A empregada está de olho",
+          "Pomoc domowa. Z ukrycia",
+          "A titkok otthona",
+          "La femme de ménage voit tout",
+          "Menajera e cu ochii pe tine",
+          "La femme de ménage voit tout: La femme de ménage - Tome 3",
+          "L'assistenta et vigila",
+          "Прислужницата вижда всичко",
+          "The Housemaid Is Watching: An absolutely gripping psychological thriller packed with twists",
+          "A Criada Está a Ver",
+          "La donna della porta accanto"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "child death",
+          "Gore",
+          "Murder",
+          "Trafficking"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Silver",
+         "description": "“You must be our new neighbors!” Mrs. Lowell gushes and waves across the picket fence. I clutch my daughter’s hand and smile back: but the second Mrs. Lowell sees my husband a strange expression crosses her face. In that moment I make a promise. We finally have a family home. My past is far, far behind us. And I’ll do anything to keep it that way…\n\nI used to clean other people’s houses—now, I can’t believe this home is actually mine. The charming kitchen, the quiet cul-de-sac, the huge yard where my kids can play. My husband and I saved for years to give our children the life they deserve.\n\nEven though I’m wary of our new neighbor Mrs. Lowell, when she invites us over for dinner it’s our chance to make friends. Her maid opens the door wearing a white apron, her hair in a tight bun. I know exactly what it’s like to be in her shoes. But her cold stare gives me chills…\n\nThe Lowells’ maid isn’t the only strange thing on our street. I’m sure I see a shadowy figure watching us. My husband leaves the house late at night. And when I meet a woman who lives across the way, her words chill me to the bone: Be careful of your neighbors.\n\nDid I make a terrible mistake moving my family here?\n\nI thought I’d left my darkest secrets behind. But could this quiet suburban street be the most dangerous place of all?\n\nFrom New York Times, USA Today and Wall Street Journal bestselling author Freida McFadden comes the next installment of the unbelievably twisty, tension-packed and globally bestselling Housemaid series. This book can be enjoyed as a standalone read: and once you start, it will have you up all night racing through the pages until the final explosive twist.",
+         "featured_series": {
+          "collection": false,
+          "details": "3",
+          "featured": true,
+          "id": 327992,
+          "position": 3.0,
+          "series": {
+           "books_count": 6,
+           "id": 29232,
+           "name": "The Housemaid",
+           "primary_books_count": 3,
+           "slug": "the-housemaid"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 3.0,
+         "genres": [
+          "Thriller",
+          "Mystery",
+          "Suspense",
+          "Crime",
+          "Thriller & Suspense",
+          "Romance",
+          "Family secrets",
+          "Thrillers",
+          "Mystery/Thriller",
+          "Myster"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "994242",
+         "image": {
+          "color": "#d4d3d2",
+          "color_name": "Silver",
+          "height": 500,
+          "id": 3049710,
+          "url": "https://assets.hardcover.app/edition/31018997/290c6d3d25a34654c191e3251e40afdb71e41a90.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "1464223815",
+          "9781464223815",
+          "9791387653002",
+          "9032520946",
+          "9789032520946",
+          "841025719X",
+          "9788410257191",
+          "6171708305",
+          "9786171708303",
+          "3641323185",
+          "9783641323189",
+          "3453442164",
+          "9783453442160",
+          "8410257181",
+          "9788410257184",
+          "183525229X",
+          "9781835252291",
+          "874260723X",
+          "9788742607237",
+          "6555656751",
+          "9786555656756",
+          "8368370051",
+          "9788368370058",
+          "9635709439",
+          "9789635709434",
+          "655565676X",
+          "9786555656763",
+          "3453442768",
+          "9783453442764",
+          "2824627948",
+          "9782824627946",
+          "6303052738",
+          "9786303052731",
+          "9791036639067",
+          "6190302882",
+          "9786190302889",
+          "1464221138",
+          "9781464223310",
+          "1835252311",
+          "9781835252314",
+          "1464235171",
+          "9781464235177",
+          "9032521594",
+          "9789032521592",
+          "9895702760",
+          "9789895702763",
+          "8822791568",
+          "9788822791566",
+          "9895702752",
+          "9789895702756",
+          "1464230838",
+          "9781464230837",
+          "9635709420",
+          "9789635709427"
+         ],
+         "lists_count": 222,
+         "moods": [
+          "mysterious",
+          "tense",
+          "dark",
+          "Adventurous",
+          "emotional",
+          "sad",
+          "challenging",
+          "hopeful",
+          "reflective",
+          "inspiring"
+         ],
+         "pages": 402,
+         "prompts_count": 0,
+         "rating": 3.611479028697572,
+         "ratings_count": 453,
+         "release_date": "2024-01-01",
+         "release_year": 2024,
+         "reviews_count": 52,
+         "series_ids": [
+          29232
+         ],
+         "series_names": [
+          "The Housemaid"
+         ],
+         "slug": "the-housemaid-is-watching",
+         "tags": [
+          "Not Diverse Characters",
+          "Loveable Characters",
+          "Weak Character Development",
+          "Strong Character Development",
+          "Plot driven",
+          "Unloveable Characters",
+          "A mix driven",
+          "Diverse Characters",
+          "Character driven",
+          "dark"
+         ],
+         "title": "The Housemaid Is Watching",
+         "users_count": 1024,
+         "users_read_count": 637
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 380,
+         "alternative_titles": [
+          "La profesora",
+          "The Teacher",
+          "A professora",
+          "L'insegnante",
+          "A Professora",
+          "De leraar",
+          "Profesoara",
+          "Вчитель",
+          "La prof",
+          "A tanár"
+         ],
+         "audio_seconds": 34560,
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Adult/minor relationship",
+          "Murder",
+          "bullying",
+          "Infidelity",
+          "Pedophilia",
+          "gaslighting",
+          "Death",
+          "Death of parent",
+          "Violence",
+          "Toxic relationship"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "\"Eve has a good life. She gets up each day, gets a kiss from her husband Nate, and heads off to teach math at the local high school. All is as it should be. Except…\n\nLast year, Caseham High was rocked by a scandal involving a student-teacher affair, with one student, Addie, at its center. But Eve knows there is far more to these ugly rumors than meets the eye.\n\nAddie can't be trusted. She lies. She hurts people. She destroys lives. At least, that's what everyone says. \n\nBut nobody knows the real Addie. Nobody knows the secrets that could destroy her. And Addie will do anything to keep it quiet.\"-- Provided by Amazon",
+         "featured_series": {},
+         "genres": [
+          "Thriller",
+          "Mystery",
+          "Suspense",
+          "Thrillers",
+          "Mystery/Thriller",
+          "High school students"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "994244",
+         "image": {
+          "color": "#23435e",
+          "color_name": "Purple",
+          "height": 1500,
+          "id": 5332663,
+          "url": "https://assets.hardcover.app/editions/31018999/210a21f6-7398-4085-a233-6e7a64749d83.jpg",
+          "width": 938
+         },
+         "isbns": [
+          "849129970X",
+          "9788491299707",
+          "1464221375",
+          "9781464221378",
+          "6555877650",
+          "9786555877656",
+          "8822787226",
+          "9788822787224",
+          "9895702973",
+          "9789895702978",
+          "1420516221",
+          "9781420516227",
+          "9032520865",
+          "9789032520861",
+          "9032520873",
+          "9789032520878",
+          "6303053351",
+          "9786303053356",
+          "6171709077",
+          "9786171709072",
+          "2824629096",
+          "9782824629094",
+          "2824629762",
+          "9782824629766",
+          "9635709765",
+          "9789635709762",
+          "1728296218",
+          "9781728296210"
+         ],
+         "lists_count": 208,
+         "moods": [
+          "mysterious",
+          "dark",
+          "tense",
+          "emotional",
+          "sad",
+          "Adventurous",
+          "challenging",
+          "reflective",
+          "funny",
+          "lighthearted"
+         ],
+         "prompts_count": 0,
+         "rating": 3.510765550239234,
+         "ratings_count": 418,
+         "release_date": "2024-01-01",
+         "release_year": 2024,
+         "reviews_count": 87,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-teacher-2024",
+         "tags": [
+          "Unloveable Characters",
+          "Not Diverse Characters",
+          "A mix driven",
+          "Weak Character Development",
+          "Strong Character Development",
+          "Plot driven",
+          "Character driven",
+          "Diverse Characters",
+          "Loveable Characters",
+          "audiobook"
+         ],
+         "title": "The Teacher",
+         "users_count": 974,
+         "users_read_count": 542
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 316,
+         "alternative_titles": [
+          "Mahkum",
+          "Mahkûm",
+          "The Inmate",
+          "Häftling",
+          "A fogoly",
+          "Eristysvanki",
+          "Skazany",
+          "El recluso",
+          "O Recluso",
+          "El recluso ",
+          "O detento",
+          "Deținutul"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Death",
+          "Violence",
+          "Murder",
+          "bullying"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "There are three rules Brooke Sullivan must follow as a new nurse practitioner at a men’s maximum-security prison:\n\n1) Treat all prisoners with respect.\n\n2) Never reveal any personal information.\n\n3) Never EVER become too friendly with the inmates.\n\nBut none of the staff at the prison knows Brooke has already broken the rules. Nobody knows about her intimate connection to Shane Nelson, one of the penitentiary’s most notorious and dangerous inmates.\n\nAnd they certainly don’t know that Shane was Brooke’s high school sweetheart—the star quarterback who is now spending the rest of his life in prison for a series of grisly murders. Or that Brooke's testimony was what put him there.\n\nBut Shane knows.\n\nAnd he will never forget.",
+         "featured_series": {},
+         "genres": [
+          "Thriller",
+          "Mystery",
+          "Suspense",
+          "Audiobooks",
+          "did-not-finish",
+          "Mystery/Thriller",
+          "\"Audiobooks\"",
+          "[\"Thriller\"",
+          "\"did-not-finish\"",
+          "\"Mystery\"]"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "654026",
+         "image": {
+          "color": "#8ac2b2",
+          "color_name": "Beige",
+          "height": 1500,
+          "id": 7054841,
+          "url": "https://assets.hardcover.app/edition/30635234/b9d25334-4f44-4896-bbd5-f24bd62791cb.jpg",
+          "width": 938
+         },
+         "isbns": [
+          "9181287364",
+          "9789181287363",
+          "6256029933",
+          "9786256029934",
+          "1805506439",
+          "9781805506430",
+          "9636832013",
+          "9789636832018",
+          "9798835444670",
+          "9511463195",
+          "9789511463191",
+          "8368045819",
+          "9788368045819",
+          "8410257513",
+          "9788410257511",
+          "9895701977",
+          "9789895701971",
+          "1464221383",
+          "9781464221385",
+          "172829617X",
+          "9781728296173",
+          "8410257521",
+          "9788410257528",
+          "6555657340",
+          "9786555657340",
+          "630305451X",
+          "9786303054513",
+          "1087905710",
+          "9781087905716",
+          "9895701969",
+          "9789895701964",
+          "9798890983480"
+         ],
+         "lists_count": 191,
+         "moods": [
+          "tense",
+          "mysterious",
+          "dark",
+          "emotional",
+          "challenging",
+          "Adventurous",
+          "sad",
+          "hopeful",
+          "lighthearted",
+          "reflective"
+         ],
+         "pages": 387,
+         "prompts_count": 0,
+         "rating": 3.695497630331753,
+         "ratings_count": 422,
+         "release_date": "2022-01-01",
+         "release_year": 2022,
+         "reviews_count": 66,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-inmate",
+         "tags": [
+          "Not Diverse Characters",
+          "Unloveable Characters",
+          "Weak Character Development",
+          "Plot driven",
+          "A mix driven",
+          "Strong Character Development",
+          "Character driven",
+          "Loveable Characters",
+          "Diverse Characters",
+          "fast-paced"
+         ],
+         "title": "The Inmate",
+         "users_count": 870,
+         "users_read_count": 520
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 464,
+         "alternative_titles": [
+          "The Boyfriend",
+          "Iubitul",
+          "Erkek Arkadaş",
+          "El novio",
+          "O namorado",
+          "Der Freund",
+          "Dečko",
+          "La parella",
+          "O Namorado",
+          "Le boyfriend"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Murder",
+          "Death",
+          "Blood",
+          "Stalking",
+          "Death of parent",
+          "Domestic abuse",
+          "Violence",
+          "Alcohol",
+          "animal death",
+          "Medical content"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Pink",
+         "description": "Sydney Shaw, like every single woman in New York, has terrible luck with dating. She's seen it all: men who lie in their dating profile, men who stick her with the dinner bill, and worst of all, men who can't shut up about their mothers. But finally, she hits the jackpot.\n\nHer new boyfriend is utterly perfect. He's charming, handsome, and works as a doctor at a local hospital. Sydney is swept off her feet.\n\nThen the brutal murder of a young woman―the latest in a string of deaths across the coast―confounds police. The primary suspect? A mystery man who dates his victims before he kills them. \n\nSydney should feel safe. After all, she is dating the guy of her dreams. But she can't shake her own suspicions that the perfect man may not be as perfect as he seems. Because someone is watching her every move, and if she doesn't get to the truth, she'll be the killer's next victim...\n\nA dark story about obsession and the things we'll do for love, #1 New York Times bestselling author Freida McFadden proves that crimes of passion are often the bloodiest…",
+         "featured_series": {},
+         "genres": [
+          "Mystery",
+          "Thriller & Suspense",
+          "Thriller",
+          "Psychological",
+          "Suspense",
+          "Mystery/Thriller"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "1325795",
+         "image": {
+          "color": "#b6b5b9",
+          "color_name": "Pink",
+          "height": 1000,
+          "id": 6604606,
+          "url": "https://assets.hardcover.app/edition/31350979/d88318f6-346f-4b70-bf6d-3753d847a120.png",
+          "width": 625
+         },
+         "isbns": [
+          "1464239002",
+          "9781464239007",
+          "6303053777",
+          "9786303053776",
+          "1464231680",
+          "9781464231681",
+          "6255919897",
+          "9786255919892",
+          "8410257726",
+          "9788410257726",
+          "8501925918",
+          "9788501925916",
+          "3641332419",
+          "9783641332419",
+          "9531329362",
+          "9789531329361",
+          "8410257718",
+          "9788410257719",
+          "9895704852",
+          "9789895704859",
+          "2824626593",
+          "9782824626598",
+          "1666665649",
+          "9781666665642",
+          "1728296226",
+          "9781728296227",
+          "1464221405",
+          "9781464221408"
+         ],
+         "lists_count": 208,
+         "moods": [
+          "mysterious",
+          "tense",
+          "dark",
+          "challenging",
+          "Adventurous",
+          "emotional",
+          "reflective",
+          "hopeful",
+          "sad",
+          "fast-paced"
+         ],
+         "pages": 368,
+         "prompts_count": 2,
+         "rating": 3.76,
+         "ratings_count": 375,
+         "release_date": "2024-01-01",
+         "release_year": 2024,
+         "reviews_count": 64,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-boyfriend-2024",
+         "tags": [
+          "Not Diverse Characters",
+          "Weak Character Development",
+          "Unloveable Characters",
+          "A mix driven",
+          "Plot driven",
+          "Loveable Characters",
+          "Diverse Characters",
+          "Strong Character Development",
+          "Multiple POV's",
+          "Character driven"
+         ],
+         "title": "The Boyfriend",
+         "users_count": 846,
+         "users_read_count": 503
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 234,
+         "alternative_titles": [
+          "The Locked Door",
+          "A sete chaves",
+          "Tras la puerta",
+          "Gyilkos ​örökség",
+          "Zamknięte drzwi",
+          "Za zamčenými dveřmi",
+          "A Porta Trancada",
+          "Sarjamurhaajan tytär"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "White",
+         "description": "A twisty psychological thriller from the New York Times and USA Today bestselling author of The Housemaid! Some doors are locked for a reason... While eleven-year-old Nora Davis was up in her bedroom doing homework, she had no idea her father was killing women in the basement. Until the day the police arrived at their front door. Decades later, Nora's father is spending his life behind bars, and Nora is a successful surgeon with a quiet, solitary existence. Nobody knows her father was a notorious serial killer. And she intends to keep it that way. Then Nora discovers one of her young female patients has been murdered. In the same unique and horrific manner that her father used to kill his victims. Somebody knows who Nora is. Somebody wants her to take the fall for this unthinkable crime. But she's not a killer like her father. The police can't pin anything on her. As long as they don't look in her basement.",
+         "featured_series": {},
+         "genres": [
+          "Mystery",
+          "Thriller",
+          "Suspense",
+          "Thriller & Suspense",
+          "Audiobooks",
+          "physical-tbr",
+          "Psychological",
+          "Crime Thrillers",
+          "Domestic Thrillers",
+          "Mystery/Thriller"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "572448",
+         "image": {
+          "color": "#e7e2e1",
+          "color_name": "White",
+          "height": 205,
+          "id": 1454149,
+          "url": "https://assets.hardcover.app/external_data/60155549/1f0dc199a15b0b837f39ed9639408cdd0f96b7cf.jpeg",
+          "width": 128
+         },
+         "isbns": [
+          "9798515308803",
+          "0143461168",
+          "9780143461166",
+          "6555658061",
+          "9786555658064",
+          "9798890983848",
+          "9635705549",
+          "9789635705542",
+          "8367461347",
+          "9788367461344",
+          "9798331932824",
+          "1666162132",
+          "9781666162134",
+          "1464221359",
+          "9781464221354",
+          "1087951437",
+          "9781087951430",
+          "8410257734",
+          "9788410257733",
+          "8024295865",
+          "9788024295862",
+          "9895701756",
+          "9789895701759",
+          "1728296188",
+          "9781728296180",
+          "9511463276",
+          "9789511463276"
+         ],
+         "lists_count": 166,
+         "moods": [
+          "tense",
+          "dark",
+          "mysterious",
+          "challenging",
+          "emotional",
+          "sad",
+          "reflective",
+          "fast-paced",
+          "informative"
+         ],
+         "pages": 313,
+         "prompts_count": 1,
+         "rating": 3.728758169934641,
+         "ratings_count": 306,
+         "release_date": "2021-01-01",
+         "release_year": 2021,
+         "reviews_count": 49,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-locked-door",
+         "tags": [
+          "Unloveable Characters",
+          "Not Diverse Characters",
+          "Weak Character Development",
+          "A mix driven",
+          "Strong Character Development",
+          "Character driven",
+          "Plot driven",
+          "Diverse Characters",
+          "Loveable Characters",
+          "Fathers and daughters"
+         ],
+         "title": "The Locked Door",
+         "users_count": 637,
+         "users_read_count": 411
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 271,
+         "alternative_titles": [
+          "D Koğuşu",
+          "Ward D",
+          "Oddział D",
+          "Ala D"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Mental illness",
+          "Murder",
+          "Death of parent",
+          "Child abuse",
+          "Death",
+          "Schizophrenia/Psychosis",
+          "Drug use",
+          "Blood",
+          "Dementia"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "\"Medical student Amy Brenner is spending the night on a locked psychiatric ward. Amy has been dreading her evening working on Ward D, the hospital's inpatient mental health unit. There are very specific reasons why she never wanted to do this required overnight rotation. Reasons nobody can ever find out. And as the hours tick by, Amy grows increasingly convinced something terrible is happening within these tightly secured walls. When patients and staff start to vanish without a trace, it becomes clear that everyone on the unit is in grave danger. Amy's worst nightmare was spending the night on Ward D. And now she might never escape\"--",
+         "featured_series": {},
+         "genres": [
+          "Thriller",
+          "Mystery",
+          "Suspense",
+          "Literature & Fiction",
+          "Thriller & Suspense",
+          "Audiobooks",
+          "did-not-finish",
+          "Psychological thriller",
+          "Mystery/Thriller",
+          "[\"Thriller\""
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "872021",
+         "image": {
+          "color": "#cae5e7",
+          "color_name": "Beige",
+          "height": 500,
+          "id": 4836326,
+          "url": "https://assets.hardcover.app/edition/30889535/4a6556c23e3bfbf27570c768515864300f3b10d8.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "6256029712",
+          "9786256029712",
+          "9181282613",
+          "9789181282610",
+          "8368800579",
+          "9788368800579",
+          "1464233004",
+          "9781464233005",
+          "9798386054502",
+          "1420523309",
+          "9781420523300",
+          "1666644226",
+          "9781666644227",
+          "1464242100",
+          "9781464242106",
+          "1464227276",
+          "9781464227271",
+          "989570349X",
+          "9789895703494"
+         ],
+         "lists_count": 117,
+         "moods": [
+          "dark",
+          "tense",
+          "mysterious",
+          "challenging",
+          "Adventurous",
+          "sad",
+          "emotional",
+          "reflective",
+          "informative",
+          "hopeful"
+         ],
+         "pages": 320,
+         "prompts_count": 0,
+         "rating": 3.75709219858156,
+         "ratings_count": 282,
+         "release_date": "2023-01-01",
+         "release_year": 2023,
+         "reviews_count": 51,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "ward-d",
+         "tags": [
+          "Unloveable Characters",
+          "Weak Character Development",
+          "Not Diverse Characters",
+          "A mix driven",
+          "Diverse Characters",
+          "Character driven",
+          "Plot driven",
+          "Loveable Characters",
+          "Strong Character Development",
+          "Single POV"
+         ],
+         "title": "Ward D",
+         "users_count": 610,
+         "users_read_count": 379
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 216,
+         "alternative_titles": [
+          "De crash",
+          "The Crash",
+          "Wypadek",
+          "O Acidente",
+          "Nehoda",
+          "O acidente"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Blue",
+         "description": "A brand new psychological thriller from #1 New York Times bestselling author Freida McFadden!\n\nThe nightmare she's running from is nothing compared to where she's headed.\n\nTegan is eight months pregnant, alone, and desperately wants to put her crumbling life in the rearview mirror. So she hits the road, planning to stay with her brother until she can figure out her next move. But she doesn't realize she's heading straight into a blizzard.\n\nShe never arrives at her destination.\n\nStranded in rural Maine with a dead car and broken ankle, Tegan worries she's made a terrible mistake. Then a miracle occurs: she is rescued by a couple who offers her a room in their warm cabin until the snow clears.\n\nBut something isn't right. Tegan believed she was waiting out the storm, but as time ticks by, she comes to realize she is in grave danger. This safe haven isn't what she thought it was, and staying here may have been her most deadly mistake yet.  \n\nAnd now she must do whatever it takes to save herself―and her unborn child.\n\nA gut-wrenching story of motherhood, survival, and twisted expectations, #1 New York Times bestselling author Freida McFadden delivers a snowbound thriller that will chill you to the bone.",
+         "featured_series": {},
+         "genres": [
+          "Thriller",
+          "Mystery",
+          "Investigation Thriller",
+          "did-not-finish",
+          "2025-books",
+          "Audiobooks",
+          "Mystery/Thriller",
+          "\"Audiobooks\"]",
+          "\"Thriller\"",
+          "[\"did-not-finish\""
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "1437975",
+         "image": {
+          "color": "#0552bf",
+          "color_name": "Blue",
+          "height": 2400,
+          "id": 6604604,
+          "url": "https://assets.hardcover.app/edition/31476863/324d4786-be30-4c9f-b132-a9d92d3fd90e.jpg",
+          "width": 1500
+         },
+         "isbns": [
+          "9032521454",
+          "9789032521455",
+          "1666684910",
+          "9781666684919",
+          "8368576539",
+          "9788368576535",
+          "1464227322",
+          "9781464227325",
+          "9895703716",
+          "9789895703715",
+          "1464228639",
+          "9781464228636",
+          "8028412432",
+          "9788028412432",
+          "8028412424",
+          "9788028412425",
+          "1464242119",
+          "9781464242113",
+          "1420521357",
+          "9781420521351",
+          "1464232989",
+          "9781464232985",
+          "8501924415",
+          "9788501924414"
+         ],
+         "lists_count": 104,
+         "moods": [
+          "dark",
+          "tense",
+          "mysterious",
+          "emotional",
+          "sad",
+          "Adventurous",
+          "challenging",
+          "Silly",
+          "hopeful",
+          "inspiring"
+         ],
+         "pages": 384,
+         "prompts_count": 1,
+         "rating": 3.450738916256157,
+         "ratings_count": 203,
+         "release_date": "2025-01-01",
+         "release_year": 2025,
+         "reviews_count": 29,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-crash-2025",
+         "tags": [
+          "Unloveable Characters",
+          "Not Diverse Characters",
+          "Weak Character Development",
+          "Character driven",
+          "A mix driven",
+          "Strong Character Development",
+          "Diverse Characters",
+          "Loveable Characters",
+          "Rec by Jen",
+          "2025 | Rank 17"
+         ],
+         "title": "The Crash",
+         "users_count": 577,
+         "users_read_count": 276
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 191,
+         "alternative_titles": [
+          "The Coworker",
+          "A contadora",
+          "O Escritório",
+          "Dobra koleżanka",
+          "A munkatárs",
+          "Die Kollegin"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "suicide",
+          "bullying",
+          "Suicide attempt",
+          "Murder",
+          "Mental illness",
+          "Sexual content",
+          "suicidal thoughts",
+          "Violence",
+          "Grief",
+          "Stalking"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "Dawn Schiff is strange.\n\nAt least, everyone thinks so at Vixed, the nutritional supplement company where Dawn works as an accountant. She never says the right thing. She has no friends. And she is always at her desk at precisely 8:45 a.m.\n\nSo when Dawn doesn't show up to the office one morning, her coworker Natalie Farrell―beautiful, popular, top sales rep five years running―is surprised. Then she receives an unsettling, anonymous phone call that changes everything...\n\nIt turns out Dawn wasn't just an awkward outsider― she was being targeted by someone close. And now Natalie is irrevocably tied to Dawn as she finds herself caught in a twisted game of cat and mouse that leaves her who's the real victim?\n\nBut one thing is incredibly somebody hated Dawn Schiff.\n\nEnough to kill.\n\nThe Coworker is a tense, unputdownable thriller from New York Times bestselling author Freida McFadden that explores the dark ways the past can echo through the present―with deadly consequences.",
+         "featured_series": {},
+         "genres": [
+          "Mystery",
+          "Thriller",
+          "Suspense",
+          "Thriller & Suspense",
+          "Audiobooks",
+          "did-not-finish",
+          "Mystery/Thriller",
+          "[\"Thriller\"",
+          "\"Audiobooks\"",
+          "\"Mystery\"]"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "872020",
+         "image": {
+          "color": "#cbe0ec",
+          "color_name": "Beige",
+          "height": 500,
+          "id": 3749781,
+          "url": "https://assets.hardcover.app/edition/30889534/7f64aaae1b1a00ed62e4dd24ac3376dcd8fcca92.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "0143464531",
+          "9780143464532",
+          "9798885797597",
+          "8501922617",
+          "9788501922618",
+          "9895702353",
+          "9789895702350",
+          "8368263115",
+          "9788368263114",
+          "1666646075",
+          "9781666646078",
+          "9635709145",
+          "9789635709144",
+          "172829620X",
+          "9781728296203",
+          "8501922056",
+          "9788501922052",
+          "1464221340",
+          "9781464221347",
+          "3641316375",
+          "9783641316372"
+         ],
+         "lists_count": 145,
+         "moods": [
+          "mysterious",
+          "tense",
+          "dark",
+          "lighthearted",
+          "challenging",
+          "Adventurous",
+          "reflective",
+          "emotional",
+          "fast-paced"
+         ],
+         "pages": 358,
+         "prompts_count": 0,
+         "rating": 3.427385892116182,
+         "ratings_count": 241,
+         "release_date": "0009-01-01",
+         "release_year": 9,
+         "reviews_count": 35,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-coworker",
+         "tags": [
+          "Unloveable Characters",
+          "Not Diverse Characters",
+          "Weak Character Development",
+          "A mix driven",
+          "Plot driven",
+          "Diverse Characters",
+          "Strong Character Development",
+          "Character driven",
+          "dark",
+          "mysterious"
+         ],
+         "title": "The Coworker",
+         "users_count": 557,
+         "users_read_count": 312
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 286,
+         "alternative_titles": [
+          "The Tenant",
+          "La inquilina",
+          "A inquilina",
+          "A Inquilina",
+          "Lokatorka",
+          "Chiriașa",
+          "La locataire",
+          "De huurder"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Brown",
+         "description": "Blake Porter is riding high, until he's not. Fired abruptly from his job as a VP of marketing and unable to make the mortgage payments on the new brownstone he shares with his fiancée, he's desperate to make ends meet.\n\nEnter Whitney. Beautiful, charming, down-to-earth, and looking for a room to rent. She's exactly what Blake's looking for. Or is she?\n\nBecause something isn't quite right. The neighbors start treating Blake differently. The smell of decay permeates his home, no matter how hard he scrubs. Strange noises jar him awake in the middle of the night. And soon Blake fears someone knows his darkest secrets...\n\nDanger lives right at home, and by the time Blake realizes it, it'll be far too late. The trap is already set.",
+         "featured_series": {},
+         "genres": [
+          "Thriller",
+          "Investigation Thriller",
+          "2025-books",
+          "Audiobooks",
+          "did-not-finish",
+          "Psychological",
+          "Mystery/Thriller",
+          "Mystery",
+          "[\"did-not-finish\"",
+          "\"Thriller\""
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "1667060",
+         "image": {
+          "color": "#9b221f",
+          "color_name": "Brown",
+          "height": 205,
+          "id": 4297143,
+          "url": "https://assets.hardcover.app/external_data/61892437/3c152032e71be91d275a5b0b6daf4200169a8786.jpeg",
+          "width": 128
+         },
+         "isbns": [
+          "1464238812",
+          "9781464238819",
+          "1464251290",
+          "9781464251290",
+          "9791387512453",
+          "1464253641",
+          "9781464253645",
+          "8501925004",
+          "9788501925008",
+          "9895704550",
+          "9789895704552",
+          "8368692849",
+          "9788368692846",
+          "6303055052",
+          "9786303055053",
+          "1464227314",
+          "9781464227318",
+          "1464228620",
+          "9781464228629",
+          "2824625538",
+          "9782824625539",
+          "9791387512446",
+          "9032521616",
+          "9789032521615",
+          "282462633X",
+          "9782824626338"
+         ],
+         "lists_count": 99,
+         "moods": [
+          "mysterious",
+          "tense",
+          "dark",
+          "Adventurous",
+          "emotional",
+          "challenging",
+          "sad",
+          "unsettling",
+          "funny"
+         ],
+         "pages": 356,
+         "prompts_count": 0,
+         "rating": 3.607142857142857,
+         "ratings_count": 238,
+         "release_date": "2025-01-01",
+         "release_year": 2025,
+         "reviews_count": 36,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-tenant-2025",
+         "tags": [
+          "Unloveable Characters",
+          "Not Diverse Characters",
+          "Strong Character Development",
+          "A mix driven",
+          "Weak Character Development",
+          "Diverse Characters",
+          "Character driven",
+          "Plot driven",
+          "Identity",
+          "Single POV"
+         ],
+         "title": "The Tenant",
+         "users_count": 555,
+         "users_read_count": 323
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 329,
+         "alternative_titles": [
+          "Querida Debbie",
+          "Dear Debbie",
+          "Cara Debbie",
+          "Lieve Debbie"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Brown",
+         "description": "Debbie Mullen is losing it. For years, she has compiled all of her best advice into her column, Dear Debbie, where the wives of New England come for sympathy and neighborly advice. Through her work, Debbie has heard from countless women who are ignored, belittled, or even abused by their husbands. And Debbie does her best to guide them in the right direction. Or at least, she did.\n\nThese days, Debbie’s life seems to be spiraling out of control. She just lost her job. Something strange is happening with her teenage daughters. And her husband is keeping secrets, according to the tracking app she installed on his phone. Now, Debbie’s done being the bigger person.\n\nShe’s done being reasonable and practical. It’s time to take her own advice.\n\nAnd now it’s time for payback against all the people in her life who deserve it the most.",
+         "featured_series": {},
+         "genres": [
+          "Murder",
+          "Psychology",
+          "Thriller & Suspense",
+          "Mystery/Thriller"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "2034493",
+         "image": {
+          "color": "#7bb604",
+          "color_name": "Brown",
+          "height": 500,
+          "id": 5899834,
+          "url": "https://assets.hardcover.app/edition/32212018/2f9b087a30eccadaffd6a0128d6c1bedc87615e9.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "6555659424",
+          "9786555659429",
+          "9791224205081",
+          "9032522019",
+          "9789032522018",
+          "1464249628",
+          "9781464249624",
+          "1464280169",
+          "9781464280160",
+          "9791387512439",
+          "1464266484",
+          "9781464266485"
+         ],
+         "lists_count": 54,
+         "moods": [
+          "mysterious",
+          "dark",
+          "tense",
+          "funny",
+          "lighthearted",
+          "Shocking",
+          "\"funny\"]",
+          "relaxing",
+          "challenging",
+          "emotional"
+         ],
+         "pages": 338,
+         "prompts_count": 1,
+         "rating": 3.748815165876777,
+         "ratings_count": 211,
+         "release_date": "2026-01-27",
+         "release_year": 2026,
+         "reviews_count": 41,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "dear-debbie",
+         "tags": [
+          "Not Diverse Characters",
+          "Unloveable Characters",
+          "Weak Character Development",
+          "Plot driven",
+          "Strong Character Development",
+          "A mix driven",
+          "Loveable Characters",
+          "\"Unloveable Characters\"",
+          "\"Not Diverse Characters\"]",
+          "\"Weak Character Development\""
+         ],
+         "title": "Dear Debbie",
+         "users_count": 469,
+         "users_read_count": 282
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 182,
+         "alternative_titles": [
+          "The Perfect Son",
+          "O filho perfeito",
+          "De perfecte zoon",
+          "O Filho Perfeito"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "kidnapping",
+          "Murder",
+          "Torture",
+          "confinement"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "From Sunday Times bestselling author Freida McFadden All families have secrets. But some secrets are deadly. Erika Cass has a perfect family and a perfect life. Until, one quiet evening, two detectives show up at her front door. \"Mrs. Cass, we were hoping your son could answer a few questions about the girl who disappeared last night...\" A high school girl has vanished from their quiet neighborhood, and the police suspect the worst. Erika's teenage son, Liam, was the last person to see the girl alive. Erika has always sensed something... different in her seemingly perfect oldest child. He's charming, smart, and popular, but mothers have the best instincts, and Erika knows there's more to her son than meets the eye. She wants to believe he's innocent, but as the evidence mounts, she can't deny the truth--Liam may have done the unthinkable. Sunday Times bestselling author Freida McFadden delivers a twisted, thought-provoking story about a family's loyalty pushed to the limits.",
+         "featured_series": {},
+         "genres": [
+          "Mystery",
+          "Thriller",
+          "Thriller & Suspense",
+          "did-not-finish",
+          "Audiobooks",
+          "Mystery/Thriller",
+          "[\"Thriller\"",
+          "\"Audiobooks\"",
+          "\"Mystery\"]",
+          "\"did-not-finish\""
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "563029",
+         "image": {
+          "color": "#d6d8ca",
+          "color_name": "Beige",
+          "height": 500,
+          "id": 3289655,
+          "url": "https://assets.hardcover.app/edition/31487114/5908fa1afc6ee658a7b63d6e773d2d12e6ee2e37.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "1464228590",
+          "9781464228599",
+          "6555658797",
+          "9786555658798",
+          "1666196894",
+          "9781666196894",
+          "9798635011362",
+          "9032520784",
+          "9789032520786",
+          "1666196886",
+          "9781666196887",
+          "989570786X",
+          "9789895707867",
+          "9032520636",
+          "9789032520632",
+          "1464227292",
+          "9781464227295"
+         ],
+         "lists_count": 98,
+         "moods": [
+          "mysterious",
+          "tense",
+          "dark",
+          "emotional",
+          "sad",
+          "challenging",
+          "Adventurous",
+          "fast-paced",
+          "relaxing"
+         ],
+         "pages": 320,
+         "prompts_count": 1,
+         "rating": 3.707070707070707,
+         "ratings_count": 198,
+         "release_date": "2019-10-18",
+         "release_year": 2019,
+         "reviews_count": 21,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-perfect-son",
+         "tags": [
+          "Unloveable Characters",
+          "Weak Character Development",
+          "Not Diverse Characters",
+          "A mix driven",
+          "Diverse Characters",
+          "Character driven",
+          "Strong Character Development",
+          "Plot driven",
+          "Tense",
+          "Multi POV"
+         ],
+         "title": "The Perfect Son",
+         "users_count": 446,
+         "users_read_count": 275
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 272,
+         "alternative_titles": [
+          "De bruiloft van de hulp",
+          "El casament de l'assistenta",
+          "O Casamento da Criada",
+          "The Housemaid's Wedding A Short Story",
+          "Weil sie dich kennt",
+          "The Housemaid's Wedding",
+          "Finché morte non ci separi",
+          "The Housemaid’s Wedding – A menyasszony otthona",
+          "La femme de ménage se marie",
+          "La Femme de ménage se marie",
+          "La femme de ménage se marie: Une nouvelle de Freida McFadden",
+          "Сватбата на прислужницата",
+          "Nunta Menajerei",
+          "O casamento da empregada",
+          "La boda de la asistenta"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 2,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Pink",
+         "description": "<b>Jusqu'à ce que la mort les sépare... <br />La femme de ménage a l'immense joie de vous inviter à son mariage. La noce sera célébrée par un trio de comédiens pour une lecture immersive et haletante.</b> <br /> <p>Aujourd'hui est censé être le plus beau jour de la vie de Millie. La femme de ménage se marie avec Enzo, l'homme de ses rêves, et rien ne peut gâcher son bonheur. D'autant que ses parents, avec lesquels elle est brouillée depuis quinze ans, ont promis d'assister à la cérémonie. Mais alors qu'elle devrait se préoccuper uniquement de sa robe et de sa coiffure, Millie est confrontée à un sérieux problème : quelqu'un ne veut pas qu'elle vive assez longtemps pour prononcer ses vœux. Quelqu'un qui épie ses faits et gestes, jusque dans sa chambre. Prise au piège, Millie décide pourtant de ne pas se laisser intimider. Elle se mariera coûte que coûte, pour le meilleur et pour le pire. Mais le pire pourrait bien arriver plus tôt que prévu... Et si la femme de ménage avait un ultime secret à révéler ?</p>",
+         "featured_series": {
+          "collection": false,
+          "details": "2.5",
+          "featured": true,
+          "id": 395678,
+          "position": 2.5,
+          "series": {
+           "books_count": 6,
+           "id": 29232,
+           "name": "The Housemaid",
+           "primary_books_count": 3,
+           "slug": "the-housemaid"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 2.5,
+         "genres": [
+          "Mystery",
+          "Suspense",
+          "Crime",
+          "Thriller & Suspense",
+          "Thriller"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "1599903",
+         "image": {
+          "color": "#a9a2ae",
+          "color_name": "Pink",
+          "height": 500,
+          "id": 4077587,
+          "url": "https://assets.hardcover.app/edition/31672511/82cdfed48ba9820e481b72041e31cd36eeec8942.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "9032521527",
+          "9789032521523",
+          "8419756989",
+          "9788419756985",
+          "9895703775",
+          "9789895703777",
+          "3641335140",
+          "9783641335144",
+          "9798344920047",
+          "882279415X",
+          "9788822794154",
+          "9636831386",
+          "9789636831387",
+          "2824629878",
+          "9782824629872",
+          "2824629428",
+          "9782824629421",
+          "9791036643354",
+          "6303054528",
+          "9786303054520",
+          "6555657553",
+          "9786555657555",
+          "8491299645",
+          "9788491299646",
+          "1666698660",
+          "9781666698664"
+         ],
+         "lists_count": 63,
+         "moods": [
+          "mysterious",
+          "tense",
+          "dark",
+          "emotional",
+          "hopeful",
+          "relaxing",
+          "lighthearted"
+         ],
+         "pages": 74,
+         "prompts_count": 0,
+         "rating": 3.160975609756098,
+         "ratings_count": 205,
+         "release_date": "2024-11-22",
+         "release_year": 2024,
+         "reviews_count": 25,
+         "series_ids": [
+          29232
+         ],
+         "series_names": [
+          "The Housemaid"
+         ],
+         "slug": "the-housemaids-wedding",
+         "subtitle": "A Short Story",
+         "tags": [
+          "Not Diverse Characters",
+          "Weak Character Development",
+          "Loveable Characters",
+          "Plot driven",
+          "A mix driven",
+          "Strong Character Development",
+          "Unloveable Characters",
+          "Single POV"
+         ],
+         "title": "The Housemaid's Wedding",
+         "users_count": 431,
+         "users_read_count": 301
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 154,
+         "alternative_titles": [
+          "One By One",
+          "Até o último de nós",
+          "Een voor een"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "Claire Matchett needs this trip. It will be a break from work and raising children. A chance to repair her damaged marriage. A week of hiking and hot tubbing with friends at a luxurious hotel in the woods, disconnected from the pressures of real life.\n\nThen, on a lonely dirt road, Claire's minivan breaks down. With no cell reception, the group has no choice but to walk the rest of the way to their remote accommodation. But the forest is dark and difficult to navigate and, hours later, they are lost. Hopelessly lost.\n\nAs they venture deeper into the woods, the members of their party are struck down mysteriously, one by one. Are they being hunted? And by what―or who? As Claire's dream vacation descends into a nightmare, something becomes clear: only one of them will return home alive.\n\nA taut story of betrayal and survival from New York Times bestselling author Freida McFadden that will leave you wondering if there's any way out of the woods…",
+         "featured_series": {},
+         "genres": [
+          "Mystery",
+          "Thriller",
+          "Suspense",
+          "Audiobooks",
+          "physical-tbr",
+          "Mystery/Thriller",
+          "[\"Thriller\"",
+          "\"Audiobooks\"",
+          "\"Mystery\"",
+          "\"physical-tbr\"]"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "654019",
+         "image": {
+          "color": "#7aa5b7",
+          "color_name": "Purple",
+          "height": 500,
+          "id": 4260564,
+          "url": "https://assets.hardcover.app/edition/30635227/64a157c41d23567ebaac9056a42c8a23c06c1b74.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "6555657677",
+          "9786555657678",
+          "9032521810",
+          "9789032521813",
+          "6555657685",
+          "9786555657685",
+          "9798669479893",
+          "1728296196",
+          "9781728296190"
+         ],
+         "lists_count": 81,
+         "moods": [
+          "tense",
+          "mysterious",
+          "dark",
+          "emotional",
+          "sad",
+          "challenging",
+          "Adventurous",
+          "hopeful",
+          "fast-paced",
+          "reflective"
+         ],
+         "pages": 294,
+         "prompts_count": 0,
+         "rating": 3.676616915422886,
+         "ratings_count": 201,
+         "release_date": "2020-07-13",
+         "release_year": 2020,
+         "reviews_count": 21,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "one-by-one-b9c330d7-467e-40d3-8d80-f873396e4864",
+         "tags": [
+          "Unloveable Characters",
+          "Not Diverse Characters",
+          "A mix driven",
+          "Weak Character Development",
+          "Strong Character Development",
+          "Diverse Characters",
+          "Character driven",
+          "Plot driven",
+          "dark",
+          "Tense"
+         ],
+         "title": "One By One",
+         "users_count": 423,
+         "users_read_count": 256
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 183,
+         "alternative_titles": [
+          "A Intrusa",
+          "The Intruder",
+          "L'intruse"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Pink",
+         "description": "There's someone at your front door - should you let them in? Find out in a riveting new thriller from global sensation and #1 New York Times bestselling author of The Housemaid, Freida McFadden! Who knows what the storm will blow in... Casey's cabin in the wilderness is not built for a hurricane. Her roof shakes, the lights flicker, and the tree outside her front door sways ominously in the wind. But she's a lot more worried about the girl she discovers lurking outside her kitchen window. She's young. She's alone. And she's covered in blood. The girl won't explain where she came from, or loosen her grip on the knife in her right hand. And when Casey makes a disturbing discovery in the middle of the night, things take a turn for the worse. The girl has a dark secret. One she'll kill to keep. And if Casey gets too close to the truth, she may not live to see the morning. In this taut, deadly tale of survival and desperation, #1 New York Times bestselling author Freida McFadden explores how far one girl will go to save herself.",
+         "featured_series": {},
+         "genres": [
+          "Thrillers",
+          "Thriller",
+          "2025-books",
+          "Audiobooks",
+          "did-not-finish",
+          "Crime",
+          "Suspense",
+          "Psychological",
+          "\"2025-books\"]",
+          "\"Audiobooks\""
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "1908591",
+         "image": {
+          "color": "#a5a4af",
+          "color_name": "Pink",
+          "height": 148,
+          "id": 5836601,
+          "url": "https://assets.hardcover.app/external_data/1399891/b2866f4f6be7bf7fc5e6af7a3ffd8936f601ac94.jpeg",
+          "width": 98
+         },
+         "isbns": [
+          "8501925284",
+          "9788501925282",
+          "1464228612",
+          "9781464228612",
+          "1464260915",
+          "9781464260919",
+          "2824625252",
+          "9782824625256",
+          "2824624736",
+          "9782824624730",
+          "9798349102691",
+          "1464251320",
+          "9781464251320"
+         ],
+         "lists_count": 75,
+         "moods": [
+          "tense",
+          "mysterious",
+          "emotional",
+          "dark",
+          "sad"
+         ],
+         "pages": 288,
+         "prompts_count": 0,
+         "rating": 3.68705035971223,
+         "ratings_count": 139,
+         "release_date": "2025-01-01",
+         "release_year": 2025,
+         "reviews_count": 19,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-intruder-2025",
+         "tags": [
+          "A mix driven",
+          "Unloveable Characters",
+          "Not Diverse Characters",
+          "Weak Character Development",
+          "Strong Character Development",
+          "2025 | Rank 20",
+          "Diverse Characters",
+          "Character driven",
+          "Multi POV",
+          "2025 Release; 2020s; Modern Discovery; Goodreads 2020-2025 Collection; Thriller"
+         ],
+         "title": "The Intruder",
+         "users_count": 383,
+         "users_read_count": 193
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 168,
+         "alternative_titles": [
+          "Do Not Disturb",
+          "Do Not Distrub",
+          "Não Incomodar"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Brown",
+         "description": "To avoid spending her life in prison, Quinn makes a run for it. She leaves behind her home, her job, and her family. She grabs her passport and heads for the northern border before the police can discover what she’s done.\n\nBut when an unexpected snowstorm forces her off the road, Quinn must take refuge at the broken-down, isolated Baxter Motel. The handsome and kindly owner, Nick Baxter, is only too happy to offer her a cheap room for the night.\n\nUnfortunately, the Baxter Motel isn’t the quiet, safe haven it seemed to be. The motel has a dark and disturbing past. And in the dilapidated house across the way, the silhouette of Nick's ailing wife is always at the window. Always watching.\n\nIn the morning, Quinn must leave the motel. She'll pack up her belongings and get back on the road to freedom.\n\nBut first, she must survive the night.",
+         "featured_series": {},
+         "genres": [
+          "Thriller",
+          "Mystery",
+          "Suspense",
+          "did-not-finish",
+          "Psychological",
+          "\"Mystery\"",
+          "[\"Thriller\"",
+          "\"did-not-finish\"]",
+          "\"Audiobooks\"",
+          "Mystery/Thriller"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "654018",
+         "image": {
+          "color": "#a16a05",
+          "color_name": "Brown",
+          "height": 1200,
+          "id": 5228199,
+          "url": "https://assets.hardcover.app/editions/30635226/2bb1191a-0665-4027-9cf8-bbcaaffe0ec4.jpg",
+          "width": 749
+         },
+         "isbns": [
+          "1666196878",
+          "9781666196870",
+          "1464227284",
+          "9781464227288",
+          "9798474673417",
+          "9798331996581",
+          "9895703414",
+          "9789895703418",
+          "1464251304",
+          "9781464251306"
+         ],
+         "lists_count": 68,
+         "moods": [
+          "tense",
+          "mysterious",
+          "dark",
+          "emotional",
+          "fast-paced",
+          "challenging",
+          "reflective",
+          "sad",
+          "Adventurous"
+         ],
+         "pages": 325,
+         "prompts_count": 1,
+         "rating": 3.590062111801242,
+         "ratings_count": 161,
+         "release_date": "2021-09-07",
+         "release_year": 2021,
+         "reviews_count": 24,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "do-not-disturb-2021",
+         "tags": [
+          "Unloveable Characters",
+          "A mix driven",
+          "Strong Character Development",
+          "Diverse Characters",
+          "Weak Character Development",
+          "Not Diverse Characters",
+          "Character driven",
+          "Loveable Characters",
+          "mysterious",
+          "Tense"
+         ],
+         "title": "Do Not Disturb",
+         "users_count": 381,
+         "users_read_count": 223
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 105,
+         "alternative_titles": [
+          "A mulher em silêncio",
+          "The Wife Upstairs",
+          "La mujer de arriba",
+          "De vrouw op zolder",
+          "A Mulher no Andar de Cima",
+          "Die Ehefrau - Was hat sie zu verbergen?"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Brown",
+         "description": "Victoria Barnett has it all. A great career. A handsome and loving husband. A beautiful home in the suburbs and a plan to fill it with children. Life is perfect -- or so it seems. Then she's in a terrible accident... and everything falls apart. Now Victoria is unalbe to walk. She can't feed or dress herself. She can't even speak. She is confined to the top floor of her house with twenty-four-hour care. Sylvia Robinson is hired by Victoria's husband to help care for her. But it turns out Victoria isn't as impaired as Sylvia was led to believe. There's a story Victoria desperately wants to tell... if only she can get out the words. Then Sylvia discovers Victoria's diary hidden away in a drawer. And what's inside is shocking.",
+         "featured_series": {},
+         "genres": [
+          "Thriller",
+          "Suspense",
+          "Mystery",
+          "\"Mystery\"]",
+          "\"Audiobooks\"",
+          "\"did-not-finish\"",
+          "Diaries",
+          "[\"Thriller\"",
+          "did-not-finish",
+          "Audiobooks"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "884143",
+         "image": {
+          "color": "#97970c",
+          "color_name": "Brown",
+          "height": 500,
+          "id": 2983939,
+          "url": "https://assets.hardcover.app/edition/30903471/813981958d778bf11ff468712bd69dded2f20140.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "6555659211",
+          "9786555659214",
+          "1666527025",
+          "9781666527025",
+          "9798645358082",
+          "8491298509",
+          "9788491298502",
+          "8491299599",
+          "9788491299592",
+          "9032521489",
+          "9789032521486",
+          "9895704127",
+          "9789895704125",
+          "3453428102",
+          "9783453428102"
+         ],
+         "lists_count": 56,
+         "moods": [
+          "dark",
+          "tense",
+          "mysterious",
+          "emotional",
+          "sad",
+          "Adventurous",
+          "fast-paced",
+          "reflective",
+          "challenging"
+         ],
+         "pages": 414,
+         "prompts_count": 0,
+         "rating": 3.704545454545455,
+         "ratings_count": 132,
+         "release_date": "2020-01-01",
+         "release_year": 2020,
+         "reviews_count": 18,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-wife-upstairs-2020",
+         "tags": [
+          "A mix driven",
+          "Unloveable Characters",
+          "Not Diverse Characters",
+          "Diverse Characters",
+          "Loveable Characters",
+          "Weak Character Development",
+          "Strong Character Development",
+          "Character driven",
+          "fast-paced",
+          "dark"
+         ],
+         "title": "The Wife Upstairs",
+         "users_count": 346,
+         "users_read_count": 181
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 102,
+         "alternative_titles": [
+          "Want to Know a Secret?"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "Influencer and baking sensation April Masterson knows the secret to the perfect gooey brownies. Or how to make key lime squares that will melt in your mouth. But if you keep watching her offline, you may find out some other secrets about April. Secrets she'd rather you didn't know.\n\nLike… Where did her son go when he snuck out late at night? What was she doing with the local soccer coach behind fogged windows?\n\nAnd what's buried in her backyard?\n\nApril's secrets are enough to destroy her.\n\nI'll make sure of that.",
+         "featured_series": {},
+         "genres": [
+          "Thriller",
+          "Mystery",
+          "Audiobooks",
+          "did-not-finish",
+          "Mystery/Thriller",
+          "[\"Thriller\"",
+          "\"did-not-finish\"",
+          "\"Mystery\"]",
+          "\"Audiobooks\"",
+          "Suspense"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "884138",
+         "image": {
+          "color": "#504f59",
+          "color_name": "Purple",
+          "height": 500,
+          "id": 6094120,
+          "url": "https://assets.hardcover.app/edition/32404110/dc4f988af5e8566cba29126e62ce0fb6b3aaf132.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "1464264848",
+          "9781464264849",
+          "1666617024",
+          "9781666617023",
+          "1464249601",
+          "9781464249600"
+         ],
+         "lists_count": 50,
+         "moods": [
+          "dark",
+          "mysterious",
+          "tense",
+          "challenging",
+          "emotional",
+          "fast-paced"
+         ],
+         "pages": 368,
+         "prompts_count": 0,
+         "rating": 3.549382716049382,
+         "ratings_count": 81,
+         "release_date": "2021-01-05",
+         "release_year": 2021,
+         "reviews_count": 11,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "want-to-know-a-secret",
+         "tags": [
+          "Unloveable Characters",
+          "dark",
+          "Tense",
+          "mysterious",
+          "A mix driven",
+          "Strong Character Development",
+          "Diverse Characters",
+          "Multi POV",
+          "Plot driven",
+          "Weak Character Development"
+         ],
+         "title": "Want to Know a Secret?",
+         "users_count": 256,
+         "users_read_count": 122
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 191,
+         "alternative_titles": [
+          "The Divorce",
+          "El divorcio",
+          "O Divórcio"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Purple",
+         "description": "Naomi was living the quintessential love story. Boy meets girl. They fall in love, get married, buy a dream house, start a family…\n\nThen―he kicks her out, hires the city’s best divorce lawyers, drains their accounts, and takes up with a 20-something.\n\nIt’s a brutal end to the story. Naomi should accept defeat: move into a dingy apartment, get back into the workforce, and piece together the shattered remains of her life.\n\nExcept, why should she?\n\nInstead, Naomi fixates on her husband’s new girlfriend. What begins as cynical curiosity soon twists into obsession―and then into something far darker. As Naomi uncovers secrets she never imagined, she realizes her own life may be in danger.\n\nBut if it keeps her perfect family intact, isn’t it worth it?",
+         "featured_series": {},
+         "genres": [
+          "2026-books",
+          "Thriller",
+          "did-not-finish",
+          "Audiobooks",
+          "Mystery/Thriller",
+          "\"Thriller\"",
+          "\"Audiobooks\"]",
+          "[\"did-not-finish\"",
+          "\"2026-books\""
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "2423468",
+         "image": {
+          "color": "#ad165f",
+          "color_name": "Purple",
+          "height": 500,
+          "id": 6734054,
+          "url": "https://assets.hardcover.app/edition/32696497/78e1c0c092b7846b2ae148c842262624e51588cb.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "1464249636",
+          "9781464249631",
+          "1464282765",
+          "9781464282768",
+          "1464280193",
+          "9781464280191",
+          "9791388163548",
+          "9895706987",
+          "9789895706983"
+         ],
+         "lists_count": 34,
+         "moods": [
+          "tense",
+          "dark",
+          "emotional",
+          "reflective",
+          "Adventurous",
+          "mysterious"
+         ],
+         "pages": 368,
+         "prompts_count": 0,
+         "rating": 3.510416666666667,
+         "ratings_count": 96,
+         "release_date": "2026-05-26",
+         "release_year": 2026,
+         "reviews_count": 28,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-divorce-2026",
+         "tags": [
+          "A mix driven",
+          "Weak Character Development",
+          "Loveable Characters",
+          "Not Diverse Characters",
+          "Unloveable Characters",
+          "Multi POV",
+          "ebook",
+          "Strong Character Development"
+         ],
+         "title": "The Divorce",
+         "users_count": 240,
+         "users_read_count": 133
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 91,
+         "alternative_titles": [
+          "Death Row"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "confinement",
+          "Death",
+          "Medical content",
+          "Grief",
+          "Car accident",
+          "Infidelity",
+          "Abandonment"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Beige",
+         "description": "Talia Kemper is on death row for murdering her husband. She had an alibi and no known motive, yet Talia's unwavering protestations of innocence have always been ignored. Then one day in the visiting area, she sees a recognizable stranger she's certain is her husband. It turns out the man she's been convicted of killing may not be dead after all. But as the days tick away toward Talia's execution, what will it take for her to be believed?\n\nDeath Row is part of Alibis, a collection of stories about lies, truth, and deception.",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 909547,
+          "position": 1.0,
+          "series": {
+           "books_count": 6,
+           "id": 179407,
+           "name": "Alibis Collection",
+           "primary_books_count": 6,
+           "slug": "alibis-collection"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Thriller",
+          "2025-books",
+          "did-not-finish",
+          "Mystery",
+          "\"Mystery\"]",
+          "\"2025-books\"",
+          "\"did-not-finish\"",
+          "[\"Thriller\""
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "1861690",
+         "image": {
+          "color": "#dee1d9",
+          "color_name": "Beige",
+          "height": 1000,
+          "id": 4906405,
+          "url": "https://assets.hardcover.app/editions/31995504/6e3b7d36-5856-4e06-a946-375a60ee3585.jpg",
+          "width": 667
+         },
+         "isbns": [
+          "1662532261",
+          "9781662532269"
+         ],
+         "lists_count": 61,
+         "moods": [
+          "mysterious",
+          "dark",
+          "tense",
+          "Shocked",
+          "emotional"
+         ],
+         "pages": 70,
+         "prompts_count": 0,
+         "rating": 3.46875,
+         "ratings_count": 112,
+         "release_date": "2025-06-01",
+         "release_year": 2025,
+         "reviews_count": 18,
+         "series_ids": [
+          179407
+         ],
+         "series_names": [
+          "Alibis Collection"
+         ],
+         "slug": "death-row-2025",
+         "tags": [
+          "Weak Character Development",
+          "Not Diverse Characters",
+          "A mix driven",
+          "Unloveable Characters",
+          "Death Row",
+          "Plot driven",
+          "Single POV",
+          "2025 Release; 2020s; Modern Discovery; Goodreads 2020-2025 Collection; Thriller"
+         ],
+         "title": "Death Row",
+         "users_count": 240,
+         "users_read_count": 152
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 101,
+         "alternative_titles": [
+          "The Surrogate Mother",
+          "Barriga de Aluguer"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Pink",
+         "description": "\"One of the best thrillers I've ever read!\" --Amazon customer Abby wants a baby more than anything. But after years of failed infertility treatments and adoptions that have fallen through, it seems like motherhood is not in her future. That is, until her personal assistant Monica makes a generous offer that will make all of Abby's dreams come true. But it turns out Monica isn't who she says she is. The woman now carrying Abby's child has an unspeakable secret. And she will stop at nothing to get what she wants.",
+         "featured_series": {},
+         "genres": [
+          "Thriller",
+          "Suspense",
+          "Mystery",
+          "Mystery/Thriller"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "884126",
+         "image": {
+          "color": "#dbd1d2",
+          "color_name": "Pink",
+          "height": 500,
+          "id": 2983912,
+          "url": "https://assets.hardcover.app/edition/30903454/8aa6b3218ed2f540ef6f951cc8beeced8332d7e2.jpeg",
+          "width": 313
+         },
+         "isbns": [
+          "989570612X",
+          "9789895706129",
+          "166661825X",
+          "9781666618259",
+          "1464227306",
+          "9781464227301",
+          "1464251312",
+          "9781464251313"
+         ],
+         "lists_count": 49,
+         "moods": [
+          "mysterious",
+          "tense",
+          "dark",
+          "fast-paced",
+          "Adventurous",
+          "challenging"
+         ],
+         "pages": 340,
+         "prompts_count": 0,
+         "rating": 3.647727272727272,
+         "ratings_count": 88,
+         "release_date": "2018-10-10",
+         "release_year": 2018,
+         "reviews_count": 13,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-surrogate-mother",
+         "tags": [
+          "Not Diverse Characters",
+          "Weak Character Development",
+          "Unloveable Characters",
+          "A mix driven",
+          "Multi POV",
+          "fast-paced",
+          "Character driven",
+          "Tense",
+          "mysterious"
+         ],
+         "title": "The Surrogate Mother",
+         "users_count": 239,
+         "users_read_count": 127
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 337,
+         "alternative_titles": [
+          "The Witch"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Sexual Assault (off page)",
+          "sexual harassment",
+          "Murder",
+          "Fire/Fire injury",
+          "Lynching",
+          "Infertility"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Green",
+         "description": "Some secrets don't die―they wait.\n\nWhen Julia Barlow loses her job and her apartment, she has nowhere left to go but Pemberton, her family's sprawling seventeenth-century estate in rural Massachusetts. Officially, she's there to check in on her aging grandmother. Unofficially, she's hoping the old house will give her a place to disappear.\n\nInstead, Pemberton begins to unravel her.\n\nEvery night, the grandfather clock stops at exactly 3:41 a.m. The lights flicker without warning. And a disembodied voice cries for help outside Julia's bedroom door.\n\nAs Julia digs into the house's dark history, she uncovers the story of a woman executed for witchcraft in 1692―and realizes the past may not be finished with Pemberton yet. When decades of family lies begin to surface, Julia must confront a terrifying truth: Pemberton may be haunted by women whose voices refuse to stay silent.\n\nFrom #1 New York Times bestselling author Freida McFadden comes The Witch, a chilling, twist-filled thriller about secrets―those we inherit, those we bury, and those people will burn to keep silent.",
+         "featured_series": {},
+         "genres": [
+          "Mystery/Thriller",
+          "Women's Fiction",
+          "Psychological",
+          "Domestic Thrillers",
+          "Suspense"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "2549388",
+         "image": {
+          "color": "#06671a",
+          "color_name": "Green",
+          "height": 2775,
+          "id": 7924880,
+          "url": "https://assets.hardcover.app/edition/32846306/d1726440-3a7a-47ca-ac3e-f0295d6c8c44.jpg",
+          "width": 1838
+         },
+         "isbns": [
+          "1464249644",
+          "9781464249648",
+          "9798349169328"
+         ],
+         "lists_count": 29,
+         "moods": [
+          "Adventurous"
+         ],
+         "pages": 352,
+         "prompts_count": 0,
+         "rating": 3.969387755102041,
+         "ratings_count": 49,
+         "release_date": "2026-10-06",
+         "release_year": 2026,
+         "reviews_count": 10,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-witch-2026",
+         "tags": [
+          "Dual POV"
+         ],
+         "title": "The Witch",
+         "users_count": 220,
+         "users_read_count": 83
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 56,
+         "alternative_titles": [
+          "The Gift"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "White",
+         "description": "\"It’s Christmas Eve and Stella Hansen is broke. She is so broke that despite working two jobs, she can’t even afford a present for her husband on their first Christmas as man and wife. But then a mysterious storekeeper at a pawn shop offers Stella an intriguing trade. Stella wants more than anything to buy her husband the Christmas gift of his dreams. But will it come at a terrible price?\" --",
+         "featured_series": {},
+         "genres": [
+          "Thriller",
+          "Audiobooks",
+          "Christmas",
+          "[\"Thriller\"",
+          "\"Audiobooks\"",
+          "\"Christmas\"",
+          "\"Fiction\"]"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "884141",
+         "image": {
+          "color": "#e9e5e4",
+          "color_name": "White",
+          "height": 1600,
+          "id": 7770449,
+          "url": "https://assets.hardcover.app/external_data/4088920/fe21183a47c8d5c933dad1ed29b33d9ed3718b17.jpeg",
+          "width": 1000
+         },
+         "isbns": [
+          "1666651419",
+          "9781666651416"
+         ],
+         "lists_count": 51,
+         "moods": [
+          "dark",
+          "mysterious",
+          "tense",
+          "emotional",
+          "lighthearted",
+          "sad",
+          "reflective",
+          "funny"
+         ],
+         "pages": 53,
+         "prompts_count": 0,
+         "rating": 3.239130434782609,
+         "ratings_count": 92,
+         "release_date": "2022-12-04",
+         "release_year": 2022,
+         "reviews_count": 13,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-gift-0ecf9617-6eb8-4d5c-9cf4-a848e3a86445",
+         "tags": [
+          "Not Diverse Characters",
+          "Unloveable Characters",
+          "A mix driven",
+          "Weak Character Development",
+          "Loveable Characters",
+          "Strong Character Development",
+          "Plot driven",
+          "Single POV"
+         ],
+         "title": "The Gift",
+         "users_count": 203,
+         "users_read_count": 130
+        },
+        "highlight": {
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 1157451471441625097,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "1157451471441625097",
+         "tokens_matched": 2,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690497,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "Freida McFadden",
+       "per_page": 25,
+       "q": "Freida McFadden"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 5
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

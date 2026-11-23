@@ -1,0 +1,948 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "intitle:La hipótesis del amor inauthor:Ali Hazelwood"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 29,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "1TigEQAAQBAJ",
+     "etag": "Xmg311PxcTQ",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/1TigEQAAQBAJ",
+     "volumeInfo": {
+      "title": "La hipótesis del amor",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Contraluz Editorial",
+      "publishedDate": "2022-03-17",
+      "description": "YA A LA VENTA 6a EDICIÓN LA COMEDIA ROMÁNTICA MÁS ESPERADA DEL AÑO QUE HA CAUSADO SENSACIÓN EN TIKTOK. Una relación falsa entre dos científicos se topa con la irresistible fuerza de la atracción. Olive Smith es una doctoranda de tercer año que no cree en las relaciones amorosas duraderas, pero su mejor amiga, Ahn, sí, y por eso Olive se ha metido en un lío monumental. A Ahn le gusta el exnovio de Olive, pero jamás daría el primer paso porque es una buena amiga. A Olive no le va a resultar nada fácil convencerla de que ha pasado página, puesto que los científicos necesitan pruebas. Por eso, como cualquier mujer con un mínimo de amor propio, se deja llevar por el pánico y besa al primer hombre con el que se encuentra para que Ahn la vea. Ese hombre es nada más y nada menos que Adam Carlsen, un joven profesor tan reputado por la calidad de su trabajo como por su imbecilidad. Así que Olive se queda de piedra cuando Carlsen accede a mantener su farsa en secreto y ser su novio falso. Sin embargo, después de que un importante congreso científico se convierta en un desastre y Adam vuelva a sorprenderla con su apoyo inquebrantable (y sus inquebrantables abdominales), su pequeño experimento se acerca peligrosamente al punto de combustión. Olive no tarda en descubrir que la única cosa más complicada que una hipótesis sobre el amor es analizar su propio corazón bajo el microscopio.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788418945199"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8418945192"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 397,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.3.3.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=1TigEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=1TigEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=1TigEQAAQBAJ&printsec=frontcover&dq=intitle:La+hip%C3%B3tesis+del+amor+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=1TigEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=1TigEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 6.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 6.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=1TigEQAAQBAJ&rdid=book-1TigEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 6990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 6990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_hip%C3%B3tesis_del_amor-sample-epub.acsm?id=1TigEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_hip%C3%B3tesis_del_amor-sample-pdf.acsm?id=1TigEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=1TigEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Olive no tarda en descubrir que la única cosa más complicada que una hipótesis sobre el amor es analizar su propio corazón bajo el microscopio."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "AW-gEQAAQBAJ",
+     "etag": "9Wpe3WMD7Aw",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/AW-gEQAAQBAJ",
+     "volumeInfo": {
+      "title": "La teoría del amor",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Contraluz Editorial",
+      "publishedDate": "2023-06-22",
+      "description": "En esta fantástica comedia romántica de la autora de La hipótesis del amor y La química del amor, dos físicos rivales chocan en una vorágine de disputas académicas y relaciones falsas. Las múltiples vidas de la física teórica Elsie Hannaway han acabado atrapándola. De día es profesora adjunta. Se afana en corregir exámenes y enseñar termodinámica con la esperanza de, algún día, conseguir la titularidad. De noche, complementa su inexistente sueldo ofreciendo el servicio de ser una novia falsa, lo cual lleva a cabo con éxito gracias a sus habilidades para caerle bien a la gente y encarnar cualquier versión de sí misma que necesite el cliente. Lo cierto es que es un trabajo estupendo... hasta que el Elsie-verso que tanto le ha costado construir se viene abajo. Jack Smith, el hermano arrogante e irritantemente atractivo de su cliente favorito, resulta ser el físico experimentalista sin corazón que arruinó la carrera de su mentor y minó la reputación de los teóricos a nivel mundial. Y ese mismo Jack Smith, que es quien dirige el departamento de Física del MIT, se interpone ahora entre Elsie y el trabajo de sus sueños. Ella está dispuesta a poner en marcha una guerra de sabotaje académico, pero... ¿qué son esas miradas tan largas y penetrantes? ¿Cómo es que, cuando está con él, no tiene que ser una versión diferente de sí misma? ¿Caer en la órbita de un experimentalista conseguirá que, por fin, ponga en práctica todas sus teorías sobre el amor?",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788418945717"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8418945710"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 419,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.1.1.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=AW-gEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=AW-gEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=AW-gEQAAQBAJ&printsec=frontcover&dq=intitle:La+hip%C3%B3tesis+del+amor+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=AW-gEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=AW-gEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 6.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 6.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=AW-gEQAAQBAJ&rdid=book-AW-gEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 6990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 6990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_teor%C3%ADa_del_amor-sample-epub.acsm?id=AW-gEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_teor%C3%ADa_del_amor-sample-pdf.acsm?id=AW-gEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=AW-gEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "En esta fantástica comedia romántica de la autora de La hipótesis del amor y La química del amor, dos físicos rivales chocan en una vorágine de disputas académicas y relaciones falsas."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "sgO_EAAAQBAJ",
+     "etag": "7Mr9ZG0pd0s",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/sgO_EAAAQBAJ",
+     "volumeInfo": {
+      "title": "La teoria de l'amor",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "fanbooks",
+      "publishedDate": "2023-06-21",
+      "description": "Enamora't amb les novel·les d'Ali Hazelwood! L'Elsie Hannaway és una física teòrica que té dues vides paral·leles. Un dia és professora adjunta a la universitat, on ensenya termodinàmica amb l'esperança d'obtenir una plaça com a docent titular, i l'endemà compensa el seu sou gairebé inexistent oferint els seus serveis com a nòvia falsa. Gràcies a les seves grans habilitats en tractar amb gent exigent, pot encarnar qualsevol versió d'ella mateixa que el client desitgi. Tot això ja li està bé, fins que es troba amb en Jack Smith, el germà gran, arrogant i atractiu del seu client preferit. En Jack és un físic experimental que va arruïnar la carrera del mentor de l'Elsie i va tirar per terra la reputació de tots els teòrics i, per si no n'hi hagués prou, forma part del comitè de selecció del MIT, la feina dels seus somnis. L'Elsie està preparada per a una guerra de sabotatge acadèmic, però... i aquestes mirades llargues i penetrants? I això de no haver de fingir quan està a soles amb ell? El fet de caure en l'òrbita d'un físic experimental farà que posi en pràctica totes les seves teories sobre l'amor?",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788419150707"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8419150703"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 395,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.6.6.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=sgO_EAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=sgO_EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "ca",
+      "previewLink": "http://books.google.es/books?id=sgO_EAAAQBAJ&printsec=frontcover&dq=intitle:La+hip%C3%B3tesis+del+amor+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=sgO_EAAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=sgO_EAAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 8.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 8.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=sgO_EAAAQBAJ&rdid=book-sgO_EAAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 8990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 8990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_teoria_de_l_amor-sample-epub.acsm?id=sgO_EAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_teoria_de_l_amor-sample-pdf.acsm?id=sgO_EAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=sgO_EAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Enamora&#39;t amb les novel·les d&#39;Ali Hazelwood!"
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "ET6gEQAAQBAJ",
+     "etag": "3wzakO99+VQ",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/ET6gEQAAQBAJ",
+     "volumeInfo": {
+      "title": "La química del amor",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Contraluz Editorial",
+      "publishedDate": "2022-11-03",
+      "description": "Una nueva comedia romántica situada en la NASA en la que una científica se ve obligada a trabajar en un proyecto junto a su archienemigo... con resultados explosivos. Bee Königswasser se rige siempre por un código muy sencillo: ¿qué haría Marie Curie? Si la NASA le ofreciera liderar un proyecto de neuroingeniería, un sueño hecho realidad después de pasarse años malviviendo con las migajas del mundo académico, Marie aceptaría sin dudarlo. Obvio. Pero la madre de la física moderna nunca tuvo que codirigir ningún proyecto con Levi Ward. A ver, Levi no está nada mal: es alto, moreno y tiene una mirada de lo más penetrante. Pero Levi dejó muy claros sus sentimientos por Bee en la universidad: es mejor que dos enemigos trabajen cada uno en su propia galaxia muy muy lejana. De pronto, Bee se encuentra con que su material ha desaparecido, el personal pasa de ella y su maltrecha carrera profesional pende de un hilo. Puede que su lóbulo occipital esté jugándole una mala pasada, pero juraría que Levi empieza a convertirse en su aliado, apoyando sus decisiones, secundando sus ideas... devorándola con esa mirada suya. Y las diferentes posibilidades traen a sus neuronas de cabeza. Sin embargo, cuando llega el momento de jugársela y arriesgar el corazón, solo hay una pregunta que importe: ¿Qué hará Bee Königswasser?",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788418945410"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8418945419"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 375,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "0.1.1.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=ET6gEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=ET6gEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=ET6gEQAAQBAJ&printsec=frontcover&dq=intitle:La+hip%C3%B3tesis+del+amor+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=ET6gEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ET6gEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 6.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 6.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=ET6gEQAAQBAJ&rdid=book-ET6gEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 6990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 6990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_qu%C3%ADmica_del_amor-sample-epub.acsm?id=ET6gEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_qu%C3%ADmica_del_amor-sample-pdf.acsm?id=ET6gEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=ET6gEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Una nueva comedia romántica situada en la NASA en la que una científica se ve obligada a trabajar en un proyecto junto a su archienemigo... con resultados explosivos."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "Dj7U0AEACAAJ",
+     "etag": "0ziHh8ONe7U",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/Dj7U0AEACAAJ",
+     "volumeInfo": {
+      "title": "La Hipótesis Del Amor (bolsillo). (the Love Hypothesis)",
+      "publisher": "Contraluz",
+      "publishedDate": "2024-05-16",
+      "description": "Una relación falsa entre dos científicos se topa con la irresistible fuerza de la atracción. Olive Smith es una doctoranda de tercer año que no cree en las relaciones amorosas duraderas, pero su mejor amiga, Ahn, sí, y por eso Olive se ha metido en un lío monumental. A Ahn le gusta el exnovio de Olive, pero jamás daría el primer paso porque es una buena amiga. A Olive no le va a resultar nada fácil convencerla de que ha pasado página, puesto que los científicos necesitan pruebas. Por eso, como cualquier mujer con un mínimo de amor propio, se deja llevar por el pánico y besa al primer hombre con el que se encuentra para que Ahn la vea. Ese hombre es nada más y nada menos que Adam Carlsen, un joven profesor tan reputado por la calidad de su trabajo como por su imbecilidad. Así que Olive se queda de piedra cuando Carlsen accede a mantener su farsa en secreto y ser su novio falso. Sin embargo, después de que un importante congreso científico se convierta en un desastre y Adam vuelva a sorprenderla con su apoyo inquebrantable (y sus inquebrantables abdominales), su pequeño experimento se acerca peligrosamente al punto de combustión. Olive no tarda en descubrir que la única cosa más complicada que una hipótesis sobre el amor es analizar su propio corazón bajo el microscopio.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8419822175"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788419822178"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=Dj7U0AEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=Dj7U0AEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=Dj7U0AEACAAJ&dq=intitle:La+hip%C3%B3tesis+del+amor+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=Dj7U0AEACAAJ&dq=intitle:La+hip%C3%B3tesis+del+amor+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/La_Hip%C3%B3tesis_Del_Amor_bolsillo_the_Love.html?hl=&id=Dj7U0AEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=Dj7U0AEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Una relación falsa entre dos científicos se topa con la irresistible fuerza de la atracción."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "1TigEQAAQBAJ",
+     "etag": "CQJLa0aUjMk",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/1TigEQAAQBAJ",
+     "volumeInfo": {
+      "title": "La hipótesis del amor",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Contraluz Editorial",
+      "publishedDate": "2022-03-17",
+      "description": "YA A LA VENTA 6a EDICIÓN LA COMEDIA ROMÁNTICA MÁS ESPERADA DEL AÑO QUE HA CAUSADO SENSACIÓN EN TIKTOK. Una relación falsa entre dos científicos se topa con la irresistible fuerza de la atracción. Olive Smith es una doctoranda de tercer año que no cree en las relaciones amorosas duraderas, pero su mejor amiga, Ahn, sí, y por eso Olive se ha metido en un lío monumental. A Ahn le gusta el exnovio de Olive, pero jamás daría el primer paso porque es una buena amiga. A Olive no le va a resultar nada fácil convencerla de que ha pasado página, puesto que los científicos necesitan pruebas. Por eso, como cualquier mujer con un mínimo de amor propio, se deja llevar por el pánico y besa al primer hombre con el que se encuentra para que Ahn la vea. Ese hombre es nada más y nada menos que Adam Carlsen, un joven profesor tan reputado por la calidad de su trabajo como por su imbecilidad. Así que Olive se queda de piedra cuando Carlsen accede a mantener su farsa en secreto y ser su novio falso. Sin embargo, después de que un importante congreso científico se convierta en un desastre y Adam vuelva a sorprenderla con su apoyo inquebrantable (y sus inquebrantables abdominales), su pequeño experimento se acerca peligrosamente al punto de combustión. Olive no tarda en descubrir que la única cosa más complicada que una hipótesis sobre el amor es analizar su propio corazón bajo el microscopio.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788418945199"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8418945192"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 397,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.3.3.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=1TigEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=1TigEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=1TigEQAAQBAJ&pg=PT393&dq=intitle:La+hip%C3%B3tesis+del+amor+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=1TigEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=1TigEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 6.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 6.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=1TigEQAAQBAJ&rdid=book-1TigEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 6990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 6990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_hip%C3%B3tesis_del_amor-sample-epub.acsm?id=1TigEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_hip%C3%B3tesis_del_amor-sample-pdf.acsm?id=1TigEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=1TigEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Ali <b>Hazelwood</b>. Es hora de pintarlo todo de rojo ... sangre . Cómpralo y empieza a leer ( Publicidad ) ALI <b>HAZELWOOD</b> la teoría del <b>amor</b> La teoría del <b>amor Hazelwood</b> , Ali 9788418945717 520 CONTRALUZ Cómpralo y empieza a leer (Publicidad)&nbsp;..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "AW-gEQAAQBAJ",
+     "etag": "j9s4nPF1idc",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/AW-gEQAAQBAJ",
+     "volumeInfo": {
+      "title": "La teoría del amor",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Contraluz Editorial",
+      "publishedDate": "2023-06-22",
+      "description": "En esta fantástica comedia romántica de la autora de La hipótesis del amor y La química del amor, dos físicos rivales chocan en una vorágine de disputas académicas y relaciones falsas. Las múltiples vidas de la física teórica Elsie Hannaway han acabado atrapándola. De día es profesora adjunta. Se afana en corregir exámenes y enseñar termodinámica con la esperanza de, algún día, conseguir la titularidad. De noche, complementa su inexistente sueldo ofreciendo el servicio de ser una novia falsa, lo cual lleva a cabo con éxito gracias a sus habilidades para caerle bien a la gente y encarnar cualquier versión de sí misma que necesite el cliente. Lo cierto es que es un trabajo estupendo... hasta que el Elsie-verso que tanto le ha costado construir se viene abajo. Jack Smith, el hermano arrogante e irritantemente atractivo de su cliente favorito, resulta ser el físico experimentalista sin corazón que arruinó la carrera de su mentor y minó la reputación de los teóricos a nivel mundial. Y ese mismo Jack Smith, que es quien dirige el departamento de Física del MIT, se interpone ahora entre Elsie y el trabajo de sus sueños. Ella está dispuesta a poner en marcha una guerra de sabotaje académico, pero... ¿qué son esas miradas tan largas y penetrantes? ¿Cómo es que, cuando está con él, no tiene que ser una versión diferente de sí misma? ¿Caer en la órbita de un experimentalista conseguirá que, por fin, ponga en práctica todas sus teorías sobre el amor?",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788418945717"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8418945710"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 419,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.1.1.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=AW-gEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=AW-gEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=AW-gEQAAQBAJ&pg=PT414&dq=intitle:La+hip%C3%B3tesis+del+amor+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=7&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=AW-gEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=AW-gEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 6.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 6.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=AW-gEQAAQBAJ&rdid=book-AW-gEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 6990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 6990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_teor%C3%ADa_del_amor-sample-epub.acsm?id=AW-gEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_teor%C3%ADa_del_amor-sample-pdf.acsm?id=AW-gEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=AW-gEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Ali <b>Hazelwood</b>. Cómpralo y empieza a leer ( Publicidad ) La novela romántica más esperada del año que ha causado sensación en TikTok ALI La <b>HAZELWOOD hipótesis del amor</b> CORTRALUZ La <b>hipótesis del amor Hazelwood</b> , Ali 9788418945199 488&nbsp;..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "KDCgEQAAQBAJ",
+     "etag": "KDCqXs+oxM8",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/KDCgEQAAQBAJ",
+     "volumeInfo": {
+      "title": "Del odio al amor",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Contraluz Editorial",
+      "publishedDate": "2024-09-19",
+      "description": "La autora de La hipótesis del amor nos trae una nueva colección de apasionantes novelas cortas en el mundo de las ciencias protagonizadas por un trío de ingenieras de armas tomar y sus amores insoportables, ¡con un capítulo extra especial! Bajo el mismo techo Una ingeniera medioambiental descubre que los científicos nunca deberían cohabitar cuando le toca aguantar al peor compañero de piso del mundo, un insufrible abogado de una gran petrolera que no deja de toquetear el termostato. Atrapados La rivalidad (y el amor) entre una ingeniera civil y su némesis llega a un punto álgido cuando se quedan atrapados en un ascensor de Nueva York. Bajo cero El corazón de hielo de una ingeniera aeroespacial de la NASA empieza a derretirse cuando termina herida y varada en una remota estación de investigación del Ártico y la única persona dispuesta a emprender una peligrosa misión de rescate para ir a buscarla resulta ser su eterno rival.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788419822314"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8419822310"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 358,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.2.2.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=KDCgEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=KDCgEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=KDCgEQAAQBAJ&printsec=frontcover&dq=intitle:La+hip%C3%B3tesis+del+amor+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=8&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=KDCgEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=KDCgEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 9.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 9.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=KDCgEQAAQBAJ&rdid=book-KDCgEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 9990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 9990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Del_odio_al_amor-sample-epub.acsm?id=KDCgEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Del_odio_al_amor-sample-pdf.acsm?id=KDCgEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=KDCgEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "La autora de La hipótesis del amor nos trae una nueva colección de apasionantes novelas cortas en el mundo de las ciencias protagonizadas por un trío de ingenieras de armas tomar y sus amores insoportables, ¡con un capítulo extra ..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "EFCgEQAAQBAJ",
+     "etag": "El6fV9xQiaw",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/EFCgEQAAQBAJ",
+     "volumeInfo": {
+      "title": "Jaque mate al amor",
+      "authors": [
+       "Ali Hazelwood"
+      ],
+      "publisher": "Contraluz Editorial",
+      "publishedDate": "2023-11-09",
+      "description": "De la autora de La hipótesis del amor, una romcom en la que los caminos de dos rivales del ajedrez se cruzan en una competición donde acabarán jugándose el corazón Para Mallory Greenleaf, el ajedrez ha pasado a mejor vida. Ahora sopesa con cuidado cada decisión que toma: después de que dicho deporte hiciese estragos en su familia hace cuatro años, Mallory se dedica en exclusiva a su madre, a sus hermanas y a un trabajo basura con el que paga las facturas. Al menos, hasta que accede de mala gana a participar en un último torneo benéfico y, sin pretenderlo, machaca al famoso Matarreyes, Nolan Sawyer: el campeón mundial y el tío más malote del ajedrez. La derrota de Nolan frente a una donnadie de cam-peón-ato deja de piedra a todo el mundo. Pero lo más desconcertante es que el chico quiere enfrentarse de nuevo a ella. ¿Qué clase de gambito está poniendo Nolan en práctica? Lo más inteligente sería dar media vuelta y marcharse. Abandonar. Dar por finiquitada la partida. Sin embargo, la victoria le brinda la posibilidad de embolsarse unos cuantos premios en metálico, algo que buena falta le hace, y, pese a todo, no puede evitar sentirse atraída por el enigmático estratega... A medida que escala puestos en la clasificación a toda velocidad, Mallory se las ve y se las desea para mantener a su familia al margen del juego que lo echó todo a perder. Y a medida que su amor por el deporte que ha intentado detestar con todas sus fuerzas se reaviva, no tarda en descubrir que las partidas no se llevan a cabo únicamente sobre el tablero, que estar en el punto de mira es más complicado de lo que imaginaba y que la competencia puede ser feroz (-mente atractiva. E inteligente... Y exasperante...).",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788418945472"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8418945478"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 383,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "0.1.1.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=EFCgEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=EFCgEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=EFCgEQAAQBAJ&printsec=frontcover&dq=intitle:La+hip%C3%B3tesis+del+amor+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=9&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=EFCgEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=EFCgEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 9.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 9.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=EFCgEQAAQBAJ&rdid=book-EFCgEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 9990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 9990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Jaque_mate_al_amor-sample-epub.acsm?id=EFCgEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Jaque_mate_al_amor-sample-pdf.acsm?id=EFCgEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=EFCgEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "De la autora de La hipótesis del amor, una romcom en la que los caminos de dos rivales del ajedrez se cruzan en una competición donde acabarán jugándose el corazón Para Mallory Greenleaf, el ajedrez ha pasado a mejor vida."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "iOQTEQAAQBAJ",
+     "etag": "gZdlPiWm/kQ",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/iOQTEQAAQBAJ",
+     "volumeInfo": {
+      "title": "La hipótesis del amor. Edición Especial",
+      "authors": [
+       "Hazelwood, Ali"
+      ],
+      "publisher": "Grupo Editorial Patria",
+      "publishedDate": "2024-07-20",
+      "description": "Una relación falsa entre dos científicos se topa con la irresistible fuerza de la atracción. Olive Smith es una estudiante de doctorado que no cree en las relaciones amorosas duraderas, pero su mejor amiga, Ahn, sí, y por eso Olive se ha metido en un lío monumental. A Ahn le gusta el exnovio de Olive, pero jamás daría el primer paso porque es una buena amiga. Convencerla de que lo pasado pasado y de que está construyendo su «fueron felices para siempre» no va a resultarle nada fácil a Olive, puesto que los científicos necesitan pruebas. Por eso, como cualquier mujer con un mínimo de amor propio, se deja llevar por el pánico y besa al primer hombre con el que se encuentra para que Ahn la vea. Ese hombre es nada más y nada menos que Adam Carlsen, un joven profesor tan reputado por la calidad de su trabajo como por su arrogancia. Así que Olive se queda de piedra cuando Carlsen accede a mantener su farsa en secreto y ser su novio falso. Sin embargo, después de que un importante congreso científico se convierta en un desastre y Adam vuelva a sorprenderla con su apoyo inquebrantable (y sus inquebrantables abdominales), su pequeño experimento se acerca peligrosamente al punto de combustión. Olive no tarda en descubrir que la única cosa más complicada que una hipótesis sobre el amor es analizar su propio corazón bajo el microscopio.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9786075744858"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "6075744851"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": false
+      },
+      "pageCount": 328,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.2.2.0.preview.2",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=iOQTEQAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=iOQTEQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=iOQTEQAAQBAJ&dq=intitle:La+hip%C3%B3tesis+del+amor+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&cd=10&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=iOQTEQAAQBAJ&dq=intitle:La+hip%C3%B3tesis+del+amor+inauthor:Ali+Hazelwood&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/La_hip%C3%B3tesis_del_amor_Edici%C3%B3n_Especial.html?hl=&id=iOQTEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true
+      },
+      "pdf": {
+       "isAvailable": true
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=iOQTEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Obra adaptada al español de México."
+     }
+    }
+   ]
+  }
+ }
+}

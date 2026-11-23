@@ -1,0 +1,91 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/3HSLEQAAQBAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "3HSLEQAAQBAJ",
+   "etag": "9NzSbhehfms",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/3HSLEQAAQBAJ",
+   "volumeInfo": {
+    "title": "La Asistenta",
+    "subtitle": "Un thriller psicológico en Marbella que no podrás soltar",
+    "authors": [
+     "Diego Herrera"
+    ],
+    "publisher": "BOD GmbH DE",
+    "publishedDate": "2025-10-01",
+    "description": "¿Y si cada reflejo del mármol ocultara un grito? Paula, de 27 años, consigue el empleo soñado: atender a una familia multimillonaria en una villa de la «Milla de Oro» de Marbella. Los pasillos huelen a lejía recién usada, los detectores de humo parpadean como pupilas... y, en la primera noche, un alarido afilado se desliza tras una puerta prohibida. Cuanto más pule Paula el lujo inmaculado, más raspa la pintura de las apariencias: un mechón rubio pegado con sangre, una diminuta llave olvidada, vídeos donde su propio doble deambula a las 2:17. Entre una adolescente rebelde que susurra «No creas todo lo que ves», un guardia demasiado celoso y una pareja cuya fortuna descansa en contratos de silencio, cada minuto acerca a Paula a un secreto hundido en la piscina azul. Pero en esta casa entrar es un privilegio; salir, una trampa. Cuando la villa baja sus persianas eléctricas, la pregunta ya no es quién miente, sino quién sobrevivirá.",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "8413739365"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9788413739366"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": true
+    },
+    "pageCount": 112,
+    "printedPageCount": 113,
+    "dimensions": {
+     "height": "21.00 cm",
+     "width": "14.80 cm",
+     "thickness": "0.70 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Thrillers / Psychological"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "0.0.1.0.preview.1",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/publisher/content?id=3HSLEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE722R0kJTwpwDCTRW0Rlt7di89RmfWT2muuCcigoWsJAAdC_qqBkMGXNmF9rwGMSW2MjoyqUzOnUFopyQzzx82bEUidZJhff6O1nHx-G1vWrK-uqVQYAAK47poMC2aAOh53TAd-G&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/publisher/content?id=3HSLEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE72TPbfAV8vwgTyUc7hD9KsncEckhGEJsCGI1rbTgXHakiLSa7WyWoNIYur9BNM9grp_fGNnLZlQyXUJT4eZk8A4rE8prW8AT3qBV0HAcyk8YO5jCbAd5-fj6DNphQe0xd2rZKFV&source=gbs_api",
+     "small": "http://books.google.com/books/publisher/content?id=3HSLEQAAQBAJ&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE73ZQjfaiFkAhIGdX6iAq5ey7zP5MiHOo2jqdtnV6HjeFXAkwkBtd9cv3iV51QZQYDjBuqPkVB7uNMUYii1-IOJOcI3RKJcsTaocc4KfKcT_hZ4K6Xbnp6Q-1d9iqz_Fggjb0WMr&source=gbs_api",
+     "medium": "http://books.google.com/books/publisher/content?id=3HSLEQAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE73o4QbjfOXMma406UPm517vo09xMi9nhyhSOMlq9d2GA59lx3TNxG4odwiBZ9ECKUYSBizW1gjHTkBci62XgksfqYteatAcmazfkTYxhh98ctvGfoBQuUbh7eCkg0vBvn2g5ks_&source=gbs_api",
+     "large": "http://books.google.com/books/publisher/content?id=3HSLEQAAQBAJ&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE716oXhoyv1qmNOZUIPR_vHDg4a9gs77sOgTWrjPsiKmPnHsa80VkTT4Di019dLdRIc2fOEnCvaoLtyxF2AkNJ8DDNX3KMJrCXbsh8MsNFOhwk7AvY1dM-9l0LO0WpDBYPrqcPko&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/publisher/content?id=3HSLEQAAQBAJ&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE73fDbfL8WcCZYi8X3e0JST3WysjLS5gljOFa4fEsqqkYCK0UR_2pKTno_CJ2mziDfqoBzfFhCLb6_rGsUX0O3bMi6KDWlJvAOAIu7wQm-YtsNnAvuZN2iS_DjzSUkL54cK0ECwy&source=gbs_api"
+    },
+    "language": "es",
+    "previewLink": "http://books.google.es/books?id=3HSLEQAAQBAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=3HSLEQAAQBAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=3HSLEQAAQBAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/La_Asistenta-sample-pdf.acsm?id=3HSLEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=3HSLEQAAQBAJ&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

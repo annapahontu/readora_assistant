@@ -1,0 +1,679 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "intitle:El monje que vendio su Ferrari"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 20,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "7aXgAAAACAAJ",
+     "etag": "tCp8QymtEzY",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/7aXgAAAACAAJ",
+     "volumeInfo": {
+      "title": "Descubre tu destino con el monje que vendió su Ferrari",
+      "authors": [
+       "Robin Shilp Sharma"
+      ],
+      "publisher": "Random House Espanol",
+      "publishedDate": "2005",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "0307273938"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9780307273932"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Conduct of life"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=7aXgAAAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=7aXgAAAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=7aXgAAAACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=7aXgAAAACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Descubre_tu_destino_con_el_monje_que_ven.html?hl=&id=7aXgAAAACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=7aXgAAAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "kdvS0AEACAAJ",
+     "etag": "qWI9w3XaI2Q",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/kdvS0AEACAAJ",
+     "volumeInfo": {
+      "title": "Inspírate con El monje que vendió su Ferrari",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8466378723"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788466378727"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=kdvS0AEACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=kdvS0AEACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Insp%C3%ADrate_con_El_monje_que_vendi%C3%B3_su_F.html?hl=&id=kdvS0AEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=kdvS0AEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "1EjGsgEACAAJ",
+     "etag": "hUAEWWuGUl4",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/1EjGsgEACAAJ",
+     "volumeInfo": {
+      "title": "El Monje Que Vendio Su Ferrari",
+      "subtitle": "",
+      "authors": [
+       "Robin S. Sharma"
+      ],
+      "publisher": "New Media Spanish Language",
+      "publishedDate": "2000-04-18",
+      "description": "De vuelta a Occidente tras un extraordinario viaje por el Himalaya, Julian Mantle visita a un antiguo colega y amigo, un hombre que trata de emprender su propia bu squeda de los secretos de la facilidad. En un relato prodigioso y mi stico, lleno de una esclarecedora sabiduri a pru ctics, Julian Mantle now revela un m todo u nico para liberar todo nuestro potencial y vivir con ma s sencillez, regocijo y plentitud. El Monje Que Vendio Su Ferrari es una historia irresistible. Escrito con ternura, igenio e inspiracio n por el aclamado Robin S. Sharma, este libro le ofrece claves para hacer realidad sus sun os y alcanzar su propio destino. Julian Mantle muestra al lector ese sendero a trave s del cual se manifesta al ma ximo la capacidad de la persona y se vive con pasio n, determinacio n y paz. ---------- The Monk Who Sold His Ferrari imaginatively presents a set of simple, yet profoundly effective lessons for personal growth, created by bestselling author and renowned professional speaker Robin S. Sharma, based on his own search for life's true purpose. In a tale that is both wondrous and mystical, Sharma offers practical and wise advice on how to: develop joyful thoughts; follow your life's mission and calling; look within for success; cultivate self-discipline and act courageously; value time as your most important commodity; nourish your relationships; and live life fully, one day at a time.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "0553061151"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9780553061154"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Change (Psychology)"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=1EjGsgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=1EjGsgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=1EjGsgEACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=1EjGsgEACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/El_Monje_Que_Vendio_Su_Ferrari.html?hl=&id=1EjGsgEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=1EjGsgEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "El Monje Que Vendio Su Ferrari es una historia irresistible. Escrito con ternura, igenio e inspiracio n por el aclamado Robin S. Sharma, este libro le ofrece claves para hacer realidad sus sun os y alcanzar su propio destino."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "soSWzgEACAAJ",
+     "etag": "o0+6l4K3f9k",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/soSWzgEACAAJ",
+     "volumeInfo": {
+      "title": "El monje que vendió su Ferrari",
+      "authors": [
+       "Robin S. Sharma"
+      ],
+      "publishedDate": "2020",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8466353674"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788466353670"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 209,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=soSWzgEACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=soSWzgEACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/El_monje_que_vendi%C3%B3_su_Ferrari.html?hl=&id=soSWzgEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=soSWzgEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "vMcKEgAAQBAJ",
+     "etag": "+nvNtvciW0Y",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/vMcKEgAAQBAJ",
+     "volumeInfo": {
+      "title": "El Monje que Vendió su Ferrari: Guía de Estudio Bíblico",
+      "subtitle": "Las siete virtudes de una vida con propósito, iluminadas por la Escritura, con lecciones, preguntas y oraciones.",
+      "authors": [
+       "Daniel M. Whitaker"
+      ],
+      "publisher": "safe space",
+      "publishedDate": "2026-09-08",
+      "description": "¿Y si las grandes lecciones sobre propósito, disciplina, tiempo y crecimiento personal pudieran examinarse desde una perspectiva profundamente bíblica? Las Siete Virtudes: Guía de Estudio Bíblico es un recorrido práctico diseñado para quienes desean llevar los principios del crecimiento personal más allá de la motivación momentánea y contrastarlos con la sabiduría de la Escritura. A través de 18 capítulos de reflexión y aplicación, descubrirás cómo trabajar siete áreas esenciales de una vida con propósito: la mente, el propósito, el crecimiento constante, la autodisciplina, el uso del tiempo, el servicio y la capacidad de vivir plenamente el presente. En sus páginas encontrarás preguntas de reflexión, ejercicios prácticos, tablas de autoevaluación, planes de acción y herramientas para ayudarte a: • renovar tu manera de pensar y cultivar un enfoque más consciente • descubrir qué prioridades están dirigiendo realmente tu vida • convertir tus valores en decisiones cotidianas • desarrollar disciplina sin caer en el perfeccionismo • administrar tu tiempo de acuerdo con lo que verdaderamente importa • practicar el servicio desde la humildad y la generosidad • aprender a soltar el control y caminar con mayor confianza • integrar las siete virtudes en una regla de vida personal • crear un plan de crecimiento espiritual para los próximos 30, 60 y 90 días Este no es un libro para leer deprisa y olvidar. Es una guía para detenerte, escribir, examinar tus decisiones y transformar principios inspiradores en prácticas concretas arraigadas en la fe. Si deseas construir una vida más intencional, coherente y orientada por principios bíblicos, abre estas páginas con una Biblia, un cuaderno y disposición para convertir la reflexión en acción. Tu siguiente paso no tiene que ser extraordinario. Tiene que ser intencional.",
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 309,
+      "printType": "BOOK",
+      "categories": [
+       "Juvenile Nonfiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=vMcKEgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=vMcKEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=vMcKEgAAQBAJ&printsec=frontcover&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=vMcKEgAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=vMcKEgAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 9.35,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 9.35,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=vMcKEgAAQBAJ&rdid=book-vMcKEgAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 9350000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 9350000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/El_Monje_que_Vendi%C3%B3_su_Ferrari_Gu%C3%ADa_de-sample-epub.acsm?id=vMcKEgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/El_Monje_que_Vendi%C3%B3_su_Ferrari_Gu%C3%ADa_de-sample-pdf.acsm?id=vMcKEgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=vMcKEgAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "¿Y si las grandes lecciones sobre propósito, disciplina, tiempo y crecimiento personal pudieran examinarse desde una perspectiva profundamente bíblica?"
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "7ygzzwEACAAJ",
+     "etag": "dbs9WWUOefQ",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/7ygzzwEACAAJ",
+     "volumeInfo": {
+      "title": "Sabiduria Cotidiana El Monje Que Vendio Su Ferrari",
+      "authors": [
+       "Robin Sharma"
+      ],
+      "publishedDate": "2006",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "OCLC:1315486227"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "en",
+      "previewLink": "http://books.google.es/books?id=7ygzzwEACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=7ygzzwEACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Sabiduria_Cotidiana_El_Monje_Que_Vendio.html?hl=&id=7ygzzwEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=7ygzzwEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "lxipSQAACAAJ",
+     "etag": "0wxJI9pMtOw",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/lxipSQAACAAJ",
+     "volumeInfo": {
+      "title": "El Monje Que Vendio Su Ferrari",
+      "authors": [
+       "Robin S. Sharma"
+      ],
+      "publisher": "Plaza y Janes",
+      "publishedDate": "2002-02",
+      "description": "La sugerente y emotiva historia de Julian Mantle, un superabogado cuya vida estresante, desequilibrada y obsesionada con el dinero acaba provocándole un infarto. Ese desastre provoca en Julian una crisis espiritual que le lleva a enfrentarse a las grandes cuestiones de la vida. Esperando descubrir los secretos de la felicidad y el esclarecimiento, emprende un extraordinario viaje por el Himalaya para conocer una antiquísima cultura de hombres sabios. Y allí descubre un modo de vida más gozoso, así como un método que le permite liberar todo su potencial y vivir con pasión, determinación y paz. Escrito a modo de fábula, este libro contiene una serie de sencillas y eficaces lecciones para mejorar nuestra manera de vivir.--Desde la descripción de la editorial.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "140000182X"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9781400001828"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": [
+       "Conduct of life"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=lxipSQAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=lxipSQAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=lxipSQAACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&cd=7&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=lxipSQAACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/El_Monje_Que_Vendio_Su_Ferrari.html?hl=&id=lxipSQAACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=lxipSQAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Los Siete Secretos De Robin S. Sharma Una vida placentera empieza con pensamientos placenteros. Siga su mision vital con constancia. El exito externo empieza en nuestro interior. Cultive la autodisciplina y actue con coraje."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "-XQR0QEACAAJ",
+     "etag": "tE+pXLoc/oA",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/-XQR0QEACAAJ",
+     "volumeInfo": {
+      "title": "El monje que vendió su Ferrari",
+      "authors": [
+       "Robin S. Sharma"
+      ],
+      "publishedDate": "2007",
+      "industryIdentifiers": [
+       {
+        "type": "OTHER",
+        "identifier": "OCLC:920214853"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=-XQR0QEACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&cd=8&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=-XQR0QEACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/El_monje_que_vendi%C3%B3_su_Ferrari.html?hl=&id=-XQR0QEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=-XQR0QEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "3dautwEACAAJ",
+     "etag": "dafK8UEiP9I",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/3dautwEACAAJ",
+     "volumeInfo": {
+      "title": "El monje que vendió su Ferrari",
+      "authors": [
+       "Robin S. Sharma"
+      ],
+      "publishedDate": "2004",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8466344926"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788466344920"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 209,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=3dautwEACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&cd=9&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=3dautwEACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/El_monje_que_vendi%C3%B3_su_Ferrari.html?hl=&id=3dautwEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=3dautwEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "rPEAPgAACAAJ",
+     "etag": "rqMDTlUlv1A",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/rPEAPgAACAAJ",
+     "volumeInfo": {
+      "title": "El Monje Quie Vendio Su Ferarri/ The Monk that Sold his Ferrari",
+      "authors": [
+       "Robin Shilp Sharma"
+      ],
+      "publisher": "Grijalbo Mondadori",
+      "publishedDate": "2006-06-30",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "9707804882"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9789707804883"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 209,
+      "printType": "BOOK",
+      "categories": [
+       "Religion"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=rPEAPgAACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&cd=10&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=rPEAPgAACAAJ&dq=intitle:El+monje+que+vendio+su+Ferrari&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/El_Monje_Quie_Vendio_Su_Ferarri_The_Monk.html?hl=&id=rPEAPgAACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=rPEAPgAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    }
+   ]
+  }
+ }
+}

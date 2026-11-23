@@ -1,0 +1,819 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes",
+  "params": {
+   "maxResults": "10",
+   "orderBy": "relevance",
+   "printType": "books",
+   "q": "intitle:La asistenta"
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volumes",
+   "totalItems": 275,
+   "items": [
+    {
+     "kind": "books#volume",
+     "id": "cT4NEQAAQBAJ",
+     "etag": "MAl17QSoaCs",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/cT4NEQAAQBAJ",
+     "volumeInfo": {
+      "title": "La asistenta te vigila (La asistenta 3)",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "SUMA",
+      "publishedDate": "2024-07-11",
+      "description": "Vuelve la asistenta que ha revolucionado el thriller. Una nueva y adictiva novela de la serie más viral del momento. Yo solía trabajar limpiando las casas de otras personas, ahora apenas puedo creerme que este sea mi hogar. La encantadora cocina, la calle tranquila, el enorme jardín en el que los niños pueden jugar. Mi marido y yo hemos ahorrado durante años para que mis hijos tengan la vida que se merecen. Aunque siento algo de recelo hacia nuestra vecina, la señora Lowell, veo su invitación a cenar como una oportunidad para hacer amigos. Cuando su doncella abre la puerta con un delantal blanco y el pelo recogido en un moño tirante, sé exactamente cómo se siente. Pero su gélida mirada me produce escalofríos... La doncella de los Lowell no es lo único extraño de nuestra calle. Estoy convencida de que alguien nos observa. Y cuando conozco a la mujer que vive enfrente, sus palabras me dejan petrificada: «Ten cuidado con tus vecinos». ¿Cometí un terrible error mudándome aquí con mi familia? Pensaba que había dejado atrás mis secretos oscuros. Pero ¿podría ser este apacible barrio residencial el sitio más peligroso de todos? Número 1 en las listas de best sellers de The New York Times, Publishers Weekly, Amazon Charts, Audible y Kindle en Estados Unidos y el Reino Unido. «McFadden es la mega bestseller mundial actual». El Confidencial ***Y tampoco te puedes perder La asistenta, El secreto de la asistenta (Premio Goodreads 2023 al mejor thriller del año) y la historia breve La boda de la asistenta. ***",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788410257191"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "841025719X"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 393,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.6.6.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=cT4NEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=cT4NEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=cT4NEQAAQBAJ&printsec=frontcover&dq=intitle:La+asistenta&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=cT4NEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=cT4NEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 9.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 9.49,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=cT4NEQAAQBAJ&rdid=book-cT4NEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 9990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 9490000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_asistenta_te_vigila_La_asistenta_3-sample-epub.acsm?id=cT4NEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_asistenta_te_vigila_La_asistenta_3-sample-pdf.acsm?id=cT4NEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=cT4NEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Vuelve la asistenta que ha revolucionado el thriller."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "jczZ0AEACAAJ",
+     "etag": "pJkOx/OAZI0",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/jczZ0AEACAAJ",
+     "volumeInfo": {
+      "title": "El secreto de la asistenta (La asistenta 2)",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publishedDate": "2024",
+      "description": "Sinopsis: Es difícil encontrar a alguien que te dé trabajo sin preguntar demasiado sobre tu pasado. Así que le agradezco al universo que, milagrosamente, los Garrick me hayan dado empleo limpiando su impresionante ático con vistas a todo Manhattan y preparándoles comidas sofisticadas en su inmensa cocina. Puedo trabajar aquí durante un tiempo, ser discreta hasta conseguir lo que quiero. Es casi perfecto. Sin embargo, todavía no he conocido a la señora Garrick ni he podido ver lo que hay dentro de la habitación de invitados. Estoy segura de que la oigo llorar. Veo las pequeñas manchas de sangre en el cuello de sus camisones blancos cuando hago la colada. Y, un día, no puedo evitar llamar a su puerta. Cuando esta se abre lentamente, lo que veo lo cambia todo...",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8419835730"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788419835734"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=jczZ0AEACAAJ&dq=intitle:La+asistenta&hl=&as_pt=BOOKS&cd=2&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=jczZ0AEACAAJ&dq=intitle:La+asistenta&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/El_secreto_de_la_asistenta_La_asistenta.html?hl=&id=jczZ0AEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=jczZ0AEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Sinopsis: Es difícil encontrar a alguien que te dé trabajo sin preguntar demasiado sobre tu pasado."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "On7xEAAAQBAJ",
+     "etag": "4dpPZ4SmBjw",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/On7xEAAAQBAJ",
+     "volumeInfo": {
+      "title": "La empleada",
+      "subtitle": "El adictivo thriller viral que está arrasando internacionalmente",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "SUMA",
+      "publishedDate": "2024-02-01",
+      "description": "EL LIBRO DEL QUE TODO EL MUNDO HABLA El thriller psicológico más adictivo y viral de Freida McFadden. Novela ganadora del Premio Valencia Negra en la categoría Best Novel. Todos los días friego la preciosa casa de los Winchester de arriba abajo. Recojo a su hija del colegio y preparo deliciosas comidas para toda la familia antes de subir a cenar sola en mi minúscula habitación del piso superior. Intento no prestar atención a Nina cuando lo ensucia todo simplemente para ver cómo lo limpio. A las extrañas mentiras que cuenta sobre su propia hija. A su marido, que cada día parece más abatido. Pero cuando miro a Andrew a los ojos, castaños, encantadores y llenos de dolor, no me resulta difícil imaginar cómo sería vivir en la piel de Nina. El gran vestidor, el coche de lujo, el esposo perfecto. Hasta que un día no me resisto a probarme uno de sus maravillosos vestidos blancos. Solo quiero saber qué se siente. Pero ella pronto lo descubre, y cuando me doy cuenta de que la puerta de mi habitación solo se cierra por fuera ya es demasiado tarde. Algo me reconforta: los Winchester no saben quién soy en realidad. No saben de lo que soy capaz... «McFadden es la mega bestseller mundial actual». El Confidencial ***Y tampoco te puedes perder El secreto de la asistenta (Premio Goodreads 2023 al mejor thriller del año), La asistenta te vigila y la historia breve La boda de la asistenta .*** Los lectores comentan: «¡No podía dejarlo!... ¡Una montaña rusa increíble!». «Adictivo... Pura perfección». «¡Fantástico!... Me lo leí en una sola noche de lectura compulsiva... El final te deja noqueado». «¡Increíble!... ¡Alucinante!... Una absoluta delicia con una oscura guarnición de exquisiteces. ¡Es todo y más!». «No te vas a poder creer la dirección que toma este libro... Sus giros te dejan con la boca abierta... ¡Un thriller deslumbrante!». «¡Un cinco estrellas perfecto!». «¡Todavía no he leído una novela de Freida McFadden que no me vuele la cabeza! Esta me la acabé en una sentada. El final fue absolutamente perfecto y me dejó con ganas de más». «Oscuro y retorcido, no podrás dejar de pasar páginas hasta su escalofriantemente delicioso final. ¡Cinco estrellas supermerecidas!».",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788491298724"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "849129872X"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 386,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "0.6.5.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=On7xEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=On7xEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=On7xEAAAQBAJ&printsec=frontcover&dq=intitle:La+asistenta&hl=&as_pt=BOOKS&cd=3&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=On7xEAAAQBAJ&dq=intitle:La+asistenta&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/La_empleada.html?hl=&id=On7xEAAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_empleada-sample-epub.acsm?id=On7xEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_empleada-sample-pdf.acsm?id=On7xEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=On7xEAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "EL LIBRO DEL QUE TODO EL MUNDO HABLA El thriller psicológico más adictivo y viral de Freida McFadden."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "ucZREQAAQBAJ",
+     "etag": "HOkkbnpYKC0",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/ucZREQAAQBAJ",
+     "volumeInfo": {
+      "title": "La boda de la asistenta (La asistenta)",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "SUMA",
+      "publishedDate": "2025-05-22",
+      "description": "Un trepidante relato que completa la serie best seller La Asistenta. Para los lectores que se quedaron con ganas de saber más sobre la historia de Millie y Enzo, llega una emocionante sorpresa... Hoy debería ser el día más feliz de mi vida. Estoy prometida con el hombre de mis sueños y, en unas pocas horas, vamos a vernos delante de un juez que nos declarará marido y mujer hasta que la muerte nos separe. Pese a que el camino no ha sido fácil, este día es todo lo que siempre he deseado. Solo hay un problema. Ahí fuera hay alguien que no quiere que viva lo suficiente para dar el «sí, quiero». Y, si no tengo cuidado, podría salirse con la suya. ***Nota del editor: La boda de la asistenta es una historia corta que puede leerse entre la segunda parte ( El secreto de la asistenta ) y la tercera ( La asistenta te vigila ) o al acabar la serie.***",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788491299653"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8491299653"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 73,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.4.4.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=ucZREQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=ucZREQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=ucZREQAAQBAJ&printsec=frontcover&dq=intitle:La+asistenta&hl=&as_pt=BOOKS&cd=4&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=ucZREQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ucZREQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 3.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 3.79,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=ucZREQAAQBAJ&rdid=book-ucZREQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 3990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 3790000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_boda_de_la_asistenta_La_asistenta-sample-epub.acsm?id=ucZREQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_boda_de_la_asistenta_La_asistenta-sample-pdf.acsm?id=ucZREQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=ucZREQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Un trepidante relato que completa la serie best seller La Asistenta."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "lBkzEQAAQBAJ",
+     "etag": "Xon+J7osQZs",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/lBkzEQAAQBAJ",
+     "volumeInfo": {
+      "title": "Pack La asistenta (Contiene: La asistenta | El secreto de la asistenta | La asistenta te vigila)",
+      "authors": [
+       "Freida McFadden"
+      ],
+      "publisher": "SUMA",
+      "publishedDate": "2024-11-22",
+      "description": "LOS LIBROS DE LOS QUE TODO EL MUNDO HABLA AHORA JUNTOS EN ESTE PACK EXCLUSIVO EN EBOOK. La asistenta Todos los días friego la preciosa casa de los Winchester de arriba abajo. Recojo a su hija del colegio y preparo deliciosas comidas para toda la familia antes de subir a cenar sola en mi minúscula habitación del piso superior. Intento no prestar atención a Nina cuando lo ensucia todo simplemente para ver cómo lo limpio. A las extrañas mentiras que cuenta sobre su propia hija. A su marido, que cada día parece más abatido. Pero cuando miro a Andrew a los ojos, castaños, encantadores y llenos de dolor, no me resulta difícil imaginar cómo sería vivir en la piel de Nina. El gran vestidor, el coche de lujo, el esposo perfecto. Hasta que un día no me resisto a probarme uno de sus maravillosos vestidos blancos. Solo quiero saber qué se siente. Pero ella pronto lo descubre, y cuando me doy cuenta de que la puerta de mi habitación solo se cierra por fuera ya es demasiado tarde. Algo me reconforta: los Winchester no saben quién soy en realidad. No saben de lo que soy capaz... ________________________________ El secreto de la asistenta Es difícil encontrar a alguien que te dé trabajo sin preguntar demasiado sobre tu pasado. Así que le agradezco al universo que, milagrosamente, los Garrick me hayan dado empleo limpiando su impresionante ático con vistas a todo Manhattan y preparándoles comidas sofisticadas en su inmensa cocina. Puedo trabajar aquí durante un tiempo, ser discreta hasta conseguir lo que quiero. Es casi perfecto. Sin embargo, todavía no he conocido a la señora Garrick ni he podido ver lo que hay dentro de la habitación de invitados. Estoy segura de que la oigo llorar. Veo las pequeñas manchas de sangre en el cuello de sus camisones blancos cuando hago la colada. Y, un día, no puedo evitar llamar a su puerta. Cuando esta se abre lentamente, lo que veo lo cambia todo... Es entonces cuando hago una promesa. Douglas Garrick se ha equivocado. Y va a pagar. Es todo una cuestión de hasta dónde estoy dispuesta a llegar... __________________________________ La asistenta te vigila Yo solía trabajar limpiando las casas de otras personas, ahora apenas puedo creerme que este sea mi hogar. La encantadora cocina, la calle tranquila, el enorme jardín en el que los niños pueden jugar. Mi marido y yo hemos ahorrado durante años para que mis hijos tengan la vida que se merecen. Aunque siento algo de recelo hacia nuestra vecina, la señora Lowell, veo su invitación a cenar como una oportunidad para hacer amigos. Cuando su doncella abre la puerta con un delantal blanco y el pelo recogido en un moño tirante, sé exactamente cómo se siente. Pero su gélida mirada me produce escalofríos... La doncella de los Lowell no es lo único extraño de nuestra calle. Estoy convencida de que alguien nos observa. Y cuando conozco a la mujer que vive enfrente, sus palabras me dejan petrificada: «Ten cuidado con tus vecinos». ¿Cometí un terrible error mudándome aquí con mi familia? Pensaba que había dejado atrás mis secretos oscuros. Pero ¿podría ser este apacible barrio residencial el sitio más peligroso de todos?",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9791387512170"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 1115,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.4.3.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=lBkzEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=lBkzEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=lBkzEQAAQBAJ&printsec=frontcover&dq=intitle:La+asistenta&hl=&as_pt=BOOKS&cd=5&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=lBkzEQAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=lBkzEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 28.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 27.54,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=lBkzEQAAQBAJ&rdid=book-lBkzEQAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 28990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 27540000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Pack_La_asistenta_Contiene_La_asistenta-sample-epub.acsm?id=lBkzEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Pack_La_asistenta_Contiene_La_asistenta-sample-pdf.acsm?id=lBkzEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=lBkzEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "LOS LIBROS DE LOS QUE TODO EL MUNDO HABLA AHORA JUNTOS EN ESTE PACK EXCLUSIVO EN EBOOK."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "3HSLEQAAQBAJ",
+     "etag": "1/vREt06/vs",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/3HSLEQAAQBAJ",
+     "volumeInfo": {
+      "title": "La Asistenta",
+      "subtitle": "Un thriller psicológico en Marbella que no podrás soltar",
+      "authors": [
+       "Diego Herrera"
+      ],
+      "publisher": "BOD GmbH DE",
+      "publishedDate": "2025-10-01",
+      "description": "¿Y si cada reflejo del mármol ocultara un grito? Paula, de 27 años, consigue el empleo soñado: atender a una familia multimillonaria en una villa de la «Milla de Oro» de Marbella. Los pasillos huelen a lejía recién usada, los detectores de humo parpadean como pupilas... y, en la primera noche, un alarido afilado se desliza tras una puerta prohibida. Cuanto más pule Paula el lujo inmaculado, más raspa la pintura de las apariencias: un mechón rubio pegado con sangre, una diminuta llave olvidada, vídeos donde su propio doble deambula a las 2:17. Entre una adolescente rebelde que susurra «No creas todo lo que ves», un guardia demasiado celoso y una pareja cuya fortuna descansa en contratos de silencio, cada minuto acerca a Paula a un secreto hundido en la piscina azul. Pero en esta casa entrar es un privilegio; salir, una trampa. Cuando la villa baja sus persianas eléctricas, la pregunta ya no es quién miente, sino quién sobrevivirá.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788413739366"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8413739365"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 113,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.0.1.0.preview.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=3HSLEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=3HSLEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=3HSLEQAAQBAJ&printsec=frontcover&dq=intitle:La+asistenta&hl=&as_pt=BOOKS&cd=6&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=3HSLEQAAQBAJ&dq=intitle:La+asistenta&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/La_Asistenta.html?hl=&id=3HSLEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/La_Asistenta-sample-pdf.acsm?id=3HSLEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=3HSLEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "¿Y si cada reflejo del mármol ocultara un grito?"
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "AR9yEAAAQBAJ",
+     "etag": "L43YfaW/+LY",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/AR9yEAAAQBAJ",
+     "volumeInfo": {
+      "title": "Manual de la asistenta domestica",
+      "authors": [
+       "Cristiana Vaduva"
+      ],
+      "publisher": "Letras",
+      "description": "La asistenta se convierte en una persona importante e imprescindible para la familia, porque resulta dificil compaginar el tiempo entre la carrera, la vida social, el cuidado de los ninos y los adultos mayores y las tareas domesticas de la casa. Este libro se dirige a todas las asistentas domesticas o a las personas que quieran desarrollar actividades de limpieza y cuidado del hogar (tareas domesticas) en una casa/villa con jardin, en un apartamento, asi como a las familias que quieran beneficiarse de dichos servicios. Para una buena relacion y armonia entre los miembros de la familia y la asistenta, se deben fijar las condiciones y los terminos de la colaboracion, como hay o no hay que hacer ciertas actividades y cuales son los derechos, obligaciones y riesgos.â Este libro le muestra a la asistenta domestica que implican las tareas hogarenas y le da la posibilidad de adquirir nuevos conocimientos, de desarrollarse, de ser innovadora y creativa en un ambiente donde recibe valoracion y respeto. El libro ayudara a la familia a evitar los eventuales inconvenientes y malentendidos si las reglas y los deseos no han sido presentados desde el inicio de la relacion con la asistenta. Este libro presenta las reglas generales, las tareas de cada dia y de cada clase de actividad, reglas para la limpieza, el mantenimiento y el cuidado de objetos, plantas, aves, animales domesticos, asi como la preparacion de alimentos, recetas, los riesgos y el modo de accion para evitar los accidentes en el hogar. Una asistenta respetada, diligente, instruida, feliz, optimista definitivamente hara a la familia feliz!",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9786060714538"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "6060714536"
+       }
+      ],
+      "readingModes": {
+       "text": true,
+       "image": true
+      },
+      "pageCount": 179,
+      "printType": "BOOK",
+      "categories": [
+       "Reference"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.2.2.0.preview.3",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=AR9yEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=AR9yEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=AR9yEAAAQBAJ&printsec=frontcover&dq=intitle:La+asistenta&hl=&as_pt=BOOKS&cd=7&source=gbs_api",
+      "infoLink": "https://play.google.com/store/books/details?id=AR9yEAAAQBAJ&source=gbs_api",
+      "canonicalVolumeLink": "https://play.google.com/store/books/details?id=AR9yEAAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "FOR_SALE",
+      "isEbook": true,
+      "listPrice": {
+       "amount": 4.99,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amount": 4.99,
+       "currencyCode": "EUR"
+      },
+      "buyLink": "https://play.google.com/store/books/details?id=AR9yEAAAQBAJ&rdid=book-AR9yEAAAQBAJ&rdot=1&source=gbs_api",
+      "offers": [
+       {
+        "finskyOfferType": 1,
+        "listPrice": {
+         "amountInMicros": 4990000,
+         "currencyCode": "EUR"
+        },
+        "retailPrice": {
+         "amountInMicros": 4990000,
+         "currencyCode": "EUR"
+        },
+        "giftable": true
+       }
+      ]
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Manual_de_la_asistenta_domestica-sample-epub.acsm?id=AR9yEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/Manual_de_la_asistenta_domestica-sample-pdf.acsm?id=AR9yEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=AR9yEAAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "La asistenta se convierte en una persona importante e imprescindible para la familia, porque resulta dificil compaginar el tiempo entre la carrera, la vida social, el cuidado de los ninos y los adultos mayores y las tareas domesticas de la ..."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "vmcp0AEACAAJ",
+     "etag": "yDaHBVSuW1c",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/vmcp0AEACAAJ",
+     "volumeInfo": {
+      "title": "La asistenta",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "8491294287"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788491294283"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=vmcp0AEACAAJ&dq=intitle:La+asistenta&hl=&as_pt=BOOKS&cd=8&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=vmcp0AEACAAJ&dq=intitle:La+asistenta&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/La_asistenta.html?hl=&id=vmcp0AEACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=vmcp0AEACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "Todos los días limpio la preciosa casa de los Winchester de arriba abajo."
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "rnSLEQAAQBAJ",
+     "etag": "/gP1oG+HZvo",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/rnSLEQAAQBAJ",
+     "volumeInfo": {
+      "title": "El Secreto de la Asistenta",
+      "subtitle": "Un misterio oscuro que destruirá todo lo que creías",
+      "authors": [
+       "Diego Herrera"
+      ],
+      "publisher": "BOD GmbH DE",
+      "publishedDate": "2025-10-01",
+      "description": "¿El lujo esconde a veces una trampa... podrás abrir la última cerradura? Paula, contratada como empleada doméstica en un suntuoso ático madrileño, cree haber encontrado el trabajo perfecto: sueldo principesco, vistas de ensueño, rutinas cronometradas al milímetro. Sin embargo, en la primera noche, un grito se desliza bajo una puerta clausurada, un aroma a cloroformo serpentea por los pasillos y un ascensor averiado susurra: «No me dejes sola con él». A las 23:15, la casa se quiebra. Cámaras emergen detrás de los cuadros, una diminuta llave grabada con \"D2\" aparece y desaparece, y la foto de una ex empleada que jamás cobró su último salario vuelve a la luz, manchada de sangre. Cada minuto acerca a Paula al secreto que se oculta tras la puerta azul del Cuarto Azul: un centro de control donde se vigila, se medica y se remodela la vida de los demás. Si Paula no descifra el contrato que la ata a este lugar antes de que las persianas eléctricas se cierren, la casa consumará su crimen: convertir a las sirvientas en fantasmas. Entrad, pero recordad: en este apartamento, entrar es un privilegio; salir, una condena.",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_13",
+        "identifier": "9788413268682"
+       },
+       {
+        "type": "ISBN_10",
+        "identifier": "8413268680"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": true
+      },
+      "pageCount": 120,
+      "printType": "BOOK",
+      "categories": [
+       "Fiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "1.1.1.0.preview.1",
+      "panelizationSummary": {
+       "containsEpubBubbles": false,
+       "containsImageBubbles": false
+      },
+      "imageLinks": {
+       "smallThumbnail": "http://books.google.com/books/content?id=rnSLEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+       "thumbnail": "http://books.google.com/books/content?id=rnSLEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=rnSLEQAAQBAJ&printsec=frontcover&dq=intitle:La+asistenta&hl=&as_pt=BOOKS&cd=9&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=rnSLEQAAQBAJ&dq=intitle:La+asistenta&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/El_Secreto_de_la_Asistenta.html?hl=&id=rnSLEQAAQBAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": true,
+       "acsTokenLink": "http://books.google.es/books/download/El_Secreto_de_la_Asistenta-sample-pdf.acsm?id=rnSLEQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=rnSLEQAAQBAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+     },
+     "searchInfo": {
+      "textSnippet": "¿El lujo esconde a veces una trampa... podrás abrir la última cerradura?"
+     }
+    },
+    {
+     "kind": "books#volume",
+     "id": "NB5RQwAACAAJ",
+     "etag": "dWTegI3KowQ",
+     "selfLink": "https://www.googleapis.com/books/v1/volumes/NB5RQwAACAAJ",
+     "volumeInfo": {
+      "title": "Le ley de la asistenta",
+      "authors": [
+       "Saira Rao"
+      ],
+      "publishedDate": "2008-09",
+      "industryIdentifiers": [
+       {
+        "type": "ISBN_10",
+        "identifier": "848365055X"
+       },
+       {
+        "type": "ISBN_13",
+        "identifier": "9788483650554"
+       }
+      ],
+      "readingModes": {
+       "text": false,
+       "image": false
+      },
+      "pageCount": 350,
+      "printType": "BOOK",
+      "categories": [
+       "Juvenile Nonfiction"
+      ],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "language": "es",
+      "previewLink": "http://books.google.es/books?id=NB5RQwAACAAJ&dq=intitle:La+asistenta&hl=&as_pt=BOOKS&cd=10&source=gbs_api",
+      "infoLink": "http://books.google.es/books?id=NB5RQwAACAAJ&dq=intitle:La+asistenta&hl=&as_pt=BOOKS&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Le_ley_de_la_asistenta.html?hl=&id=NB5RQwAACAAJ"
+     },
+     "saleInfo": {
+      "country": "ES",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+     },
+     "accessInfo": {
+      "country": "ES",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+       "isAvailable": false
+      },
+      "pdf": {
+       "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=NB5RQwAACAAJ&hl=&as_pt=BOOKS&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+     }
+    }
+   ]
+  }
+ }
+}

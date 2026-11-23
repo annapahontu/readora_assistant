@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+httpx
+gunicorn
+python-dotenv
+cachetools
+agent-framework-foundry==1.16.1
+nicegui==4.0.0

@@ -1,0 +1,78 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/r4kmYAAACAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "r4kmYAAACAAJ",
+   "etag": "P/eRVjBEELo",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/r4kmYAAACAAJ",
+   "volumeInfo": {
+    "title": "The Monk Who Sold His Ferrari",
+    "authors": [
+     "Robin Sharma"
+    ],
+    "publisher": "HarperCollins Publishers Limited",
+    "publishedDate": "2011-12-13",
+    "description": "<p>With more than four million copies sold in fifty-one languages, The Monk Who Sold His Ferrari launched a bestselling series and continues to help people from every walk of life live with far greater success, happiness and meaning in these times of dramatic uncertainty.</p> <p>Now available in a beautiful gift edition for a limited time, The Monk Who Sold His Ferrari celebrates the story of Julian Mantle, a successful but misguided lawyer whose physical and emotional collapse propels him to confront his life. The result is an engaging odyssey on how to release your potential and live with passion, purpose and peace.</p> <p>A brilliant blend of timeless wisdom and cutting-edge success principles, The Monk Who Sold His Ferrari is now, more than ever, a guide for the times, as countless Canadians dedicate themselves to living a life where family, work and personal fulfillment are achieved in harmonious balance.</p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "1443410675"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9781443410670"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 240,
+    "printedPageCount": 240,
+    "dimensions": {
+     "height": "19.00 cm",
+     "width": "11.40 cm",
+     "thickness": "2.20 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Self-Help / Motivational & Inspirational",
+     "Self-Help / Personal Growth / General"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=r4kmYAAACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=r4kmYAAACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=r4kmYAAACAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=r4kmYAAACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

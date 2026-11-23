@@ -1,0 +1,40 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "キーボード配列QWERTYの謎 安岡孝一",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 0,
+      "hits": [],
+      "out_of": 2690493,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "キーボード配列QWERTYの謎 安岡孝一",
+       "per_page": 5,
+       "q": "キーボード配列QWERTYの謎 安岡孝一"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 49
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

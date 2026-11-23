@@ -1,0 +1,104 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/_b8x9YF0ZOcC"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "_b8x9YF0ZOcC",
+   "etag": "J41usVFhfR8",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/_b8x9YF0ZOcC",
+   "volumeInfo": {
+    "title": "Cat",
+    "authors": [
+     "Freya North"
+    ],
+    "publisher": "HarperCollins UK",
+    "publishedDate": "2012-06-21",
+    "description": "<p>NEW on ebook for the first time with NEW author afterword.She’s in for the ride of her life.</p><p>Her career is stuck in a rut.</p><p>Her love life has been a tangle.</p><p>But fortune favours the brave...</p><p>When journalist Cat McCabe lands a job reporting on the Tour de France she’s confident it might give her stuttering career the boost it needs and provide a welcome distraction from a messy break-up. Or so she hopes.</p><p>She quickly realizes Le Tour is not just all about the bikes. Large bulges, huge egos, lashings of Lycra and plenty of sexy shenanigans play their part and, soon enough, her own life starts to mirror the high peaks and perilous lows of the race as she battles for more than just a scoop.</p><p>Whatever happens, it’s going to be the ride of her life.<br>With sex, drugs, large bulges and larger egos, the soap opera that is the Tour de France unfolds, with Cat’s life frequently mirroring the peaks and perils of the race.</p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "0007462247"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9780007462247"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": false
+    },
+    "pageCount": 448,
+    "printedPageCount": 409,
+    "dimensions": {
+     "height": "20.00 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / Romance / Action & Adventure",
+     "Fiction / Romance / Suspense",
+     "Fiction / Action & Adventure",
+     "Fiction / Medical",
+     "Fiction / Sports",
+     "Fiction / General",
+     "Fiction / Classics",
+     "Fiction / Romance / Contemporary",
+     "Fiction / Thrillers / Suspense"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": true,
+    "contentVersion": "1.3.4.0.preview.2",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=_b8x9YF0ZOcC&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE73H9FiMk09lQcCm16YENumD3DJbH4TIDgYkCfy3BdatswwTTq63xBLIUHE47r6f87pnPVd63ECotdID6s9S_st2uIEuzvklxJPECpORvNWXgGzJyXJUKg71hxWNhaKvtZfWV50T&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=_b8x9YF0ZOcC&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE71ovtert-StnRXe53ebjHkMvFRFYvslY53AYtdxaRGtMVHkdOu0UMWP3OJCk-Ucn7aPw-_y5FxOiHUEN-uJr9KM7KsGj_TIU_uhNthH7ipiLPv34w3zuKXp8Q0t5HiYO_Qzws3_&source=gbs_api",
+     "small": "http://books.google.com/books/content?id=_b8x9YF0ZOcC&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE71TrSLabq_xD2jNZbZfQLISRddhSAi2vijjNi5xcKy6BYGa--eKkgCj50ykFYs87nbiTWon2Q6mqCZ6GTts6jz_qUQ_sFM6sFQe2qrrQeufIyOat77b4l0oAkJh4TaKdDJK2LAF&source=gbs_api",
+     "medium": "http://books.google.com/books/content?id=_b8x9YF0ZOcC&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE71yj2hQe-3r1sGw_QElXCwu37bP4uKyOyGP9GG0NJB7KUYVkWyj20-sE--VKI51fPhbY1IquuyL5zzFPp-H9GHzubzLVehoCwVX1WJ03VGpMKCFMXg8IzuzicqGVvoHPG30Retj&source=gbs_api",
+     "large": "http://books.google.com/books/content?id=_b8x9YF0ZOcC&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE71G-upvl-n5f9kE0tryM1_2QZZLs-rYxbyasAuryFwsRNOml2INs9qoSunXZxOttoKG-5VYU_TnfUuD3YPN0qAUuYMP5CStUEpV48C2nTc9l8xwy1GGv70ExzTLolgd9sxfhMiS&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/content?id=_b8x9YF0ZOcC&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE73cNlCelCWNkDCXSWxQhTY27BflqakvSco6t7mRKXgeWg5HXm1dhWGfmG4zMYY5jlO6_CVdbGqZdc6eK-WBC18AW6bjNTYVldgSmdoQ7iSIY151_Pw567e0dk52UI9mtuHlk0w0&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.es/books?id=_b8x9YF0ZOcC&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=_b8x9YF0ZOcC&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=_b8x9YF0ZOcC"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "9"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/Cat-sample-epub.acsm?id=_b8x9YF0ZOcC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=_b8x9YF0ZOcC&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

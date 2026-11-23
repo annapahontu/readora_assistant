@@ -1,0 +1,74 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/0lZEAQAAMAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "0lZEAQAAMAAJ",
+   "etag": "hGb78QKE1UU",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/0lZEAQAAMAAJ",
+   "volumeInfo": {
+    "title": "Anathema",
+    "subtitle": "romance",
+    "authors": [
+     "Camilo Castelo Branco"
+    ],
+    "publisher": "Pereira",
+    "publishedDate": "1918",
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 384,
+    "printedPageCount": 392,
+    "dimensions": {
+     "height": "19.00 cm"
+    },
+    "printType": "BOOK",
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "0.6.6.0.preview.0",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=0lZEAQAAMAAJ&printsec=frontcover&img=1&zoom=5&imgtk=AFLRE734VF0_KIn7mIXwiHGyW7E20PS8pXm-FN5h5R-rwee0zDjMkBC1AzIQFq4kWu0zNUvbe-nBDWFTmSP35bMANRCNq8aWdELeyneqH4f1TmHiaPts1G_aiP8ztFrC3K4txbknhkXq&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=0lZEAQAAMAAJ&printsec=frontcover&img=1&zoom=1&imgtk=AFLRE73nxS9kH6MBaqCB1zSlqyfjmuO1ba3ebp0A7jb4qKbn8vbTJ6npimYdH752xRaOu_jKIbyLPJ5-0LSlb3CHuCTKOhH_XxMe8GbMnH7I4O8mfpRwnLMkFrSzSdmTo8G4KvGlTTLy&source=gbs_api",
+     "small": "http://books.google.com/books/content?id=0lZEAQAAMAAJ&printsec=frontcover&img=1&zoom=2&imgtk=AFLRE70gKrta-W05neUwz3EQl0_xXUtzfRncf24iLwGTeBmL9UHR2-b1LT-I3VMptQyvtU2XleIulDEVlr8GRSoS4NPChYBIzXh1uI84m-OeW36pv3Zb8vJWmFUSNu5STstSgAFTUhg0&source=gbs_api",
+     "medium": "http://books.google.com/books/content?id=0lZEAQAAMAAJ&printsec=frontcover&img=1&zoom=3&imgtk=AFLRE71i1XyNSGx6VCq5oS5Vg1zavoSxqlFsHu3Pma5EjEwR8sAZEeBMtEWyWZtoh2b8dWpd3QVsdi_hf9PbtwaeE-wPJghabw7e2LKhj_NCsKdbrCYiy25WDr9QYPGywfXKLk8sCvwH&source=gbs_api",
+     "large": "http://books.google.com/books/content?id=0lZEAQAAMAAJ&printsec=frontcover&img=1&zoom=4&imgtk=AFLRE73aQUJOX9PRzU1mu9UxExkJmWKMv_N4qniTpdmyG-JnMef6KT3ge84ksT8YHwnKPcZWG1INWDMZb80SVeVrKu86OdjKmI0SyLOHQkoTBF7L0nxm_NaXJuJtkg0YVqFyvYPw_UeC&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/content?id=0lZEAQAAMAAJ&printsec=frontcover&img=1&zoom=6&imgtk=AFLRE72oPLOvraOdJ1Bmm18RqTS_QbFRVfPBQtLP6LgZOkf87N6Y6cglhpIOfXaraXR3oTB9-rnELHmjXAFiUdqkS74PLYbvIJ2uLHQQ4nv0UEDtYw8s68DgNvCD2CVxES8vRSQSYvRv&source=gbs_api"
+    },
+    "language": "pt-BR",
+    "previewLink": "http://books.google.es/books?id=0lZEAQAAMAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=0lZEAQAAMAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=0lZEAQAAMAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": true
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=0lZEAQAAMAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

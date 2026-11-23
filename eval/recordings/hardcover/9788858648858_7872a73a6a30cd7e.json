@@ -1,0 +1,205 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": "isbns",
+    "perPage": 5,
+    "query": "9788858648858",
+    "sort": null,
+    "typos": "0",
+    "weights": "1"
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 1,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Anathem, vol. 1: Il pellegrino",
+          "Anathem, Vol. 1: Il pellegrino",
+          "Anatèm, Tome 1"
+         ],
+         "author_names": [
+          "Neal Stephenson",
+          "Jacques Collin"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author",
+          "Translation"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 98996,
+            "image": {
+             "color": "#c4bfb7",
+             "color_name": "Silver",
+             "height": 333,
+             "id": 32351,
+             "url": "https://assets.hardcover.app/authors/98996/6593945-L.jpg",
+             "width": 500
+            },
+            "name": "Neal Stephenson",
+            "slug": "neal-stephenson"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          },
+          {
+           "author": {
+            "id": 647550,
+            "image": {},
+            "name": "Jacques Collin",
+            "slug": "jacques-collin"
+           },
+           "contribution": "Translation",
+           "contributor_role_blurb": "Written content rendered from one language into another.",
+           "contributor_role_id": 192,
+           "contributor_role_name": "Translation",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "È l'anno 3689 e il pianeta Arbre vive un periodo di pace e serenità. Nel suo passato ci sono imperi, colpi di stato militari, gli Eventi Tragici e la Ricostituzione, il Primo, il Secondo e il Terzo Sacco, ma nei secoli è stato raggiunto un equilibrio. Gli scienziati, i matematici, i filosofi vivono chiusi nei loro \"concenti\", e si dedicano alla pura speculazione teorica senza avere nessun contatto con la tecnologia, che invece segna l'esistenza del resto della popolazione: gli \"extramuros\", sottoposti al Potere Secolare. Ma qualcosa minaccia l'ordine perfetto di Arbre: lo dimostra l'espulsione dal concento di Saunt Edhar, al canto struggente dell'Anathem, del sapiente Orolo, che osservando il cielo ha scoperto un oggetto luminoso in avvicinamento. Sarà il suo allievo prediletto, il diciottenne fraa Erasmas, ad avere una parte cruciale nel dramma che sta per svolgersi su Arbre. E toccherà a lui, alla compagna Ala e agli altri novizi esplorare il mondo di fuori: sino ai confini più estremi. Anathem.",
+         "featured_series": {},
+         "genres": [
+          "Science Fiction",
+          "Fantasy"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2507466",
+         "image": {
+          "color": "#7d7e78",
+          "color_name": "Gray",
+          "height": 500,
+          "id": 5445135,
+          "url": "https://assets.hardcover.app/edition/32178078/97242cee3521436a8d43119c6312610e85f5961d.jpeg",
+          "width": 309
+         },
+         "isbns": [
+          "8817041173",
+          "9788817041171",
+          "8858648854",
+          "9788858648858",
+          "2253260444",
+          "9782253260448"
+         ],
+         "lists_count": 10,
+         "moods": [],
+         "pages": 800,
+         "prompts_count": 0,
+         "rating": 5.0,
+         "ratings_count": 1,
+         "release_date": "2008-09-09",
+         "release_year": 2008,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "anatem-tome-1-2008",
+         "subtitle": "Tome 1",
+         "tags": [],
+         "title": "Anatèm, Tome 1",
+         "users_count": 3,
+         "users_read_count": 3
+        },
+        "highlight": {
+         "isbns": [
+          {
+           "matched_tokens": [],
+           "snippet": "8817041173"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9788817041171"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "8858648854"
+          },
+          {
+           "matched_tokens": [
+            "9788858648858"
+           ],
+           "snippet": "<mark>9788858648858</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "2253260444"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "9782253260448"
+          }
+         ]
+        },
+        "highlights": [
+         {
+          "field": "isbns",
+          "indices": [
+           3
+          ],
+          "matched_tokens": [
+           [
+            "9788858648858"
+           ]
+          ],
+          "snippets": [
+           "<mark>9788858648858</mark>"
+          ]
+         }
+        ],
+        "text_match": 578730123365711881,
+        "text_match_info": {
+         "best_field_score": "1108091339008",
+         "best_field_weight": 1,
+         "fields_matched": 1,
+         "num_tokens_dropped": 0,
+         "score": "578730123365711881",
+         "tokens_matched": 1,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690498,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "9788858648858",
+       "per_page": 5,
+       "q": "9788858648858"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 0
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

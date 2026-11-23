@@ -1,0 +1,1088 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "Cat on a Hot Tin Roof Tennessee Williams",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 7,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "The Theatre of Tennessee Williams, Vol. 3: Cat on a Hot Tin Roof / Orpheus Descending / Suddenly Last Summer"
+         ],
+         "author_names": [
+          "Tennessee Williams"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 187529,
+            "image": {
+             "color": "#3e3e3e",
+             "color_name": "Black",
+             "height": 636,
+             "id": 6473765,
+             "url": "https://assets.hardcover.app/author/187529/ce0f7bf3-394f-499d-a615-dac7f9ac62f0.png",
+             "width": 655
+            },
+            "name": "Tennessee Williams",
+            "slug": "tennessee-williams"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "featured_series": {
+          "collection": false,
+          "details": "3",
+          "featured": false,
+          "id": 800029,
+          "position": 3.0,
+          "series": {
+           "books_count": 3,
+           "id": 279683,
+           "name": "The Theatre of Tennessee Williams",
+           "primary_books_count": 4,
+           "slug": "the-theatre-of-tennessee-williams"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 3.0,
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2697436",
+         "image": {},
+         "isbns": [
+          "0811211967",
+          "9780811211963"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 423,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "1972-01-01",
+         "release_year": 1972,
+         "reviews_count": 0,
+         "series_ids": [
+          279683
+         ],
+         "series_names": [
+          "The Theatre of Tennessee Williams"
+         ],
+         "slug": "the-theatre-of-tennessee-williams-vol-3",
+         "subtitle": "Cat on a Hot Tin Roof / Orpheus Descending / Suddenly Last Summer",
+         "tags": [],
+         "title": "The Theatre of Tennessee Williams, Vol. 3: Cat on a Hot Tin Roof / Orpheus Descending / Suddenly Last Summer",
+         "users_count": 0,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Tennessee",
+            "Williams",
+            "Cat",
+            "on",
+            "a",
+            "Hot",
+            "Tin",
+            "Roof"
+           ],
+           "snippet": "The Theatre of <mark>Tennessee</mark> <mark>Williams</mark>, Vol. 3: <mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark> / Orpheus Descending / Suddenly Last Summer"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Tennessee",
+            "Williams"
+           ],
+           "snippet": "<mark>Tennessee</mark> <mark>Williams</mark>"
+          }
+         ],
+         "series_names": [
+          {
+           "matched_tokens": [
+            "Tennessee",
+            "Williams"
+           ],
+           "snippet": "The Theatre of <mark>Tennessee</mark> <mark>Williams</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Tennessee",
+           "Williams",
+           "Cat",
+           "on",
+           "a",
+           "Hot",
+           "Tin",
+           "Roof"
+          ],
+          "snippet": "The Theatre of <mark>Tennessee</mark> <mark>Williams</mark>, Vol. 3: <mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark> / Orpheus Descending / Suddenly Last Summer"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Tennessee",
+           "Williams",
+           "Cat",
+           "on",
+           "a",
+           "Hot",
+           "Tin",
+           "Roof"
+          ],
+          "snippet": "The Theatre of <mark>Tennessee</mark> <mark>Williams</mark>, Vol. 3: <mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark> / Orpheus Descending / Suddenly Last Summer"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Tennessee",
+            "Williams",
+            "Cat",
+            "on",
+            "a",
+            "Hot",
+            "Tin",
+            "Roof"
+           ]
+          ],
+          "snippets": [
+           "The Theatre of <mark>Tennessee</mark> <mark>Williams</mark>, Vol. 3: <mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark> / Orpheus Descending / Suddenly Last Summer"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Tennessee",
+            "Williams"
+           ]
+          ],
+          "snippets": [
+           "<mark>Tennessee</mark> <mark>Williams</mark>"
+          ]
+         },
+         {
+          "field": "series_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Tennessee",
+            "Williams"
+           ]
+          ],
+          "snippets": [
+           "The Theatre of <mark>Tennessee</mark> <mark>Williams</mark>"
+          ]
+         }
+        ],
+        "text_match": 4629779559896580140,
+        "text_match_info": {
+         "best_field_score": "8834737045504",
+         "best_field_weight": 5,
+         "fields_matched": 4,
+         "num_tokens_dropped": 0,
+         "score": "4629779559896580140",
+         "tokens_matched": 8,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "The Theatre of Tennessee Williams, Volume III: Cat on a Hot Tin Roof, Orpheus Descending, Suddenly Last Summer"
+         ],
+         "author_names": [
+          "Tennessee Williams"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 187529,
+            "image": {
+             "color": "#3e3e3e",
+             "color_name": "Black",
+             "height": 636,
+             "id": 6473765,
+             "url": "https://assets.hardcover.app/author/187529/ce0f7bf3-394f-499d-a615-dac7f9ac62f0.png",
+             "width": 655
+            },
+            "name": "Tennessee Williams",
+            "slug": "tennessee-williams"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2840378",
+         "image": {},
+         "isbns": [],
+         "lists_count": 0,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-theatre-of-tennessee-williams-volume-iii",
+         "subtitle": "Cat on a Hot Tin Roof, Orpheus Descending, Suddenly Last Summer",
+         "tags": [],
+         "title": "The Theatre of Tennessee Williams, Volume III: Cat on a Hot Tin Roof, Orpheus Descending, Suddenly Last Summer",
+         "users_count": 1,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Tennessee",
+            "Williams",
+            "Cat",
+            "on",
+            "a",
+            "Hot",
+            "Tin",
+            "Roof"
+           ],
+           "snippet": "The Theatre of <mark>Tennessee</mark> <mark>Williams</mark>, Volume III: <mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark>, Orpheus Descending, Suddenly Last Summer"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Tennessee",
+            "Williams"
+           ],
+           "snippet": "<mark>Tennessee</mark> <mark>Williams</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Tennessee",
+           "Williams",
+           "Cat",
+           "on",
+           "a",
+           "Hot",
+           "Tin",
+           "Roof"
+          ],
+          "snippet": "The Theatre of <mark>Tennessee</mark> <mark>Williams</mark>, Volume III: <mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark>, Orpheus Descending, Suddenly Last Summer"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Tennessee",
+           "Williams",
+           "Cat",
+           "on",
+           "a",
+           "Hot",
+           "Tin",
+           "Roof"
+          ],
+          "snippet": "The Theatre of <mark>Tennessee</mark> <mark>Williams</mark>, Volume III: <mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark>, Orpheus Descending, Suddenly Last Summer"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Tennessee",
+            "Williams",
+            "Cat",
+            "on",
+            "a",
+            "Hot",
+            "Tin",
+            "Roof"
+           ]
+          ],
+          "snippets": [
+           "The Theatre of <mark>Tennessee</mark> <mark>Williams</mark>, Volume III: <mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark>, Orpheus Descending, Suddenly Last Summer"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Tennessee",
+            "Williams"
+           ]
+          ],
+          "snippets": [
+           "<mark>Tennessee</mark> <mark>Williams</mark>"
+          ]
+         }
+        ],
+        "text_match": 4629779559896580139,
+        "text_match_info": {
+         "best_field_score": "8834737045504",
+         "best_field_weight": 5,
+         "fields_matched": 3,
+         "num_tokens_dropped": 0,
+         "score": "4629779559896580139",
+         "tokens_matched": 8,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "A Student Handbook to the Plays of Tennessee Williams: The Glass Menagerie; A Streetcar Named Desire; Cat on a Hot Tin Roof; Sweet Bird of Youth"
+         ],
+         "author_names": [
+          "Katherine Weiss",
+          "Stephen J. Bottoms",
+          "Philip C. Kolin"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Editor",
+          "Contributor"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 1159289,
+            "image": {},
+            "name": "Katherine Weiss",
+            "slug": "katherine-weiss"
+           },
+           "contribution": "Editor",
+           "contributor_role_blurb": "Shapes, organizes or substantively revises content for publication.",
+           "contributor_role_id": 34,
+           "contributor_role_name": "Editor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 1159290,
+            "image": {},
+            "name": "Stephen J. Bottoms",
+            "slug": "stephen-j-bottoms"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          },
+          {
+           "author": {
+            "id": 180139,
+            "image": {},
+            "name": "Philip C. Kolin",
+            "slug": "philip-c-kolin"
+           },
+           "contribution": "Contributor",
+           "contributor_role_blurb": "Contributes to the creation or preparation of a work.",
+           "contributor_role_id": 23,
+           "contributor_role_name": "Contributor",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": false
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "Detailed analysis of Williams' most studied plays, together with questions and study aids to assist students.",
+         "featured_series": {},
+         "genres": [
+          "literary criticism"
+         ],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1958205",
+         "image": {
+          "color": "#a29790",
+          "color_name": "Gray",
+          "height": 500,
+          "id": 5281203,
+          "url": "https://assets.hardcover.app/edition/32116551/aa65c3d7acb2dcfadf03998728e220d77bb24613.jpeg",
+          "width": 319
+         },
+         "isbns": [
+          "1472521862",
+          "9781472521866"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 297,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2014-01-01",
+         "release_year": 2014,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "a-student-handbook-to-the-plays-of-tennessee-williams",
+         "subtitle": "The Glass Menagerie; A Streetcar Named Desire; Cat on a Hot Tin Roof; Sweet Bird of Youth",
+         "tags": [],
+         "title": "A Student Handbook to the Plays of Tennessee Williams: The Glass Menagerie; A Streetcar Named Desire; Cat on a Hot Tin Roof; Sweet Bird of Youth",
+         "users_count": 0,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "A",
+            "Tennessee",
+            "Williams",
+            "A",
+            "Cat",
+            "on",
+            "a",
+            "Hot",
+            "Tin",
+            "Roof"
+           ],
+           "snippet": "<mark>A</mark> Student Handbook to the Plays of <mark>Tennessee</mark> <mark>Williams</mark>: The Glass Menagerie; <mark>A</mark> Streetcar Named Desire; <mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark>; Sweet Bird of Youth"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "A",
+           "Tennessee",
+           "Williams",
+           "A",
+           "Cat",
+           "on",
+           "a",
+           "Hot",
+           "Tin",
+           "Roof"
+          ],
+          "snippet": "<mark>A</mark> Student Handbook to the Plays of <mark>Tennessee</mark> <mark>Williams</mark>: The Glass Menagerie; <mark>A</mark> Streetcar Named Desire; <mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark>; Sweet Bird of Youth"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "A",
+           "Tennessee",
+           "Williams",
+           "A",
+           "Cat",
+           "on",
+           "a",
+           "Hot",
+           "Tin",
+           "Roof"
+          ],
+          "snippet": "<mark>A</mark> Student Handbook to the Plays of <mark>Tennessee</mark> <mark>Williams</mark>: The Glass Menagerie; <mark>A</mark> Streetcar Named Desire; <mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark>; Sweet Bird of Youth"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "A",
+            "Tennessee",
+            "Williams",
+            "A",
+            "Cat",
+            "on",
+            "a",
+            "Hot",
+            "Tin",
+            "Roof"
+           ]
+          ],
+          "snippets": [
+           "<mark>A</mark> Student Handbook to the Plays of <mark>Tennessee</mark> <mark>Williams</mark>: The Glass Menagerie; <mark>A</mark> Streetcar Named Desire; <mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark>; Sweet Bird of Youth"
+          ]
+         }
+        ],
+        "text_match": 4629779559896580138,
+        "text_match_info": {
+         "best_field_score": "8834737045504",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 0,
+         "score": "4629779559896580138",
+         "tokens_matched": 8,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Tennessee Williams's Cat on a Hot Tin Roof"
+         ],
+         "author_names": [
+          "Harold Bloom"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 100901,
+            "image": {
+             "color": "#9f6a52",
+             "color_name": "Gray",
+             "height": 500,
+             "id": 31559,
+             "url": "https://assets.hardcover.app/authors/62370/7435571-L.jpg",
+             "width": 500
+            },
+            "name": "Harold Bloom",
+            "slug": "harold-bloom-phd"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2540622",
+         "image": {},
+         "isbns": [
+          "0791071162",
+          "9780791071168"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 155,
+         "prompts_count": 0,
+         "rating": 3.0,
+         "ratings_count": 1,
+         "release_date": "2002-01-01",
+         "release_year": 2002,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "tennessee-williamss-cat-on-a-hot-tin-roof",
+         "tags": [],
+         "title": "Tennessee Williams's Cat on a Hot Tin Roof",
+         "users_count": 2,
+         "users_read_count": 1
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Tennessee",
+            "Williams",
+            "Cat",
+            "on",
+            "a",
+            "Hot",
+            "Tin",
+            "Roof"
+           ],
+           "snippet": "<mark>Tennessee</mark> <mark>Williams</mark>'s <mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Tennessee",
+           "Williams",
+           "Cat",
+           "on",
+           "a",
+           "Hot",
+           "Tin",
+           "Roof"
+          ],
+          "snippet": "<mark>Tennessee</mark> <mark>Williams</mark>'s <mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Tennessee",
+           "Williams",
+           "Cat",
+           "on",
+           "a",
+           "Hot",
+           "Tin",
+           "Roof"
+          ],
+          "snippet": "<mark>Tennessee</mark> <mark>Williams</mark>'s <mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Tennessee",
+            "Williams",
+            "Cat",
+            "on",
+            "a",
+            "Hot",
+            "Tin",
+            "Roof"
+           ]
+          ],
+          "snippets": [
+           "<mark>Tennessee</mark> <mark>Williams</mark>'s <mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark>"
+          ]
+         }
+        ],
+        "text_match": 4629779525537366058,
+        "text_match_info": {
+         "best_field_score": "8834720268544",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 0,
+         "score": "4629779525537366058",
+         "tokens_matched": 8,
+         "typo_prefix_score": 1
+        }
+       },
+       {
+        "document": {
+         "activities_count": 23,
+         "alternative_titles": [
+          "Cat on a hot tin roof",
+          "Cat on a Hot Tin Roof",
+          "La Chatte sur un toit brûlant",
+          "La gata sobre el tejado de zinc caliente",
+          "Una gata sobre un tejado de zinc / El análisis perfecto hecho por un loro",
+          "La gata sobre el tejado de zinc",
+          "La Chatte sur une toit brûlant",
+          "Die Katze auf dem heissen Blechdach Schauspiel in drei Akten",
+          "Die Katze auf dem heißen Blechdach",
+          "Une chatte sur un toit brûlant",
+          "La Gata Sobre El Tejado de Zinc Caliente",
+          "Cat on a hot tin roof."
+         ],
+         "author_names": [
+          "Tennessee Williams"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 187529,
+            "image": {
+             "color": "#3e3e3e",
+             "color_name": "Black",
+             "height": 636,
+             "id": 6473765,
+             "url": "https://assets.hardcover.app/author/187529/ce0f7bf3-394f-499d-a615-dac7f9ac62f0.png",
+             "width": 655
+            },
+            "name": "Tennessee Williams",
+            "slug": "tennessee-williams"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Pink",
+         "description": "Members of a neurotic Southern family gather to face the impending death of their patriarch, Big Daddy, and battle over the inheritance of his vast estate.",
+         "featured_series": {},
+         "genres": [
+          "Drama",
+          "LGBTQ",
+          "Family",
+          "Theater",
+          "Plays",
+          "Poetry & Drama",
+          "American drama",
+          "General",
+          "Education",
+          "Classics"
+         ],
+         "has_audiobook": false,
+         "has_ebook": true,
+         "id": "272727",
+         "image": {
+          "color": "#d9d4da",
+          "color_name": "Pink",
+          "height": 500,
+          "id": 3074228,
+          "url": "https://assets.hardcover.app/external_data/40667091/f7c23c059f0a7d70c1e737e9b1bf6aab925bd534.jpeg",
+          "width": 321
+         },
+         "isbns": [
+          "3150090393",
+          "9783150090398",
+          "2264036664",
+          "9782264036667",
+          "0811216012",
+          "9780811216012",
+          "1350238007",
+          "9781350238008",
+          "0451158695",
+          "9780451158697",
+          "9500363003",
+          "9789500363006",
+          "0606192093",
+          "9780606192095",
+          "8484283321",
+          "9788484283324",
+          "0451046889",
+          "9780451046888",
+          "0811205673",
+          "9780811205672",
+          "081122077X",
+          "9780811220774",
+          "0451015908",
+          "9780451015907",
+          "0141190280",
+          "9780141190280",
+          "2221216210",
+          "9782221216217",
+          "0451165233",
+          "9780451165237",
+          "359627110X",
+          "9783596271108",
+          "0451152093",
+          "9780451152091",
+          "0790744503",
+          "9780790744506",
+          "847389040X",
+          "9788473890403",
+          "0451171128",
+          "9780451171122",
+          "045103547X",
+          "9780451035479",
+          "0451019342",
+          "9780451019349",
+          "345466750X",
+          "9783454667500",
+          "8481302171",
+          "9788481302172",
+          "080857731X",
+          "9780808577317",
+          "0811205711",
+          "9780811205719",
+          "0822201895",
+          "9780822201892"
+         ],
+         "lists_count": 97,
+         "moods": [],
+         "pages": 208,
+         "prompts_count": 1,
+         "rating": 3.881944444444444,
+         "ratings_count": 72,
+         "release_date": "1955-01-01",
+         "release_year": 1955,
+         "reviews_count": 2,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "cat-on-a-hot-tin-roof",
+         "tags": [
+          "Not Diverse Characters",
+          "Adapted to Film",
+          "classics",
+          "Literary Classics; Published 1955; 1950s; 20th century"
+         ],
+         "title": "Cat on a Hot Tin Roof",
+         "users_count": 183,
+         "users_read_count": 98
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Cat",
+            "on",
+            "a",
+            "hot",
+            "tin",
+            "roof"
+           ],
+           "snippet": "<mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>hot</mark> <mark>tin</mark> <mark>roof</mark>"
+          },
+          {
+           "matched_tokens": [
+            "Cat",
+            "on",
+            "a",
+            "Hot",
+            "Tin",
+            "Roof"
+           ],
+           "snippet": "<mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "La Chatte sur un toit brûlant"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "La gata sobre el tejado de zinc caliente"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Una gata sobre un tejado de zinc / El análisis perfecto hecho por un loro"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "La gata sobre el tejado de zinc"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "La Chatte sur une toit brûlant"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Die Katze auf dem heissen Blechdach Schauspiel in drei Akten"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Die Katze auf dem heißen Blechdach"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Une chatte sur un toit brûlant"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "La Gata Sobre El Tejado de Zinc Caliente"
+          },
+          {
+           "matched_tokens": [
+            "Cat",
+            "on",
+            "a",
+            "hot",
+            "tin",
+            "roof"
+           ],
+           "snippet": "<mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>hot</mark> <mark>tin</mark> <mark>roof</mark>."
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Tennessee",
+            "Williams"
+           ],
+           "snippet": "<mark>Tennessee</mark> <mark>Williams</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Cat",
+           "on",
+           "a",
+           "Hot",
+           "Tin",
+           "Roof"
+          ],
+          "snippet": "<mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Cat",
+           "on",
+           "a",
+           "Hot",
+           "Tin",
+           "Roof"
+          ],
+          "snippet": "<mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0,
+           1,
+           11
+          ],
+          "matched_tokens": [
+           [
+            "Cat",
+            "on",
+            "a",
+            "hot",
+            "tin",
+            "roof"
+           ],
+           [
+            "Cat",
+            "on",
+            "a",
+            "Hot",
+            "Tin",
+            "Roof"
+           ],
+           [
+            "Cat",
+            "on",
+            "a",
+            "hot",
+            "tin",
+            "roof"
+           ]
+          ],
+          "snippets": [
+           "<mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>hot</mark> <mark>tin</mark> <mark>roof</mark>",
+           "<mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>Hot</mark> <mark>Tin</mark> <mark>Roof</mark>",
+           "<mark>Cat</mark> <mark>on</mark> <mark>a</mark> <mark>hot</mark> <mark>tin</mark> <mark>roof</mark>."
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Tennessee",
+            "Williams"
+           ]
+          ],
+          "snippets": [
+           "<mark>Tennessee</mark> <mark>Williams</mark>"
+          ]
+         }
+        ],
+        "text_match": 4625258368352124971,
+        "text_match_info": {
+         "best_field_score": "6627123986688",
+         "best_field_weight": 5,
+         "fields_matched": 3,
+         "num_tokens_dropped": 0,
+         "score": "4625258368352124971",
+         "tokens_matched": 8,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690497,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "Cat on a Hot Tin Roof Tennessee Williams",
+       "per_page": 5,
+       "q": "Cat on a Hot Tin Roof Tennessee Williams"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 38
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1277 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.hardcover.app/v1/graphql",
+  "body": {
+   "query": "query SearchBooks($query: String!, $perPage: Int!, $fields: String, $weights: String, $typos: String, $sort: String) { search( query: $query, query_type: \"Book\", per_page: $perPage, page: 1, fields: $fields, weights: $weights, typos: $typos, sort: $sort ) { results error } }",
+   "variables": {
+    "fields": null,
+    "perPage": 5,
+    "query": "The Housemaid Freida McFadden",
+    "sort": null
+   }
+  }
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "data": {
+    "search": {
+     "results": {
+      "facet_counts": [],
+      "found": 10,
+      "hits": [
+       {
+        "document": {
+         "activities_count": 3,
+         "alternative_titles": [
+          "The Housemaid Series By Freida McFadden 3 Books Collection - Fiction - Paperback"
+         ],
+         "author_names": [],
+         "book_category_id": 8,
+         "compilation": true,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [],
+         "contributions": [],
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2169787",
+         "image": {},
+         "isbns": [],
+         "lists_count": 0,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "the-housemaid-series-by-freida-mcfadden-3-books-collection-fiction-paperback",
+         "tags": [],
+         "title": "The Housemaid Series By Freida McFadden 3 Books Collection - Fiction - Paperback",
+         "users_count": 3,
+         "users_read_count": 2
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "The",
+            "Housemaid",
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>The</mark> <mark>Housemaid</mark> Series By <mark>Freida</mark> <mark>McFadden</mark> 3 Books Collection - Fiction - Paperback"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "The",
+           "Housemaid",
+           "Freida",
+           "McFadden"
+          ],
+          "snippet": "<mark>The</mark> <mark>Housemaid</mark> Series By <mark>Freida</mark> <mark>McFadden</mark> 3 Books Collection - Fiction - Paperback"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "The",
+           "Housemaid",
+           "Freida",
+           "McFadden"
+          ],
+          "snippet": "<mark>The</mark> <mark>Housemaid</mark> Series By <mark>Freida</mark> <mark>McFadden</mark> 3 Books Collection - Fiction - Paperback"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "The",
+            "Housemaid",
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>The</mark> <mark>Housemaid</mark> Series By <mark>Freida</mark> <mark>McFadden</mark> 3 Books Collection - Fiction - Paperback"
+          ]
+         }
+        ],
+        "text_match": 2314894167324491818,
+        "text_match_info": {
+         "best_field_score": "4419510796288",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 0,
+         "score": "2314894167324491818",
+         "tokens_matched": 4,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 15,
+         "alternative_titles": [
+          "The Housemaid Series 3 Books Set - The Housemaid, The Housemaid's Secret, The Housemaid Is Watching",
+          "The Housemaid Series By Freida McFadden 3 Books Collection - Fiction - Paperback",
+          "The Housemaid Series 3 Books Collection"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": true,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "contributor_specialization_blurb": null,
+           "contributor_specialization_id": null,
+           "contributor_specialization_name": null,
+           "primary": true
+          }
+         ],
+         "cover_color": "Pink",
+         "description": "The Housemaid\n“Welcome to the family,” Nina Winchester says as I shake her elegant, manicured hand. I smile politely, gazing around the marble hallway. Working here is my last chance to start fresh. I can pretend to be whoever I like. But I’ll soon learn that the Winchesters’ secrets are far more dangerous than my own…\n\nEvery day I clean the Winchesters’ beautiful house top to bottom. I collect their daughter from school. And I cook a delicious meal for the whole family before heading up to eat alone in my tiny room on the top floor.\n\nThe Housemaid's Secret\n“Don’t go in the guest bedroom.” A shadow falls on Douglas Garrick’s face as he touches the door with his fingertips. “My wife… she’s very ill.” As he continues showing me their incredible penthouse apartment, I have a terrible feeling about the woman behind closed doors. But I can’t risk losing this job—not if I want to keep my darkest secret safe…\n\nIt’s hard to find an employer who doesn’t ask too many questions about my past. So I thank my lucky stars that the Garricks miraculously give me a job, cleaning their stunning penthouse with views across the city and preparing fancy meals in their shiny kitchen. I can work here for a while, stay quiet until I get what I want.\n\nThe Housemaid Is Watching\n\"You must be our new neighbors!\" Mrs. Lowell gushes and waves across the picket fence. I clutch my daughter's hand and smile but the second Mrs. Lowell sees my husband a strange expression crosses her face. In that moment I make a promise. We finally have a family home. My past is far, far behind us. And I'll do anything to keep it that way…\n\nI used to clean other people's houses―now, I can't believe this home is actually mine. The charming kitchen, the quiet cul-de-sac, the huge yard where my kids can play. My husband and I saved for years to give our children the life they deserve.",
+         "featured_series": {
+          "collection": true,
+          "details": "1-3",
+          "featured": true,
+          "id": 773444,
+          "series": {
+           "books_count": 6,
+           "id": 29232,
+           "name": "The Housemaid",
+           "primary_books_count": 3,
+           "slug": "the-housemaid"
+          },
+          "unreleased": false
+         },
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "2169803",
+         "image": {
+          "color": "#f3f2f3",
+          "color_name": "Pink",
+          "height": 2560,
+          "id": 7034713,
+          "url": "https://assets.hardcover.app/edition/32383320/9c4d0186-47a2-4090-89cb-d7008032150a.jpg",
+          "width": 2560
+         },
+         "isbns": [
+          "3196074854",
+          "9783196074857"
+         ],
+         "lists_count": 1,
+         "moods": [],
+         "pages": 1088,
+         "prompts_count": 0,
+         "rating": 4.5,
+         "ratings_count": 3,
+         "release_date": "2022-08-23",
+         "release_year": 2022,
+         "reviews_count": 1,
+         "series_ids": [
+          29232
+         ],
+         "series_names": [
+          "The Housemaid"
+         ],
+         "slug": "the-housemaid-the-housemaids-secret-the-housemaid-is-watching",
+         "tags": [],
+         "title": "The Housemaid / The Housemaid's Secret / The Housemaid is Watching",
+         "users_count": 15,
+         "users_read_count": 9
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "The",
+            "Housemaid",
+            "The",
+            "Housemaid",
+            "The",
+            "The",
+            "Housemaid"
+           ],
+           "snippet": "<mark>The</mark> <mark>Housemaid</mark> Series 3 Books Set - <mark>The</mark> <mark>Housemaid</mark>, <mark>The</mark> Housemaid's Secret, <mark>The</mark> <mark>Housemaid</mark> Is Watching"
+          },
+          {
+           "matched_tokens": [
+            "The",
+            "Housemaid",
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>The</mark> <mark>Housemaid</mark> Series By <mark>Freida</mark> <mark>McFadden</mark> 3 Books Collection - Fiction - Paperback"
+          },
+          {
+           "matched_tokens": [
+            "The",
+            "Housemaid"
+           ],
+           "snippet": "<mark>The</mark> <mark>Housemaid</mark> Series 3 Books Collection"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ],
+         "series_names": [
+          {
+           "matched_tokens": [
+            "The",
+            "Housemaid"
+           ],
+           "snippet": "<mark>The</mark> <mark>Housemaid</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "The",
+           "Housemaid",
+           "The",
+           "The",
+           "Housemaid"
+          ],
+          "snippet": "<mark>The</mark> <mark>Housemaid</mark> / <mark>The</mark> Housemaid's Secret / <mark>The</mark> <mark>Housemaid</mark> is Watching"
+         }
+        },
+        "highlights": [
+         {
+          "field": "alternative_titles",
+          "indices": [
+           1,
+           0,
+           2
+          ],
+          "matched_tokens": [
+           [
+            "The",
+            "Housemaid",
+            "Freida",
+            "McFadden"
+           ],
+           [
+            "The",
+            "Housemaid",
+            "The",
+            "Housemaid",
+            "The",
+            "The",
+            "Housemaid"
+           ],
+           [
+            "The",
+            "Housemaid"
+           ]
+          ],
+          "snippets": [
+           "<mark>The</mark> <mark>Housemaid</mark> Series By <mark>Freida</mark> <mark>McFadden</mark> 3 Books Collection - Fiction - Paperback",
+           "<mark>The</mark> <mark>Housemaid</mark> Series 3 Books Set - <mark>The</mark> <mark>Housemaid</mark>, <mark>The</mark> Housemaid's Secret, <mark>The</mark> <mark>Housemaid</mark> Is Watching",
+           "<mark>The</mark> <mark>Housemaid</mark> Series 3 Books Collection"
+          ]
+         },
+         {
+          "field": "series_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "The",
+            "Housemaid"
+           ]
+          ],
+          "snippets": [
+           "<mark>The</mark> <mark>Housemaid</mark>"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         },
+         {
+          "field": "title",
+          "matched_tokens": [
+           "The",
+           "Housemaid",
+           "The",
+           "The",
+           "Housemaid"
+          ],
+          "snippet": "<mark>The</mark> <mark>Housemaid</mark> / <mark>The</mark> Housemaid's Secret / <mark>The</mark> <mark>Housemaid</mark> is Watching"
+         }
+        ],
+        "text_match": 2314894167324491788,
+        "text_match_info": {
+         "best_field_score": "4419510796288",
+         "best_field_weight": 1,
+         "fields_matched": 4,
+         "num_tokens_dropped": 0,
+         "score": "2314894167324491788",
+         "tokens_matched": 4,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 1,
+         "alternative_titles": [
+          "Freida McFadden 4 Books Collection set: The Housemaid, The Housemaid's Secret, The Locked Door & The Inmate"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 8,
+         "compilation": true,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Brown",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "1480276",
+         "image": {
+          "color": "#790c09",
+          "color_name": "Brown",
+          "height": 500,
+          "id": 3673787,
+          "url": "https://assets.hardcover.app/edition/31528099/5c775228091fc8de7c34b363acc98be655423943.jpeg",
+          "width": 336
+         },
+         "isbns": [
+          "9124288799",
+          "9789124288792"
+         ],
+         "lists_count": 0,
+         "moods": [],
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2023-01-01",
+         "release_year": 2023,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "freida-mcfadden-4-books-collection-set",
+         "subtitle": "The Housemaid, The Housemaid's Secret, The Locked Door & The Inmate",
+         "tags": [],
+         "title": "Freida McFadden 4 Books Collection Set: The Housemaid, The Housemaid's Secret, The Locked Door & The Inmate",
+         "users_count": 2,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden",
+            "The",
+            "Housemaid",
+            "The",
+            "The",
+            "The"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark> 4 Books Collection set: <mark>The</mark> <mark>Housemaid</mark>, <mark>The</mark> Housemaid's Secret, <mark>The</mark> Locked Door & <mark>The</mark> Inmate"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Freida",
+           "McFadden",
+           "The",
+           "Housemaid",
+           "The",
+           "The",
+           "The"
+          ],
+          "snippet": "<mark>Freida</mark> <mark>McFadden</mark> 4 Books Collection Set: <mark>The</mark> <mark>Housemaid</mark>, <mark>The</mark> Housemaid's Secret, <mark>The</mark> Locked Door & <mark>The</mark> Inmate"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Freida",
+           "McFadden",
+           "The",
+           "Housemaid",
+           "The",
+           "The",
+           "The"
+          ],
+          "snippet": "<mark>Freida</mark> <mark>McFadden</mark> 4 Books Collection Set: <mark>The</mark> <mark>Housemaid</mark>, <mark>The</mark> Housemaid's Secret, <mark>The</mark> Locked Door & <mark>The</mark> Inmate"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden",
+            "The",
+            "Housemaid",
+            "The",
+            "The",
+            "The"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark> 4 Books Collection set: <mark>The</mark> <mark>Housemaid</mark>, <mark>The</mark> Housemaid's Secret, <mark>The</mark> Locked Door & <mark>The</mark> Inmate"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         }
+        ],
+        "text_match": 2314894167056056363,
+        "text_match_info": {
+         "best_field_score": "4419510665216",
+         "best_field_weight": 5,
+         "fields_matched": 3,
+         "num_tokens_dropped": 0,
+         "score": "2314894167056056363",
+         "tokens_matched": 4,
+         "typo_prefix_score": 0
+        }
+       },
+       {
+        "document": {
+         "activities_count": 0,
+         "alternative_titles": [
+          "Summary of Freida McFadden's The Housemaid"
+         ],
+         "author_names": [
+          "Milkyway Media"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 282850,
+            "image": {},
+            "name": "Milkyway Media",
+            "slug": "milkyway-media"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Gold",
+         "description": "Buy now to get the main key ideas from Freida McFadden's The Housemaid The Housemaid (2023) is a twisted tale of manipulation, deceit, and survival. In the latest psychological thriller by Freida McFadden, ex-convict Millie becomes the maid for the wealthy Winchester family. It was the only job she could find, but there’s something odd about Nina, her new employer. On the other hand, Nina’s handsome husband, Andrew, is kind and friendly. Millie’s attracted to him and they begin an affair. Nina has a history of disturbing psychological problems and has accused Andrew of abusive behavior. When Nina flees, Millie has visions of becoming Andrew’s next wife. Soon, however, she finds herself on the receiving end of Andrew’s wrath. Concerned for Millie, Nina returns home - only to find a murder scene. When police start investigating, the murder trail spins into a shocking conclusion.",
+         "featured_series": {},
+         "genres": [],
+         "has_audiobook": false,
+         "has_ebook": false,
+         "id": "980843",
+         "image": {
+          "color": "#f7a012",
+          "color_name": "Gold",
+          "height": 193,
+          "id": 1429123,
+          "url": "https://assets.hardcover.app/external_data/60139867/b3105c49c75d1e76f4c6a602adf8782e5fe0e21a.jpeg",
+          "width": 128
+         },
+         "isbns": [],
+         "lists_count": 0,
+         "moods": [],
+         "pages": 20,
+         "prompts_count": 0,
+         "rating": 0.0,
+         "ratings_count": 0,
+         "release_date": "2023-08-17",
+         "release_year": 2023,
+         "reviews_count": 0,
+         "series_ids": [],
+         "series_names": [],
+         "slug": "summary-of-freida-mcfaddens-the-housemaid",
+         "tags": [],
+         "title": "Summary of Freida McFadden's The Housemaid",
+         "users_count": 0,
+         "users_read_count": 0
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden",
+            "The",
+            "Housemaid"
+           ],
+           "snippet": "Summary of <mark>Freida</mark> <mark>McFadden</mark>'s <mark>The</mark> <mark>Housemaid</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "Freida",
+           "McFadden",
+           "The",
+           "Housemaid"
+          ],
+          "snippet": "Summary of <mark>Freida</mark> <mark>McFadden</mark>'s <mark>The</mark> <mark>Housemaid</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "Freida",
+           "McFadden",
+           "The",
+           "Housemaid"
+          ],
+          "snippet": "Summary of <mark>Freida</mark> <mark>McFadden</mark>'s <mark>The</mark> <mark>Housemaid</mark>"
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden",
+            "The",
+            "Housemaid"
+           ]
+          ],
+          "snippets": [
+           "Summary of <mark>Freida</mark> <mark>McFadden</mark>'s <mark>The</mark> <mark>Housemaid</mark>"
+          ]
+         }
+        ],
+        "text_match": 2314894133233188906,
+        "text_match_info": {
+         "best_field_score": "4419494150144",
+         "best_field_weight": 5,
+         "fields_matched": 2,
+         "num_tokens_dropped": 0,
+         "score": "2314894133233188906",
+         "tokens_matched": 4,
+         "typo_prefix_score": 1
+        }
+       },
+       {
+        "document": {
+         "activities_count": 2128,
+         "alternative_titles": [
+          "Menajera",
+          "The Housemaid",
+          "Hembiträdet",
+          "Hizmetçi",
+          "Hushjælpen",
+          "The Housemaid - Di Balik Pintu Loteng",
+          "Wenn sie wüsste",
+          "La asistenta",
+          "Kotiapulainen",
+          "De hulp",
+          "家弒服務",
+          "A Criada",
+          "De Hul",
+          "Koduabiline",
+          "Una di famiglia",
+          "The Housemaid...",
+          "La empleada",
+          "La femme de ménage",
+          "Прислужницата",
+          "Kućna pomoćnica",
+          "housemaid thai edition",
+          "La Femme de mÃ©nage",
+          "Η αγγελία",
+          "A téboly otthona",
+          "A empregada",
+          "A Empregada: Bem-vinda à família",
+          "הסוד של עוזרת הבית",
+          "Pomoc domowa",
+          "L'assistenta",
+          "La Asistenta",
+          "A Empregada",
+          "الخادمة",
+          "Cô hầu gái",
+          "La femme de ménage: La femme de ménage - Tome 1",
+          "Hushjelpen",
+          "Pomocnice",
+          "The Housemaid: An absolutely addictive psychological thriller with a jaw-dropping twist",
+          "家弒服務【電影書封限時版】",
+          "The Housemaid and the Parlourmaid: what They Have to Do. ... New Edition, Enlarged, by an Experienced Housekeeper",
+          "เฮาส์เมด",
+          "The Housemaid Book 1",
+          "La Femme de ménage"
+         ],
+         "author_names": [
+          "Freida McFadden"
+         ],
+         "book_category_id": 1,
+         "compilation": false,
+         "content_warnings": [
+          "Domestic abuse",
+          "Torture",
+          "gaslighting",
+          "Murder",
+          "Toxic relationship",
+          "Infidelity",
+          "Death",
+          "Sexual assault",
+          "confinement",
+          "Fatphobia2"
+         ],
+         "contribution_specializations": [],
+         "contribution_types": [
+          "Author"
+         ],
+         "contributions": [
+          {
+           "author": {
+            "id": 297579,
+            "image": {
+             "color": "#d0d1d3",
+             "color_name": "Pink",
+             "height": 466,
+             "id": 6485140,
+             "url": "https://assets.hardcover.app/author/297579/173c65cb-0a10-47b6-ade9-e57cd6814473.jpg",
+             "width": 448
+            },
+            "name": "Freida McFadden",
+            "slug": "freida-mcfadden"
+           },
+           "contribution": "Author",
+           "contributor_role_blurb": "The author of a written work.",
+           "contributor_role_id": 1,
+           "contributor_role_name": "Author",
+           "primary": true
+          }
+         ],
+         "cover_color": "Gray",
+         "description": "Every day I clean the Winchesters’ beautiful house top to bottom. I collect their daughter from school. And I cook a delicious meal for the whole family before heading up to eat alone in my tiny room on the top floor.\n\nI try to ignore how Nina makes a mess just to watch me clean it up. How she tells strange lies about her own daughter. And how her husband Andrew seems more broken every day. But as I look into Andrew’s handsome brown eyes, so full of pain, it’s hard not to imagine what it would be like to live Nina’s life. The walk-in closet, the fancy car, the perfect husband.\n\nI only try on one of Nina’s pristine white dresses once. Just to see what it’s like. But she soon finds out… and by the time I realize my attic bedroom door only locks from the outside, it’s far too late.\n\nBut I reassure myself: the Winchesters don’t know who I really am.\n\nThey don’t know what I’m capable of…",
+         "featured_series": {
+          "collection": false,
+          "details": "1",
+          "featured": true,
+          "id": 268108,
+          "position": 1.0,
+          "series": {
+           "books_count": 6,
+           "id": 29232,
+           "name": "The Housemaid",
+           "primary_books_count": 3,
+           "slug": "the-housemaid"
+          },
+          "unreleased": false
+         },
+         "featured_series_position": 1.0,
+         "genres": [
+          "Thriller",
+          "Mystery",
+          "Suspense",
+          "Thriller & Suspense",
+          "Romance",
+          "Women",
+          "Thrillers",
+          "Audiobook",
+          "Book Club",
+          "Crime"
+         ],
+         "has_audiobook": true,
+         "has_ebook": true,
+         "id": "511526",
+         "image": {
+          "color": "#98867e",
+          "color_name": "Gray",
+          "height": 500,
+          "id": 3638427,
+          "url": "https://assets.hardcover.app/edition/30793259/4ce04b693c8025f739ba67460aaff16f1e417b8a.jpeg",
+          "width": 324
+         },
+         "isbns": [
+          "6303050476",
+          "9786303050478",
+          "1538777932",
+          "9781538777930",
+          "9180940838",
+          "9789180940832",
+          "8742606683",
+          "9788742606681",
+          "6020685144",
+          "9786020685144",
+          "1803144394",
+          "9781803144399",
+          "3641305268",
+          "9783641305260",
+          "6171701424",
+          "9789511462712",
+          "9032520334",
+          "9789032520335",
+          "6269673380",
+          "9786269673384",
+          "6289582135",
+          "9786289582130",
+          "9895701128",
+          "9789895701124",
+          "9032520261",
+          "9789032520267",
+          "9916703213",
+          "9789916703212",
+          "8822772342",
+          "9788822772343",
+          "1408728516",
+          "9781408728512",
+          "1538742578",
+          "9781538742570",
+          "9032520288",
+          "9789032520281",
+          "1538767465",
+          "9781538767467",
+          "8491294287",
+          "9788491294283",
+          "0349132852",
+          "9780349132853",
+          "1644739070",
+          "9781644739075",
+          "9531325707",
+          "9789531325707",
+          "9181330782",
+          "9789181330786",
+          "8742606675",
+          "9788742606674",
+          "6161868210",
+          "9786161868215",
+          "2290391174",
+          "9782290391174",
+          "6182201126",
+          "9786182201121",
+          "9635704968",
+          "9789635704965",
+          "6555655062",
+          "9786555655063",
+          "1538766833",
+          "9781538766835",
+          "6555655070",
+          "9786555655070",
+          "918094602X",
+          "9789180946025",
+          "918094082X",
+          "9789180940825",
+          "8368263298",
+          "9788368263299",
+          "9916703221",
+          "9789916703229",
+          "2824637161",
+          "9782824637167",
+          "956619028X",
+          "9789566190288",
+          "1803144378",
+          "9781803144375",
+          "3453471903",
+          "9783453471900",
+          "6140135389",
+          "9786140135383",
+          "1538768542",
+          "9781538768549",
+          "6043949814",
+          "9786043949810",
+          "9791036631573",
+          "014346115X",
+          "9780143461159",
+          "8202782597",
+          "9788202782597",
+          "9788491294287",
+          "8742606667",
+          "9788742606667",
+          "8024288729",
+          "9788024288727",
+          "1803144386",
+          "9781803144382",
+          "6269673399",
+          "9786269673391",
+          "8367815882",
+          "9788367815888",
+          "8491298355",
+          "9788491298359",
+          "6161868520",
+          "9786161868529",
+          "8202803241",
+          "9788202803247",
+          "9798868702501",
+          "8491298657",
+          "9788491298656",
+          "2824626968",
+          "9782824626963"
+         ],
+         "lists_count": 880,
+         "moods": [
+          "tense",
+          "mysterious",
+          "dark",
+          "emotional",
+          "Adventurous",
+          "challenging",
+          "sad",
+          "reflective",
+          "hopeful",
+          "funny"
+         ],
+         "pages": 334,
+         "prompts_count": 3,
+         "rating": 3.885488647581441,
+         "ratings_count": 2026,
+         "release_date": "2022-04-26",
+         "release_year": 2022,
+         "reviews_count": 305,
+         "series_ids": [
+          29232
+         ],
+         "series_names": [
+          "The Housemaid"
+         ],
+         "slug": "the-housemaid",
+         "subtitle": "An Absolutely Addictive Psychological Thriller with a Jaw-dropping Twist",
+         "tags": [
+          "Unloveable Characters",
+          "Not Diverse Characters",
+          "Weak Character Development",
+          "A mix driven",
+          "Strong Character Development",
+          "Plot driven",
+          "Character driven",
+          "Diverse Characters",
+          "Loveable Characters",
+          "audiobook"
+         ],
+         "title": "The Housemaid",
+         "users_count": 3910,
+         "users_read_count": 2641
+        },
+        "highlight": {
+         "alternative_titles": [
+          {
+           "matched_tokens": [],
+           "snippet": "Menajera"
+          },
+          {
+           "matched_tokens": [
+            "The",
+            "Housemaid"
+           ],
+           "snippet": "<mark>The</mark> <mark>Housemaid</mark>"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Hembiträdet"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Hizmetçi"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Hushjælpen"
+          },
+          {
+           "matched_tokens": [
+            "The",
+            "Housemaid"
+           ],
+           "snippet": "<mark>The</mark> <mark>Housemaid</mark> - Di Balik Pintu Loteng"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Wenn sie wüsste"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "La asistenta"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Kotiapulainen"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "De hulp"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "家弒服務"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "A Criada"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "De Hul"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Koduabiline"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Una di famiglia"
+          },
+          {
+           "matched_tokens": [
+            "The",
+            "Housemaid"
+           ],
+           "snippet": "<mark>The</mark> <mark>Housemaid</mark>..."
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "La empleada"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "La femme de ménage"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Прислужницата"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Kućna pomoćnica"
+          },
+          {
+           "matched_tokens": [
+            "housemaid"
+           ],
+           "snippet": "<mark>housemaid</mark> thai edition"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "La Femme de mÃ©nage"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Η αγγελία"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "A téboly otthona"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "A empregada"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "A Empregada: Bem-vinda à família"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "הסוד של עוזרת הבית"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Pomoc domowa"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "L'assistenta"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "La Asistenta"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "A Empregada"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "الخادمة"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Cô hầu gái"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "La femme de ménage: La femme de ménage - Tome 1"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Hushjelpen"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "Pomocnice"
+          },
+          {
+           "matched_tokens": [
+            "The",
+            "Housemaid"
+           ],
+           "snippet": "<mark>The</mark> <mark>Housemaid</mark>: An absolutely addictive psychological thriller with a jaw-dropping twist"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "家弒服務【電影書封限時版】"
+          },
+          {
+           "matched_tokens": [
+            "The",
+            "Housemaid",
+            "the"
+           ],
+           "snippet": "<mark>The</mark> <mark>Housemaid</mark> and <mark>the</mark> Parlourmaid: what They Have to Do. ... New Edition, Enlarged, by an Experienced Housekeeper"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "เฮาส์เมด"
+          },
+          {
+           "matched_tokens": [
+            "The",
+            "Housemaid"
+           ],
+           "snippet": "<mark>The</mark> <mark>Housemaid</mark> Book 1"
+          },
+          {
+           "matched_tokens": [],
+           "snippet": "La Femme de ménage"
+          }
+         ],
+         "author_names": [
+          {
+           "matched_tokens": [
+            "Freida",
+            "McFadden"
+           ],
+           "snippet": "<mark>Freida</mark> <mark>McFadden</mark>"
+          }
+         ],
+         "series_names": [
+          {
+           "matched_tokens": [
+            "The",
+            "Housemaid"
+           ],
+           "snippet": "<mark>The</mark> <mark>Housemaid</mark>"
+          }
+         ],
+         "title": {
+          "matched_tokens": [
+           "The",
+           "Housemaid"
+          ],
+          "snippet": "<mark>The</mark> <mark>Housemaid</mark>"
+         }
+        },
+        "highlights": [
+         {
+          "field": "title",
+          "matched_tokens": [
+           "The",
+           "Housemaid"
+          ],
+          "snippet": "<mark>The</mark> <mark>Housemaid</mark>"
+         },
+         {
+          "field": "series_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "The",
+            "Housemaid"
+           ]
+          ],
+          "snippets": [
+           "<mark>The</mark> <mark>Housemaid</mark>"
+          ]
+         },
+         {
+          "field": "author_names",
+          "indices": [
+           0
+          ],
+          "matched_tokens": [
+           [
+            "Freida",
+            "McFadden"
+           ]
+          ],
+          "snippets": [
+           "<mark>Freida</mark> <mark>McFadden</mark>"
+          ]
+         },
+         {
+          "field": "alternative_titles",
+          "indices": [
+           1,
+           15,
+           5,
+           36,
+           38
+          ],
+          "matched_tokens": [
+           [
+            "The",
+            "Housemaid"
+           ],
+           [
+            "The",
+            "Housemaid"
+           ],
+           [
+            "The",
+            "Housemaid"
+           ],
+           [
+            "The",
+            "Housemaid"
+           ],
+           [
+            "The",
+            "Housemaid",
+            "the"
+           ]
+          ],
+          "snippets": [
+           "<mark>The</mark> <mark>Housemaid</mark>",
+           "<mark>The</mark> <mark>Housemaid</mark>...",
+           "<mark>The</mark> <mark>Housemaid</mark> - Di Balik Pintu Loteng",
+           "<mark>The</mark> <mark>Housemaid</mark>: An absolutely addictive psychological thriller with a jaw-dropping twist",
+           "<mark>The</mark> <mark>Housemaid</mark> and <mark>the</mark> Parlourmaid: what They Have to Do. ... New Edition, Enlarged, by an Experienced Housekeeper"
+          ]
+         }
+        ],
+        "text_match": 2310372976048472108,
+        "text_match_info": {
+         "best_field_score": "2211897868544",
+         "best_field_weight": 5,
+         "fields_matched": 4,
+         "num_tokens_dropped": 0,
+         "score": "2310372976048472108",
+         "tokens_matched": 4,
+         "typo_prefix_score": 0
+        }
+       }
+      ],
+      "out_of": 2690497,
+      "page": 1,
+      "request_params": {
+       "collection_name": "Book_production_1760914612",
+       "first_q": "The Housemaid Freida McFadden",
+       "per_page": 5,
+       "q": "The Housemaid Freida McFadden"
+      },
+      "search_cutoff": false,
+      "search_time_ms": 4
+     },
+     "error": null
+    }
+   }
+  }
+ }
+}

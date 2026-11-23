@@ -1,0 +1,117 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/ZM6QM1CmiMgC"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "ZM6QM1CmiMgC",
+   "etag": "T5RnZEJSc4s",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/ZM6QM1CmiMgC",
+   "volumeInfo": {
+    "title": "Una inspiración para cada día de El monje que vendió su Ferrari",
+    "authors": [
+     "Robin Sharma"
+    ],
+    "publisher": "GRIJALBO",
+    "publishedDate": "2010-10-08",
+    "description": "<p> <b>Una inspiración para cada día se convertirá en un compañero vitalicio en tu camino hacia la excelencia.</b> </p> <p> <p> <b>Robin Sharma ofrece un pensamiento para cada día del año: un pequeño párrafo que debe servir de inspiración diaria para vivir de forma más satisfactoria.</b> </p> <p>Todos necesitamos inspirarnos a diario. Tanto para ser brillantes en nuestro trabajo como para tener éxito en nuestra vida. La inspiración resulta imprescindible para alcanzar nuestros sueños y para convertirnos en aquel que siempre hemos querido ser. En definitiva, necesitamos iluminación para sobrellevar los momentos más duros de nuestra existencia, y también para saborear los mejores instantes y atesorarlos en nuestra memoria.</p> <p>En <i>Una inspiración para cada día</i>, Robin Sharma destila los conceptos más reveladores y significativos de su bestseller <i>El monje que vendió su Ferrari</i> y de los títulos que siguieron a este éxito internacional, y los reúne en un calendario perpetuo de fácil lectura, diseñado para convertir en extraordinario cada uno de los días de nuestra vida.</p> <p> <b>Reseña:</b> <br> «Los libros de Robin Sharma están ayudando a gente de todo el mundo a vivir mejor.» <br> Paulo Coelho</p>",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "8425346231"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9788425346231"
+     }
+    ],
+    "readingModes": {
+     "text": true,
+     "image": true
+    },
+    "pageCount": 416,
+    "printedPageCount": 382,
+    "printType": "BOOK",
+    "categories": [
+     "Self-Help / General"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": true,
+    "contentVersion": "1.25.21.0.preview.3",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=ZM6QM1CmiMgC&printsec=frontcover&img=1&zoom=5&edge=curl&imgtk=AFLRE70T1tJJ4jBkV6n7ziXYycHzzUYNkjiSalHDzHWgQOLjRf_NeiPLLS_fMsQfoLGvy3M-H6bfAi11lMp0EvN27Mnn75vR-xTzYARjtF8JCvxn9LUgd40fm1fMbNNO9IKIBJrkBy3i&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=ZM6QM1CmiMgC&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE72swVOX3jVzAQfWFKATmx7dk6uh6Zb6YJ3GA2gDcexxR418eRXye8RPEUN-2b7ttYFaOj6lGJig86fSfPShuM-debfWvkFQdRvjY_eF_QejHmS-CSSjVfUVc9XWPp72IRpAfO7T&source=gbs_api",
+     "small": "http://books.google.com/books/content?id=ZM6QM1CmiMgC&printsec=frontcover&img=1&zoom=2&edge=curl&imgtk=AFLRE72SAG3Np3eE4vHAfZTTAeTNU1Yt8fWp20FhAaLRE7NqKzzfl8xYQ9NQNXgpmA0hNKLdLUwg0kJtcAaOj-k1n245OXf7gIwQqHO9XQYaH0tz_CgG--DiucBf_f9SpRbNXtn-eCId&source=gbs_api",
+     "medium": "http://books.google.com/books/content?id=ZM6QM1CmiMgC&printsec=frontcover&img=1&zoom=3&edge=curl&imgtk=AFLRE71-zyGBQPOWVsLHOvlTKSN8t69rTdH8ksiyBES1DU9deQ9o1l1GqIZdPyEsJNzkHPgW3urX_HEHGryvcjCzZnPaHqd7s3jt-GHzeO007Ws1XrHUMQwZk4ddw2LIir0Od18vAW1u&source=gbs_api",
+     "large": "http://books.google.com/books/content?id=ZM6QM1CmiMgC&printsec=frontcover&img=1&zoom=4&edge=curl&imgtk=AFLRE716qwGwvT3WP76AzrBBRytHu_vb9ckZBSFktvSb0F5SExRKffEs50oFgE5g_KxrTff0yjX9oyIqNzF4KoChmNJEG0IHfvCMMfxpluztg7KrgDh9sYQn3ARUL5QtqSE_Dg_oqEag&source=gbs_api",
+     "extraLarge": "http://books.google.com/books/content?id=ZM6QM1CmiMgC&printsec=frontcover&img=1&zoom=6&edge=curl&imgtk=AFLRE71mJ-dmuQKRulrklKpiQCGI0dIOOTRl78XV7SgaOlySMu0YlhnQWH_2zPjsYFTmrWYadI0_VQ-nsKvARY_t8c4Ybn9zNxDYhNYIstrZbh6AqYfL19wywe_SfHTD5ZJnSKxbQrHg&source=gbs_api"
+    },
+    "language": "es",
+    "previewLink": "http://books.google.es/books?id=ZM6QM1CmiMgC&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=ZM6QM1CmiMgC&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=ZM6QM1CmiMgC"
+   },
+   "layerInfo": {
+    "layers": [
+     {
+      "layerId": "geo",
+      "volumeAnnotationsVersion": "31"
+     }
+    ]
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "FOR_SALE",
+    "isEbook": true,
+    "listPrice": {
+     "amount": 6.99,
+     "currencyCode": "EUR"
+    },
+    "retailPrice": {
+     "amount": 6.64,
+     "currencyCode": "EUR"
+    },
+    "buyLink": "https://play.google.com/store/books/details?id=ZM6QM1CmiMgC&rdid=book-ZM6QM1CmiMgC&rdot=1&source=gbs_api",
+    "offers": [
+     {
+      "finskyOfferType": 1,
+      "listPrice": {
+       "amountInMicros": 6990000,
+       "currencyCode": "EUR"
+      },
+      "retailPrice": {
+       "amountInMicros": 6640000,
+       "currencyCode": "EUR"
+      },
+      "giftable": true
+     }
+    ]
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "PARTIAL",
+    "embeddable": true,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+    "epub": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/Una_inspiraci%C3%B3n_para_cada_d%C3%ADa_de_El_mo-sample-epub.acsm?id=ZM6QM1CmiMgC&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "pdf": {
+     "isAvailable": true,
+     "acsTokenLink": "http://books.google.es/books/download/Una_inspiraci%C3%B3n_para_cada_d%C3%ADa_de_El_mo-sample-pdf.acsm?id=ZM6QM1CmiMgC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=ZM6QM1CmiMgC&hl=&source=gbs_api",
+    "accessViewStatus": "SAMPLE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}

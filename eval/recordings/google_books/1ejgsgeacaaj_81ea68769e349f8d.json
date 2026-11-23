@@ -1,0 +1,88 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://www.googleapis.com/books/v1/volumes/1EjGsgEACAAJ"
+ },
+ "response": {
+  "status": 200,
+  "json": {
+   "kind": "books#volume",
+   "id": "1EjGsgEACAAJ",
+   "etag": "127VSuDBMZ8",
+   "selfLink": "https://www.googleapis.com/books/v1/volumes/1EjGsgEACAAJ",
+   "volumeInfo": {
+    "title": "El Monje Que Vendio Su Ferrari",
+    "authors": [
+     "Robin Shilp Sharma"
+    ],
+    "publisher": "Plaza & Janés",
+    "publishedDate": "2000-04-18",
+    "description": "De vuelta a Occidente tras un extraordinario viaje por el Himalaya, Julian Mantle visita a un antiguo colega y amigo, un hombre que trata de emprender su propia bu squeda de los secretos de la facilidad. En un relato prodigioso y mi stico, lleno de una esclarecedora sabiduri a pru ctics, Julian Mantle now revela un m todo u nico para liberar todo nuestro potencial y vivir con ma s sencillez, regocijo y plentitud. <br>El Monje Que Vendio Su Ferrari es una historia irresistible. Escrito con ternura, igenio e inspiracio n por el aclamado Robin S. Sharma, este libro le ofrece claves para hacer realidad sus sun os y alcanzar su propio destino. Julian Mantle muestra al lector ese sendero a trave s del cual se manifesta al ma ximo la capacidad de la persona y se vive con pasio n, determinacio n y paz. <br>---------- <br>The Monk Who Sold His Ferrari imaginatively presents a set of simple, yet profoundly effective lessons for personal growth, created by bestselling author and renowned professional speaker Robin S. Sharma, based on his own search for life's true purpose. In a tale that is both wondrous and mystical, Sharma offers practical and wise advice on how to: develop joyful thoughts; follow your life's mission and calling; look within for success; cultivate self-discipline and act courageously; value time as your most important commodity; nourish your relationships; and live life fully, one day at a time.",
+    "industryIdentifiers": [
+     {
+      "type": "ISBN_10",
+      "identifier": "0553061151"
+     },
+     {
+      "type": "ISBN_13",
+      "identifier": "9780553061154"
+     }
+    ],
+    "readingModes": {
+     "text": false,
+     "image": false
+    },
+    "pageCount": 216,
+    "printedPageCount": 216,
+    "dimensions": {
+     "height": "22.00 cm",
+     "width": "15.00 cm",
+     "thickness": "1.80 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+     "Fiction / General",
+     "Psychology / General",
+     "Reference / Personal & Practical Guides",
+     "Self-Help / General"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "panelizationSummary": {
+     "containsEpubBubbles": false,
+     "containsImageBubbles": false
+    },
+    "imageLinks": {
+     "smallThumbnail": "http://books.google.com/books/content?id=1EjGsgEACAAJ&printsec=frontcover&img=1&zoom=5&imgtk=AFLRE73wpul79z93sqyJ8uVNWD6pTpRZGC_APbXb2hzIhK6iVszG2I9JLivgzW7dgyTmZjyaoJ6VhFsTuDPCnmTLqiJyu8uWKqFg5w6wgOVQaK2MYQ_Tpsixg5FUo97CqvOhtMbUmd36&source=gbs_api",
+     "thumbnail": "http://books.google.com/books/content?id=1EjGsgEACAAJ&printsec=frontcover&img=1&zoom=1&imgtk=AFLRE710oJXslyM0VqcQz3FfwVCl4hvH4kuTJdA_ZomDfTfezhy4dM9oItVmmfktvcl0sCJ_IDrIEYx1jj6hqnfzwSSVN1NDdkjVOtBCWPR_6ArrVg_rfKNVuJtCo5Q1lBdXVqYSj8MJ&source=gbs_api"
+    },
+    "language": "es",
+    "previewLink": "http://books.google.es/books?id=1EjGsgEACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=1EjGsgEACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=1EjGsgEACAAJ"
+   },
+   "saleInfo": {
+    "country": "ES",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+   },
+   "accessInfo": {
+    "country": "ES",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+     "isAvailable": false
+    },
+    "pdf": {
+     "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=1EjGsgEACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+   }
+  }
+ }
+}
