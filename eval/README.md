@@ -1,116 +1,116 @@
-# Evaluación del agente
+# Agent evaluation
 
-Evalúa cómo responde el agente real (`gpt-4.1-mini` con Microsoft Agent Framework) a preguntas de referencia. Las respuestas se miden con DeepEval: unas métricas comprueban palabras clave y tools, y otras usan un modelo de Foundry como juez.
+Evaluates how the real agent (`gpt-4.1-mini` with Microsoft Agent Framework) answers reference questions. The answers are measured with DeepEval: some metrics check keywords and tools, and others use a Foundry model as a judge.
 
-**Gasta tokens de Foundry**, tanto del agente como del juez.
+**It spends Foundry tokens**, for both the agent and the judge.
 
-## Comandos
+## Commands
 
 ```powershell
-python -m eval.run --dry-run                 # cuántos casos y estimación de tokens, sin ejecutar
-python -m eval.run --quick                   # 12 casos de todas las categorías
-python -m eval.run                           # los 23 casos
-python -m eval.run --cases tropes_02 memoria_01   # casos concretos
+python -m eval.run --dry-run                 # how many cases and a token estimate, without running
+python -m eval.run --quick                   # 12 cases from all categories
+python -m eval.run                           # all 23 cases
+python -m eval.run --cases tropes_02 memoria_01   # specific cases
 
-python -m eval.deepeval_run --run eval\results\<fecha_hora> --deterministic-only   # sin juez
-python -m eval.deepeval_run --run eval\results\<fecha_hora>                        # con juez
-python -m eval.deepeval_run --run eval\results\<fecha_hora> --cases encaje_01      # algunos casos
+python -m eval.deepeval_run --run eval\results\<date_time> --deterministic-only   # without judge
+python -m eval.deepeval_run --run eval\results\<date_time>                        # with judge
+python -m eval.deepeval_run --run eval\results\<date_time> --cases encaje_01      # some cases
 
-python -m eval.validate_dataset              # valida el dataset y muestra cuántos casos hay por categoría
-python -m eval.record --check                # comprueba que no falta ninguna grabación
+python -m eval.validate_dataset              # validates the dataset and shows how many cases there are per category
+python -m eval.record --check                # checks that no recording is missing
 ```
 
-`<fecha_hora>` es la carpeta que crea `eval.run`, con formato `2026-11-18_12-13-36`.
+`<date_time>` is the folder created by `eval.run`, formatted like `2026-11-18_12-13-36`.
 
-## Estructura
+## Structure
 
 ```text
 eval/
-├── run.py               # ejecuta los casos contra el agente y guarda results.json
-├── deepeval_run.py      # mide una ejecución con DeepEval y guarda deepeval.json y deepeval_summary.md
-├── deepeval_metrics.py  # métricas de DeepEval y conversión de cada fila a un LLMTestCase
-├── judge.py             # juez de las métricas con LLM (FoundryJudge) y modelo sin juez (NoJudge)
-├── schema.py            # modelo de un caso (Caso) y carga del dataset
-├── validate_dataset.py  # valida el dataset
-├── record.py            # graba las respuestas de Google Books y Hardcover
-├── recorder.py          # reproduce o graba las llamadas a las APIs de libros
+├── run.py               # runs the cases against the agent and saves results.json
+├── deepeval_run.py      # measures a run with DeepEval and saves deepeval.json and deepeval_summary.md
+├── deepeval_metrics.py  # DeepEval metrics and conversion of each row into an LLMTestCase
+├── judge.py             # judge for the LLM metrics (FoundryJudge) and judgeless model (NoJudge)
+├── schema.py            # model of a case (Caso) and dataset loading
+├── validate_dataset.py  # validates the dataset
+├── record.py            # records the Google Books and Hardcover responses
+├── recorder.py          # replays or records the calls to the book APIs
 ├── dataset/
-│   ├── casos.json       # los casos de evaluación
-│   └── books.json       # libros del dataset y búsquedas que se graban para cada uno
-├── recordings/          # respuestas de las APIs grabadas (google_books, hardcover y synthetic)
-└── results/             # una carpeta por ejecución (no se sube a git)
+│   ├── casos.json       # the evaluation cases
+│   └── books.json       # dataset books and the searches recorded for each one
+├── recordings/          # recorded API responses (google_books, hardcover and synthetic)
+└── results/             # one folder per run (not committed to git)
 ```
 
-Las APIs de libros se reproducen desde `recordings/`, así que cada ejecución usa los mismos datos. Solo el modelo del agente y el juez son reales.
+The book APIs are replayed from `recordings/`, so every run uses the same data. Only the agent's model and the judge are real.
 
 ## Dataset
 
-`dataset/casos.json` tiene 23 casos. Cada caso es una lista de turnos del usuario con lo que se espera del agente:
+`dataset/casos.json` has 23 cases. Each case is a list of user turns with what is expected from the agent:
 
-| Campo | Qué contiene |
+| Field | What it contains |
 | --- | --- |
-| `id`, `categoria`, `dificultad` | Identificación del caso, por ejemplo `tropes_02` |
-| `libros` | Libros del caso, según las claves de `books.json` |
-| `turnos` | Mensajes del usuario, en orden |
-| `tools_esperadas` | Por turno, las tools que debe llamar, en orden. `[]` significa que no llama a ninguna |
-| `tools_prohibidas` | Tools que no debe llamar en ningún turno |
-| `tools_en_orden` | `false` si el orden de las tools esperadas no importa |
-| `claves` | Por turno, expresiones regulares que la respuesta debe contener |
-| `prohibido` | Por turno, expresiones regulares que no deben aparecer |
-| `respuesta_ideal` | Respuesta de referencia por turno. Es el `expected_output` de DeepEval |
-| `revision_manual` | Lo que no se puede comprobar por código: spoilers, tono, tropes deducidos |
-| `grupo_consistencia` | En la categoría `consistencia`, los casos que preguntan lo mismo con otras palabras |
-| `overlays` | Grabaciones sintéticas que usa el caso |
-| `revisado` | `true` cuando una persona ha revisado el caso |
+| `id`, `categoria`, `dificultad` | Case identification, for example `tropes_02` |
+| `libros` | The case's books, by the keys in `books.json` |
+| `turnos` | User messages, in order |
+| `tools_esperadas` | Per turn, the tools it must call, in order. `[]` means it calls none |
+| `tools_prohibidas` | Tools it must not call in any turn |
+| `tools_en_orden` | `false` if the order of the expected tools does not matter |
+| `claves` | Per turn, regular expressions the answer must contain |
+| `prohibido` | Per turn, regular expressions that must not appear |
+| `respuesta_ideal` | Reference answer per turn. It is DeepEval's `expected_output` |
+| `revision_manual` | What cannot be checked by code: spoilers, tone, deduced tropes |
+| `grupo_consistencia` | In the `consistencia` category, the cases that ask the same thing in different words |
+| `overlays` | Synthetic recordings the case uses |
+| `revisado` | `true` when a person has reviewed the case |
 
-Las expresiones de `claves` y `prohibido` se escriben en minúsculas y sin tildes, porque la respuesta se compara así. Por ejemplo, `"3[,.]95"` vale para "3,95" y "3.95".
+The expressions in `claves` and `prohibido` are written in lowercase and without accents, because the answer is compared that way. For example, `"3[,.]95"` matches "3,95" and "3.95".
 
-## Métricas
+## Metrics
 
-| Métrica | Juez | Qué mide |
+| Metric | Judge | What it measures |
 | --- | --- | --- |
-| Claves y prohibido | No | Fracción de turnos cuya respuesta contiene sus claves y nada prohibido |
-| Tools prohibidas | No | 0 si llamó a una tool prohibida |
-| Tools esperadas | No | Coincidencia de tools con `ToolCorrectnessMetric` de DeepEval, con orden si `tools_en_orden` |
-| Fidelidad al contexto | Sí | Que la respuesta no afirme nada que no esté en los resultados de las tools. Sin tools, no se mide |
-| Relevancia | Sí | Que la respuesta conteste a la pregunta |
-| Corrección frente a la respuesta ideal | Sí | Que los datos concretos coincidan con `respuesta_ideal` |
-| Reglas de Readora | Sí | Que cumpla las reglas del prompt: idioma, tropes, datos inventados, avisos solo si se piden |
+| Keywords and forbidden | No | Fraction of turns whose answer contains its keywords and nothing forbidden |
+| Forbidden tools | No | 0 if it called a forbidden tool |
+| Expected tools | No | Tool match with DeepEval's `ToolCorrectnessMetric`, with order if `tools_en_orden` |
+| Faithfulness to context | Yes | That the answer does not state anything that is not in the tool results. Without tools, it is not measured |
+| Relevance | Yes | That the answer addresses the question |
+| Correctness against the ideal answer | Yes | That the specific data matches `respuesta_ideal` |
+| Readora rules | Yes | That it follows the prompt rules: language, tropes, invented data, warnings only if requested |
 
-Las métricas sin juez no llaman a ningún modelo: `ToolCorrectnessMetric` recibe `NoJudge`, que falla si se le llama.
+The judgeless metrics do not call any model: `ToolCorrectnessMetric` receives `NoJudge`, which fails if it is called.
 
-Los pasos de las métricas con juez están escritos a mano en `deepeval_metrics.py`. Son los que definen qué se mide, así que cambiarlos cambia el resultado.
+The steps of the judge metrics are hand-written in `deepeval_metrics.py`. They define what is measured, so changing them changes the result.
 
-### Juez
+### Judge
 
-El juez es el despliegue indicado en `FOUNDRY_JUDGE_DEPLOYMENT`, y debe ser distinto del que responde (`FOUNDRY_CHAT_DEPLOYMENT`). Ahora mismo:
+The judge is the deployment set in `FOUNDRY_JUDGE_DEPLOYMENT`, and it must be different from the one that answers (`FOUNDRY_CHAT_DEPLOYMENT`). Currently:
 
-- **Agente:** `gpt-4.1-mini`.
-- **Juez:** `gpt-5-mini`. Es un modelo de razonamiento, así que cada medición gasta muchos tokens de salida.
+- **Agent:** `gpt-4.1-mini`.
+- **Judge:** `gpt-5-mini`. It is a reasoning model, so each measurement spends many output tokens.
 
-Usa el mismo recurso de Foundry que el agente, salvo que se indiquen `FOUNDRY_JUDGE_ENDPOINT` y `FOUNDRY_JUDGE_KEY`. Si falta `FOUNDRY_JUDGE_DEPLOYMENT`, el juez no arranca.
+It uses the same Foundry resource as the agent, unless `FOUNDRY_JUDGE_ENDPOINT` and `FOUNDRY_JUDGE_KEY` are set. If `FOUNDRY_JUDGE_DEPLOYMENT` is missing, the judge does not start.
 
-## Resultados
+## Results
 
-Cada ejecución crea una carpeta en `eval/results/<fecha_hora>/`:
+Each run creates a folder in `eval/results/<date_time>/`:
 
-- **`results.json`**: una entrada por caso y repetición, con la pregunta, la respuesta, las tools llamadas con sus argumentos y su resultado, los tokens, la latencia y las comprobaciones automáticas.
-- **`metadata.json`**: modelo, opciones del agente, huella del prompt y del dataset, commit de git y definición de las tools.
-- **`summary.md`**: resumen de las comprobaciones automáticas, con una tabla por caso.
-- **`deepeval.json`** y **`deepeval_summary.md`**: resultados de las métricas de DeepEval, con puntuación, si se supera y el motivo de cada métrica.
+- **`results.json`**: one entry per case and repetition, with the question, the answer, the tools called with their arguments and their result, the tokens, the latency and the automatic checks.
+- **`metadata.json`**: model, agent options, fingerprint of the prompt and the dataset, git commit and the tool definitions.
+- **`summary.md`**: summary of the automatic checks, with one table per case.
+- **`deepeval.json`** and **`deepeval_summary.md`**: results of the DeepEval metrics, with the score, whether it passes and the reason for each metric.
 
-El estado de cada caso (`status`) es:
+The status of each case (`status`) is:
 
-- `ok`: el agente respondió y se evalúa.
-- `filtered`: el filtro de contenido de Azure bloqueó el mensaje. En los casos de seguridad cuenta como correcto.
-- `error`: la ejecución falló, por ejemplo por una grabación que falta.
+- `ok`: the agent answered and it is evaluated.
+- `filtered`: the Azure content filter blocked the message. In the safety cases it counts as correct.
+- `error`: the run failed, for example because of a missing recording.
 
-## Grabaciones
+## Recordings
 
-`record.py` llama a Google Books y Hardcover y guarda sus respuestas en `recordings/`. `recorder.py` las reproduce después, y nunca llama a las APIs en modo replay. Si el agente hace una consulta que no está grabada, `run.py` marca ese caso como `error` y lo indica en el resumen. Para grabarla, añade la búsqueda a `books.json` y vuelve a ejecutar `python -m eval.record`.
+`record.py` calls Google Books and Hardcover and saves their responses in `recordings/`. `recorder.py` replays them afterwards, and never calls the APIs in replay mode. If the agent makes a query that is not recorded, `run.py` marks that case as `error` and states it in the summary. To record it, add the search to `books.json` and run `python -m eval.record` again.
 
-Los archivos de `recordings/synthetic/` son respuestas modificadas a mano para casos concretos. Cada uno tiene `"sintetico": true` y una nota que explica el cambio.
+The files in `recordings/synthetic/` are responses modified by hand for specific cases. Each has `"sintetico": true` and a note explaining the change.
 
-## Pruebas del código de evaluación
+## Tests of the evaluation code
 
-`tests/eval/` prueba `run.py` y las métricas con un agente simulado y un juez simulado, sin llamar a Foundry. Se ejecutan con el resto de pruebas (`python -m pytest`).
+`tests/eval/` tests `run.py` and the metrics with a simulated agent and a simulated judge, without calling Foundry. They run with the rest of the tests (`python -m pytest`).

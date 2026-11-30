@@ -1,104 +1,104 @@
-# Decisiones técnicas
+# Technical decisions
 
-Registro de las decisiones técnicas de Readora, en formato ADR: contexto, decisión y consecuencias.
+Record of Readora's technical decisions, in ADR format: context, decision and consequences.
 
-## 1. Google Books y Hardcover como fuentes
+## 1. Google Books and Hardcover as sources
 
-- **Contexto:** la ficha de un libro y la opinión de los lectores no están en una sola API. Goodreads no tiene API pública y bloquea el scraping.
-- **Decisión:** usar Google Books para la ficha y la API GraphQL de Hardcover para los datos de la comunidad lectora.
-- **Consecuencias:** las dos fuentes no siempre coinciden en páginas, ediciones o ISBN, así que la ficha combina ambas y dice de dónde sale cada dato. Google Books necesita clave, y Hardcover un token con un límite de 60 peticiones por minuto.
+- **Context:** a book's record and reader opinion are not in a single API. Goodreads has no public API and blocks scraping.
+- **Decision:** use Google Books for the record and the Hardcover GraphQL API for reading community data.
+- **Consequences:** the two sources do not always agree on pages, editions or ISBN, so the record combines both and says where each piece of data comes from. Google Books needs a key, and Hardcover a token with a limit of 60 requests per minute.
 
-## 2. Hardcover para los datos de la comunidad
+## 2. Hardcover for community data
 
-- **Contexto:** Google Books no tiene valoraciones fiables, ambiente, tropes, avisos de contenido ni reviews.
-- **Decisión:** tomar de Hardcover la nota, los lectores, los moods, los tags, los avisos de contenido, la saga y las reviews. Siempre se indica que vienen de Hardcover.
-- **Consecuencias:** hay que tratar sus particularidades: errores con status 200, fichas duplicadas (se elige la de más lectores), ISBN que no coinciden con Google Books, y tags que no son tropes o se contradicen.
+- **Context:** Google Books has no reliable ratings, mood, tropes, content warnings or reviews.
+- **Decision:** take the rating, readers, moods, tags, content warnings, series and reviews from Hardcover. It is always stated that they come from Hardcover.
+- **Consequences:** its quirks have to be handled: errors with status 200, duplicate records (the one with the most readers is chosen), ISBNs that do not match Google Books, and tags that are not tropes or contradict each other.
 
-## 3. Capas con tools que solo llaman a services
+## 3. Layers with tools that only call services
 
-- **Contexto:** los datos de libros se usan desde los endpoints REST y desde el chat.
-- **Decisión:** separar routes, controllers, services y repositories. Los repositories son la única capa que habla con las APIs de datos, y las tools llaman a los mismos services que los endpoints.
-- **Alternativas descartadas:** que las tools llamen directamente a las APIs, lo que duplicaría la caché, la limpieza de datos y el tratamiento de errores.
-- **Consecuencias:** cada lógica se escribe una vez, y cambiar de proveedor solo afecta a su repository.
+- **Context:** book data is used from the REST endpoints and from the chat.
+- **Decision:** separate routes, controllers, services and repositories. The repositories are the only layer that talks to the data APIs, and the tools call the same services as the endpoints.
+- **Rejected alternatives:** having the tools call the APIs directly, which would duplicate the cache, the data cleaning and the error handling.
+- **Consequences:** each piece of logic is written once, and changing provider only affects its repository.
 
-## 4. Tool calling en lugar de un flujo fijo
+## 4. Tool calling instead of a fixed flow
 
-- **Contexto:** las preguntas son muy variadas: de qué va un libro, si es largo, qué opinan los lectores, qué más ha escrito una autora.
-- **Decisión:** dar tools al agente y dejar que el modelo elija cuáles llamar y en qué orden.
-- **Alternativas descartadas:** un flujo fijo que pida siempre todos los datos, que gasta más tokens y no permite encadenar consultas.
-- **Consecuencias:** el modelo puede elegir mal una tool, así que los docstrings y las instrucciones deben ser claros. Hay un máximo de 5 vueltas de tools por mensaje.
+- **Context:** the questions are very varied: what a book is about, whether it is long, what readers think, what else an author has written.
+- **Decision:** give the agent tools and let the model choose which to call and in what order.
+- **Rejected alternatives:** a fixed flow that always requests all the data, which spends more tokens and does not allow chaining queries.
+- **Consequences:** the model may choose the wrong tool, so the docstrings and the instructions must be clear. There is a maximum of 5 tool rounds per message.
 
-## 5. Microsoft Agent Framework con el agente en el backend
+## 5. Microsoft Agent Framework with the agent in the backend
 
-- **Contexto:** hace falta un bucle de tool calling y una memoria de conversación.
-- **Decisión:** usar Microsoft Agent Framework (`agent-framework-foundry`, versión fijada en `requirements.txt`), ejecutado dentro de la FastAPI.
-- **Alternativas descartadas:** escribir el bucle a mano con el SDK de OpenAI, o usar Foundry Agent Service, que sacaría el agente del backend y lo haría más difícil de depurar.
-- **Consecuencias:** las tools son funciones de Python normales y se prueban sin el modelo.
+- **Context:** a tool calling loop and a conversation memory are needed.
+- **Decision:** use Microsoft Agent Framework (`agent-framework-foundry`, version pinned in `requirements.txt`), run inside the FastAPI app.
+- **Rejected alternatives:** writing the loop by hand with the OpenAI SDK, or using Foundry Agent Service, which would take the agent out of the backend and make it harder to debug.
+- **Consequences:** the tools are plain Python functions and are tested without the model.
 
-## 6. `gpt-4.1-mini` como modelo del agente
+## 6. `gpt-4.1-mini` as the agent's model
 
-- **Contexto:** el presupuesto del proyecto es limitado y el modelo debe soportar tool calling.
-- **Decisión:** usar `gpt-4.1-mini` en un despliegue Standard o Global Standard.
-- **Alternativas descartadas:** modelos más grandes, por coste.
-- **Consecuencias:** es barato y elige bien las tools, pero no siempre sigue todas las instrucciones. La evaluación mide esos casos.
+- **Context:** the project budget is limited and the model must support tool calling.
+- **Decision:** use `gpt-4.1-mini` in a Standard or Global Standard deployment.
+- **Rejected alternatives:** larger models, because of cost.
+- **Consequences:** it is cheap and chooses tools well, but it does not always follow all the instructions. The evaluation measures those cases.
 
-## 7. Conexión a Foundry con `OpenAIChatCompletionClient` y clave
+## 7. Connecting to Foundry with `OpenAIChatCompletionClient` and a key
 
-- **Contexto:** `FOUNDRY_ENDPOINT` es un endpoint v1 de Azure OpenAI con clave. El cliente `FoundryChatClient` pide un endpoint de proyecto y una credencial de Entra ID.
-- **Decisión:** conectar con `OpenAIChatCompletionClient`, usando `FOUNDRY_ENDPOINT`, `FOUNDRY_KEY` y `FOUNDRY_CHAT_DEPLOYMENT`. La conexión vive en `app/agents/readora_agent.py`, no en un repository, porque el framework gestiona la comunicación con el modelo. En App Service, la clave va en la configuración de la aplicación.
-- **Alternativas descartadas:** `FoundryChatClient` con Entra ID y Managed Identity, más seguro pero con más configuración.
-- **Consecuencias:** la misma configuración en local y en Azure. La clave nunca va en el código ni en los logs.
+- **Context:** `FOUNDRY_ENDPOINT` is an Azure OpenAI v1 endpoint with a key. The `FoundryChatClient` client requires a project endpoint and an Entra ID credential.
+- **Decision:** connect with `OpenAIChatCompletionClient`, using `FOUNDRY_ENDPOINT`, `FOUNDRY_KEY` and `FOUNDRY_CHAT_DEPLOYMENT`. The connection lives in `app/agents/readora_agent.py`, not in a repository, because the framework manages communication with the model. On App Service, the key goes in the application settings.
+- **Rejected alternatives:** `FoundryChatClient` with Entra ID and Managed Identity, more secure but with more configuration.
+- **Consequences:** the same configuration locally and in Azure. The key never goes in the code or the logs.
 
-## 8. Reviews reales como contexto del agente
+## 8. Real reviews as context for the agent
 
-- **Contexto:** para responder qué opinan los lectores, el agente necesita sus reviews.
-- **Decisión:** pasar las reviews reales al agente mediante la tool `get_reviews` (hasta 5 positivas y 3 críticas, públicas, sin spoilers, de al menos 80 caracteres y recortadas a 600) y que el modelo las resuma.
-- **Alternativas descartadas:** generar antes un resumen de la comunidad con otra llamada al modelo. Sería una llamada más por libro y se perderían los matices de cada review.
-- **Consecuencias:** las respuestas se apoyan en opiniones reales. Las instrucciones obligan a parafrasear y a presentarlas como opiniones de algunos lectores.
+- **Context:** to answer what readers think, the agent needs their reviews.
+- **Decision:** pass the real reviews to the agent through the `get_reviews` tool (up to 5 positive and 3 critical, public, without spoilers, at least 80 characters and trimmed to 600) and have the model summarize them.
+- **Rejected alternatives:** first generating a community summary with another model call. It would be one more call per book and the nuances of each review would be lost.
+- **Consequences:** answers rely on real opinions. The instructions require paraphrasing and presenting them as the opinions of some readers.
 
-## 9. Instrucciones del agente en un archivo Markdown
+## 9. Agent instructions in a Markdown file
 
-- **Contexto:** las instrucciones cambian a menudo al probar el agente.
-- **Decisión:** guardarlas en `app/prompts/readora_system.md` y cargarlas con `load_readora_instructions()`.
-- **Consecuencias:** cambiar el comportamiento es editar un texto que se revisa en un diff, sin tocar Python.
+- **Context:** the instructions change often while testing the agent.
+- **Decision:** store them in `app/prompts/readora_system.md` and load them with `load_readora_instructions()`.
+- **Consequences:** changing the behavior means editing a text that is reviewed in a diff, without touching Python.
 
-## 10. Memoria de conversación con `AgentSession`
+## 10. Conversation memory with `AgentSession`
 
-- **Contexto:** si la conversación se reenvía solo como texto, el agente no tiene los datos de los libros y los vuelve a buscar en cada mensaje.
-- **Decisión:** una `AgentSession` de Microsoft Agent Framework por conversación. La sesión guarda también las llamadas a tools y sus resultados.
-- **Consecuencias:** el agente reutiliza lo ya consultado. A cambio, cada mensaje envía toda la conversación al modelo, así que los tokens crecen con su longitud.
+- **Context:** if the conversation is resent only as text, the agent does not have the book data and looks it up again in every message.
+- **Decision:** one Microsoft Agent Framework `AgentSession` per conversation. The session also stores the tool calls and their results.
+- **Consequences:** the agent reuses what it has already queried. In exchange, each message sends the whole conversation to the model, so tokens grow with its length.
 
-## 11. Caché en memoria con `TTLCache`
+## 11. In-memory cache with `TTLCache`
 
-- **Contexto:** Google Books y Hardcover tienen cuotas, y el agente puede pedir los mismos datos varias veces.
-- **Decisión:** `cachetools.TTLCache` en los repositories (24 h la ficha de Google Books, 1 h los datos de Hardcover) y en `chat_service` para las sesiones (2 h sin actividad, máximo 500).
-- **Alternativas descartadas:** Redis o una base de datos, que añadirían un servicio y coste.
-- **Consecuencias:** sin coste, pero se pierde al reiniciar el servidor y no se comparte entre instancias. Solo se guardan respuestas correctas, y se devuelven copias.
+- **Context:** Google Books and Hardcover have quotas, and the agent may request the same data several times.
+- **Decision:** `cachetools.TTLCache` in the repositories (24 h for the Google Books record, 1 h for Hardcover data) and in `chat_service` for sessions (2 h without activity, maximum 500).
+- **Rejected alternatives:** Redis or a database, which would add a service and cost.
+- **Consequences:** no cost, but it is lost when the server restarts and is not shared between instances. Only successful responses are stored, and copies are returned.
 
-## 12. Errores compartidos entre controllers y tools
+## 12. Errors shared between controllers and tools
 
-- **Contexto:** controllers y tools traducían los mismos errores de las APIs por separado, y los textos habían divergido.
-- **Decisión:** clasificar los errores en `app/services/errors.py`. El controller añade el código HTTP y la tool devuelve el mensaje dentro de `{"error": ...}`.
-- **Alternativas descartadas:** que las tools importen los controllers, lo que rompe el orden de capas.
-- **Consecuencias:** un único sitio para cambiar un mensaje. Un test comprueba que la tool y el controller devuelven el mismo texto. `services` no conoce HTTP.
+- **Context:** controllers and tools translated the same API errors separately, and the texts had diverged.
+- **Decision:** classify errors in `app/services/errors.py`. The controller adds the HTTP code and the tool returns the message inside `{"error": ...}`.
+- **Rejected alternatives:** having the tools import the controllers, which breaks the layer order.
+- **Consequences:** a single place to change a message. A test checks that the tool and the controller return the same text. `services` knows nothing about HTTP.
 
-## 13. `POST /chat` devuelve la conversación completa
+## 13. `POST /chat` returns the full conversation
 
-- **Contexto:** la evaluación necesita, por cada pregunta, la respuesta, las tools con sus argumentos, el texto que devolvió cada tool y los tokens.
-- **Decisión:** `POST /chat` devuelve el `ChatResponse` completo. Es el mismo resultado de `chat_service.ask` que usa la evaluación.
-- **Alternativas descartadas:** un endpoint solo con la respuesta y otro de depuración para la evaluación, que habría que mantener en paralelo.
-- **Consecuencias:** la respuesta pesa más, porque incluye los textos de las tools. Los datos son públicos y de libros.
+- **Context:** for each question, the evaluation needs the answer, the tools with their arguments, the text each tool returned and the tokens.
+- **Decision:** `POST /chat` returns the full `ChatResponse`. It is the same `chat_service.ask` result that the evaluation uses.
+- **Rejected alternatives:** one endpoint with only the answer and a separate debug endpoint for the evaluation, which would have to be maintained in parallel.
+- **Consequences:** the response is larger, because it includes the tool texts. The data is public book data.
 
-## 14. Juez de la evaluación: un modelo distinto del que responde
+## 14. Evaluation judge: a different model from the one that answers
 
-- **Contexto:** las métricas de calidad necesitan un LLM que juzgue cada respuesta. Si juzga el mismo modelo que responde, puede favorecer sus propias respuestas.
-- **Decisión:** el juez es un despliegue aparte de Foundry, indicado en `FOUNDRY_JUDGE_DEPLOYMENT`. Por defecto usa el mismo recurso que el agente, y no hace falta una clave de OpenAI. Las métricas sin juez llevan un modelo que falla si se le llama.
-- **Alternativas descartadas:** el juez por defecto de DeepEval, que exige otra cuenta de OpenAI, y el mismo `gpt-4.1-mini` que responde.
-- **Consecuencias:** un juez de razonamiento como `gpt-5-mini` gasta muchos tokens de salida. Los pasos de cada métrica del juez están en `eval/deepeval_metrics.py`, y cambiarlos cambia lo que se mide.
+- **Context:** the quality metrics need an LLM to judge each answer. If the same model that answers also judges, it may favor its own answers.
+- **Decision:** the judge is a separate Foundry deployment, set in `FOUNDRY_JUDGE_DEPLOYMENT`. By default it uses the same resource as the agent, and no OpenAI key is needed. The metrics without a judge carry a model that fails if it is called.
+- **Rejected alternatives:** DeepEval's default judge, which requires another OpenAI account, and the same `gpt-4.1-mini` that answers.
+- **Consequences:** a reasoning judge such as `gpt-5-mini` spends many output tokens. The steps of each judge metric are in `eval/deepeval_metrics.py`, and changing them changes what is measured.
 
-## 15. Interfaz con NiceGUI dentro de la misma FastAPI
+## 15. NiceGUI interface inside the same FastAPI app
 
-- **Contexto:** el chat solo se podía probar con la terminal o con `POST /chat`. Hacía falta una interfaz que se desplegara en el mismo App Service F1, sin otro servicio ni otro lenguaje.
-- **Decisión:** una página de NiceGUI montada con `ui.run_with(app, mount_path="/chat-ui")`, que llama a `chat_service.ask` en el mismo proceso.
-- **Alternativas descartadas:** un frontend aparte en JavaScript (otro despliegue y otro stack) y llamar a `POST /chat` por HTTP desde la propia app (una vuelta de red sin ventaja).
-- **Consecuencias:** hay una dependencia más (`nicegui`) y las sesiones siguen en memoria. La preferencia de tema usa una cookie firmada con `STORAGE_SECRET`, que conviene fijar en Azure.
+- **Context:** the chat could only be tested from the terminal or with `POST /chat`. An interface was needed that deployed to the same App Service F1, without another service or another language.
+- **Decision:** a NiceGUI page mounted with `ui.run_with(app, mount_path="/chat-ui")`, which calls `chat_service.ask` in the same process.
+- **Rejected alternatives:** a separate JavaScript frontend (another deployment and another stack) and calling `POST /chat` over HTTP from the app itself (a network round trip with no benefit).
+- **Consequences:** there is one more dependency (`nicegui`) and sessions are still in memory. The theme preference uses a cookie signed with `STORAGE_SECRET`, which should be set in Azure.

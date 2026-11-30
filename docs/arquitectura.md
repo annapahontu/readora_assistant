@@ -1,21 +1,21 @@
-# Arquitectura
+# Architecture
 
-Readora es una aplicación FastAPI escrita en Python 3.12. Tiene tres entradas:
+Readora is a FastAPI application written in Python 3.12. It has three entry points:
 
-- **Endpoints REST de libros** (`/books/...`): búsqueda, ficha completa y reviews.
-- **Chat**: `POST /chat`, que usa un agente de Microsoft Agent Framework con el modelo `gpt-4.1-mini` de Azure AI Foundry y consulta los datos de libros mediante tools.
-- **Interfaz de chat** (`/chat-ui/`): una página de NiceGUI montada en la misma app. Llama a `chat_service.ask` en el mismo proceso. Ver [interfaz](frontend.md).
+- **Book REST endpoints** (`/books/...`): search, full record and reviews.
+- **Chat**: `POST /chat`, which uses a Microsoft Agent Framework agent with the Azure AI Foundry `gpt-4.1-mini` model and queries book data through tools.
+- **Chat interface** (`/chat-ui/`): a NiceGUI page mounted in the same app. It calls `chat_service.ask` in the same process. See [interface](frontend.md).
 
-## Diagrama
+## Diagram
 
 ```mermaid
 flowchart LR
-    U[Usuario] --> API[FastAPI]
+    U[User] --> API[FastAPI]
     U -- "/chat-ui/" --> UI[frontend<br/>NiceGUI]
     API --> R1[routes] --> C[controllers] --> S[services]
     API -- "POST /chat" --> CC[chat_controller] --> CS[chat_service.ask]
     UI --> CS
-    CS --> AG[Agente<br/>Microsoft Agent Framework]
+    CS --> AG[Agent<br/>Microsoft Agent Framework]
     AG <--> LLM[Azure AI Foundry<br/>gpt-4.1-mini]
     AG --> T[tools<br/>book_tools.py]
     T --> S
@@ -24,74 +24,74 @@ flowchart LR
     REP --> HC[Hardcover API]
 ```
 
-## Capas
+## Layers
 
-| Capa | Carpeta | Responsabilidad |
+| Layer | Folder | Responsibility |
 | --- | --- | --- |
-| routes | `app/routes/` | Declaran los endpoints: la ruta y los parámetros. |
-| controllers | `app/controllers/` | Validan la petición y traducen los errores a `HTTPException`. |
-| services | `app/services/` | Lógica de negocio. `book_service` combina Google Books y Hardcover. `chat_service` es la única puerta al agente. `errors` clasifica los errores de las APIs en mensajes seguros. |
-| repositories | `app/repositories/` | La única capa que habla con las APIs de datos. Devuelven diccionarios y gestionan la caché. |
-| schemas | `app/schemas/` | Modelos Pydantic de entrada y salida. |
-| core | `app/core/` | Configuración leída de variables de entorno. |
-| tools | `app/tools/` | Funciones que el agente puede llamar. Solo llaman a services. Ver [tools](tools.md). |
-| agents | `app/agents/` | Construcción del agente: cliente del modelo, instrucciones, tools y opciones. Ver [agente](agente.md). |
-| prompts | `app/prompts/` | Instrucciones del agente en Markdown. |
-| frontend | `app/frontend/` | Interfaz NiceGUI del chat. Solo llama a `chat_service.ask`. Ver [interfaz](frontend.md). |
+| routes | `app/routes/` | Declare the endpoints: the path and the parameters. |
+| controllers | `app/controllers/` | Validate the request and translate errors into `HTTPException`. |
+| services | `app/services/` | Business logic. `book_service` combines Google Books and Hardcover. `chat_service` is the only gateway to the agent. `errors` classifies API errors into safe messages. |
+| repositories | `app/repositories/` | The only layer that talks to the data APIs. They return dictionaries and manage the cache. |
+| schemas | `app/schemas/` | Pydantic input and output models. |
+| core | `app/core/` | Configuration read from environment variables. |
+| tools | `app/tools/` | Functions the agent can call. They only call services. See [tools](tools.md). |
+| agents | `app/agents/` | Agent construction: model client, instructions, tools and options. See [agent](agente.md). |
+| prompts | `app/prompts/` | The agent's instructions in Markdown. |
+| frontend | `app/frontend/` | NiceGUI chat interface. It only calls `chat_service.ask`. See [interface](frontend.md). |
 
-Los endpoints REST siguen siempre el orden **routes → controllers → services → repositories**. Ninguna route ni controller llama directamente a una API externa.
+The REST endpoints always follow the order **routes → controllers → services → repositories**. No route or controller calls an external API directly.
 
-El agente se conecta al modelo de Foundry desde `app/agents/readora_agent.py`, no desde un repository, porque el framework gestiona la conversación con el modelo y la ejecución de las tools (ver [decisión 7](decisiones.md#7-conexión-a-foundry-con-openaichatcompletionclient-y-clave)).
+The agent connects to the Foundry model from `app/agents/readora_agent.py`, not from a repository, because the framework manages the conversation with the model and the execution of the tools (see [decision 7](decisiones.md#7-connecting-to-foundry-with-openaichatcompletionclient-and-a-key)).
 
 ## Chat: `chat_service.ask`
 
-`app/services/chat_service.py` es la única puerta de entrada al agente. Los endpoints, los scripts y la evaluación llaman solo a:
+`app/services/chat_service.py` is the only entry point to the agent. The endpoints, the scripts and the evaluation call only:
 
 ```python
 await chat_service.ask(message, session_id)
 ```
 
-Nadie fuera de `chat_service` importa Microsoft Agent Framework ni el agente. Si cambia el framework o el modelo, solo cambian `app/agents/` y `chat_service`. Los endpoints, la interfaz, los scripts y la evaluación llaman solo a `ask`.
+Nothing outside `chat_service` imports Microsoft Agent Framework or the agent. If the framework or the model changes, only `app/agents/` and `chat_service` change. The endpoints, the interface, the scripts and the evaluation call only `ask`.
 
-`ask` devuelve un diccionario con `session_id`, `answer`, `tools`, `tool_results`, `books`, `tokens` y `content_filtered`. Si el filtro de contenido de Azure bloquea el mensaje, `answer` es una respuesta fija y no se llama al modelo. Si Foundry no responde o falta su configuración, lanza `ChatUnavailableError`, y `POST /chat` responde 503.
+`ask` returns a dictionary with `session_id`, `answer`, `tools`, `tool_results`, `books`, `tokens` and `content_filtered`. If the Azure content filter blocks the message, `answer` is a fixed reply and the model is not called. If Foundry does not respond or its configuration is missing, it raises `ChatUnavailableError`, and `POST /chat` responds 503.
 
-`POST /chat` devuelve esos mismos campos en un `ChatResponse` (`app/schemas/chat.py`).
+`POST /chat` returns those same fields in a `ChatResponse` (`app/schemas/chat.py`).
 
-## Recorrido de una pregunta
+## Walkthrough of a question
 
-Ejemplo: "¿Qué tal está Anathema de Keri Lake?"
+Example: "¿Qué tal está Anathema de Keri Lake?"
 
-1. `chat_service.ask` recupera la sesión de la conversación o crea una nueva.
-2. El agente envía al modelo las instrucciones, el historial de la sesión, el mensaje y el esquema de las cuatro tools.
-3. El modelo decide qué necesita. Como no tiene el `book_id`, pide `search_books(title="Anathema", author="Keri Lake")`.
-4. La tool llama a `book_service.search_by_title_author`, que llama al repository de Google Books (o usa la caché).
-5. La tool devuelve un JSON compacto y el modelo continúa.
-6. Con el `book_id`, el modelo pide `get_book_details`, que combina Google Books con Hardcover.
-7. El modelo redacta la respuesta. Hay como máximo 5 vueltas de tools por mensaje.
-8. `chat_service.ask` registra en el log las tools y los tokens, y devuelve el resultado.
+1. `chat_service.ask` retrieves the conversation session or creates a new one.
+2. The agent sends the model the instructions, the session history, the message and the schema of the four tools.
+3. The model decides what it needs. Since it does not have the `book_id`, it asks for `search_books(title="Anathema", author="Keri Lake")`.
+4. The tool calls `book_service.search_by_title_author`, which calls the Google Books repository (or uses the cache).
+5. The tool returns a compact JSON and the model continues.
+6. With the `book_id`, the model asks for `get_book_details`, which combines Google Books with Hardcover.
+7. The model writes the answer. There are at most 5 tool rounds per message.
+8. `chat_service.ask` logs the tools and tokens, and returns the result.
 
-## Sesiones de conversación
+## Conversation sessions
 
-Cada conversación es una `AgentSession` de Microsoft Agent Framework. Guarda todos los mensajes, incluidas las llamadas a tools y sus resultados, así que en los mensajes siguientes el agente no vuelve a buscar el libro.
+Each conversation is a Microsoft Agent Framework `AgentSession`. It stores all the messages, including tool calls and their results, so in later messages the agent does not look the book up again.
 
-- Para seguir una conversación se envía el `session_id` de la respuesta anterior.
-- `chat_service.reset_session(session_id)` olvida una conversación.
-- Las sesiones se guardan en memoria, en un `TTLCache`: se olvidan tras 2 horas sin actividad, y se guardan como máximo 500.
+- To continue a conversation, send the `session_id` from the previous response.
+- `chat_service.reset_session(session_id)` forgets a conversation.
+- Sessions are stored in memory, in a `TTLCache`: they are forgotten after 2 hours without activity, and at most 500 are kept.
 
-Limitaciones: las sesiones se pierden al reiniciar el servidor, no se comparten entre instancias y cada mensaje envía toda la conversación al modelo, así que los tokens crecen con su longitud.
+Limitations: sessions are lost when the server restarts, they are not shared between instances, and each message sends the whole conversation to the model, so tokens grow with its length.
 
-## Caché de las APIs
+## API cache
 
-Los repositories guardan en memoria (`TTLCache`) las respuestas correctas:
+The repositories keep successful responses in memory (`TTLCache`):
 
-| Dato | Duración |
+| Data | Duration |
 | --- | --- |
-| Ficha de Google Books | 24 h |
-| Libro en Hardcover y libros de un autor | 1 h |
-| Reviews de Hardcover | 1 h |
+| Google Books record | 24 h |
+| Hardcover book and an author's books | 1 h |
+| Hardcover reviews | 1 h |
 
-Las búsquedas de Google Books no se cachean. Los errores no se guardan, y un "no encontrado" de Hardcover sí. La caché devuelve copias, así que modificar un resultado no altera lo guardado. Se vacía al reiniciar el servidor.
+Google Books searches are not cached. Errors are not stored, but a Hardcover "not found" is. The cache returns copies, so modifying a result does not alter what is stored. It is emptied when the server restarts.
 
-## Ampliaciones
+## Extensions
 
-Fuera del alcance actual: identificación de libros por foto de portada, recomendaciones con RAG (embeddings y Azure AI Search), ingesta de libros para el índice, y memoria del lector entre conversaciones.
+Out of the current scope: book identification from a cover photo, recommendations with RAG (embeddings and Azure AI Search), book ingestion for the index, and reader memory across conversations.

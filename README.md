@@ -1,34 +1,34 @@
 # Readora
 
-Readora es un asistente de lectura. Responde preguntas sobre libros con datos de Google Books y Hardcover, incluida la opinión de los lectores.
+Readora is a reading assistant. It answers questions about books using data from Google Books and Hardcover, including reader opinions.
 
-La documentación técnica (arquitectura, agente, tools, pruebas y decisiones) está en [docs/](docs/README.md). La evaluación del agente está en [eval/](eval/README.md).
+The technical documentation (architecture, agent, tools, tests and decisions) is in [docs/](docs/README.md). The agent evaluation is in [eval/](eval/README.md).
 
-## Funcionalidades
+## Features
 
-| Funcionalidad | Estado |
+| Feature | Status |
 | --- | --- |
-| Búsqueda por texto, título, autor o ISBN | Implementada |
-| Ficha completa con el bloque de Hardcover | Implementada |
-| Reviews de lectores de Hardcover | Implementada |
-| Chat con el agente (`POST /chat`) | Implementado |
-| Evaluación del agente con DeepEval | Implementada |
-| Interfaz de chat con NiceGUI (`/chat-ui/`) | Implementada |
-| Despliegue en Azure App Service | Implementado, con la API y la interfaz de chat: [/docs](https://readora-e7e9a7a5etbchvgw.swedencentral-01.azurewebsites.net/docs) y [/chat-ui/](https://readora-e7e9a7a5etbchvgw.swedencentral-01.azurewebsites.net/chat-ui/) |
-| Identificación de libros por foto de portada | Ampliación |
-| Recomendaciones con RAG (Azure AI Search) | Ampliación |
+| Search by free text, title, author or ISBN | Implemented |
+| Full book record with the Hardcover block | Implemented |
+| Hardcover reader reviews | Implemented |
+| Chat with the agent (`POST /chat`) | Implemented |
+| Agent evaluation with DeepEval | Implemented |
+| NiceGUI chat interface (`/chat-ui/`) | Implemented |
+| Deployment on Azure App Service | Implemented, with the API and the chat interface: [/docs](https://readora-e7e9a7a5etbchvgw.swedencentral-01.azurewebsites.net/docs) and [/chat-ui/](https://readora-e7e9a7a5etbchvgw.swedencentral-01.azurewebsites.net/chat-ui/) |
+| Book identification from a cover photo | Extension |
+| Recommendations with RAG (Azure AI Search) | Extension |
 
-## Puesta en marcha
+## Getting started
 
-### Requisitos
+### Requirements
 
 - Python 3.12.
-- Clave de Google Books y token de Hardcover.
-- Un despliegue de chat en Azure AI Foundry.
+- A Google Books key and a Hardcover token.
+- A chat deployment in Azure AI Foundry.
 
-### Instalación (Windows, PowerShell)
+### Installation (Windows, PowerShell)
 
-Desde la raíz del proyecto:
+From the project root:
 
 ```powershell
 py -3.12 -m venv .venv
@@ -37,9 +37,9 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
 python -m pip install -r requirements.txt
 ```
 
-### Archivo `.env`
+### The `.env` file
 
-Crea un archivo `.env` en la raíz con estas variables. No se sube al repositorio.
+Create a `.env` file in the root with these variables. It is not committed to the repository.
 
 ```env
 GOOGLE_BOOKS_API_KEY=
@@ -53,74 +53,74 @@ FOUNDRY_JUDGE_KEY=
 LOG_LEVEL=INFO
 ```
 
-- `FOUNDRY_ENDPOINT` es el endpoint v1 de Azure OpenAI (`…openai.azure.com/openai/v1`).
-- `FOUNDRY_JUDGE_DEPLOYMENT` es el modelo que juzga la evaluación. Solo lo usa `eval/`.
-- `FOUNDRY_JUDGE_ENDPOINT` y `FOUNDRY_JUDGE_KEY` son opcionales. Si no se indican, el juez usa los mismos de Foundry.
-- `STORAGE_SECRET` firma la cookie que recuerda el modo claro u oscuro de la interfaz. Es opcional: si falta, se genera uno al arrancar y la preferencia se olvida al reiniciar el servidor.
+- `FOUNDRY_ENDPOINT` is the Azure OpenAI v1 endpoint (`…openai.azure.com/openai/v1`).
+- `FOUNDRY_JUDGE_DEPLOYMENT` is the model that judges the evaluation. Only `eval/` uses it.
+- `FOUNDRY_JUDGE_ENDPOINT` and `FOUNDRY_JUDGE_KEY` are optional. If they are not set, the judge uses the same endpoint and key as Foundry.
+- `STORAGE_SECRET` signs the cookie that remembers the interface's light or dark mode. It is optional: if missing, one is generated at startup and the preference is forgotten when the server restarts.
 
-### Arrancar el servidor
+### Start the server
 
 ```powershell
 python -m uvicorn app.main:app --reload --port 8000
 ```
 
-La documentación interactiva está en <http://localhost:8000/docs>.
+The interactive documentation is at <http://localhost:8000/docs>.
 
-La interfaz del chat está en <http://localhost:8000/chat-ui/> (con la barra final). Usa el mismo servidor que la API y llama directamente al servicio del chat. El código está en `app/frontend/`:
+The chat interface is at <http://localhost:8000/chat-ui/> (with the trailing slash). It uses the same server as the API and calls the chat service directly. The code is in `app/frontend/`:
 
-- `theme.py`: paleta, tipografía y textura de papel.
-- `chat_panel.py`: la conversación de cada pestaña (mensajes, reintentos, nueva conversación).
-- `chat_page.py`: la página y el montaje de NiceGUI (`mount_frontend`, llamado desde `app/main.py`).
+- `theme.py`: palette, typography and paper texture.
+- `chat_panel.py`: the conversation of each tab (messages, retries, new conversation).
+- `chat_page.py`: the page and the NiceGUI mounting (`mount_frontend`, called from `app/main.py`).
 
-### Desplegar en Azure
+### Deploy to Azure
 
-`infra/` (Terraform) crea el grupo de recursos, Foundry con `gpt-4.1-mini` y la web app en App Service F1, y `scripts/deploy.ps1` sube el código. Los pasos están en [docs/despliegue.md](docs/despliegue.md). Las claves van en `infra/terraform.tfvars`, que git ignora.
+`infra/` (Terraform) creates the resource group, Foundry with `gpt-4.1-mini` and the web app on App Service F1, and `scripts/deploy.ps1` uploads the code. The steps are in [docs/despliegue.md](docs/despliegue.md). The keys go in `infra/terraform.tfvars`, which git ignores.
 
 ## Endpoints
 
-| Método | Ruta | Descripción |
+| Method | Path | Description |
 | --- | --- | --- |
-| GET | `/books/search` | Busca libros por `query`, `title`, `author` (al menos uno), `lang` y `order_by` |
-| GET | `/books/isbn/{isbn}` | Busca un libro por ISBN |
-| GET | `/books/{book_id}` | Ficha completa, con el bloque `hardcover` (o `null` si Hardcover no responde) |
-| GET | `/books/{book_id}/reviews` | Hasta 5 reviews positivas y 3 críticas, sin spoilers |
-| POST | `/chat` | Conversa con el agente. Body: `message` (1–1000 caracteres) y `session_id` opcional |
+| GET | `/books/search` | Searches books by `query`, `title`, `author` (at least one), `lang` and `order_by` |
+| GET | `/books/isbn/{isbn}` | Looks up a book by ISBN |
+| GET | `/books/{book_id}` | Full record, with the `hardcover` block (or `null` if Hardcover does not respond) |
+| GET | `/books/{book_id}/reviews` | Up to 5 positive and 3 critical reviews, without spoilers |
+| POST | `/chat` | Talks to the agent. Body: `message` (1–1000 characters) and optional `session_id` |
 
-Ejemplo de búsqueda desde PowerShell:
+Search example from PowerShell:
 
 ```powershell
 Invoke-RestMethod "http://localhost:8000/books/search?title=Anathema&author=Keri%20Lake"
 ```
 
-Ejemplo de chat:
+Chat example (the agent answers in Spanish):
 
 ```powershell
 $body = @{ message = "¿Cuántas páginas tiene Anathema de Keri Lake?" } | ConvertTo-Json
 Invoke-RestMethod -Uri http://localhost:8000/chat -Method Post -ContentType "application/json" -Body $body
 ```
 
-La respuesta de `/chat` incluye `answer`, `session_id`, las `tools` usadas, su resultado (`tool_results`), los `books` consultados, los `tokens` y `content_filtered`. Para seguir la conversación, envía el `session_id` en la siguiente petición.
+The `/chat` response includes `answer`, `session_id`, the `tools` used, their result (`tool_results`), the `books` consulted, the `tokens` and `content_filtered`. To continue the conversation, send the `session_id` in the next request.
 
-Los errores devuelven un mensaje claro: 404 si el libro no existe, 503 si hay límite de peticiones o el servicio no responde, y 422 si el mensaje no es válido.
+Errors return a clear message: 404 if the book does not exist, 503 if there is a rate limit or the service does not respond, and 422 if the message is not valid.
 
-## Pruebas
-
-```powershell
-python -m pytest                                   # todas
-python -m pytest tests/api                         # una carpeta
-python -m pytest --cov --cov-report=term-missing   # con cobertura de app/
-```
-
-Las pruebas no llaman a ninguna API ni a Foundry: las APIs se simulan con `respx` y el agente con un cliente falso. Las pruebas de cada capa están en `tests/`, con un archivo por módulo.
-
-Para probar el agente con el modelo real, hay dos scripts. Gastan tokens de Foundry:
+## Tests
 
 ```powershell
-python -m scripts.chat       # conversación interactiva en la terminal
-python -m scripts.try_agent  # batería de preguntas de referencia
+python -m pytest                                   # all
+python -m pytest tests/api                         # one folder
+python -m pytest --cov --cov-report=term-missing   # with coverage of app/
 ```
 
-## Fuentes de datos
+The tests do not call any API or Foundry: the APIs are simulated with `respx` and the agent with a fake client. The tests for each layer are in `tests/`, with one file per module.
 
-- **Google Books**: la ficha del libro (título, autores, sinopsis, ISBN, páginas, editorial, fecha, géneros y portada).
-- **Hardcover**: la nota media, el número de lectores, los moods, los tags, los avisos de contenido, la saga y las reviews. Los datos de Hardcover se muestran siempre indicando su origen, por ejemplo "4,0 en Hardcover".
+To test the agent with the real model, there are two scripts. They spend Foundry tokens:
+
+```powershell
+python -m scripts.chat       # interactive conversation in the terminal
+python -m scripts.try_agent  # set of reference questions
+```
+
+## Data sources
+
+- **Google Books**: the book record (title, authors, synopsis, ISBN, pages, publisher, date, genres and cover).
+- **Hardcover**: the average rating, the number of readers, moods, tags, content warnings, the series and the reviews. Hardcover data is always shown with its origin, for example "4,0 en Hardcover" (the agent's answers are in Spanish).

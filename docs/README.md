@@ -1,12 +1,12 @@
-# Documentación técnica de Readora
+# Readora technical documentation
 
-El [README principal](../README.md) describe el proyecto y cómo ponerlo en marcha. Aquí se explica cómo está hecho.
+The [main README](../README.md) describes the project and how to get it running. This documentation explains how it is built.
 
-- [Arquitectura](arquitectura.md): capas, flujo de una pregunta al chat, sesiones y caché.
-- [Decisiones técnicas](decisiones.md): decisiones principales, con sus alternativas y consecuencias.
-- [Tools del agente](tools.md): qué hace cada tool, cuándo la usa el agente y cómo añadir una nueva.
-- [Agente](agente.md): opciones del modelo, endpoint `POST /chat` y reglas de las instrucciones.
-- [Interfaz de chat](frontend.md): la página de NiceGUI en `/chat-ui/`, cómo habla con el agente, tema y limitaciones.
-- [Pruebas](pruebas.md): organización de las pruebas, cómo se simulan las APIs y Foundry, y cobertura.
-- [Despliegue en Azure](despliegue.md): Terraform en `infra/` y `scripts/deploy.ps1`, paso a paso.
-- [Evaluación del agente](../eval/README.md): dataset, métricas de DeepEval y cómo ejecutar la evaluación.
+- [Architecture](arquitectura.md): layers, the flow of a chat question, sessions and cache.
+- [Technical decisions](decisiones.md): the main decisions, with their alternatives and consequences.
+- [Agent tools](tools.md): what each tool does, when the agent uses it and how to add a new one.
+- [Agent](agente.md): model options, the `POST /chat` endpoint and the instruction rules.
+- [Chat interface](frontend.md): the NiceGUI page at `/chat-ui/`, how it talks to the agent, theme and limitations.
+- [Tests](pruebas.md): how the tests are organized, how the APIs and Foundry are simulated, and coverage.
+- [Deployment on Azure](despliegue.md): Terraform in `infra/` and `scripts/deploy.ps1`, step by step.
+- [Agent evaluation](../eval/README.md): dataset, DeepEval metrics and how to run the evaluation.

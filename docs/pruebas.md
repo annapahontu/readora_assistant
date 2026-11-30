@@ -1,70 +1,70 @@
-# Pruebas
+# Tests
 
-Las pruebas automáticas comprueban que el código de `app/` hace lo que debe sin llamar a ninguna API real ni a Foundry. Se ejecutan con pytest y cubren el 100 % de `app/`, contando líneas y ramas.
+The automated tests check that the code in `app/` does what it should without calling any real API or Foundry. They run with pytest and cover 100% of `app/`, counting lines and branches.
 
-## Organización
+## Organization
 
-Las pruebas están en `tests/`, organizadas por capas igual que `app/`, con un archivo por módulo:
+The tests are in `tests/`, organized by layers like `app/`, with one file per module:
 
-| Archivo | Qué cubre |
+| File | What it covers |
 | --- | --- |
-| `repositories/test_google_books_repository.py` | Búsqueda, ficha, limpieza del HTML de la sinopsis, portadas con https, reintentos ante 503 con esperas de 1 s y 2 s, errores 404, 429 y 403 sin reintento, y búsqueda sin clave. |
-| `repositories/test_hardcover_repository.py` | Búsqueda por ISBN y, si no aparece, por título y autor; elección de la ficha con más lectores; envío de `weights` y `typos`; errores en `errors` y en `search.error` con status 200; sin token; reviews (longitud mínima, duplicados, positivas y críticas con su límite) y libros de un autor. |
-| `repositories/test_cache.py` | Segunda llamada desde caché, errores y pasos intermedios fallidos que no se guardan, "no encontrado" que sí se guarda, resultados que no modifican la caché, caducidad y regresión de `/books/isbn`. |
-| `services/test_book_service.py` | Búsqueda por ISBN, reintento con texto libre, ficha que combina Google Books y Hardcover, edición sin autor ni sinopsis, libro sin ISBN, Hardcover caído o sin token y reviews de libros que no están en Hardcover. |
-| `controllers/test_book_controller.py` | Traducción de cada error a 400, 404, 502 o 503 con su mensaje, que los errores inesperados no se traducen, y que ningún mensaje contiene claves, tokens ni URLs. |
-| `services/test_errors.py` | Clasificación de cada tipo de error de las APIs (tipo y mensaje) y que los mensajes no llevan claves ni URLs. Lo usan los controllers y las tools, así que dicen lo mismo. |
-| `api/test_api_books.py` | Endpoints de libros con el `TestClient` de FastAPI: códigos, forma de las respuestas, validación de parámetros y que `/books/search` y `/books/isbn/{isbn}` no choquen con `/books/{book_id}`. |
-| `api/test_api_chat.py` | `POST /chat` con el agente simulado: que la respuesta tiene todos los campos que necesita la evaluación, sesiones, validación del mensaje (vacío, con espacios o de más de 1000 caracteres), filtro de contenido y los 503 cuando Foundry falla o falta configuración. |
-| `tools/test_book_tools.py` | Esquema de cada tool (nombre, descripción, parámetros), su JSON para el modelo (sin URLs ni precios, reviews recortadas, avisos solo si se piden) y que nunca lanza excepciones ante ningún fallo. |
-| `agents/test_chat_service.py` | Construcción del agente (tools, instrucciones, temperatura, límite de tokens y de vueltas), `chat_service.ask` (respuesta, tools, libros, tokens y log), sesiones y su caducidad. |
-| `eval/` (`tests/eval/`) | El ejecutor de la evaluación con `chat_service.ask` simulado, y las métricas de DeepEval (deterministas y el juez con un cliente simulado). No gastan tokens. |
+| `repositories/test_google_books_repository.py` | Search, record, cleaning of the synopsis HTML, covers with https, retries on 503 with waits of 1 s and 2 s, 404, 429 and 403 errors without retry, and search without a key. |
+| `repositories/test_hardcover_repository.py` | Search by ISBN and, if it does not appear, by title and author; choosing the record with the most readers; sending `weights` and `typos`; errors in `errors` and in `search.error` with status 200; no token; reviews (minimum length, duplicates, positive and critical with their limit) and an author's books. |
+| `repositories/test_cache.py` | Second call served from cache, errors and failed intermediate steps that are not stored, "not found" that is stored, results that do not modify the cache, expiry and a regression test for `/books/isbn`. |
+| `services/test_book_service.py` | Search by ISBN, retry with free text, record combining Google Books and Hardcover, edition without author or synopsis, book without ISBN, Hardcover down or without token, and reviews of books that are not in Hardcover. |
+| `controllers/test_book_controller.py` | Translation of each error to 400, 404, 502 or 503 with its message, that unexpected errors are not translated, and that no message contains keys, tokens or URLs. |
+| `services/test_errors.py` | Classification of each type of API error (type and message) and that the messages carry no keys or URLs. The controllers and the tools use it, so they say the same thing. |
+| `api/test_api_books.py` | Book endpoints with FastAPI's `TestClient`: codes, shape of the responses, parameter validation and that `/books/search` and `/books/isbn/{isbn}` do not clash with `/books/{book_id}`. |
+| `api/test_api_chat.py` | `POST /chat` with the simulated agent: that the response has all the fields the evaluation needs, sessions, message validation (empty, with spaces or over 1000 characters), content filter and the 503s when Foundry fails or configuration is missing. |
+| `tools/test_book_tools.py` | Schema of each tool (name, description, parameters), its JSON for the model (without URLs or prices, trimmed reviews, warnings only if requested) and that it never raises exceptions on any failure. |
+| `agents/test_chat_service.py` | Agent construction (tools, instructions, temperature, token and round limits), `chat_service.ask` (answer, tools, books, tokens and log), sessions and their expiry. |
+| `eval/` (`tests/eval/`) | The evaluation runner with a simulated `chat_service.ask`, and the DeepEval metrics (deterministic ones and the judge with a simulated client). They do not spend tokens. |
 
-## Cómo se simulan las APIs y Foundry
+## How the APIs and Foundry are simulated
 
-**`tests/conftest.py`** prepara el entorno de todas las pruebas:
+**`tests/conftest.py`** sets up the environment for all the tests:
 
-- Define **variables de entorno falsas** y desactiva la carga del `.env` antes de importar la aplicación. Ninguna prueba usa claves reales.
-- Activa **respx** para todas las pruebas. respx intercepta todas las peticiones de httpx. Cada prueba indica qué debe responder cada URL, y cualquier petición sin simular hace fallar la prueba. Así es imposible llamar a una API real por accidente.
-- **Vacía las cachés y las sesiones** antes de cada prueba, para que ninguna dependa de lo que dejó la anterior.
-- Anula la espera de los reintentos y ofrece un **reloj falso** (`clock`) para probar la caducidad de los `TTLCache` sin esperar horas.
+- It defines **fake environment variables** and disables loading the `.env` before importing the application. No test uses real keys.
+- It enables **respx** for all the tests. respx intercepts all httpx requests. Each test says what each URL should respond, and any request that is not simulated makes the test fail. This makes it impossible to call a real API by accident.
+- It **empties the caches and the sessions** before each test, so none depends on what the previous one left behind.
+- It disables the wait between retries and provides a **fake clock** (`clock`) to test the expiry of the `TTLCache`s without waiting hours.
 
-**`tests/fixtures/`** contiene respuestas reales de Google Books y Hardcover para *Anathema* de Keri Lake, recortadas y sin claves. Se cargan con `load_fixture("nombre.json")` y respx las devuelve como si vinieran de la API. Incluyen casos raros reales:
+**`tests/fixtures/`** contains real Google Books and Hardcover responses for *Anathema* by Keri Lake, trimmed and without keys. They are loaded with `load_fixture("name.json")` and respx returns them as if they came from the API. They include real odd cases:
 
-- la edición española de *El caballero y la polilla*, sin autor ni sinopsis;
-- tres fichas de *Anathema* en Hardcover con 613, 1 y 0 lectores;
-- reviews de 3, 4 y 10 caracteres y una repetida;
-- el libro *Nightshade* duplicado entre los de Keri Lake;
-- los dos tipos de error que Hardcover devuelve con status 200.
+- the Spanish edition of *El caballero y la polilla*, without author or synopsis;
+- three *Anathema* records in Hardcover with 613, 1 and 0 readers;
+- reviews of 3, 4 and 10 characters and a repeated one;
+- the book *Nightshade* duplicated among Keri Lake's books;
+- the two kinds of error that Hardcover returns with status 200.
 
-**Foundry no se llama nunca.** Las pruebas del agente lo construyen con un cliente de datos falsos, que no se conecta a nada, y prueban `chat_service.ask` con un agente simulado que devuelve una respuesta preparada con llamadas a tools. Así se comprueba todo el código de Readora alrededor del modelo sin gastar tokens.
+**Foundry is never called.** The agent tests build it with a fake-data client, which does not connect to anything, and test `chat_service.ask` with a simulated agent that returns a prepared answer with tool calls. This checks all of Readora's code around the model without spending tokens.
 
-## Comandos
+## Commands
 
-Desde la raíz del proyecto, con el entorno virtual activado. pytest, pytest-cov y respx están en `requirements.txt`.
+From the project root, with the virtual environment activated. pytest, pytest-cov and respx are in `requirements.txt`.
 
 ```powershell
-python -m pytest                                   # todas
-python -m pytest -v                                # con el nombre de cada prueba
-python -m pytest tests/repositories                # una carpeta
-python -m pytest tests/repositories/test_cache.py  # un archivo
-python -m pytest -k cache                          # las que contienen "cache" en el nombre
+python -m pytest                                   # all
+python -m pytest -v                                # with the name of each test
+python -m pytest tests/repositories                # one folder
+python -m pytest tests/repositories/test_cache.py  # one file
+python -m pytest -k cache                          # those containing "cache" in the name
 ```
 
-La configuración de pytest y de la cobertura está en `pyproject.toml`.
+The pytest and coverage configuration is in `pyproject.toml`.
 
-## Cobertura
+## Coverage
 
 ```powershell
-python -m pytest --cov --cov-report=term-missing   # tabla en la terminal con las líneas sin cubrir
-python -m pytest --cov --cov-report=html           # informe navegable
+python -m pytest --cov --cov-report=term-missing   # terminal table with the uncovered lines
+python -m pytest --cov --cov-report=html           # browsable report
 start htmlcov\index.html
 ```
 
-La cobertura actual es del 100 % de `app/`. Si un cambio la baja, la columna `Missing` indica qué líneas o ramas quedan sin probar. Los archivos `.coverage` y `htmlcov/` no se suben al repositorio.
+Current coverage is 100% of `app/`. If a change lowers it, the `Missing` column shows which lines or branches are left untested. The `.coverage` files and `htmlcov/` are not committed to the repository.
 
-## Pruebas automáticas y evaluación del LLM
+## Automated tests and LLM evaluation
 
-Estas pruebas comprueban **nuestro código**: que las APIs se consultan bien, que los datos se combinan y limpian, que los errores se traducen, que las tools devuelven lo correcto y que el agente se construye con su configuración. Son rápidas, gratis y deterministas.
+These tests check **our code**: that the APIs are queried correctly, that the data is combined and cleaned, that errors are translated, that the tools return the right thing and that the agent is built with its configuration. They are fast, free and deterministic.
 
-No comprueban la calidad de las respuestas del modelo: si elige la tool adecuada, si sigue las instrucciones o si responde bien. Eso depende del modelo real y lo mide la evaluación en `eval/` (ver [eval/README.md](../eval/README.md)).
+They do not check the quality of the model's answers: whether it picks the right tool, whether it follows the instructions or whether it answers well. That depends on the real model and is measured by the evaluation in `eval/` (see [eval/README.md](../eval/README.md)).

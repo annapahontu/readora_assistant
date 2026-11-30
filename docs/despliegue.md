@@ -1,34 +1,34 @@
-# Despliegue en Azure con Terraform
+# Deployment on Azure with Terraform
 
-`infra/` crea en Azure todo lo que necesita Readora y `scripts/deploy.ps1` sube el código. Funciona en cualquier suscripción: los nombres llevan un sufijo aleatorio y no hay ninguna clave en el repositorio.
+`infra/` creates everything Readora needs in Azure and `scripts/deploy.ps1` uploads the code. It works in any subscription: the names carry a random suffix and no key is stored in the repository.
 
-## Qué crea
+## What it creates
 
-| Recurso | Detalle |
+| Resource | Detail |
 |---|---|
-| Grupo de recursos | `rg-readora-<sufijo>` |
-| Cuenta de Azure AI Foundry | tipo `AIServices`, con el despliegue `gpt-4.1-mini` (Global Standard) |
-| Plan de App Service | Linux, nivel **F1** (gratuito) |
-| Web app | Python 3.12, arranca con gunicorn y WebSockets activados (los necesita `/chat-ui/`) |
+| Resource group | `rg-readora-<suffix>` |
+| Azure AI Foundry account | `AIServices` type, with the `gpt-4.1-mini` deployment (Global Standard) |
+| App Service plan | Linux, **F1** tier (free) |
+| Web app | Python 3.12, starts with gunicorn and has WebSockets enabled (`/chat-ui/` needs them) |
 
-Los app settings de la web app los rellena Terraform: `FOUNDRY_ENDPOINT`, `FOUNDRY_KEY` (leída de la cuenta), `FOUNDRY_CHAT_DEPLOYMENT`, `STORAGE_SECRET` (generado al azar), `GOOGLE_BOOKS_API_KEY` y `HARDCOVER_TOKEN`. Estas dos últimas las pone cada persona.
+Terraform fills in the web app's app settings: `FOUNDRY_ENDPOINT`, `FOUNDRY_KEY` (read from the account), `FOUNDRY_CHAT_DEPLOYMENT`, `STORAGE_SECRET` (randomly generated), `GOOGLE_BOOKS_API_KEY` and `HARDCOVER_TOKEN`. Each person provides the last two.
 
-## Requisitos
+## Requirements
 
-- Una suscripción de Azure con cuota de `gpt-4.1-mini` Global Standard en la región elegida.
-- [Azure CLI](https://learn.microsoft.com/cli/azure/install-azure-cli) y [Terraform](https://developer.hashicorp.com/terraform/install) (>= 1.5), por ejemplo con `winget install Hashicorp.Terraform`.
-- Git, con el proyecto clonado y el código commiteado.
-- Una clave de Google Books y un token de Hardcover.
+- An Azure subscription with `gpt-4.1-mini` Global Standard quota in the chosen region.
+- [Azure CLI](https://learn.microsoft.com/cli/azure/install-azure-cli) and [Terraform](https://developer.hashicorp.com/terraform/install) (>= 1.5), for example with `winget install Hashicorp.Terraform`.
+- Git, with the project cloned and the code committed.
+- A Google Books key and a Hardcover token.
 
-## Pasos (PowerShell, desde la raíz del proyecto)
+## Steps (PowerShell, from the project root)
 
 ```powershell
 az login
-az account show --query id -o tsv      # tu subscription_id
+az account show --query id -o tsv      # your subscription_id
 
 cd infra
 Copy-Item terraform.tfvars.example terraform.tfvars
-# rellena subscription_id, google_books_api_key y hardcover_token
+# fill in subscription_id, google_books_api_key and hardcover_token
 terraform init
 terraform apply
 cd ..
@@ -36,30 +36,30 @@ cd ..
 .\scripts\deploy.ps1
 ```
 
-`deploy.ps1` empaqueta el último commit con `git archive` y lo sube con `az webapp deploy`. Azure instala `requirements.txt` durante el despliegue (`SCM_DO_BUILD_DURING_DEPLOYMENT=true`), así que la primera carga en F1 tarda unos minutos. Al terminar imprime la URL de `/chat-ui/`; la de `/docs` sale con `terraform output docs_url`.
+`deploy.ps1` packages the latest commit with `git archive` and uploads it with `az webapp deploy`. Azure installs `requirements.txt` during deployment (`SCM_DO_BUILD_DURING_DEPLOYMENT=true`), so the first load on F1 takes a few minutes. When it finishes it prints the `/chat-ui/` URL; the `/docs` one comes from `terraform output docs_url`.
 
 ## Variables
 
-| Variable | Obligatoria | Por defecto |
+| Variable | Required | Default |
 |---|---|---|
-| `subscription_id` | sí | |
-| `google_books_api_key` | sí | |
-| `hardcover_token` | sí | |
+| `subscription_id` | yes | |
+| `google_books_api_key` | yes | |
+| `hardcover_token` | yes | |
 | `prefix` | no | `readora` |
 | `location` | no | `swedencentral` |
 | `chat_model_name`, `chat_model_version` | no | `gpt-4.1-mini`, `2025-04-14` |
-| `chat_capacity` | no | `50` (miles de tokens por minuto) |
+| `chat_capacity` | no | `50` (thousands of tokens per minute) |
 
-Si `terraform apply` falla por la cuota del modelo, baja `chat_capacity` o cambia `location`.
+If `terraform apply` fails because of the model quota, lower `chat_capacity` or change `location`.
 
-## Claves y estado
+## Keys and state
 
-- `infra/terraform.tfvars` y el estado (`terraform.tfstate`) están en `.gitignore`. **No los subas**: el estado contiene las claves en claro.
-- El estado es local, así que quien ejecuta el Terraform es quien puede borrar los recursos con `terraform destroy`.
-- Si se pierde el estado, Terraform ya no sabe qué creó. Hay que borrar el grupo de recursos a mano.
+- `infra/terraform.tfvars` and the state (`terraform.tfstate`) are in `.gitignore`. **Do not commit them**: the state contains the keys in plain text.
+- The state is local, so whoever runs Terraform is the one who can delete the resources with `terraform destroy`.
+- If the state is lost, Terraform no longer knows what it created. The resource group has to be deleted by hand.
 
-## Limitaciones
+## Limitations
 
-- Solo se despliega lo que está en el último commit; `deploy.ps1` avisa si hay cambios sin commitear.
-- No incluye el despliegue del modelo del juez de `eval/` (solo se usa en local) ni las piezas de la ampliación de recomendaciones.
-- Las sesiones y la caché están en memoria y se pierden al reiniciar la web app (ver [arquitectura](arquitectura.md)).
+- Only what is in the latest commit is deployed; `deploy.ps1` warns if there are uncommitted changes.
+- It does not include the deployment of the `eval/` judge model (only used locally) or the pieces of the recommendations extension.
+- Sessions and cache are in memory and are lost when the web app restarts (see [architecture](arquitectura.md)).

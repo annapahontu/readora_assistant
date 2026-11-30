@@ -1,45 +1,45 @@
-# Interfaz de chat
+# Chat interface
 
-La interfaz es una página de chat hecha con NiceGUI, montada dentro de la misma aplicación FastAPI en `/chat-ui/`.
+The interface is a chat page built with NiceGUI, mounted inside the same FastAPI application at `/chat-ui/`.
 
-## Archivos
+## Files
 
-| Archivo | Responsabilidad |
+| File | Responsibility |
 | --- | --- |
-| `app/frontend/chat_page.py` | La página y `mount_frontend(app)`, que monta NiceGUI en `/chat-ui`. |
-| `app/frontend/chat_panel.py` | `ChatPanel`: cabecera, mensajes, envío, reintento y nueva conversación. |
-| `app/frontend/theme.py` | CSS con la paleta, modo claro/oscuro, fuentes y botón de tema. |
+| `app/frontend/chat_page.py` | The page and `mount_frontend(app)`, which mounts NiceGUI at `/chat-ui`. |
+| `app/frontend/chat_panel.py` | `ChatPanel`: header, messages, sending, retry and new conversation. |
+| `app/frontend/theme.py` | CSS with the palette, light/dark mode, fonts and theme button. |
 
-`mount_frontend` se llama al final de `app/main.py`, así que no tapa `/`, `/docs` ni los endpoints.
+`mount_frontend` is called at the end of `app/main.py`, so it does not cover `/`, `/docs` or the endpoints.
 
-## Cómo funciona
+## How it works
 
-La interfaz llama a `chat_service.ask(message, session_id)` en el mismo proceso, sin HTTP ni `POST /chat` (ver [arquitectura](arquitectura.md)).
+The interface calls `chat_service.ask(message, session_id)` in the same process, without HTTP or `POST /chat` (see [architecture](arquitectura.md)).
 
-- Cada pestaña crea su propio `ChatPanel`, con su `session_id` y sus mensajes.
-- `ask` es asíncrono: mientras espera no se bloquea el event loop, y los controles se desactivan para no enviar dos mensajes a la vez.
-- El mensaje tiene de 1 a 1000 caracteres, igual que `POST /chat`.
-- "Nueva conversación" llama a `chat_service.reset_session` y vuelve a la bienvenida.
+- Each tab creates its own `ChatPanel`, with its own `session_id` and messages.
+- `ask` is asynchronous: while waiting it does not block the event loop, and the controls are disabled so two messages are not sent at once.
+- The message is 1 to 1000 characters, the same as `POST /chat`.
+- "Nueva conversación" ("New conversation") calls `chat_service.reset_session` and returns to the welcome screen.
 
-## Qué muestra
+## What it shows
 
-- Pantalla de bienvenida con sugerencias clicables, que desaparece al enviar el primer mensaje.
-- Burbujas del usuario y de Readora. La respuesta se muestra como Markdown saneado.
-- Una burbuja "escribiendo…" mientras se espera.
-- Si falla, un mensaje de error con botón **Reintentar**. Con `ChatUnavailableError` se muestra su mensaje (ya es seguro); con cualquier otro error se registra en el log y se muestra un texto genérico.
+- A welcome screen with clickable suggestions, which disappears when the first message is sent.
+- User and Readora bubbles. The answer is shown as sanitized Markdown.
+- A "escribiendo…" ("typing…") bubble while waiting.
+- If it fails, an error message with a **Reintentar** (Retry) button. With `ChatUnavailableError` its message is shown (it is already safe); with any other error it is logged and a generic text is shown.
 
-## Tema y accesibilidad
+## Theme and accessibility
 
-- Los colores están solo en variables CSS (`theme.py`): modo claro "Té y rosas" y oscuro "Biblioteca nocturna".
-- Sin preferencia guardada, el modo lo decide el sistema. La elección se guarda en `app.storage.user`, con una cookie firmada con `STORAGE_SECRET`.
-- La zona de mensajes tiene `role=log` y `aria-live=polite`, para que los lectores de pantalla anuncien las respuestas.
+- The colors are only in CSS variables (`theme.py`): the light mode "Té y rosas" ("Tea and roses") and the dark mode "Biblioteca nocturna" ("Night library").
+- With no saved preference, the system decides the mode. The choice is stored in `app.storage.user`, with a cookie signed with `STORAGE_SECRET`.
+- The message area has `role=log` and `aria-live=polite`, so screen readers announce the answers.
 
-## Configuración
+## Configuration
 
-`STORAGE_SECRET` es opcional. Si falta, se genera uno al arrancar y la preferencia de modo se olvida al reiniciar. En Azure conviene fijarlo en la configuración de App Service.
+`STORAGE_SECRET` is optional. If missing, one is generated at startup and the mode preference is forgotten on restart. On Azure it should be set in the App Service configuration.
 
-## Limitaciones
+## Limitations
 
-- Las conversaciones están en la memoria del servidor: se pierden al reiniciar y no se comparten entre instancias.
-- Las fuentes se cargan desde Google Fonts.
-- No hay login: cualquiera con la URL puede usar el chat, y cada mensaje gasta tokens del modelo.
+- Conversations are in the server's memory: they are lost on restart and not shared between instances.
+- Fonts are loaded from Google Fonts.
+- There is no login: anyone with the URL can use the chat, and each message spends model tokens.
