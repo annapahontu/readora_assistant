@@ -1,30 +1,30 @@
 variable "subscription_id" {
   type        = string
-  description = "Id de tu suscripción de Azure (az account show --query id -o tsv)"
+  description = "Your Azure subscription id (az account show --query id -o tsv)"
 }
 
 variable "google_books_api_key" {
   type        = string
   sensitive   = true
-  description = "Clave de Google Books. Solo en tu terraform.tfvars, que git ignora"
+  description = "Google Books key. Only in your terraform.tfvars, which git ignores"
 }
 
 variable "hardcover_token" {
   type        = string
   sensitive   = true
-  description = "Token de Hardcover. Solo en tu terraform.tfvars, que git ignora"
+  description = "Hardcover token. Only in your terraform.tfvars, which git ignores"
 }
 
 variable "prefix" {
   type        = string
   default     = "readora"
-  description = "Prefijo de los nombres de los recursos (minúsculas, números y guiones)"
+  description = "Prefix for resource names (lowercase letters, numbers and hyphens)"
 }
 
 variable "location" {
   type        = string
   default     = "swedencentral"
-  description = "Región de Azure. Debe tener cuota de Global Standard para el modelo"
+  description = "Azure region. Must have Global Standard quota for the model"
 }
 
 variable "chat_model_name" {
@@ -40,5 +40,5 @@ variable "chat_model_version" {
 variable "chat_capacity" {
   type        = number
   default     = 50
-  description = "Miles de tokens por minuto del despliegue. Bájalo si tu cuota es menor"
+  description = "Thousands of tokens per minute for the deployment. Lower it if your quota is smaller"
 }

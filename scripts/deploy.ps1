@@ -1,6 +1,6 @@
-# Sube el código a la web app que creó Terraform (infra/).
-# Empaqueta lo que está en el último commit (git archive), así que .env y los ficheros ignorados no viajan.
-# Desde la raíz del proyecto: .\scripts\deploy.ps1
+# Uploads the code to the web app created by Terraform (infra/).
+# Packages what is in the latest commit (git archive), so .env and ignored files are not shipped.
+# From the project root: .\scripts\deploy.ps1
 
 $infra = Join-Path $PSScriptRoot "..\infra"
 $zip = Join-Path $env:TEMP "readora-deploy.zip"
