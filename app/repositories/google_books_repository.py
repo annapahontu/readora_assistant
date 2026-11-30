@@ -29,7 +29,7 @@ def _params(extra: dict | None = None) -> dict:
 
 
 def _get(url: str, params: dict, retries: int = 2) -> dict:
-    """GET con hasta `retries` reintentos ante errores 5xx (esperando 1 s, 2 s...)."""
+    """GET with up to `retries` retries on 5xx errors (waiting 1 s, 2 s...)."""
     attempt = 0
     while True:
         response = httpx.get(url, params=params, timeout=30)
@@ -104,7 +104,7 @@ def get_book_details(book_id: str) -> dict:
     details = _fetch_book_details(book_id)
     with _cache_lock:
         _details_cache[book_id] = details
-    return copy.deepcopy(details)   # copia: quien la reciba puede modificarla sin tocar la caché
+    return copy.deepcopy(details)   # copy: whoever receives it can modify it without touching the cache
 
 
 def _fetch_book_details(book_id: str) -> dict:

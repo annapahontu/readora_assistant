@@ -1,4 +1,4 @@
-"""Repository de Hardcover con las peticiones GraphQL simuladas (respx)."""
+"""Hardcover repository with mocked GraphQL requests (respx)."""
 
 import json
 
@@ -15,7 +15,7 @@ def _body(request) -> dict:
 
 
 def _search_router(isbn_response="hardcover_search_isbn_empty.json", text_response="hardcover_search_anathema.json"):
-    """Responde a las búsquedas según si son por ISBN (fields=isbns) o de texto."""
+    """Answers searches depending on whether they are by ISBN (fields=isbns) or free text."""
     def handler(request):
         variables = _body(request)["variables"]
         name = isbn_response if variables.get("fields") == "isbns" else text_response
@@ -23,7 +23,7 @@ def _search_router(isbn_response="hardcover_search_isbn_empty.json", text_respon
     return handler
 
 
-# --- Búsqueda del libro ---------------------------------------------------------
+# --- Book search ---------------------------------------------------------
 
 def test_busca_por_isbn_y_si_no_aparece_por_titulo_y_autor(http_mock):
     route = http_mock.post(HARDCOVER_URL).mock(side_effect=_search_router())
@@ -47,14 +47,14 @@ def test_isbn_encontrado_no_hace_busqueda_por_titulo(http_mock):
 
 
 def test_isbn_que_no_esta_en_los_isbns_del_resultado_se_descarta(http_mock):
-    # Hardcover puede devolver resultados aunque ninguno tenga ese ISBN exacto.
+    # Hardcover may return results even if none has that exact ISBN.
     http_mock.post(HARDCOVER_URL).mock(
         side_effect=_search_router(isbn_response="hardcover_search_anathema.json"))
     assert repo.find_book(isbn="0000000000000") is None
 
 
 def test_con_duplicados_elige_el_de_mas_lectores(http_mock):
-    # El fixture real trae tres fichas de Anathema con 613, 1 y 0 lectores.
+    # The real fixture has three Anathema records with 613, 1 and 0 readers.
     http_mock.post(HARDCOVER_URL).respond(200, json=load_fixture("hardcover_search_anathema.json"))
     book = repo.find_book(title="Anathema", author="Keri Lake")
     assert book["id"] == 1348343
@@ -82,7 +82,7 @@ def test_sin_isbn_ni_titulo_no_llama_a_la_api(http_mock):
     assert route.call_count == 0
 
 
-# --- Petición y errores ---------------------------------------------------------
+# --- Request and errors ---------------------------------------------------------
 
 def test_envia_token_y_weights_typos_cuando_hay_fields(http_mock):
     route = http_mock.post(HARDCOVER_URL).respond(200, json=load_fixture("hardcover_search_isbn_empty.json"))
@@ -155,14 +155,14 @@ def test_reviews_pide_el_libro_como_entero(http_mock):
 
 
 def test_reviews_descarta_las_cortas(http_mock):
-    # El fixture real tiene reviews de 3, 4 y 10 caracteres.
+    # The real fixture has reviews of 3, 4 and 10 characters.
     reviews, _ = _reviews(http_mock)
     for review in reviews["positive"] + reviews["critical"]:
         assert len(review["text"]) >= repo.MIN_REVIEW_LENGTH
 
 
 def test_reviews_sin_duplicados(http_mock):
-    # El fixture real tiene una review repetida.
+    # The real fixture has a repeated review.
     reviews, _ = _reviews(http_mock)
     texts = [r["text"] for r in reviews["positive"] + reviews["critical"]]
     assert len(texts) == len(set(texts))
@@ -184,7 +184,7 @@ def test_clean_reviews_quita_duplicados_entre_grupos():
     assert len(first) == 1 and second == []
 
 
-# --- Libros de un autor (con la respuesta real de Hardcover) ----------------------
+# --- Books by an author (with Hardcover's real response) ----------------------
 
 def test_libros_del_autor_con_respuesta_real(http_mock):
     http_mock.post(HARDCOVER_URL).respond(200, json=load_fixture("hardcover_search_author_keri_lake.json"))
@@ -194,7 +194,7 @@ def test_libros_del_autor_con_respuesta_real(http_mock):
     titles = [b["title"] for b in books]
     assert len(books) == repo.AUTHOR_BOOKS_LIMIT
     assert titles[0] == "Anathema"
-    assert titles.count("Nightshade") == 1          # el duplicado con 19 lectores se descarta
+    assert titles.count("Nightshade") == 1          # the duplicate with 19 readers is discarded
     users = [b["users_count"] for b in books]
     assert users == sorted(users, reverse=True) and min(users) > 0
 

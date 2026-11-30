@@ -1,4 +1,4 @@
-"""Repository de Google Books con las peticiones HTTP simuladas (respx)."""
+"""Google Books repository with mocked HTTP requests (respx)."""
 
 import httpx
 import pytest
@@ -9,7 +9,7 @@ from tests.conftest import GOOGLE_URL, load_fixture
 VOLUME_URL = f"{GOOGLE_URL}/uY3l0AEACAAJ"
 
 
-# --- Búsqueda -------------------------------------------------------------------
+# --- Search -------------------------------------------------------------------
 
 def test_busqueda_normal(http_mock):
     route = http_mock.get(GOOGLE_URL).respond(200, json=load_fixture("google_search_anathema.json"))
@@ -45,7 +45,7 @@ def test_portadas_siempre_con_https(http_mock):
     assert repo.search_books("Anathema")[0]["thumbnail"] == "https://books.google.com/x.jpg"
 
 
-# --- Ficha ----------------------------------------------------------------------
+# --- Record ----------------------------------------------------------------------
 
 def test_ficha_limpia_el_html_de_la_sinopsis(http_mock):
     http_mock.get(VOLUME_URL).respond(200, json=load_fixture("google_volume_anathema.json"))
@@ -80,7 +80,7 @@ def test_clean_html(raw, expected):
     assert repo._clean_html(raw) == expected
 
 
-# --- Reintentos y errores -------------------------------------------------------
+# --- Retries and errors -------------------------------------------------------
 
 def test_reintenta_ante_503_y_acaba_bien(http_mock):
     route = http_mock.get(VOLUME_URL).mock(side_effect=[

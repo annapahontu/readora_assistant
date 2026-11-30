@@ -14,7 +14,7 @@ logger = logging.getLogger(__name__)
 
 
 def _readora_tool(func):
-    """Registra la función como tool usando su docstring sin la sangría de Python."""
+    """Register the function as a tool, using its docstring without Python indentation."""
     return tool(description=inspect.cleandoc(func.__doc__))(func)
 
 
@@ -23,7 +23,7 @@ def _to_json(data: dict | list) -> str:
 
 
 def _compact(data: dict) -> dict:
-    """Quita los campos vacíos para no gastar tokens del modelo."""
+    """Drop empty fields so model tokens are not wasted."""
     return {key: value for key, value in data.items() if value not in (None, "", [], {})}
 
 
@@ -32,7 +32,7 @@ def _error(message: str) -> str:
 
 
 def _error_from_exception(exc: Exception) -> str:
-    """Traduce una excepción a un mensaje claro, sin claves ni URLs (mismos textos que el controller)."""
+    """Translate an exception into a clear message, without keys or URLs (same texts as the controller)."""
     found = errors.classify(exc)
     return _error(found[1] if found else "Error inesperado al obtener los datos")
 
@@ -43,25 +43,25 @@ def _year(date: str | None) -> str | None:
 
 @_readora_tool
 def search_books(
-    title: Annotated[str, Field(description="Título del libro, sin el nombre de la saga. Ejemplo: 'Anathema'.")],
+    title: Annotated[str, Field(description="Book title, without the series name. Example: 'Anathema'.")],
     author: Annotated[
-        str | None, Field(description="Nombre del autor si el usuario lo menciona. Ejemplo: 'Keri Lake'.")
+        str | None, Field(description="Author name if the user mentions it. Example: 'Keri Lake'.")
     ] = None,
 ) -> str:
-    """Busca libros por título y/o autor para obtener su book_id.
-    Úsala siempre como primer paso cuando el usuario mencione un libro y todavía no tengas su book_id.
-    Devuelve hasta 5 candidatos con book_id, título, autores y año, ordenados de mayor a menor
-    coincidencia con el título y el autor pedidos: el primero es el que mejor encaja.
-    Si los candidatos son ediciones del mismo libro (mismo título y autor, aunque cambie el año,
-    el idioma o la edición), usa el primero sin preguntar.
-    Un candidato con "note" ("otra entrega de la saga" o "pack de varios libros") no es el libro
-    pedido. Si solo aparecen candidatos así, dilo al usuario en vez de describir uno de ellos
-    como si fuera el que pidió.
-    Pregunta al usuario solo si aparecen libros realmente distintos (otro título u otro autor)
-    que podrían ser el que busca.
-    No la uses para listar todos los libros de un autor, para eso está get_books_by_author.
-    Ejemplos: el usuario dice 'qué tal está Anathema de Keri Lake' → search_books(title='Anathema', author='Keri Lake').
-    El usuario dice 'háblame de Fourth Wing' → search_books(title='Fourth Wing').
+    """Search books by title and/or author to get their book_id.
+    Always use it as the first step when the user mentions a book and you do not have its book_id yet.
+    Returns up to 5 candidates with book_id, title, authors and year, sorted from best to worst
+    match with the requested title and author: the first one is the best fit.
+    If the candidates are editions of the same book (same title and author, even if the year,
+    language or edition changes), use the first one without asking.
+    A candidate with "note" ("otra entrega de la saga" or "pack de varios libros") is not the
+    requested book. If only such candidates appear, tell the user instead of describing one of them
+    as if it were the book they asked for.
+    Ask the user only if truly different books (another title or another author)
+    that could be the one they are looking for appear.
+    Do not use it to list all the books by an author, that is what get_books_by_author is for.
+    Examples: the user says 'qué tal está Anathema de Keri Lake' → search_books(title='Anathema', author='Keri Lake').
+    The user says 'háblame de Fourth Wing' → search_books(title='Fourth Wing').
     """
     try:
         books = book_service.search_by_title_author(title, author)
@@ -86,24 +86,24 @@ def search_books(
 
 @_readora_tool
 def get_book_details(
-    book_id: Annotated[str, Field(description="Identificador del libro, copiado tal cual de un resultado de search_books en esta conversación. Nunca lo inventes ni reutilices el de otro libro.")],
+    book_id: Annotated[str, Field(description="Book identifier, copied as is from a search_books result in this conversation. Never make it up or reuse the one from another book.")],
     include_content_warnings: Annotated[
         bool,
-        Field(description="Ponlo a true SOLO si el usuario pregunta por avisos de contenido, "
-                          "temas sensibles o la edad adecuada. Por defecto false."),
+        Field(description="Set to true ONLY if the user asks about content warnings, "
+                          "sensitive topics or the appropriate age. Defaults to false."),
     ] = False,
 ) -> str:
-    """Devuelve la ficha completa de un libro a partir de su book_id:
-    título, autores, sinopsis, número de páginas, géneros, moods, tags, saga y posición,
-    nota media y número de lectores en Hardcover. Los avisos de contenido solo se incluyen
-    si se piden con include_content_warnings=true.
-    Úsala para preguntas sobre de qué va el libro, si es largo, su género, su ambiente, sus tropes,
-    si tiene avisos de contenido o si encaja con los gustos del usuario.
-    Necesitas el book_id, que se obtiene con search_books. Si no lo tienes (por ejemplo, el libro
-    salió en get_books_by_author, que no da book_id), llama antes a search_books con título y autor.
-    No contiene opiniones de lectores, para eso usa get_reviews.
-    Ejemplos: el usuario pregunta de qué va un libro → get_book_details(book_id=<book_id de search_books>).
-    El usuario pregunta si tiene avisos de contenido →
+    """Return the full record of a book from its book_id:
+    title, authors, synopsis, page count, genres, moods, tags, series and position,
+    average rating and number of readers on Hardcover. Content warnings are only included
+    if requested with include_content_warnings=true.
+    Use it for questions about what the book is about, whether it is long, its genre, its atmosphere, its tropes,
+    whether it has content warnings or whether it fits the user's tastes.
+    You need the book_id, which is obtained with search_books. If you do not have it (for example, the book
+    came up in get_books_by_author, which does not give a book_id), call search_books first with title and author.
+    It does not contain reader opinions, use get_reviews for that.
+    Examples: the user asks what a book is about → get_book_details(book_id=<book_id de search_books>).
+    The user asks whether it has content warnings →
     get_book_details(book_id=<book_id de search_books>, include_content_warnings=true).
     """
     try:
@@ -143,11 +143,11 @@ def get_book_details(
             "series_position": hc.series.position if hc.series else None,
         })
         if not details.description and hc.description:
-            # Google Books no tiene sinopsis para esta edición: se usa la de Hardcover.
+            # Google Books has no synopsis for this edition: use Hardcover's.
             data["description"] = hc.description
             data["description_source"] = "Hardcover (puede estar en inglés)"
         if hc.pages and not details.pages:
-            data["pages"] = hc.pages        # Google Books no lo tiene: solo hay una cifra
+            data["pages"] = hc.pages        # Google Books does not have it: only one figure
         elif hc.pages and hc.pages != details.pages:
             data["pages"] = {"google_books": details.pages, "hardcover": hc.pages}
         data["hardcover"] = hardcover
@@ -159,16 +159,16 @@ def get_book_details(
 
 @_readora_tool
 def get_reviews(
-    book_id: Annotated[str, Field(description="Identificador del libro, copiado tal cual de un resultado de search_books en esta conversación. Nunca lo inventes ni reutilices el de otro libro.")],
+    book_id: Annotated[str, Field(description="Book identifier, copied as is from a search_books result in this conversation. Never make it up or reuse the one from another book.")],
 ) -> str:
-    """Devuelve opiniones reales de lectores de Hardcover sobre un libro,
-    separadas en positivas y críticas, cada una con su nota. No contienen spoilers.
-    Úsala SOLO cuando el usuario pregunte qué opina la gente, qué critican, si es lento, si engancha,
-    si el romance funciona u otros detalles que solo pueden saberse por lectores.
-    No la uses para preguntas que se responden con la ficha, como el número de páginas o el género.
-    Son pocas opiniones, así que preséntalas como lo que dicen algunos lectores.
-    Si no tienes el book_id, llama antes a search_books.
-    Ejemplo: el usuario pregunta qué opinan los lectores → get_reviews(book_id=<book_id de search_books>).
+    """Return real reader opinions from Hardcover about a book,
+    split into positive and critical, each with its rating. They contain no spoilers.
+    Use it ONLY when the user asks what people think, what they criticize, whether it is slow, whether it is gripping,
+    whether the romance works or other details that can only be known from readers.
+    Do not use it for questions answered by the book record, such as page count or genre.
+    There are only a few opinions, so present them as what some readers say.
+    If you do not have the book_id, call search_books first.
+    Example: the user asks what readers think → get_reviews(book_id=<book_id de search_books>).
     """
     try:
         reviews = book_service.get_reviews(book_id)
@@ -194,15 +194,15 @@ def get_reviews(
 
 @_readora_tool
 def get_books_by_author(
-    author: Annotated[str, Field(description="Nombre completo del autor. Ejemplo: 'Keri Lake'.")],
+    author: Annotated[str, Field(description="Full author name. Example: 'Keri Lake'.")],
 ) -> str:
-    """Devuelve otros libros de un autor ordenados por popularidad, con título, año, saga y posición,
-    nota media y número de lectores.
-    Úsala cuando el usuario pregunte qué más ha escrito un autor, por otros libros de la misma saga
-    o por qué leer después de un libro que le ha gustado del mismo autor.
-    No devuelve book_id: si después el usuario pregunta por uno de esos libros, búscalo con search_books.
-    El autor debe ser una persona, nunca una editorial; si no sabes el autor, dilo o pregúntalo.
-    Ejemplo: el usuario dice 'qué más tiene Keri Lake' → get_books_by_author(author='Keri Lake').
+    """Return other books by an author sorted by popularity, with title, year, series and position,
+    average rating and number of readers.
+    Use it when the user asks what else an author has written, about other books in the same series
+    or about what to read after a book by the same author that they liked.
+    It does not return book_id: if the user later asks about one of those books, look it up with search_books.
+    The author must be a person, never a publisher; if you do not know the author, say so or ask.
+    Example: the user says 'qué más tiene Keri Lake' → get_books_by_author(author='Keri Lake').
     """
     try:
         books = book_service.get_books_by_author(author)

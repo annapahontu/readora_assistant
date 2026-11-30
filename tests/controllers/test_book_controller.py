@@ -1,4 +1,4 @@
-"""book_controller: traducción de errores a HTTPException sin filtrar datos sensibles."""
+"""book_controller: translation of errors to HTTPException without leaking sensitive data."""
 
 import httpx
 import pytest

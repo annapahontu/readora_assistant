@@ -1,4 +1,4 @@
-"""Caché en memoria de los repositories (TTLCache)."""
+"""In-memory cache of the repositories (TTLCache)."""
 
 import json
 
@@ -19,7 +19,7 @@ def _is_isbn_search(request) -> bool:
     return json.loads(request.content)["variables"].get("fields") == "isbns"
 
 
-# --- Ficha de Google Books --------------------------------------------------------
+# --- Google Books record --------------------------------------------------------
 
 def test_ficha_segunda_llamada_desde_cache(http_mock):
     route = http_mock.get(VOLUME_URL).respond(200, json=load_fixture("google_volume_anathema.json"))
@@ -65,7 +65,7 @@ def test_ficha_caduca_a_las_24_horas(http_mock, monkeypatch, clock):
     assert route.call_count == 2
 
 
-# --- Libro de Hardcover -----------------------------------------------------------
+# --- Hardcover book -----------------------------------------------------------
 
 def test_hardcover_segunda_llamada_desde_cache(http_mock):
     route = http_mock.post(HARDCOVER_URL).respond(200, json=load_fixture("hardcover_search_anathema.json"))
@@ -93,8 +93,8 @@ def test_hardcover_no_guarda_errores(http_mock):
 
 
 def test_hardcover_no_guarda_el_vacio_de_un_paso_intermedio(http_mock):
-    # Paso 1 (ISBN) no encuentra nada y paso 2 (título) falla: no se guarda nada,
-    # así que la siguiente llamada repite los dos pasos en vez de devolver "no encontrado".
+    # Step 1 (ISBN) finds nothing and step 2 (title) fails: nothing is stored,
+    # so the next call repeats both steps instead of returning "not found".
     calls = []
 
     def handler(request):
@@ -133,7 +133,7 @@ def test_hardcover_caduca_a_la_hora(http_mock, monkeypatch, clock):
     assert route.call_count == 2
 
 
-# --- Reviews y libros del autor -----------------------------------------------------
+# --- Reviews and author books -----------------------------------------------------
 
 def test_reviews_segunda_llamada_desde_cache(http_mock):
     route = http_mock.post(HARDCOVER_URL).respond(200, json=load_fixture("hardcover_reviews_anathema.json"))
@@ -175,11 +175,11 @@ def test_libros_del_autor_modificar_el_resultado_no_cambia_la_cache(http_mock):
     assert len(hardcover_repository.get_books_by_author("Keri Lake")) == 10
 
 
-# --- Regresión: /books/isbn devolvía [] la segunda vez ----------------------------------
+# --- Regression: /books/isbn returned [] the second time ----------------------------------
 
 def test_regresion_busqueda_por_isbn_dos_veces_seguidas(http_mock):
     route = http_mock.get(GOOGLE_URL).respond(200, json=load_fixture("google_search_anathema.json"))
     first = book_service.search_by_isbn("9798218492182")
     second = book_service.search_by_isbn("9798218492182")
     assert first and second == first
-    assert route.call_count == 2          # las búsquedas no se cachean
+    assert route.call_count == 2          # searches are not cached

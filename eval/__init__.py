@@ -1,4 +1,4 @@
 import os
 
-# DeepEval envía telemetría anónima por defecto. Es un proyecto interno: la desactivamos antes de importarlo.
+# DeepEval sends anonymous telemetry by default. This is an internal project: we disable it before importing it.
 os.environ.setdefault("DEEPEVAL_TELEMETRY_OPT_OUT", "1")

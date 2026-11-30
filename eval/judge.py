@@ -1,10 +1,10 @@
-"""Juez para las métricas de DeepEval que usan un LLM: el despliegue FOUNDRY_JUDGE_DEPLOYMENT de Foundry.
+"""Judge for the DeepEval metrics that use an LLM: Foundry's FOUNDRY_JUDGE_DEPLOYMENT deployment.
 
-Conviene que el juez sea un modelo distinto del que responde (FOUNDRY_CHAT_DEPLOYMENT), para no
-evaluarlo con el mismo modelo.
+The judge should be a different model from the one that answers (FOUNDRY_CHAT_DEPLOYMENT), so the
+model is not evaluated by itself.
 
-DeepEval llama a generate(prompt, schema). Si recibe un schema, devolvemos una instancia de ese
-schema (validada con Pydantic); si no, el texto. Así no dependemos de OpenAI ni de su clave.
+DeepEval calls generate(prompt, schema). If it receives a schema, we return an instance of that
+schema (validated with Pydantic); otherwise, the text. This way we do not depend on OpenAI or its key.
 """
 
 from openai import OpenAI
@@ -16,11 +16,11 @@ JSON_HINT = "\n\nResponde solo con un objeto JSON válido."
 
 
 class JudgeConfigError(Exception):
-    """Falta configuración del juez (FOUNDRY_JUDGE_DEPLOYMENT)."""
+    """Judge configuration is missing (FOUNDRY_JUDGE_DEPLOYMENT)."""
 
 
 class NoJudge(DeepEvalBaseLLM):
-    """Modelo que no puede llamarse. Las métricas deterministas lo reciben para que DeepEval no busque OpenAI por defecto."""
+    """A model that cannot be called. Deterministic metrics receive it so DeepEval does not look for OpenAI by default."""
 
     def __init__(self):
         super().__init__("sin juez")
@@ -66,7 +66,7 @@ class FoundryJudge(DeepEvalBaseLLM):
         return schema.model_validate_json(text) if schema is not None else text
 
     async def a_generate(self, prompt: str, schema=None):
-        # Las métricas se miden en modo síncrono (async_mode=False): no hace falta un cliente asíncrono.
+        # Metrics are measured in synchronous mode (async_mode=False): an async client is not needed.
         return self.generate(prompt, schema)
 
     def get_model_name(self) -> str:

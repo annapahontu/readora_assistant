@@ -8,8 +8,8 @@ GOOGLE_BOOKS_API_KEY = os.getenv("GOOGLE_BOOKS_API_KEY")
 HARDCOVER_TOKEN = os.getenv("HARDCOVER_TOKEN")
 LOG_LEVEL = os.getenv("LOG_LEVEL", "INFO")
 
-# Firma la cookie que guarda la preferencia claro/oscuro (app.storage.user). Sin STORAGE_SECRET se
-# genera uno al arrancar: la preferencia se olvida al reiniciar. En Azure conviene fijarlo.
+# Signs the cookie that stores the light/dark preference (app.storage.user). Without STORAGE_SECRET one
+# is generated at startup: the preference is forgotten on restart. In Azure it should be set.
 STORAGE_SECRET = os.getenv("STORAGE_SECRET") or secrets.token_urlsafe(32)
 
 FOUNDRY_ENDPOINT = os.getenv("FOUNDRY_ENDPOINT")

@@ -14,7 +14,7 @@ def search(query: str, lang: str | None = None, order_by: str = "relevance") -> 
 
 
 def _normalize(text: str | None) -> str:
-    """Minúsculas, sin acentos ni signos: "Zafón" y "Zafon" se comparan igual."""
+    """Lowercase, without accents or punctuation: "Zafón" and "Zafon" compare the same."""
     text = unicodedata.normalize("NFKD", (text or "").casefold())
     text = "".join(char for char in text if not unicodedata.combining(char))
     return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", text)).strip()
@@ -25,24 +25,24 @@ _COLLECTION = re.compile(r"\b(pack|box set|boxed set|books? set|collection|colec
 
 
 def series_volume(title: str | None) -> int | None:
-    """Número de entrega si el título lo indica al final, p. ej. "(La asistenta 2)" o "(The Eating Woods, #2)"."""
+    """Volume number if the title ends with it, e.g. "(La asistenta 2)" or "(The Eating Woods, #2)"."""
     match = _VOLUME.search(title or "")
     return int(match.group(2)) if match else None
 
 
 def is_collection(title: str | None) -> bool:
-    """True si el título es un pack o colección de varios libros."""
+    """True if the title is a pack or collection of several books."""
     return bool(_COLLECTION.search(_normalize(title)))
 
 
 def _series_name(title: str | None) -> str:
-    """Nombre de la saga del paréntesis final, sin número: "(La asistenta 2)" -> "la asistenta"."""
+    """Series name from the trailing parenthesis, without the number: "(La asistenta 2)" -> "la asistenta"."""
     match = re.search(r"\(([^()]*)\)\s*$", title or "")
     return _normalize(re.sub(r"[\s,#]*\d+$", "", match.group(1))) if match else ""
 
 
 def ranking_note(title: str | None, wanted_title: str) -> str | None:
-    """Explica por qué un resultado no es el libro pedido (otra entrega de la saga o un pack)."""
+    """Explain why a result is not the requested book (another series entry or a pack)."""
     wanted = _normalize(wanted_title)
     if _normalize(_clean_title(title)) == wanted:
         return None
@@ -54,19 +54,19 @@ def ranking_note(title: str | None, wanted_title: str) -> str | None:
 
 
 def _match_score(book: BookSummary, title: str, author: str | None) -> int:
-    """Puntúa cuánto se parece un resultado a lo que pidió el usuario (más es mejor)."""
+    """Score how similar a result is to what the user asked for (higher is better)."""
     wanted = _normalize(title)
     found = _normalize(_clean_title(book.title))
     score = 0
     if found == wanted:
-        score += 3          # título exacto, sin el paréntesis de la saga o edición
+        score += 3          # exact title, without the series or edition parenthesis
     else:
         if found.startswith(wanted) or wanted in found:
-            score += 1      # el título contiene lo pedido (traducciones, ediciones especiales)
+            score += 1      # the title contains what was asked (translations, special editions)
         if ranking_note(book.title, title):
-            score -= 3      # otra entrega de la saga o un pack: no es el libro pedido
+            score -= 3      # another series entry or a pack: not the requested book
     if author and _normalize(author) in [_normalize(a) for a in book.authors]:
-        score += 4          # el autor pesa más: mejor otra edición del autor pedido que otro libro
+        score += 4          # the author weighs more: better another edition by the requested author than another book
     return score
 
 
@@ -76,10 +76,10 @@ def _has_exact_title(books: list[BookSummary], title: str) -> bool:
 
 
 def search_by_title_author(title: str, author: str | None = None, limit: int = 5) -> list[BookSummary]:
-    """Búsqueda estricta con intitle/inauthor. Si no trae ningún resultado con el título exacto,
-    se añaden los de una búsqueda de texto libre (Google Books a veces falla con intitle/inauthor,
-    por ejemplo si el autor se escribe sin tilde).
-    Los resultados se ordenan de mayor a menor coincidencia con el título y el autor pedidos."""
+    """Strict search with intitle/inauthor. If it returns no result with the exact title,
+    the results of a free-text search are added (Google Books sometimes fails with intitle/inauthor,
+    for example if the author is written without an accent).
+    Results are sorted from best to worst match with the requested title and author."""
     strict = f"intitle:{title}" + (f" inauthor:{author}" if author else "")
     books = search(strict)
     if not _has_exact_title(books, title):

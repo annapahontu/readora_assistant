@@ -1,21 +1,21 @@
-"""Graba en eval/recordings/ todo lo que el agente puede necesitar para los libros del dataset.
+"""Record in eval/recordings/ everything the agent may need for the dataset's books.
 
-Uso, desde la raíz del proyecto:
+Usage, from the project root:
 
-    python -m eval.record                # graba (llama a Google Books y Hardcover, no al modelo)
-    python -m eval.record --check        # comprueba en modo replay que no falta ninguna grabación
-    python -m eval.record --check --prune   # además borra las grabaciones que ya no usa el dataset
-    python -m eval.record --all-books    # graba todos los libros de books.json, aunque el dataset no los use
-    python -m eval.record --with-agent   # además ejecuta el agente con los turnos del dataset (gasta tokens)
+    python -m eval.record                # record (calls Google Books and Hardcover, not the model)
+    python -m eval.record --check        # check in replay mode that no recording is missing
+    python -m eval.record --check --prune   # also delete recordings the dataset no longer uses
+    python -m eval.record --all-books    # record every book in books.json, even if the dataset does not use them
+    python -m eval.record --with-agent   # also run the agent with the dataset's turns (spends tokens)
 
-Para cada libro del dataset se ejecutan las tools reales igual que lo haría el agente:
-- search_books con cada búsqueda de books.json (con y sin autor, títulos en otro idioma, erratas);
-- get_book_details y get_reviews de los 3 primeros resultados de cada búsqueda y del book_id de referencia;
-- get_books_by_author con cada autor.
+For each book in the dataset the real tools are run just as the agent would:
+- search_books with each search in books.json (with and without author, titles in another language, typos);
+- get_book_details and get_reviews for the top 3 results of each search and for the reference book_id;
+- get_books_by_author with each author.
 
-Si el agente hace luego una llamada distinta (por ejemplo, otra búsqueda), en modo replay faltará
-esa grabación y la evaluación fallará con un mensaje claro: basta con añadir la búsqueda a
-books.json o grabar con --with-agent.
+If the agent later makes a different call (for example, another search), that recording will be
+missing in replay mode and the evaluation will fail with a clear message: just add the search to
+books.json or record with --with-agent.
 """
 
 import argparse
@@ -35,7 +35,7 @@ def _book_ids_from_search(result: str) -> list[str]:
 
 
 def run_tools(book_keys: list[str], books: dict) -> None:
-    """Ejecuta las tools reales para cada libro. Con el grabador instalado, cada petición se graba o reproduce."""
+    """Run the real tools for each book. With the recorder installed, each request is recorded or replayed."""
     from app.tools.book_tools import get_book_details, get_books_by_author, get_reviews, search_books
 
     for key in book_keys:
@@ -54,7 +54,7 @@ def run_tools(book_keys: list[str], books: dict) -> None:
 
 
 async def run_agent(cases) -> None:
-    """Ejecuta los turnos de cada caso con el agente real, grabando las llamadas que haga."""
+    """Run each case's turns with the real agent, recording the calls it makes."""
     from app.services import chat_service
 
     for case in cases:
@@ -66,7 +66,7 @@ async def run_agent(cases) -> None:
 
 
 def prune(used: set) -> None:
-    """Borra las grabaciones reales que no se han leído. Las sintéticas no se tocan."""
+    """Delete the real recordings that were not read. Synthetic ones are left alone."""
     removed = 0
     for folder in ("google_books", "hardcover"):
         for path in (recorder.RECORDINGS_DIR / folder).glob("*.json"):

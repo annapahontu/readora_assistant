@@ -1,11 +1,11 @@
-"""Chat interactivo con Readora en la terminal (usa el modelo real y gasta tokens).
+"""Interactive Readora chat in the terminal (uses the real model and spends tokens).
 
-Todos los mensajes van a la misma sesión, así que el agente recuerda la
-conversación y lo que ya consultó con las tools.
+All messages go to the same session, so the agent remembers the
+conversation and what it already looked up with the tools.
 
-Comandos:  /nueva  empieza otra conversación   /salir  termina
+Commands:  /nueva  starts a new conversation   /salir  quits
 
-Uso, desde la raíz del proyecto:  python -m scripts.chat
+Usage, from the project root:  python -m scripts.chat
 """
 
 import asyncio

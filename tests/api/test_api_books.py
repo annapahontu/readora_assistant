@@ -1,4 +1,4 @@
-"""Endpoints de libros con el TestClient de FastAPI (APIs externas simuladas con respx)."""
+"""Book endpoints with FastAPI's TestClient (external APIs mocked with respx)."""
 
 import json
 
@@ -15,7 +15,7 @@ VOLUME_ID = "uY3l0AEACAAJ"
 
 @pytest.fixture
 def client(http_mock):
-    # El TestClient habla con la app en memoria; respx deja pasar esas peticiones.
+    # The TestClient talks to the app in memory; respx lets those requests through.
     http_mock.route(host="testserver").pass_through()
     return TestClient(app)
 

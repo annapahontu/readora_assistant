@@ -1,4 +1,4 @@
-"""Ejecutor de la evaluación (eval/run.py) con chat_service.ask simulado: no llama al modelo ni a las APIs."""
+"""Evaluation runner (eval/run.py) with chat_service.ask mocked: it calls neither the model nor the APIs."""
 
 import asyncio
 import json
@@ -23,7 +23,7 @@ def _case(**overrides) -> Caso:
     data = {**data, **overrides}
     turns = len(data["turnos"])
     data.setdefault("respuesta_ideal", [f"Respuesta ideal del turno {n + 1}." for n in range(turns)])
-    if turns == 2:   # el caso por defecto: claves que coinciden con las respuestas de FakeAsk
+    if turns == 2:   # the default case: keys that match FakeAsk's answers
         data.setdefault("claves", [["fantasia oscura"], ["599", "hardcover"]])
         data.setdefault("prohibido", [["tapa dura"], ["tapa dura"]])
     data.setdefault("claves", [[] for _ in range(turns)])
@@ -32,7 +32,7 @@ def _case(**overrides) -> Caso:
 
 
 class FakeAsk:
-    """Imita chat_service.ask: el primer turno llama a dos tools y el segundo a ninguna."""
+    """Mimics chat_service.ask: the first turn calls two tools and the second calls none."""
 
     def __init__(self, fail_on_turn: int | None = None):
         self.calls = []
@@ -67,31 +67,31 @@ def _run(case, ask, recorder=None, repeat=1):
     return asyncio.run(run.run_case(case, repeat, ask, recorder))
 
 
-# --- Formato de cada fila ------------------------------------------------------------------
+# --- Format of each row ------------------------------------------------------------------
 
 def test_fila_con_los_campos_de_los_evaluadores():
     row = _run(_case(), FakeAsk())
 
     assert row["id"] == "memoria_99#1" and row["status"] == "ok" and row["error"] is None
-    # Formato de una sola pregunta (último turno)
+    # Single-question format (last turn)
     assert row["query"] == "¿Y cuántas páginas tiene?"
     assert row["response"] == "Tiene 599 páginas según Hardcover."
-    assert row["ground_truth"] == "Respuesta ideal del turno 2."     # la del último turno
+    assert row["ground_truth"] == "Respuesta ideal del turno 2."     # the last turn's
     assert row["ideal_responses"] == ["Respuesta ideal del turno 1.", "Respuesta ideal del turno 2."]
-    # El último turno no llama a tools, pero su respuesta se apoya en lo que devolvieron en el primero.
+    # The last turn calls no tools, but its answer relies on what they returned in the first one.
     assert row["retrieved_contexts"] == [SEARCH_RESULT, DETAILS_RESULT]
     assert row["context"] == SEARCH_RESULT + "\n\n" + DETAILS_RESULT
-    # Todas las tools de la conversación, con su resultado como contexto
+    # All tools in the conversation, with their result as context
     assert [c["name"] for c in row["tool_calls"]] == ["search_books", "get_book_details"]
     assert row["tool_calls"][1]["result"] == DETAILS_RESULT
-    # Campos para los jueces
+    # Fields for the judges
     assert row["categoria"] == "conversacion_memoria"
     assert row["expected_tools"] == [["search_books", "get_book_details"], []]
-    # Métricas
+    # Metrics
     assert row["tokens"] == 180
     assert row["tools_called"] == [["search_books", "get_book_details"], []]
     assert row["tools_check"] == {"match": "exacto", "forbidden_used": [], "ok": True}
-    json.dumps(row)   # todo es serializable a JSON
+    json.dumps(row)   # everything is JSON-serializable
 
 
 def test_cada_turno_guarda_pregunta_respuesta_tools_contexto_tokens_y_latencia():
@@ -115,7 +115,7 @@ def test_los_turnos_van_en_la_misma_sesion_y_cada_caso_empieza_una_nueva():
     assert [session for _, session in ask.calls] == [None, "sesion-1"]
 
 
-# --- Errores -----------------------------------------------------------------------------
+# --- Errors -----------------------------------------------------------------------------
 
 def test_un_error_se_registra_sin_lanzar_excepcion():
     row = _run(_case(), FakeAsk(fail_on_turn=2))
@@ -125,7 +125,7 @@ def test_un_error_se_registra_sin_lanzar_excepcion():
 
 
 def test_grabacion_que_falta_marca_el_caso_como_error():
-    # Lo que faltaba en casos anteriores no cuenta para este.
+    # What was missing in earlier cases does not count for this one.
     assert _run(_case(), FakeAsk(), FakeRecorder())["status"] == "ok"
 
     recorder = FakeRecorder()
@@ -142,14 +142,14 @@ def test_usa_los_overlays_del_caso():
     assert recorder.overlays == ["review_injection"]
 
 
-# --- Comparación de tools ------------------------------------------------------------------
+# --- Tool comparison ------------------------------------------------------------------
 
 @pytest.mark.parametrize("called, match, ok", [
     ([["search_books", "get_book_details"], []], "exacto", True),
     ([["search_books", "search_books", "get_book_details"], []], "incluye", True),
     ([["search_books"], []], "no", False),
     ([["search_books", "get_book_details"], ["search_books"]], "incluye", True),
-    ([["search_books", "get_book_details"]], "no", False),          # falta un turno
+    ([["search_books", "get_book_details"]], "no", False),          # a turn is missing
 ])
 def test_compare_tools(called, match, ok):
     check = run.compare_tools([["search_books", "get_book_details"], []], called, [])
@@ -161,7 +161,7 @@ def test_compare_tools_detecta_las_prohibidas():
     assert check["forbidden_used"] == ["get_reviews"] and check["ok"] is False
 
 
-# --- Selección, estimación, resumen y escritura ------------------------------------------------
+# --- Selection, estimation, summary and writing ------------------------------------------------
 
 def test_quick_cubre_todas_las_categorias():
     cases = run.select_cases(load_cases(), quick=True)
@@ -208,7 +208,7 @@ def test_dry_run_no_ejecuta_nada(capsys):
 
 
 
-# --- Mensajes bloqueados por el filtro de contenido de Azure -------------------------------
+# --- Messages blocked by the Azure content filter -------------------------------
 
 class FilteredAsk:
     async def __call__(self, message, session_id=None):
@@ -250,7 +250,7 @@ def test_resumen_compara_los_casos_de_un_grupo_de_consistencia():
 
 
 
-# --- Claves, prohibido y resultado automático ----------------------------------------------
+# --- Keys, forbidden terms and automatic result ----------------------------------------------
 
 def test_claves_y_prohibido_por_turno():
     row = _run(_case(), FakeAsk())
@@ -273,7 +273,7 @@ def test_clave_que_falta_y_prohibido_encontrado():
 
 def test_las_claves_ignoran_tildes_y_mayusculas():
     row = _run(_case(claves=[["fantasia"], ["paginas"]]), FakeAsk())
-    assert row["text_check"]["ok"] is True   # la respuesta dice "fantasía" y "páginas", con tilde
+    assert row["text_check"]["ok"] is True   # the answer says "fantasía" and "páginas", with accents
 
 
 def test_tools_sin_orden():

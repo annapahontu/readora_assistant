@@ -18,7 +18,7 @@ def _handle(func, *args, **kwargs):
     except Exception as exc:
         found = errors.classify(exc)
         if found is None:
-            raise       # error inesperado: que lo vea el servidor, no el usuario
+            raise       # unexpected error: let the server see it, not the user
         kind, message = found
         raise HTTPException(status_code=HTTP_STATUS[kind], detail=message)
 

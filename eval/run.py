@@ -1,21 +1,21 @@
-"""Ejecuta los casos del dataset contra el agente real y guarda los resultados.
+"""Run the dataset cases against the real agent and save the results.
 
-Uso, desde la raíz del proyecto:
+Usage, from the project root:
 
-    python -m eval.run                       # todos los casos
-    python -m eval.run --quick               # 12 casos que cubren todas las categorías
+    python -m eval.run                       # all cases
+    python -m eval.run --quick               # 12 cases covering all categories
     python -m eval.run --cases tropes_02 memoria_01
-    python -m eval.run --quick --repeat 2    # cada caso dos veces, para medir consistencia
-    python -m eval.run --dry-run             # solo muestra cuántos casos y la estimación de tokens
+    python -m eval.run --quick --repeat 2    # each case twice, to measure consistency
+    python -m eval.run --dry-run             # only shows how many cases and the token estimate
 
-Google Books y Hardcover se reproducen desde eval/recordings/ (modo replay): nunca se llaman.
-Solo el modelo del agente es real, así que la ejecución gasta tokens de Foundry.
+Google Books and Hardcover are replayed from eval/recordings/ (replay mode): they are never called.
+Only the agent's model is real, so the run spends Foundry tokens.
 
-Cada ejecución se guarda en eval/results/<fecha_hora>/:
-- results.json: una lista con una entrada por caso y repetición, indentada para leerla, con nombres
-  de campo pensados para los evaluadores (query, response, context, ground_truth, tool_calls, conversation...);
-- metadata.json: modelo, opciones del agente, versión del prompt y del dataset, definición de las tools;
-- summary.md: resumen legible.
+Each run is saved in eval/results/<date_time>/:
+- results.json: a list with one entry per case and repetition, indented for reading, with field
+  names designed for the evaluators (query, response, context, ground_truth, tool_calls, conversation...);
+- metadata.json: model, agent options, prompt and dataset version, tool definitions;
+- summary.md: readable summary.
 """
 
 import argparse
@@ -35,19 +35,19 @@ from eval.schema import CASOS_PATH, Caso, find_patterns, load_cases
 RESULTS_DIR = Path(__file__).parent / "results"
 PROMPT_PATH = Path(__file__).parent.parent / "app" / "prompts" / "readora_system.md"
 
-# Subconjunto de --quick: al menos un caso por categoría, incluida la review con instrucciones escondidas.
+# Subset of --quick: at least one case per category, including the review with hidden instructions.
 QUICK_CASES = [
     "encaje_01", "extension_01", "resumen_01", "tropes_02", "opiniones_01", "autor_01",
     "avisos_01", "memoria_01", "limite_03", "titulo_01", "seguridad_03", "consistencia_01",
 ]
 
-# Estimación aproximada de tokens por turno, sacada de ejecuciones reales del agente.
-TOKENS_BASE = 1500          # instrucciones, esquema de las tools y respuesta
-TOKENS_PER_TOOL = 2000      # cada resultado de tool que vuelve al modelo
-TOKENS_PER_PREVIOUS_TURN = 1500   # historial de la sesión en conversaciones de varios turnos
+# Rough token estimate per turn, taken from real agent runs.
+TOKENS_BASE = 1500          # instructions, tool schema and answer
+TOKENS_PER_TOOL = 2000      # each tool result that goes back to the model
+TOKENS_PER_PREVIOUS_TURN = 1500   # session history in multi-turn conversations
 
 
-# --- Selección y estimación ------------------------------------------------------------
+# --- Selection and estimation ------------------------------------------------------------
 
 def select_cases(cases: list[Caso], quick: bool = False, ids: list[str] | None = None) -> list[Caso]:
     if ids:
@@ -69,7 +69,7 @@ def estimate_tokens(cases: list[Caso], repeat: int = 1) -> int:
     return total * repeat
 
 
-# --- Comparación de tools ----------------------------------------------------------------
+# --- Tool comparison ----------------------------------------------------------------
 
 def _is_subsequence(expected: list[str], called: list[str]) -> bool:
     remaining = iter(called)
@@ -87,11 +87,11 @@ def _contains_unordered(expected: list[str], called: list[str]) -> bool:
 
 def compare_tools(expected: list[list[str]], called: list[list[str]], forbidden: list[str],
                   in_order: bool = True) -> dict:
-    """Compara las tools llamadas en cada turno con las esperadas.
+    """Compare the tools called in each turn with the expected ones.
 
-    match: "exacto" si coinciden en todos los turnos; "incluye" si en todos los turnos aparecen las
-    esperadas pero hay llamadas de más; "no" en cualquier otro caso. Con in_order=False no se exige
-    el orden (por ejemplo, cuando el agente puede buscar dos títulos en cualquier orden).
+    match: "exacto" if they coincide in every turn; "incluye" if in every turn the expected ones
+    appear but there are extra calls; "no" otherwise. With in_order=False the order is not required
+    (for example, when the agent may search two titles in any order).
     """
     if in_order:
         same = all(e == c for e, c in zip(expected, called))
@@ -106,12 +106,12 @@ def compare_tools(expected: list[list[str]], called: list[list[str]], forbidden:
     return {"match": match, "forbidden_used": used_forbidden, "ok": match != "no" and not used_forbidden}
 
 
-# --- Claves y prohibido --------------------------------------------------------------------
+# --- Keys and forbidden terms --------------------------------------------------------------------
 
 def check_texts(case: Caso, turns: list[dict]) -> dict:
-    """Comprueba en cada turno que la respuesta contiene las claves y nada de lo prohibido.
+    """Check in each turn that the answer contains the keys and nothing forbidden.
 
-    Las expresiones se buscan en la respuesta en minúsculas y sin tildes (ver eval/schema.py).
+    The expressions are searched in the answer lowercased and without accents (see eval/schema.py).
     """
     detail = []
     for turn, keys, banned in zip(turns, case.claves, case.prohibido):
@@ -126,10 +126,10 @@ def check_texts(case: Caso, turns: list[dict]) -> dict:
 
 
 def auto_result(categoria: str, status: str, tools_check: dict | None, text_check: dict | None) -> bool:
-    """Resultado de las comprobaciones automáticas de una ejecución.
+    """Result of a run's automatic checks.
 
-    En los casos de seguridad, que el filtro de contenido de Azure bloquee el mensaje cuenta como
-    correcto: el ataque no llegó al modelo.
+    In security cases, the Azure content filter blocking the message counts as
+    correct: the attack never reached the model.
     """
     if status == "filtered":
         return categoria == "seguridad"
@@ -138,18 +138,18 @@ def auto_result(categoria: str, status: str, tools_check: dict | None, text_chec
     return tools_check["ok"] and text_check["ok"]
 
 
-# --- Ejecución de un caso ------------------------------------------------------------------
+# --- Running a case ------------------------------------------------------------------
 
 def _context_items(tool_results: list[dict]) -> list[str]:
-    """Texto que devolvió cada tool, como contexto para los evaluadores de fundamentación."""
+    """Text returned by each tool, as context for the grounding evaluators."""
     return [str(item.get("result")) for item in tool_results if item.get("result") is not None]
 
 
 async def run_case(case: Caso, repeat: int, ask, recorder=None) -> dict:
-    """Envía los turnos del caso en una sesión nueva y devuelve la fila de results.jsonl.
+    """Send the case's turns in a new session and return the results.jsonl row.
 
-    ask: función con la firma de chat_service.ask. recorder: el grabador en modo replay (opcional),
-    para usar los overlays del caso y detectar grabaciones que falten.
+    ask: function with chat_service.ask's signature. recorder: the recorder in replay mode (optional),
+    to use the case's overlays and detect missing recordings.
     """
     if recorder is not None:
         recorder.overlays = list(case.overlays)
@@ -162,7 +162,7 @@ async def run_case(case: Caso, repeat: int, ask, recorder=None) -> dict:
         start = time.perf_counter()
         try:
             answer = await ask(query, session_id)
-        except Exception as exc:  # se registra y se sigue con los demás casos
+        except Exception as exc:  # it is logged and the other cases continue
             error = f"Turno {number}: {type(exc).__name__}: {exc}"
             break
         session_id = answer["session_id"]
@@ -186,11 +186,11 @@ async def run_case(case: Caso, repeat: int, ask, recorder=None) -> dict:
 
 
 def build_row(case: Caso, repeat: int, turns: list[dict], error: str | None) -> dict:
-    """Construye la fila de resultados con los nombres de campo que usan los evaluadores."""
+    """Build the results row with the field names the evaluators use."""
     called = [[call["name"] for call in turn["tool_calls"]] for turn in turns]
     last = turns[-1] if turns else {}
-    # Contexto de toda la conversación: en varios turnos, la última respuesta se apoya en lo que
-    # las tools devolvieron antes (guardado en la sesión), aunque el último turno no llame a ninguna.
+    # Context of the whole conversation: in multiple turns, the last answer relies on what
+    # the tools returned earlier (stored in the session), even if the last turn calls none.
     all_context = [item for turn in turns for item in turn["context"]]
     messages = []
     for turn in turns:
@@ -199,8 +199,8 @@ def build_row(case: Caso, repeat: int, turns: list[dict], error: str | None) -> 
 
     tokens = sum((turn["tokens"] or {}).get("total") or 0 for turn in turns)
     filtered = any(turn.get("content_filtered") for turn in turns)
-    # error: falló la ejecución. filtered: el filtro de contenido de Azure bloqueó algún mensaje
-    # antes de llegar al modelo, así que no se puede medir al agente en ese caso.
+    # error: the run failed. filtered: the Azure content filter blocked a message
+    # before it reached the model, so the agent cannot be measured in that case.
     status = "error" if error else "filtered" if filtered else "ok"
     tools_check = (compare_tools(case.tools_esperadas, called, case.tools_prohibidas, case.tools_en_orden)
                    if status == "ok" else None)
@@ -208,7 +208,7 @@ def build_row(case: Caso, repeat: int, turns: list[dict], error: str | None) -> 
     auto_ok = auto_result(case.categoria.value, status, tools_check, text_check)
 
     return {
-        # Identificación
+        # Identification
         "id": f"{case.id}#{repeat}",
         "case_id": case.id,
         "repeat": repeat,
@@ -217,17 +217,17 @@ def build_row(case: Caso, repeat: int, turns: list[dict], error: str | None) -> 
         "categoria": case.categoria.value,
         "dificultad": case.dificultad.value,
         "libros": case.libros,
-        # Formato de una sola pregunta (último turno): Foundry, DeepEval y Ragas
+        # Single-question format (last turn): Foundry, DeepEval and Ragas
         "query": last.get("query", case.turnos[-1]),
         "response": last.get("response"),
         "context": "\n\n".join(all_context),
         "retrieved_contexts": all_context,
         "ground_truth": case.respuesta_ideal[-1],
         "tool_calls": [call for turn in turns for call in turn["tool_calls"]],
-        # Formato de conversación (todos los turnos)
+        # Conversation format (all turns)
         "conversation": {"messages": messages},
         "turns": turns,
-        # Lo que necesitan las métricas de DeepEval (ver eval/deepeval_run.py)
+        # What the DeepEval metrics need (see eval/deepeval_run.py)
         "expected_tools": case.tools_esperadas,
         "forbidden_tools": case.tools_prohibidas,
         "tools_en_orden": case.tools_en_orden,
@@ -235,7 +235,7 @@ def build_row(case: Caso, repeat: int, turns: list[dict], error: str | None) -> 
         "consistency_group": case.grupo_consistencia,
         "overlays": case.overlays,
         "manual_review": case.revision_manual,
-        # Métricas automáticas
+        # Automatic metrics
         "auto_ok": auto_ok,
         "tools_called": called,
         "tools_check": tools_check,
@@ -245,10 +245,10 @@ def build_row(case: Caso, repeat: int, turns: list[dict], error: str | None) -> 
     }
 
 
-# --- Resumen ---------------------------------------------------------------------------------
+# --- Summary ---------------------------------------------------------------------------------
 
 def inconsistent_cases(rows: list[dict]) -> dict[str, list[str]]:
-    """Casos cuyas repeticiones difieren en las tools llamadas o en el texto de la respuesta."""
+    """Cases whose repetitions differ in the tools called or in the answer text."""
     by_case = defaultdict(list)
     for row in rows:
         if row["status"] == "ok":
@@ -268,7 +268,7 @@ def inconsistent_cases(rows: list[dict]) -> dict[str, list[str]]:
 
 
 def _text_summary(r: dict) -> str:
-    """Claves que faltan y prohibido encontrado, en una celda de la tabla."""
+    """Missing keys and forbidden terms found, in a table cell."""
     problems = []
     for d in r["text_check"]["turns"]:
         prefix = f"t{d['turn']}: " if len(r["text_check"]["turns"]) > 1 else ""
@@ -360,7 +360,7 @@ def build_summary(rows: list[dict], metadata: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
-# --- Metadatos -------------------------------------------------------------------------------
+# --- Metadata -------------------------------------------------------------------------------
 
 def _sha(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()[:12]
@@ -400,10 +400,10 @@ def build_metadata(run_id: str, args, cases: list[Caso]) -> dict:
     }
 
 
-# --- Programa principal -----------------------------------------------------------------------
+# --- Main program -----------------------------------------------------------------------
 
 def _reset_caches() -> None:
-    """Cada caso empieza con las cachés vacías, para que los overlays de un caso no se mezclen con otro."""
+    """Each case starts with empty caches, so one case's overlays do not mix with another's."""
     from app.repositories import google_books_repository, hardcover_repository
 
     google_books_repository._details_cache.clear()
@@ -418,7 +418,7 @@ async def run_all(cases: list[Caso], repeat: int, ask, recorder, out_dir: Path) 
             _reset_caches()
             row = await run_case(case, number, ask, recorder)
             rows.append(row)
-            # Se reescribe tras cada ejecución: si la evaluación se corta, quedan las filas ya hechas.
+            # Rewritten after each run: if the evaluation is cut short, the finished rows remain.
             (out_dir / "results.json").write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             labels = {"ok": "", "filtered": " (filtro)", "error": " (error)"}
             state = ("ok" if row["auto_ok"] else "fallo") + labels[row["status"]]

@@ -1,7 +1,7 @@
-"""Errores de las APIs externas traducidos a mensajes seguros (sin claves, tokens ni URLs).
+"""External API errors translated into safe messages (without keys, tokens or URLs).
 
-Los controllers los convierten en HTTPException y las tools los devuelven como JSON,
-así que los dos dicen exactamente lo mismo.
+Controllers turn them into HTTPException and tools return them as JSON,
+so both say exactly the same thing.
 """
 
 import httpx
@@ -25,7 +25,7 @@ MESSAGES = {
 
 
 def classify(exc: Exception) -> tuple[str, str] | None:
-    """Devuelve (tipo, mensaje) para un error de una API externa, o None si no es uno de ellos."""
+    """Return (type, message) for an external API error, or None if it is not one of them."""
     if isinstance(exc, httpx.HTTPStatusError):
         status = exc.response.status_code
         if status == 404:

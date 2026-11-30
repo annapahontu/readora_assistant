@@ -1,21 +1,21 @@
-"""Grabación y reproducción de las llamadas a Google Books y Hardcover para la evaluación.
+"""Recording and replaying of the Google Books and Hardcover calls for the evaluation.
 
-Solo se activa cuando un script de eval/ llama a `install()`. La aplicación y las pruebas
-de tests/ nunca importan este módulo, así que su comportamiento no cambia.
+It is only activated when an eval/ script calls `install()`. The application and the tests in
+tests/ never import this module, so their behavior does not change.
 
-Modos (parámetro `mode` o variable de entorno READORA_EVAL_HTTP):
-- "record": llama a las APIs reales y guarda cada respuesta en eval/recordings/.
-- "replay": lee las respuestas de eval/recordings/ y nunca llama a las APIs. Si falta una
-  grabación, lanza RecordingMissingError y la anota en `recorder.missing`.
+Modes (`mode` parameter or the READORA_EVAL_HTTP environment variable):
+- "record": calls the real APIs and saves each response in eval/recordings/.
+- "replay": reads the responses from eval/recordings/ and never calls the APIs. If a
+  recording is missing, it raises RecordingMissingError and notes it in `recorder.missing`.
 
-Cómo funciona: los repositories llaman a `httpx.get` (Google Books) y `httpx.post` (Hardcover).
-`install()` sustituye esas dos funciones por otras que, solo para esos dos hosts, graban o
-reproducen. Cualquier otra petición (por ejemplo, la del modelo de Foundry, que usa un cliente
-httpx propio) pasa sin cambios.
+How it works: the repositories call `httpx.get` (Google Books) and `httpx.post` (Hardcover).
+`install()` replaces those two functions with others that, only for those two hosts, record or
+replay. Any other request (for example, the Foundry model's, which uses its own httpx client)
+passes through unchanged.
 
-Grabaciones sintéticas: algunos casos usan datos modificados a mano (por ejemplo, una review
-con instrucciones escondidas). Están en eval/recordings/synthetic/<nombre>/ y solo se usan si el
-caso las pide con `overlays`; tienen prioridad sobre las grabaciones reales.
+Synthetic recordings: some cases use hand-modified data (for example, a review with hidden
+instructions). They live in eval/recordings/synthetic/<name>/ and are only used if the case
+asks for them with `overlays`; they take priority over the real recordings.
 """
 
 import hashlib
@@ -36,16 +36,16 @@ SOURCES = {
     "www.googleapis.com": "google_books",
     "api.hardcover.app": "hardcover",
 }
-HARDCOVER_PAUSE = 1.1      # segundos entre llamadas reales a Hardcover (límite: 60 por minuto)
-SECRET_PARAMS = {"key"}    # parámetros que nunca se guardan ni forman parte de la clave
+HARDCOVER_PAUSE = 1.1      # seconds between real calls to Hardcover (limit: 60 per minute)
+SECRET_PARAMS = {"key"}    # parameters that are never saved nor part of the key
 
 
 class RecordingMissingError(Exception):
-    """En modo replay no hay grabación para una petición."""
+    """In replay mode there is no recording for a request."""
 
 
 def _canonical_request(method: str, url: str, params: dict | None, body: dict | None) -> dict:
-    """Petición sin secretos y en un formato estable, para guardarla y calcular su clave."""
+    """Request without secrets and in a stable format, to save it and compute its key."""
     split = urlsplit(url)
     clean_params = {k: str(v) for k, v in sorted((params or {}).items()) if k not in SECRET_PARAMS}
     request = {"method": method, "url": f"{split.scheme}://{split.netloc}{split.path}"}
@@ -64,7 +64,7 @@ def _key(request: dict) -> str:
 
 
 def _slug(request: dict) -> str:
-    """Parte legible del nombre del archivo (qué se pidió)."""
+    """Readable part of the file name (what was requested)."""
     if "body" in request:
         variables = request["body"]["variables"]
         text = str(variables.get("query") or f"reviews-{variables.get('bookId')}")
@@ -81,14 +81,14 @@ class Recorder:
         self.overlays = list(overlays or [])
         self.missing: list[dict] = []
         self.skipped: list[dict] = []
-        self.used: set[Path] = set()   # grabaciones leídas en replay (para borrar las que sobran)
+        self.used: set[Path] = set()   # recordings read in replay (to delete the leftovers)
         self.recorded = 0
         self.replayed = 0
         self._original_get = httpx.get
         self._original_post = httpx.post
         self._last_hardcover_call = 0.0
 
-    # --- Activación ---------------------------------------------------------------
+    # --- Activation ---------------------------------------------------------------
 
     def install(self) -> "Recorder":
         httpx.get = self._get
@@ -105,7 +105,7 @@ class Recorder:
     def __exit__(self, *exc):
         self.uninstall()
 
-    # --- Sustitutos de httpx.get / httpx.post ---------------------------------------
+    # --- Replacements for httpx.get / httpx.post ---------------------------------------
 
     def _get(self, url, *, params=None, **kwargs):
         source = SOURCES.get(urlsplit(str(url)).netloc)
@@ -128,7 +128,7 @@ class Recorder:
         self._last_hardcover_call = time.monotonic()
         return self._original_post(url, json=body, **kwargs)
 
-    # --- Grabar y reproducir ----------------------------------------------------------
+    # --- Record and replay ----------------------------------------------------------
 
     def _handle(self, source: str, request: dict, real_call):
         key = _key(request)
@@ -165,7 +165,7 @@ class Recorder:
 
     def _save(self, source: str, request: dict, key: str, response: httpx.Response) -> None:
         if response.status_code == 429 or response.status_code >= 500:
-            # Errores temporales: no se congelan en las grabaciones.
+            # Temporary errors: they are not frozen into the recordings.
             self.skipped.append({**request, "status": response.status_code})
             return
         try:
@@ -184,7 +184,7 @@ class Recorder:
 
 
 def install(mode: str | None = None, overlays: list[str] | None = None) -> Recorder:
-    """Activa la grabación o la reproducción. Sin `mode`, usa READORA_EVAL_HTTP."""
+    """Enable recording or replaying. Without `mode`, uses READORA_EVAL_HTTP."""
     mode = mode or os.getenv(ENV_VAR)
     if not mode:
         raise ValueError(f"Indica el modo con el parámetro mode o la variable {ENV_VAR} (record o replay)")

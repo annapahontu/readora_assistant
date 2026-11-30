@@ -77,7 +77,7 @@ query BookReviews($bookId: Int!, $positiveLimit: Int!, $criticalLimit: Int!) {
 
 
 class HardcoverError(Exception):
-    """Error devuelto por Hardcover dentro del campo "errors" o por falta de token."""
+    """Error returned by Hardcover in the "errors" field or due to a missing token."""
 
 
 def _headers() -> dict:
@@ -104,7 +104,7 @@ def _post(query: str, variables: dict) -> dict:
 def _search(query: str, fields: str | None = None, per_page: int = 5, sort: str | None = None) -> list[dict]:
     variables = {"query": query, "perPage": per_page, "fields": fields, "sort": sort}
     if fields:
-        # Si se cambian los campos, Hardcover exige un peso y un número de erratas por campo.
+        # If the fields change, Hardcover requires a weight and a typo count per field.
         count = len(fields.split(","))
         variables["weights"] = ",".join(["1"] * count)
         variables["typos"] = ",".join(["0"] * count)
@@ -167,7 +167,7 @@ def find_book(isbn: str | None = None, title: str | None = None, author: str | N
     book = _find_book(isbn, title, author)
     with _cache_lock:
         _book_cache[key] = book
-    return copy.deepcopy(book)   # copia: quien la reciba puede modificarla sin tocar la caché
+    return copy.deepcopy(book)   # copy: whoever receives it can modify it without touching the cache
 
 
 def _find_book(isbn: str | None, title: str | None, author: str | None) -> dict | None:
@@ -187,7 +187,7 @@ def _find_book(isbn: str | None, title: str | None, author: str | None) -> dict 
 
 
 def get_books_by_author(author: str) -> list[dict]:
-    """Libros de un autor en Hardcover, de más a menos lectores, sin duplicados."""
+    """Hardcover books by an author, from most to fewest readers, without duplicates."""
     key = ("author", author.strip().casefold())
     with _cache_lock:
         cached = _book_cache.get(key, _MISSING)

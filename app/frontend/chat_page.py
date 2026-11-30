@@ -1,4 +1,4 @@
-"""Página del chat (en /chat-ui) y montaje de NiceGUI sobre la app FastAPI."""
+"""Chat page (at /chat-ui) and NiceGUI mounting on top of the FastAPI app."""
 
 from fastapi import FastAPI
 from nicegui import ui
@@ -12,12 +12,12 @@ FRONTEND_PATH = "/chat-ui"
 
 @ui.page("/", title="Readora")
 def chat_page() -> None:
-    """Se ejecuta al abrir la página. Cada pestaña recibe su propia conversación."""
+    """Runs when the page is opened. Each tab gets its own conversation."""
     dark = apply_theme()
     with ui.column().classes("readora-shell"):
         ChatPanel(dark)
 
 
 def mount_frontend(app: FastAPI) -> None:
-    """Monta la interfaz en /chat-ui. Así no tapa "/" (estado de la API), /docs ni los endpoints."""
+    """Mount the UI at /chat-ui. This way it does not cover "/" (API status), /docs or the endpoints."""
     ui.run_with(app, mount_path=FRONTEND_PATH, show_welcome_message=False, storage_secret=STORAGE_SECRET)

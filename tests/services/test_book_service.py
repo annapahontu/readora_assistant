@@ -1,4 +1,4 @@
-"""book_service: combina Google Books y Hardcover (APIs simuladas con respx)."""
+"""book_service: combines Google Books and Hardcover (APIs mocked with respx)."""
 
 import json
 
@@ -25,7 +25,7 @@ def _hardcover_search(isbn_response="hardcover_search_isbn_empty.json",
     return handler
 
 
-# --- Búsquedas ------------------------------------------------------------------
+# --- Searches ------------------------------------------------------------------
 
 def test_busqueda_por_isbn_usa_el_prefijo_isbn(http_mock):
     route = http_mock.get(GOOGLE_URL).respond(200, json=load_fixture("google_search_anathema.json"))
@@ -52,7 +52,7 @@ def test_busqueda_estricta_con_resultados_no_reintenta(http_mock):
     assert route.calls.last.request.url.params["q"] == "intitle:Anathema"
 
 
-# --- Ficha completa -------------------------------------------------------------
+# --- Full book record -------------------------------------------------------------
 
 def test_ficha_combina_google_books_y_hardcover(http_mock):
     http_mock.get(f"{GOOGLE_URL}/{VOLUME_ID}").respond(200, json=load_fixture("google_volume_anathema.json"))
@@ -65,7 +65,7 @@ def test_ficha_combina_google_books_y_hardcover(http_mock):
     assert details.hardcover.id == 1348343
     assert details.hardcover.pages == 599
     assert details.hardcover.source == "Hardcover"
-    # Busca primero por el ISBN de Google Books y después por título sin el paréntesis de la saga + autor.
+    # Searches first by the Google Books ISBN and then by title without the series parenthesis + author.
     isbn_search, title_search = _hardcover_variables(hc)
     assert isbn_search["query"] == "9798218492182"
     assert title_search["query"] == "Anathema Keri Lake"
@@ -91,7 +91,7 @@ def test_edicion_sin_autor_ni_sinopsis_toma_los_datos_de_hardcover(http_mock):
     assert details.authors == [] and details.description is None
     assert details.hardcover.authors == ["Rachel Gillig"]
     assert details.hardcover.description.startswith("Sybil Delling")
-    # Sin autor, la búsqueda por título va sola.
+    # Without an author, the title search goes on its own.
     assert _hardcover_variables(hc)[-1]["query"] == "El caballero y la polilla"
 
 
@@ -164,15 +164,15 @@ def test_reviews_de_un_libro_que_no_esta_en_hardcover(http_mock):
     assert reviews.positive == [] and reviews.critical == []
 
 
-# --- Ordenación: tildes, texto libre, secuelas y packs --------------------------------
+# --- Ordering: accents, free text, sequels and packs --------------------------------
 
 def _item(book_id, title, authors):
     return {"id": book_id, "volumeInfo": {"title": title, "authors": authors}}
 
 
 def test_sin_titulo_exacto_anade_la_busqueda_de_texto_libre_y_compara_sin_tildes(http_mock):
-    # Caso real: con "inauthor:Carlos Ruiz Zafon" (sin tilde) Google Books no trae la edición buena,
-    # pero la búsqueda de texto libre sí.
+    # Real case: with "inauthor:Carlos Ruiz Zafon" (no accent) Google Books does not return the right edition,
+    # but the free-text search does.
     route = http_mock.get(GOOGLE_URL).mock(side_effect=[
         httpx.Response(200, json={"items": [
             _item("aniv", "La sombra del viento : 20 aniversari", ["Carlos Ruiz Zafon"]),
@@ -188,11 +188,11 @@ def test_sin_titulo_exacto_anade_la_busqueda_de_texto_libre_y_compara_sin_tildes
 
     queries = [call.request.url.params["q"] for call in route.calls]
     assert queries == ["intitle:La sombra del viento inauthor:Carlos Ruiz Zafon", "La sombra del viento Carlos Ruiz Zafon"]
-    assert [b.id for b in books] == ["planeta", "aniv", "pack"]   # sin duplicados y el pack al final
+    assert [b.id for b in books] == ["planeta", "aniv", "pack"]   # no duplicates and the pack last
 
 
 def test_secuelas_y_packs_quedan_por_debajo(http_mock):
-    # Caso real: "La asistenta" de Freida McFadden devolvía primero la segunda parte.
+    # Real case: Freida McFadden's "La asistenta" returned the second part first.
     http_mock.get(GOOGLE_URL).respond(200, json={"items": [
         _item("dos", "El secreto de la asistenta (La asistenta 2)", ["Freida McFadden"]),
         _item("boda", "La boda de la asistenta (La asistenta)", ["Freida McFadden"]),
@@ -237,10 +237,10 @@ def test_normalize_sin_tildes():
     ("El secreto de la asistenta (La asistenta 2)", "La asistenta", "otra entrega de la saga"),
     ("La boda de la asistenta (La asistenta)", "La asistenta", "otra entrega de la saga"),
     ("Pack La asistenta (Contiene: La asistenta)", "La asistenta", "pack de varios libros"),
-    ("Eldritch (The Eating Woods, #2)", "Eldritch", None),          # es justo el libro pedido
+    ("Eldritch (The Eating Woods, #2)", "Eldritch", None),          # it is exactly the requested book
     ("Anathema (Standard Edition)", "Anathema", None),
     ("Fourth Wing", "Fourth Wing", None),
-    ("La empleada", "La asistenta", None),                          # otro título, pero no es otra entrega
+    ("La empleada", "La asistenta", None),                          # another title, but not another installment
 ])
 def test_ranking_note(title, wanted, note):
     assert book_service.ranking_note(title, wanted) == note

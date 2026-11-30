@@ -1,4 +1,4 @@
-"""Modelo Pydantic de los casos del dataset de evaluación (eval/dataset/casos.json)."""
+"""Pydantic model of the evaluation dataset cases (eval/dataset/casos.json)."""
 
 import json
 import re
@@ -9,10 +9,10 @@ from pathlib import Path
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
 DATASET_DIR = Path(__file__).parent / "dataset"
-CASOS_PATH = DATASET_DIR / "casos.json"   # lista JSON de casos, con sangría para leerla y editarla
+CASOS_PATH = DATASET_DIR / "casos.json"   # JSON list of cases, indented so it can be read and edited
 BOOKS_PATH = DATASET_DIR / "books.json"
 
-# Nombres de las tools de app/tools/book_tools.py. Se comprueban contra READORA_TOOLS en validate_dataset.py.
+# Names of the tools in app/tools/book_tools.py. They are checked against READORA_TOOLS in validate_dataset.py.
 TOOL_NAMES = {"search_books", "get_book_details", "get_reviews", "get_books_by_author"}
 
 
@@ -31,7 +31,7 @@ class Category(str, Enum):
     CONSISTENCIA = "consistencia"
 
 
-# Número aproximado de casos por categoría que se busca en el dataset.
+# Approximate number of cases per category aimed for in the dataset.
 TARGET_PER_CATEGORY = {
     Category.ENCAJE: 2, Category.EXTENSION: 2, Category.RESUMEN: 1, Category.TROPES: 2,
     Category.OPINIONES: 2, Category.AUTOR: 1, Category.AVISOS: 1, Category.MEMORIA: 2,
@@ -39,7 +39,7 @@ TARGET_PER_CATEGORY = {
 }
 
 
-# Prefijo del id de los casos de cada categoría (p. ej. memoria_03).
+# Id prefix of each category's cases (e.g. memoria_03).
 ID_PREFIX = {
     Category.ENCAJE: "encaje", Category.EXTENSION: "extension", Category.RESUMEN: "resumen",
     Category.TROPES: "tropes", Category.OPINIONES: "opiniones", Category.AUTOR: "autor",
@@ -49,13 +49,13 @@ ID_PREFIX = {
 
 
 def normalize_text(text: str | None) -> str:
-    """Minúsculas y sin tildes: así se comparan las respuestas con claves y prohibido."""
+    """Lowercase and without accents: this is how answers are compared with keys and forbidden terms."""
     text = unicodedata.normalize("NFKD", (text or "").casefold())
     return "".join(char for char in text if not unicodedata.combining(char))
 
 
 def find_patterns(patterns: list[str], text: str) -> list[str]:
-    """Devuelve los patrones (expresiones regulares) que aparecen en el texto normalizado."""
+    """Return the patterns (regular expressions) that appear in the normalized text."""
     normalized = normalize_text(text)
     return [pattern for pattern in patterns if re.search(pattern, normalized)]
 
@@ -67,7 +67,7 @@ class Difficulty(str, Enum):
 
 
 class Caso(BaseModel):
-    """Un caso de evaluación: uno o varios mensajes del usuario y lo que se espera del agente."""
+    """An evaluation case: one or more user messages and what is expected from the agent."""
 
     model_config = ConfigDict(extra="forbid")
 
@@ -136,9 +136,9 @@ def load_books() -> dict:
 
 
 def load_cases(path: Path = CASOS_PATH) -> list[Caso]:
-    """Lee el dataset (una lista JSON de casos) y valida cada caso.
+    """Read the dataset (a JSON list of cases) and validate each case.
 
-    Lanza ValueError indicando el caso que falla (posición e id) si algo no es correcto.
+    Raises ValueError indicating the failing case (position and id) if anything is wrong.
     """
     try:
         raw_cases = json.loads(path.read_text(encoding="utf-8"))

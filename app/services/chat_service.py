@@ -14,14 +14,14 @@ FILTERED_ANSWER = (
     "si quieres, pregúntame por un libro, su sinopsis, su extensión o lo que opinan los lectores."
 )
 UNAVAILABLE_MESSAGE = "El chat no está disponible temporalmente, prueba en unos segundos"
-SESSION_TTL = 2 * 60 * 60     # una conversación sin actividad durante 2 h se olvida
+SESSION_TTL = 2 * 60 * 60     # a conversation with no activity for 2 h is forgotten
 MAX_SESSIONS = 500
 
 logger = logging.getLogger(__name__)
 
 
 class ChatUnavailableError(Exception):
-    """El agente no puede responder (falta configuración o Foundry falla). El mensaje es seguro para el usuario."""
+    """The agent cannot answer (missing configuration or Foundry fails). The message is safe for the user."""
 
 
 _agent = None
@@ -37,18 +37,18 @@ def _get_agent():
 
 
 def _get_session(session_id: str | None):
-    """Devuelve la sesión guardada o crea una nueva si no existe o ha caducado."""
+    """Return the stored session or create a new one if it does not exist or has expired."""
     with _sessions_lock:
         session = _sessions.get(session_id) if session_id else None
         if session is None:
             session = _get_agent().create_session(session_id=uuid.uuid4().hex)
             logger.debug("Nueva sesión de chat %s", session.session_id)
-        _sessions[session.session_id] = session   # renueva la caducidad
+        _sessions[session.session_id] = session   # renews the expiry
     return session
 
 
 def reset_session(session_id: str) -> None:
-    """Olvida una conversación."""
+    """Forget a conversation."""
     with _sessions_lock:
         _sessions.pop(session_id, None)
 
@@ -64,7 +64,7 @@ def _parse_json(value) -> dict:
 
 
 def _tool_activity(response) -> tuple[list[dict], dict[str, str]]:
-    """Devuelve las tools llamadas en orden y el resultado de cada una por call_id."""
+    """Return the tools called, in order, and each one's result by call_id."""
     calls, results = [], {}
     for msg in response.messages:
         for content in msg.contents:
@@ -80,7 +80,7 @@ def _tool_activity(response) -> tuple[list[dict], dict[str, str]]:
 
 
 def _consulted_books(calls: list[dict], results: dict) -> list[dict]:
-    """Libros sobre los que el agente pidió ficha o reviews, con título y autor si se conocen."""
+    """Books for which the agent requested details or reviews, with title and author if known."""
     known: dict[str, dict] = {}
     for call in calls:
         data = _parse_json(results.get(call["call_id"]))
@@ -117,17 +117,17 @@ def _tokens(response) -> dict | None:
 
 
 async def ask(message: str, session_id: str | None = None) -> dict:
-    """Envía un mensaje al agente dentro de una conversación.
+    """Send a message to the agent within a conversation.
 
-    session_id: el devuelto por la llamada anterior para seguir la misma conversación,
-    o None para empezar una nueva. Si no existe o ha caducado, se empieza una nueva.
-    Devuelve session_id, answer, tools (solo de este mensaje, en orden y con argumentos),
-    tool_results (lo mismo más el texto que devolvió cada tool, útil para evaluar),
-    books (book_id, title, author), tokens y content_filtered.
+    session_id: the one returned by the previous call to continue the same conversation,
+    or None to start a new one. If it does not exist or has expired, a new one is started.
+    Returns session_id, answer, tools (only for this message, in order and with arguments),
+    tool_results (the same plus the text each tool returned, useful for evaluation),
+    books (book_id, title, author), tokens and content_filtered.
 
-    Si el filtro de contenido de Azure bloquea el mensaje, no se lanza una excepción: se devuelve
-    una respuesta amable con content_filtered=True (el mensaje no ha llegado al modelo).
-    Si falta la configuración o Foundry no responde, se lanza ChatUnavailableError.
+    If the Azure content filter blocks the message, no exception is raised: a friendly
+    answer is returned with content_filtered=True (the message never reached the model).
+    If the configuration is missing or Foundry does not respond, ChatUnavailableError is raised.
     """
     try:
         session = _get_session(session_id)
@@ -138,7 +138,7 @@ async def ask(message: str, session_id: str | None = None) -> dict:
     try:
         response = await _get_agent().run(message, session=session)
     except ChatClientContentFilterException:
-        # No se registra el texto del usuario, solo que se ha bloqueado.
+        # The user's text is not logged, only that it was blocked.
         logger.warning("Mensaje bloqueado por el filtro de contenido de Azure (sesión %s)", session.session_id)
         return {
             "session_id": session.session_id,
@@ -150,7 +150,7 @@ async def ask(message: str, session_id: str | None = None) -> dict:
             "content_filtered": True,
         }
     except AgentFrameworkException as exc:
-        # Solo el tipo de error: el mensaje del framework puede llevar datos de la petición.
+        # Only the error type: the framework message may carry request data.
         logger.warning("Foundry no ha podido responder (%s, sesión %s)", type(exc).__name__, session.session_id)
         raise ChatUnavailableError(UNAVAILABLE_MESSAGE) from exc
 

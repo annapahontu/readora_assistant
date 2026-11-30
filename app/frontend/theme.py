@@ -1,18 +1,18 @@
-"""Estilo "cozy bookish": colores en variables CSS, modo claro/oscuro, textura de papel y layout a pantalla completa.
+"""Cozy bookish style: colors in CSS variables, light/dark mode, paper texture and full-screen layout.
 
-Los colores viven solo en el CSS: las variables de body son el modo claro ("Té y rosas") y
-body.body--dark, el oscuro ("Biblioteca nocturna"). ui.dark_mode pone esa clase en el body.
-apply_theme() se llama al abrir cada página: los estilos y el modo se añaden solo a esa página.
+Colors live only in the CSS: the body variables are the light mode ("Té y rosas") and
+body.body--dark is the dark one ("Biblioteca nocturna"). ui.dark_mode puts that class on the body.
+apply_theme() is called when each page is opened: styles and mode are added only to that page.
 
-Los botones y el spinner se crean con color=None: así no llevan las clases de color de Quasar
-(text-primary, bg-primary...), que NiceGUI ata a variables en línea del body con el azul por defecto.
+Buttons and the spinner are created with color=None: this way they do not carry Quasar's color classes
+(text-primary, bg-primary...), which NiceGUI binds to inline body variables with the default blue.
 """
 
 from urllib.parse import quote
 
 from nicegui import app, ui
 
-DARK_MODE_KEY = "dark_mode"  # en app.storage.user: True (oscuro), False (claro) o None (sistema)
+DARK_MODE_KEY = "dark_mode"  # in app.storage.user: True (dark), False (light) or None (system)
 
 FONTS_HEAD = (
     '<link rel="preconnect" href="https://fonts.googleapis.com">'
@@ -21,8 +21,8 @@ FONTS_HEAD = (
     'family=Lora:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@400;600&display=swap">'
 )
 
-# Avatar del bot: la imagen queda transparente y el libro es una máscara CSS pintada con --accent,
-# así cambia de color con el modo (un SVG con colores fijos no podría cambiar).
+# Bot avatar: the image stays transparent and the book is a CSS mask painted with --accent,
+# so it changes color with the mode (an SVG with fixed colors could not).
 BOT_AVATAR = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
 BOOK_GLYPH_SVG = (
     "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'>"
@@ -33,7 +33,7 @@ BOOK_GLYPH_SVG = (
 )
 BOOK_GLYPH_URL = "data:image/svg+xml;utf8," + quote(BOOK_GLYPH_SVG)
 
-# color-mix() deriva el texto secundario de --text y --surface, así que cambia con el modo.
+# color-mix() derives the secondary text from --text and --surface, so it changes with the mode.
 _STYLES = """
 body {
   --bg: #F7EFEA;
@@ -368,10 +368,10 @@ CSS = _STYLES.replace("__BOOK_GLYPH__", BOOK_GLYPH_URL)
 
 
 def apply_theme() -> ui.dark_mode:
-    """Aplica estilos y el modo de color a la página que se acaba de abrir.
+    """Apply styles and the color mode to the page that was just opened.
 
-    Devuelve el control de modo. Sin preferencia guardada es automático (lo decide el sistema)
-    y la elección del usuario se guarda en app.storage.user, así que se mantiene al recargar.
+    Returns the mode control. With no saved preference it is automatic (decided by the system)
+    and the user's choice is stored in app.storage.user, so it persists across reloads.
     """
     ui.add_head_html(FONTS_HEAD)
     ui.add_css(CSS)
@@ -381,10 +381,10 @@ def apply_theme() -> ui.dark_mode:
 
 
 def theme_button(dark: ui.dark_mode) -> None:
-    """Botón de luna (pasar a oscuro) o de sol (pasar a claro), según el modo que se ve ahora."""
+    """Moon button (switch to dark) or sun button (switch to light), depending on the mode currently shown."""
 
     async def toggle() -> None:
-        # En automático dark.value es None y toggle() no sirve: se pregunta al navegador qué modo muestra.
+        # In automatic mode dark.value is None and toggle() is useless: ask the browser which mode it shows.
         showing_dark = await ui.run_javascript("return document.body.classList.contains('body--dark')")
         if showing_dark:
             dark.disable()

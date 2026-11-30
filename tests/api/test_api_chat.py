@@ -1,4 +1,4 @@
-"""Endpoint POST /chat con el TestClient de FastAPI. El agente se simula: no se gastan tokens."""
+"""POST /chat endpoint with FastAPI's TestClient. The agent is mocked: no tokens are spent."""
 
 import pytest
 from agent_framework.exceptions import ChatClientInvalidAuthException
@@ -26,7 +26,7 @@ def test_chat_devuelve_todo_lo_que_necesita_la_evaluacion(client):
     assert set(body) == set(ChatResponse.model_fields)
     assert body["answer"] == "Anathema tiene 599 páginas según Hardcover."
     assert [t["name"] for t in body["tools"]] == ["search_books", "get_book_details"]
-    assert body["tool_results"][0]["result"]          # el texto que vio el modelo
+    assert body["tool_results"][0]["result"]          # the text the model saw
     assert body["books"] == [{"book_id": "abc", "title": "Anathema", "author": "Keri Lake"}]
     assert body["tokens"] == {"input": 100, "output": 20, "total": 120}
     assert body["content_filtered"] is False

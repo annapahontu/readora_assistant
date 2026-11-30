@@ -1,9 +1,9 @@
-"""Prueba el agente de Readora con el modelo real (gasta tokens de Foundry).
+"""Try the Readora agent with the real model (spends Foundry tokens).
 
-Hace cada pregunta por separado y después una conversación de dos mensajes
-en la misma sesión. Imprime la respuesta, las tools llamadas y los tokens.
+Asks each question separately, then runs a two-message conversation
+in the same session. Prints the answer, the tools called and the tokens.
 
-Uso, desde la raíz del proyecto:  python -m scripts.try_agent
+Usage, from the project root:  python -m scripts.try_agent
 """
 
 import asyncio

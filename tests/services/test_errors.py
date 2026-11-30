@@ -1,4 +1,4 @@
-"""Traducción de errores de las APIs externas a mensajes seguros (services/errors.py)."""
+"""Translation of external API errors into safe messages (services/errors.py)."""
 
 import httpx
 import pytest

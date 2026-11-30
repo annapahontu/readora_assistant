@@ -1,6 +1,6 @@
-"""Construcción del agente de Readora con Microsoft Agent Framework.
+"""Build the Readora agent with Microsoft Agent Framework.
 
-Solo chat_service debe usar este módulo; el resto de la app nunca toca el framework.
+Only chat_service should use this module; the rest of the app never touches the framework.
 """
 
 from agent_framework import Agent
@@ -11,19 +11,19 @@ from app.prompts import load_readora_instructions
 from app.tools.book_tools import READORA_TOOLS
 
 TEMPERATURE = 0.2
-MAX_RESPONSE_TOKENS = 500   # por cada llamada al modelo, no por la conversación entera
-MAX_TOOL_ROUNDS = 5         # vueltas modelo → tools → modelo antes de forzar una respuesta
+MAX_RESPONSE_TOKENS = 500   # per model call, not for the whole conversation
+MAX_TOOL_ROUNDS = 5         # model → tools → model loops before forcing an answer
 
 
 class AgentConfigError(Exception):
-    """Falta configuración de Foundry."""
+    """Foundry configuration is missing."""
 
 
 def create_client() -> OpenAIChatCompletionClient:
     if not (FOUNDRY_ENDPOINT and FOUNDRY_KEY and FOUNDRY_CHAT_DEPLOYMENT):
         raise AgentConfigError("Faltan FOUNDRY_ENDPOINT, FOUNDRY_KEY o FOUNDRY_CHAT_DEPLOYMENT")
-    # FOUNDRY_ENDPOINT es el endpoint v1 de Azure OpenAI (…openai.azure.com/openai/v1),
-    # compatible con el cliente de OpenAI usando la clave.
+    # FOUNDRY_ENDPOINT is the Azure OpenAI v1 endpoint (…openai.azure.com/openai/v1),
+    # compatible with the OpenAI client when using the key.
     client = OpenAIChatCompletionClient(
         model=FOUNDRY_CHAT_DEPLOYMENT,
         api_key=FOUNDRY_KEY,
@@ -34,9 +34,9 @@ def create_client() -> OpenAIChatCompletionClient:
 
 
 def create_agent(client=None) -> Agent:
-    """Crea el agente con las tools de Readora y las instrucciones de app/prompts.
+    """Create the agent with the Readora tools and the instructions from app/prompts.
 
-    Se puede pasar un cliente simulado en las pruebas.
+    A mock client can be passed in tests.
     """
     return Agent(
         client=client or create_client(),

@@ -1,9 +1,9 @@
-"""Spike: comprobar que Microsoft Agent Framework funciona con nuestro modelo de Foundry.
+"""Spike: check that Microsoft Agent Framework works with our Foundry model.
 
-Prueba aislada, no forma parte de la app. Crea un agente con tres tools
-(una de juguete, search_books y get_book_details de book_tools) y le hace tres preguntas.
+Isolated test, not part of the app. Creates an agent with three tools
+(a toy one, search_books and get_book_details from book_tools) and asks it three questions.
 
-Uso, desde la raíz del proyecto:  python -m scripts.spike_agent
+Usage, from the project root:  python -m scripts.spike_agent
 """
 
 import asyncio
@@ -18,8 +18,8 @@ from pydantic import Field
 from app.tools.book_tools import get_book_details, search_books
 
 QUESTIONS = [
-    "¿Cuántas páginas tiene Anathema?",          # debería usar get_page_count
-    "Hola, ¿qué tal?",                           # no debería usar ninguna tool
+    "¿Cuántas páginas tiene Anathema?",          # should use get_page_count
+    "Hola, ¿qué tal?",                           # should not use any tool
     "Dame la ficha de Anathema de Keri Lake",
 ]
 
@@ -45,7 +45,7 @@ def _create_agent() -> Agent:
     if missing:
         raise SystemExit(f"Faltan variables en el .env: {', '.join(missing)}")
 
-    # El endpoint es el v1 de Azure OpenAI (…openai.azure.com/openai/v1), compatible con el cliente de OpenAI.
+    # The endpoint is the Azure OpenAI v1 one (…openai.azure.com/openai/v1), compatible with the OpenAI client.
     client = OpenAIChatCompletionClient(model=deployment, api_key=key, base_url=endpoint)
     return Agent(
         client=client,
@@ -69,7 +69,7 @@ async def main() -> None:
     agent = _create_agent()
     for question in QUESTIONS:
         print(f"\n=== {question}")
-        response = await agent.run(question)  # cada pregunta va sola, sin historial
+        response = await agent.run(question)  # each question goes alone, no history
         print("Respuesta:", response.text)
         calls = _tool_calls(response)
         print("Tools llamadas:", ", ".join(calls) if calls else "ninguna")

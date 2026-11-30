@@ -20,5 +20,5 @@ def root():
     return {"status": "ok"}
 
 
-# Interfaz del chat en /chat-ui. Va al final: la API no cambia.
+# Chat UI at /chat-ui. It goes last: the API does not change.
 mount_frontend(app)

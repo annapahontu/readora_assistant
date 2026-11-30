@@ -1,14 +1,14 @@
-"""Valida eval/dataset/casos.json y muestra cuántos casos hay por categoría y por libro.
+"""Validate eval/dataset/casos.json and show how many cases there are per category and per book.
 
-Uso, desde la raíz del proyecto:  python -m eval.validate_dataset
+Usage, from the project root:  python -m eval.validate_dataset
 
-Comprueba:
-- que cada caso cumple el modelo Caso (eval/schema.py);
-- que los ids no se repiten;
-- que los libros existen en books.json y las tools en READORA_TOOLS;
-- que las grabaciones sintéticas (overlays) existen en eval/recordings/synthetic/;
-- que en cada turno todas las claves aparecen en la respuesta ideal y nada de lo prohibido aparece en ella.
-Muestra también los casos que aún no ha revisado una persona.
+Checks:
+- that each case satisfies the Caso model (eval/schema.py);
+- that ids are not repeated;
+- that the books exist in books.json and the tools in READORA_TOOLS;
+- that the synthetic recordings (overlays) exist in eval/recordings/synthetic/;
+- that in each turn all keys appear in the ideal answer and nothing forbidden appears in it.
+It also shows the cases a person has not reviewed yet.
 """
 
 import sys
@@ -39,7 +39,7 @@ def main() -> int:
         errors += [f"{case.id}: libro desconocido '{key}'" for key in case.libros if key not in books]
         errors += [f"{case.id}: no existe el overlay '{name}'" for name in case.overlays
                    if not (SYNTHETIC_DIR / name).is_dir()]
-        # Las comprobaciones por código tienen que cuadrar con la respuesta ideal de cada turno.
+        # The code-based checks must match each turn's ideal answer.
         for number, (ideal, keys, banned) in enumerate(zip(case.respuesta_ideal, case.claves, case.prohibido), start=1):
             missing = [key for key in keys if key not in find_patterns(keys, ideal)]
             errors += [f"{case.id} turno {number}: la clave '{key}' no aparece en la respuesta ideal" for key in missing]

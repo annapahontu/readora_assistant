@@ -1,8 +1,8 @@
-"""Conversación de una pestaña: cabecera, mensajes, envío, reintentos y nueva conversación.
+"""Conversation of one tab: header, messages, sending, retries and new conversation.
 
-Cada pestaña crea su ChatPanel dentro de la función de la página, así que el session_id y los
-mensajes no se comparten entre usuarios. La respuesta sale de chat_service.ask (mismo proceso,
-sin HTTP): es asíncrono, así que mientras espera no se bloquea el event loop.
+Each tab creates its own ChatPanel inside the page function, so the session_id and the
+messages are not shared between users. The answer comes from chat_service.ask (same process,
+no HTTP): it is async, so the event loop is not blocked while waiting.
 """
 
 import logging
@@ -27,16 +27,16 @@ logger = logging.getLogger(__name__)
 
 
 class ChatPanel:
-    """Elementos y estado de una conversación. Se crea dentro de la página, en el contenedor actual."""
+    """Elements and state of a conversation. Created inside the page, in the current container."""
 
     def __init__(self, dark: ui.dark_mode) -> None:
-        self.session_id: str | None = None   # conversación en chat_service; None = todavía no hay ninguna
-        self.busy = False                    # True mientras se espera la respuesta del agente
-        self.failed_text: str | None = None  # último mensaje que falló, para reintentarlo
-        self.thinking = None                 # burbuja "escribiendo…" mientras se espera
-        self.error = None                    # burbuja de error con el botón Reintentar
+        self.session_id: str | None = None   # conversation in chat_service; None = none yet
+        self.busy = False                    # True while waiting for the agent's answer
+        self.failed_text: str | None = None  # last message that failed, to retry it
+        self.thinking = None                 # "typing…" bubble while waiting
+        self.error = None                    # error bubble with the Retry button
 
-        # Cabecera a todo el ancho; su contenido va en la columna centrada de la conversación.
+        # Full-width header; its content goes in the centered conversation column.
         with ui.column().classes("readora-header"):
             with ui.row().classes("readora-column readora-topbar items-center justify-between"):
                 with ui.row().classes("items-center gap-3 no-wrap"):
@@ -53,13 +53,13 @@ class ChatPanel:
                     )
             ui.label("❦").classes("readora-column readora-ornament").props("aria-hidden=true")
 
-        # Zona de mensajes: la única con scroll. role=log + aria-live: los lectores de pantalla anuncian las respuestas.
+        # Messages area: the only one that scrolls. role=log + aria-live: screen readers announce the answers.
         with ui.scroll_area().classes("readora-messages") as self.scroll:
             with ui.column().classes("readora-column readora-thread"):
                 self.welcome = self._build_welcome()
                 self.thread = ui.column().classes("w-full gap-4").props("role=log aria-live=polite")
 
-        # Campo de texto fijo abajo, en la misma columna que los mensajes.
+        # Text field fixed at the bottom, in the same column as the messages.
         with ui.column().classes("readora-composer"):
             with ui.row().classes("readora-column items-end gap-2 no-wrap"):
                 self.input = (
@@ -76,7 +76,7 @@ class ChatPanel:
             ui.label("Las respuestas se basan en Google Books y Hardcover.").classes("readora-column readora-footnote readora-muted text-xs")
 
     def _build_welcome(self):
-        """Pantalla de bienvenida con sugerencias clicables. Desaparece al escribir el primer mensaje."""
+        """Welcome screen with clickable suggestions. It disappears when the first message is typed."""
         with ui.column().classes("w-full items-center gap-4 pt-8 text-center") as welcome:
             ui.icon("menu_book", size="3rem").classes("readora-icon")
             ui.html('<h2 class="readora-heading">¿Qué libro te apetece descubrir?</h2>')
@@ -89,19 +89,19 @@ class ChatPanel:
         return welcome
 
     def _suggestion_handler(self, text: str):
-        """Manejador de una sugerencia. NiceGUI no pasa el texto a on_click, así que se cierra sobre él."""
+        """Handler for a suggestion. NiceGUI does not pass the text to on_click, so it closes over it."""
         async def handler() -> None:
             await self.send(text)
         return handler
 
-    # Mensajes
+    # Messages
 
     def _add_user_message(self, text: str) -> None:
         with self.thread:
             ui.chat_message(text, name=USER_NAME, sent=True).classes("readora-user")
 
     def _add_bot_message(self, answer: str) -> None:
-        # La respuesta se muestra como Markdown (NiceGUI la sanea por defecto).
+        # The answer is shown as Markdown (NiceGUI sanitizes it by default).
         with self.thread:
             with ui.chat_message(name=BOT_NAME, avatar=BOT_AVATAR).classes("readora-bot"):
                 ui.markdown(answer).classes("readora-markdown")
@@ -132,15 +132,15 @@ class ChatPanel:
         self.scroll.scroll_to(percent=1.0)
 
     def _set_busy(self, busy: bool) -> None:
-        """Bloquea los controles mientras se espera, para no enviar dos mensajes a la vez."""
+        """Block the controls while waiting, so two messages are not sent at once."""
         self.busy = busy
         for control in (self.input, self.send_button, self.new_button):
             control.set_enabled(not busy)
 
-    # Acciones
+    # Actions
 
     async def send_input(self) -> None:
-        """Envía lo escrito en el campo (con Enter o con el botón)."""
+        """Send what was typed in the field (with Enter or the button)."""
         await self.send(self.input.value)
 
     async def send(self, text: str) -> None:
@@ -160,7 +160,7 @@ class ChatPanel:
             await self._answer(self.failed_text)
 
     async def _answer(self, text: str) -> None:
-        """Pide la respuesta al agente. Si falla, el error se muestra en el chat con opción de reintentar."""
+        """Ask the agent for the answer. If it fails, the error is shown in the chat with a retry option."""
         self._clear_error()
         self._set_busy(True)
         self._show_thinking()
@@ -170,7 +170,7 @@ class ChatPanel:
         try:
             result = await chat_service.ask(text, self.session_id)
         except chat_service.ChatUnavailableError as exc:
-            error = str(exc)  # ya es un mensaje seguro para el usuario
+            error = str(exc)  # already a user-safe message
         except Exception:
             logger.exception("Error inesperado en el chat")
             error = UNEXPECTED_ERROR
@@ -188,7 +188,7 @@ class ChatPanel:
         self.input.run_method("focus")
 
     def new_conversation(self) -> None:
-        """Olvida la conversación actual y vuelve a la pantalla de bienvenida."""
+        """Forget the current conversation and go back to the welcome screen."""
         if self.session_id:
             chat_service.reset_session(self.session_id)
         self.session_id = None

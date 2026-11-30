@@ -6,7 +6,7 @@ PROMPTS_DIR = Path(__file__).parent
 
 @cache
 def load_prompt(name: str) -> str:
-    """Devuelve el contenido de app/prompts/<name>.md."""
+    """Return the contents of app/prompts/<name>.md."""
     return (PROMPTS_DIR / f"{name}.md").read_text(encoding="utf-8").strip()
 
 

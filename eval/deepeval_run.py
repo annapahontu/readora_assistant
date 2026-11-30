@@ -1,14 +1,14 @@
-"""Evalúa una ejecución de eval/run.py con las métricas de DeepEval (deterministas y con juez).
+"""Evaluate a run of eval/run.py with DeepEval metrics (deterministic and judge-based).
 
-Uso, desde la raíz del proyecto:
+Usage, from the project root:
 
-    python -m eval.deepeval_run --run eval/results/<fecha_hora>                  # todas las métricas
-    python -m eval.deepeval_run --run eval/results/<fecha_hora> --deterministic-only   # sin juez, sin tokens
-    python -m eval.deepeval_run --run eval/results/<fecha_hora> --cases encaje_01     # solo algunos casos
+    python -m eval.deepeval_run --run eval/results/<date_time>                  # all metrics
+    python -m eval.deepeval_run --run eval/results/<date_time> --deterministic-only   # no judge, no tokens
+    python -m eval.deepeval_run --run eval/results/<date_time> --cases encaje_01     # only some cases
 
-Lee results.json de la carpeta y escribe deepeval.json en la misma carpeta, con la puntuación, el
-motivo y si cada métrica se supera, por caso y resumida. Las métricas con juez llaman al despliegue
-gpt-4.1-mini de Foundry (eval/judge.py) y gastan tokens.
+Reads results.json from the folder and writes deepeval.json in the same folder, with the score, the
+reason and whether each metric passes, per case and summarized. Judge-based metrics call the
+Foundry gpt-4.1-mini deployment (eval/judge.py) and spend tokens.
 """
 
 import argparse
@@ -21,16 +21,16 @@ from eval.judge import FoundryJudge
 
 
 def measure_row(row: dict, judge) -> dict:
-    """Mide una fila con las métricas que le corresponden y devuelve score, success y reason por métrica."""
+    """Measure a row with the metrics that apply to it and return score, success and reason per metric."""
     test_case = to_test_case(row)
     if row["status"] != "ok":
-        # Sin respuesta que medir: solo la métrica de palabras clave, que decide el caso bloqueado o con error.
+        # No answer to measure: only the keywords metric, which decides the blocked or errored case.
         metrics = deterministic_metrics(row["tools_en_orden"])[:1]
     else:
         metrics = deterministic_metrics(row["tools_en_orden"])
         if judge is not None:
             for name, metric in judge_metrics(judge).items():
-                # La fidelidad necesita contexto: sin tools no hay nada contra lo que comprobar la respuesta.
+                # Faithfulness needs context: without tools there is nothing to check the answer against.
                 if name == "Fidelidad al contexto" and not test_case.retrieval_context:
                     metrics.append((name, None))
                 else:
@@ -45,7 +45,7 @@ def measure_row(row: dict, judge) -> dict:
             metric.measure(test_case)
             results[name] = {"score": metric.score, "success": metric.success,
                              "reason": metric.reason, "error": metric.error}
-        except Exception as exc:  # una métrica que falla no para el resto
+        except Exception as exc:  # a failing metric does not stop the rest
             results[name] = {"score": None, "success": None, "reason": None,
                              "error": f"{type(exc).__name__}: {exc}"}
     return results
@@ -67,7 +67,7 @@ def summarize(cases: list[dict]) -> dict:
 
 
 def build_markdown(report: dict) -> str:
-    """Resumen legible de deepeval.json: qué se midió, con qué juez, el resumen por métrica y el detalle por caso."""
+    """Readable summary of deepeval.json: what was measured, with which judge, the per-metric summary and the per-case detail."""
     judge = report["judge"] or "ninguno (solo métricas deterministas)"
     lines = [f"# Evaluación con DeepEval · {report['run']}", "", f"- Juez: `{judge}`"]
     if report["judge_tokens"]:

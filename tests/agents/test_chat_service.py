@@ -1,4 +1,4 @@
-"""Pruebas del agente y de chat_service.ask sin llamar al modelo real."""
+"""Tests for the agent and chat_service.ask without calling the real model."""
 
 import asyncio
 import json
@@ -14,11 +14,11 @@ from app.tools.book_tools import READORA_TOOLS
 
 
 def _fake_client() -> OpenAIChatCompletionClient:
-    # Cliente con datos falsos: se construye sin conectarse a nada.
+    # Client with fake data: it is built without connecting to anything.
     return OpenAIChatCompletionClient(model="fake-model", api_key="fake-key", base_url="https://fake.test/v1")
 
 
-# --- Construcción del agente -------------------------------------------------
+# --- Agent construction -------------------------------------------------
 
 def test_agente_tiene_las_cuatro_tools():
     agent = readora_agent.create_agent(client=_fake_client())
@@ -54,7 +54,7 @@ def test_sin_configuracion_da_error_claro(monkeypatch):
         readora_agent.create_client()
 
 
-# --- chat_service.ask con un agente simulado ----------------------------------
+# --- chat_service.ask with a mocked agent ----------------------------------
 
 SEARCH_RESULT = json.dumps({"results": [
     {"book_id": "abc", "title": "Anathema", "authors": ["Keri Lake"], "year": "2024"}
@@ -63,10 +63,10 @@ DETAILS_RESULT = json.dumps({"book_id": "abc", "title": "Anathema", "authors": [
 
 
 class FakeAgent:
-    """Imita al agente: devuelve una respuesta con dos tools llamadas y guarda lo que recibe."""
+    """Mimics the agent: returns a response with two tools called and stores what it receives."""
 
     def __init__(self):
-        self.calls = []   # (mensaje, session_id) de cada run
+        self.calls = []   # (message, session_id) of each run
 
     def create_session(self, session_id=None):
         return AgentSession(session_id=session_id)
@@ -145,7 +145,7 @@ def test_ask_registra_tools_y_tokens_en_el_log(fake_agent, caplog):
 
 
 
-# --- Lo que faltaba: caducidad de la sesión y casos raros ---------------------------
+# --- What was missing: session expiry and edge cases ---------------------------
 
 from cachetools import TTLCache  # noqa: E402
 
@@ -190,7 +190,7 @@ def test_get_agent_crea_el_agente_una_sola_vez(monkeypatch):
 
 
 
-# --- Filtro de contenido de Azure ---------------------------------------------------------
+# --- Azure content filter ---------------------------------------------------------
 
 from agent_framework.exceptions import ChatClientContentFilterException  # noqa: E402
 

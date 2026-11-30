@@ -1,15 +1,15 @@
-"""Configuración común de las pruebas.
+"""Shared test configuration.
 
-- Variables de entorno falsas, sin leer el .env.
-- Ninguna petición HTTP real: respx intercepta todo httpx y falla si algo no está simulado.
-- Cachés y sesiones vacías antes de cada prueba.
+- Fake environment variables, without reading the .env.
+- No real HTTP requests: respx intercepts all httpx traffic and fails if something is not mocked.
+- Empty caches and sessions before each test.
 """
 
 import json
 import os
 from pathlib import Path
 
-# Antes de importar la app: variables falsas y load_dotenv desactivado para no leer el .env.
+# Before importing the app: fake variables and load_dotenv disabled so the .env is not read.
 import dotenv
 
 dotenv.load_dotenv = lambda *args, **kwargs: False
@@ -36,20 +36,20 @@ HARDCOVER_URL = hardcover_repository.BASE_URL
 
 
 def load_fixture(name: str):
-    """Lee tests/fixtures/<name> (respuestas reales recortadas y sin claves)."""
+    """Read tests/fixtures/<name> (real responses, trimmed and with keys removed)."""
     return json.loads((FIXTURES_DIR / name).read_text(encoding="utf-8"))
 
 
 @pytest.fixture(autouse=True)
 def http_mock():
-    """Intercepta todas las peticiones httpx. Una petición sin ruta simulada hace fallar la prueba."""
+    """Intercept all httpx requests. A request without a mocked route fails the test."""
     with respx.mock(assert_all_called=False) as router:
         yield router
 
 
 @pytest.fixture(autouse=True)
 def clean_state(monkeypatch):
-    """Vacía cachés y sesiones y evita esperas reales en los reintentos."""
+    """Clear caches and sessions and avoid real waits in retries."""
     google_books_repository._details_cache.clear()
     hardcover_repository._book_cache.clear()
     hardcover_repository._reviews_cache.clear()
@@ -60,7 +60,7 @@ def clean_state(monkeypatch):
 
 
 class FakeClock:
-    """Reloj controlable para probar la caducidad de los TTLCache."""
+    """Controllable clock to test TTLCache expiry."""
 
     def __init__(self):
         self.now = 0.0

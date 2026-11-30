@@ -1,4 +1,4 @@
-"""Métricas de DeepEval: las deterministas sin juez y el juez con un cliente simulado (sin tokens ni APIs)."""
+"""DeepEval metrics: the deterministic ones without a judge and the judge with a mocked client (no tokens or APIs)."""
 
 import json
 from types import SimpleNamespace
@@ -38,7 +38,7 @@ def _tc(row: dict) -> LLMTestCase:
     return to_test_case(row)
 
 
-# --- Métricas deterministas --------------------------------------------------------------
+# --- Deterministic metrics --------------------------------------------------------------
 
 def test_palabras_clave_puntua_la_fraccion_de_turnos_correctos():
     row = _row(text_check={"ok": False, "turns": [
@@ -76,8 +76,8 @@ def test_tools_prohibidas_detecta_la_llamada():
 
 
 def test_tools_esperadas_usa_la_metrica_de_deepeval_sin_juez():
-    # Sin juez, DeepEval no debe llamar a ningún modelo: si lo hiciera, aparecería un error aquí.
-    # La fila no llama a search_books, que sí se esperaba: la mitad de las tools esperadas.
+    # Without a judge, DeepEval must not call any model: if it did, an error would show up here.
+    # The row does not call search_books, which was expected: half of the expected tools.
     result = deepeval_run.measure_row(_row(), judge=None)["Tools esperadas"]
     assert result["error"] is None and result["score"] == 0.5
 
@@ -95,7 +95,7 @@ def test_resumen_cuenta_superadas_y_media():
     assert deepeval_run.summarize(cases) == {"A": {"superadas": 1, "medidas": 2, "media": 0.75}}
 
 
-# --- Conversión a LLMTestCase -----------------------------------------------------------
+# --- Conversion to LLMTestCase -----------------------------------------------------------
 
 def test_la_conversion_pasa_tools_contexto_y_respuesta_ideal():
     case = _tc(_row())
@@ -110,7 +110,7 @@ def test_sin_tools_no_hay_contexto_de_recuperacion():
     assert _tc(_row(retrieved_contexts=[])).retrieval_context is None
 
 
-# --- Juez propio (cliente simulado) --------------------------------------------------------
+# --- Custom judge (mocked client) --------------------------------------------------------
 
 class FakeCompletions:
     def __init__(self, content: str):
@@ -168,7 +168,7 @@ def test_sin_juez_no_puede_llamarse():
         NoJudge().generate("hola")
 
 
-# --- Línea de comandos (sin juez) -----------------------------------------------------------
+# --- Command line (no judge) -----------------------------------------------------------
 
 def test_main_solo_deterministas_escribe_deepeval_json(tmp_path):
     (tmp_path / "results.json").write_text(json.dumps([_row()], ensure_ascii=False), encoding="utf-8")
